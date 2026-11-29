@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:04:36.060Z",
+  "updatedAt": "2026-11-29T12:03:44.171Z",
   "items": [
     {
       "feed": "publickey",
@@ -65,12 +65,223 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "1Passwordへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/11/26/153937",
-      "published": "2026-11-26T06:39:37.000Z",
-      "foundAt": "2026-11-26T07:07:17.427Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
+      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
+      "published": "2026-11-29T03:42:03.000Z",
+      "bookmarks": 167,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+      "published": "2026-11-29T06:38:57.000Z",
+      "bookmarks": 60,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/",
+      "published": "2026-11-29T05:43:11.000Z",
+      "bookmarks": 30,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS でのマルウェア解析: 安全な環境の構築 | Amazon Web Services",
+      "url": "https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/",
+      "published": "2026-11-16T01:20:40.000Z",
+      "bookmarks": 37,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
+      "url": "https://tech.every.tv/entry/2026/11/28/090000",
+      "published": "2026-11-28T12:44:25.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "持続可能なコミュニティとはなにか",
+      "url": "https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika",
+      "published": "2026-11-29T08:32:48.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "すべてのものはパッチである / YAPC::Tokyo2026",
+      "url": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
+      "published": "2026-11-29T00:53:27.000Z",
+      "bookmarks": 59,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261126de81901",
+      "published": "2026-11-28T11:10:56.000Z",
+      "bookmarks": 29,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？ ひろぎんHDが直面した企業文化の壁",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
+      "published": "2026-11-27T02:33:46.000Z",
+      "bookmarks": 59,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカルAIと人間同士のように会話できる「Haru-4B」を試す【使ってわかるAI PC】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html",
+      "published": "2026-11-27T03:19:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6?linkId=64515430",
+      "published": "2026-11-28T03:40:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life",
+      "url": "https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life",
+      "published": "2026-11-11T12:30:45.000Z",
+      "bookmarks": 26,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "rustyfiles: a file manager for Windows and macOS that never freezes",
+      "url": "https://rustyfiles.com/",
+      "published": "2026-11-29T05:29:36.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
+      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+      "published": "2026-11-26T08:54:21.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）",
+      "url": "https://zenn.dev/7kaji/articles/a9e056ced5f0c1",
+      "published": "2026-11-29T02:45:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Browser tabs as a container runtime",
+      "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
+      "published": "2026-11-28T04:36:55.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "url": "https://github.com/google-gemini/demolab",
+      "published": "2026-11-28T00:12:29.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "published": "2026-11-28T07:31:49.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit he",
+      "url": "https://github.com/benoitpetit/xsh",
+      "published": "2026-11-28T23:16:43.000Z",
+      "bookmarks": 30,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "I started using NFC tags at home and they changed everything",
+      "url": "https://www.makeuseof.com/nfc-tags-home-automation/",
+      "published": "2026-11-28T16:55:52.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能",
+      "url": "https://gigazine.net/news/20261128-filebrowser-quantum/",
+      "published": "2026-11-28T09:25:50.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-11-29T12:03:44.171Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ",
+      "url": "https://gamemakers.jp/article/2026_11_27_152083/",
+      "published": "2026-11-28T05:46:34.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     },
     {
@@ -381,216 +592,6 @@
       "published": "2026-11-27T08:07:20.000Z",
       "bookmarks": 6,
       "foundAt": "2026-11-28T10:07:17.093Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Home | D2 Documentation",
-      "url": "https://d2lang.com/",
-      "published": "2023-05-08T07:37:32.000Z",
-      "bookmarks": 23,
-      "foundAt": "2026-11-28T10:07:17.093Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "published": "2026-11-27T23:24:49.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-28T09:07:14.319Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "君もユーザー体験バリデーターにならないか？UI品質を向上させるデザイン批評の技術",
-      "url": "https://speakerdeck.com/ninjinkun/user-experience-validator",
-      "published": "2026-11-28T06:31:15.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-28T08:37:08.808Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ESの実践知とAI時代の再評価 〜「暗黙の前提」を排除し開発の認知負荷を下げる〜 / Practical Event Sourcing in the AI Era: Removing Hidden Assumptions for Clarity",
-      "url": "https://speakerdeck.com/bitkey/practical-event-sourcing-in-the-ai-era-removing-hidden-assumptions-for-claritypractical-event-sourcing-in-the-ai-era-removing-hidden-assumptions-for-clarity",
-      "published": "2026-11-26T12:03:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T08:07:16.673Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "蓄積をどう解釈すれば基盤整備に踏み出せるか — 10 年目のクラウドサインの場合",
-      "url": "https://speakerdeck.com/bengo4com/20261126-findy-archconf2026-cloudsign",
-      "published": "2026-11-26T03:00:09.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T08:07:16.673Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
-      "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
-      "published": "2026-11-28T03:03:30.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T07:37:18.020Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Perlと歩む未来 - go-perl がつなぐPerlの過去と未来 -",
-      "url": "https://speakerdeck.com/goccy/perl-to-ayumu-mirai-go-perl-ga-tsunagu-perl-no-kako-to-mirai",
-      "published": "2026-11-28T05:26:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T07:37:18.020Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "published": "2026-11-27T08:17:50.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-28T07:07:15.486Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "母が遺した実家の片付け。捨てたモノ1.3トン、業者22万円の収支を全部公開 - どかれふのExcel画廊",
-      "url": "https://www.dokarefu.com/entry/jikkajimai_katazuke",
-      "published": "2026-11-26T08:30:49.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-28T07:07:15.486Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "通勤流出入マップ",
-      "url": "https://commuter-inflow-map.idoajob.chatgpt.site/",
-      "published": "2026-11-27T15:02:34.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-28T06:37:16.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成",
-      "url": "https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/",
-      "published": "2026-11-27T03:48:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T06:37:16.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "published": "2026-11-27T10:43:41.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T05:07:16.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "通勤流出入マップ",
-      "url": "https://commuter-inflow-map.idoajob.chatgpt.site/?city=none",
-      "published": "2026-11-27T17:41:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-28T04:37:26.164Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsで定番のターミナルエミュレーター「Tera Term」にMac版が登場、原作者公認／本家の設定ファイル、「.ttl」ファイルもそのまま扱える【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2159779.html",
-      "published": "2026-11-27T04:19:49.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-28T03:07:32.982Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Docker HubのPHP公式イメージから自前ビルドへ移行 〜Debian移行と最適化で稼働Pod数を約25%削減〜 - COLOPL Tech Blog",
-      "url": "https://blog.colopl.dev/entry/2026/11/27/110000",
-      "published": "2026-11-27T04:05:22.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-28T02:37:18.811Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
-      "url": "https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335",
-      "published": "2026-11-28T00:34:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-28T02:37:18.811Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「日本語で」と書いても AI が英語に戻るので、Stop フックで止めた",
-      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
-      "published": "2026-11-27T13:49:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T01:37:15.762Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スマホの「マイナアプリ」に脆弱性、不正リンクからマイナンバーカード情報窃取のおそれ／iOS版/Android版ともに最新バージョンへのアップデートを",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2160150.html",
-      "published": "2026-11-27T11:50:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T01:37:15.762Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWSのAI-DLC v2に学ぶ AIにドメイン境界を守らせる設計",
-      "url": "https://speakerdeck.com/j5ik2o/archcon2026",
-      "published": "2026-11-27T10:26:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T01:37:15.762Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NumPyroで混合正規分布モデリング - ドワンゴ教育サービス開発者ブログ",
-      "url": "https://blog.nnn.dev/entry/2026/11/27/110000",
-      "published": "2026-11-27T02:33:03.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T01:07:17.468Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ",
-      "url": "https://kei-1010.hatenablog.com/entry/2026/11/27/133416",
-      "published": "2026-11-27T06:22:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T00:37:16.261Z",
       "offered": true
     }
   ]
