@@ -53,3 +53,6 @@
 - microVM
   - 残した日: 2026-11-28
   - 出会った記事: https://tech.dentsusoken.com/entry/2026/11/27/133501
+- slop
+  - 残した日: 2026-11-29
+  - 出会った記事: https://zenn.dev/karamage/articles/506ee10c5fdc59
