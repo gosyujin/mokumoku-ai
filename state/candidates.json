@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:07:23.218Z",
+  "updatedAt": "2026-11-30T08:37:15.885Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OCN IPoE（MAP-E方式）接続障害について : UNIVERGE IXシリーズ | NEC",
+      "url": "https://jpn.nec.com/univerge/ix/Info/technical-notice20261128.html",
+      "published": "2026-11-30T02:16:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T08:37:15.885Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "生成AIによって「士業」の仕事が見直されるのでは？という意見に、公務員も影響を受けるのでは？という疑問が出たが、現実はそう簡単ではなさそう",
+      "url": "https://togetter.com/li/2776499",
+      "published": "2026-11-29T13:59:02.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T08:37:15.885Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
       "published": "2026-11-27T02:33:46.000Z",
       "bookmarks": 59,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローカルAIと人間同士のように会話できる「Haru-4B」を試す【使ってわかるAI PC】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html",
-      "published": "2026-11-27T03:19:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6?linkId=64515430",
-      "published": "2026-11-28T03:40:11.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     }

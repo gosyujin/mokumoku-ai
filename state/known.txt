@@ -2,6 +2,7 @@ claude -p
 eBPF
 metamorphic testing
 mutation testing
+property-based testing
 ReDoS
 Sizzle
 slop
