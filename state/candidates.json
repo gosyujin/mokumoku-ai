@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:37:17.266Z",
+  "updatedAt": "2026-11-30T12:07:16.151Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "スズキ、電動車いすの技術を「ロボットの足」に 多目的電動台車「MITRA」を事業化2027年2月出荷開始へ",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160542.html",
+      "published": "2026-11-30T09:34:13.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-11-30T12:07:16.151Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "published": "2026-11-30T09:24:55.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T12:07:16.151Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ネット支える「RSA暗号」、AIが解読の可能性浮上 英ネイチャー指摘 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/",
       "published": "2026-11-30T09:37:22.000Z",
       "bookmarks": 4,
       "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +75,7 @@
       "published": "2026-11-30T09:27:01.000Z",
       "bookmarks": 5,
       "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +85,7 @@
       "published": "2026-11-30T08:54:31.000Z",
       "bookmarks": 11,
       "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "published": "2026-11-29T13:35:08.000Z",
       "bookmarks": 31,
       "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
-      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
-      "published": "2026-11-29T03:42:03.000Z",
-      "bookmarks": 167,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
-      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
-      "published": "2026-11-29T06:38:57.000Z",
-      "bookmarks": 60,
-      "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     }
   ]
