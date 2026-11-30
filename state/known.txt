@@ -4,6 +4,7 @@ metamorphic testing
 mutation testing
 ReDoS
 Sizzle
+slop
 SRP
 test oracle
 ハーネス

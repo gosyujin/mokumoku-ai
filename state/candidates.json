@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:29:47.110Z",
+  "updatedAt": "2026-11-30T07:07:16.813Z",
   "items": [
     {
       "feed": "publickey",
@@ -38,12 +38,153 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "「ARTEX」を使った攻撃の観測と被害組織の公表についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/11/27/134842",
-      "published": "2026-11-27T04:48:42.000Z",
-      "foundAt": "2026-11-27T05:05:59.107Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "published": "2026-11-30T02:54:44.000Z",
+      "bookmarks": 49,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
+      "url": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
+      "published": "2026-11-30T02:37:13.000Z",
+      "bookmarks": 44,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Perl」の日本語文字コード変換ライブラリ「jcode.pl」、26年ぶりの“新版”が登場／2011年から眠っていたv2.13.1.7を「GitHub」で、過去のバージョンもまとめて公開【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160282.html",
+      "published": "2026-11-30T03:02:35.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントのためのオントロジーとFDEの現在地",
+      "url": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
+      "published": "2026-11-30T03:59:15.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/11/30/132234",
+      "published": "2026-11-30T04:33:07.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160456.html",
+      "published": "2026-11-30T05:09:38.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
+      "published": "2026-11-30T03:40:30.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
+      "published": "2026-11-30T05:47:10.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
+      "url": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
+      "published": "2026-11-30T03:32:27.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YAPC::Tokyo 2026に参加して「すべてのものはパッチである」という話をしてきた - 酒日記 はてな支店",
+      "url": "https://sfujiwara.hatenablog.com/entry/yapc-tokyo-2026",
+      "published": "2026-11-30T04:26:06.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か 米大ら調査",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003482/",
+      "published": "2026-11-30T03:24:13.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Webアプリケーションにおける\"認可\"の設計・実装パターン | タラバガニー設計局",
+      "url": "https://stalins.club/slides/yapctokyo2026-authz",
+      "published": "2026-11-29T02:32:18.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160492.html",
+      "published": "2026-11-30T06:01:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "C# 15 / .NET 11 の新機能",
+      "url": "https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11",
+      "published": "2026-11-28T12:00:52.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T07:07:16.813Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ZOZOTOWNの開発環境に不正アクセス、最大約594万人分の注文情報など漏えいの恐れ 本番の複製データを保存 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/11/30/5847.html",
+      "published": "2026-11-30T03:36:22.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T07:07:16.813Z",
       "offered": true
     },
     {
@@ -454,146 +595,6 @@
       "published": "2026-11-26T08:54:21.000Z",
       "bookmarks": 8,
       "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）",
-      "url": "https://zenn.dev/7kaji/articles/a9e056ced5f0c1",
-      "published": "2026-11-29T02:45:09.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Browser tabs as a container runtime",
-      "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
-      "published": "2026-11-28T04:36:55.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "url": "https://github.com/google-gemini/demolab",
-      "published": "2026-11-28T00:12:29.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "published": "2026-11-28T07:31:49.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit he",
-      "url": "https://github.com/benoitpetit/xsh",
-      "published": "2026-11-28T23:16:43.000Z",
-      "bookmarks": 30,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "I started using NFC tags at home and they changed everything",
-      "url": "https://www.makeuseof.com/nfc-tags-home-automation/",
-      "published": "2026-11-28T16:55:52.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能",
-      "url": "https://gigazine.net/news/20261128-filebrowser-quantum/",
-      "published": "2026-11-28T09:25:50.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ",
-      "url": "https://gamemakers.jp/article/2026_11_27_152083/",
-      "published": "2026-11-28T05:46:34.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
-      "published": "2026-11-28T14:00:11.000Z",
-      "bookmarks": 201,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
-      "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
-      "published": "2026-11-28T04:48:16.000Z",
-      "bookmarks": 93,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ルールを増やすな、検証を自動化しろ",
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "published": "2026-11-28T23:03:37.000Z",
-      "bookmarks": 64,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "リファクタリング再入門 - AI時代の価値考察",
-      "url": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
-      "published": "2026-11-28T05:40:29.000Z",
-      "bookmarks": 48,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
-      "url": "https://anond.hatelabo.jp/20261129001818",
-      "published": "2026-11-28T16:31:38.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "published": "2026-11-28T08:31:00.000Z",
-      "bookmarks": 180,
-      "foundAt": "2026-11-29T03:04:36.060Z",
       "offered": true
     }
   ]
