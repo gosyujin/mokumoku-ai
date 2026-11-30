@@ -1,0 +1,45 @@
+定義
+ slop は、AI で大量に作られた、質の低いデジタルのコンテンツを指す語です。
+  Merriam-Webster は、2025年の Word of the Year に slop を選んだです。
+  > digital content of low quality that is produced usually in quantity by means of artificial intelligence
+   出典: [Merriam-Webster's word of the year for 2025 is AI 'slop' https://www.pbs.org/newshour/nation/merriam-websters-word-of-the-year-for-2025-is-ais-slop]
+  Merriam-Webster のページは、私の取得では403で開けなかったです。
+   定義の文は、AP の記事が引いたものを写したです。
+ もとの意味は、1700年代の「やわらかい泥」で、のちに「値打ちの少ないもの」の意味になった、と書かれているです。
+  出典: [Merriam-Webster's word of the year for 2025 is AI 'slop' https://www.pbs.org/newshour/nation/merriam-websters-word-of-the-year-for-2025-is-ais-slop]
+
+登場背景
+ Simon Willison さんは、2024年5月8日のブログで、slop を「望まれていない AI 生成コンテンツ」の新しい呼び名として紹介したです。
+  きっかけは、@deepfates さんの投稿で、Willison さんはそれを引いているです。
+  迷惑メールが spam と呼ばれるようになったのと同じように、名前があると「それは slop だから無視して」と言えるようになる……という見立てです。
+  出典: [Slop is the new name for unwanted AI-generated content https://simonwillison.net/2024/May/8/slop/]
+ Willison さんは、AI で作ったものがすべて slop なのではない、とも書いているです。
+  宣伝のメールが、すべて spam ではないのと同じ、という説明です。
+  頼まれていない相手に、考えずに作ったものを押しつけると slop になる、という線の引き方です。
+  出典: [Slop is the new name for unwanted AI-generated content https://simonwillison.net/2024/May/8/slop/]
+ Merriam-Webster は、検索とその語の使われ方が伸びたデータを見て、編集者の合意で Word of the Year を選ぶ、と説明されているです。
+  出典: [Merriam-Webster's word of the year for 2025 is AI 'slop' https://www.pbs.org/newshour/nation/merriam-websters-word-of-the-year-for-2025-is-ais-slop]
+ 誰が最初に AI の出力を slop と呼んだのかは、わからないです。
+
+slop の特徴
+ Kommers さんたちの論文「Why Slop Matters」は、典型的な slop の特徴を3つ挙げているです。
+  1つ目は、見かけはそれらしいのに、中身が伴っていないことです。
+  2つ目は、AI が無い場合よりも、ずっと少ない手間で作れることです。
+  3つ目は、大量に作られ、大量に消費される流れの一部であることです。
+  出典: [Why Slop Matters https://arxiv.org/abs/2601.06060]
+ 同じ論文は、slop をただの汚染として片づけず、研究する値打ちがある、と論じているです。
+  人が供給できるよりも多くのコンテンツを、人が求めている……という点に、slop の社会的な働きを見ているです。
+  出典: [Why Slop Matters https://arxiv.org/abs/2601.06060]
+
+似た概念との違い
+ spam は、望まれていないのに送りつけられる宣伝のメールで、slop と並べて説明されることが多いです。
+  spam は「送りつけ方」、slop は「作られ方と質」に重心がある、と私は読んだです(ここは私の推測です)。
+  出典: [Slop is the new name for unwanted AI-generated content https://simonwillison.net/2024/May/8/slop/]
+
+出会った記事
+ [ルールを増やすな、検証を自動化しろ https://zenn.dev/karamage/articles/506ee10c5fdc59]
+  講演の題「All Code Is Slop (Except Mine)」で、コードにも slop という語が使われていたです。
+  記事の筆者は、検証できない成果物を信用することこそが本当の slop だ、と結んでいたです。
+
+関連
+ [理解の負債] [ハーネス]
