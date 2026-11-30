@@ -1,0 +1,43 @@
+定義
+ microVM は、機能を絞って軽くした仮想マシンです。
+  Firecracker の公式サイトは、microVM を、ふつうの VM より強いセキュリティと隔離を持つ軽量な仮想マシンとして説明しているです。
+  出典: [Firecracker https://firecracker-microvm.github.io/]
+ 中身は仮想マシンなので、コンテナとちがって、カーネルを含めて丸ごと分けられるです。
+  Docker Sandboxes の説明では、microVM の隔離は hypervisor による完全な隔離で、namespaces によるコンテナの隔離は部分的、と表で並べているです。
+  出典: [Architecture - Docker Sandboxes https://docs.docker.com/ai/sandboxes/architecture/]
+
+登場背景
+ よく知られた実装は、AWS が作った Firecracker です。
+  論文は「Firecracker: Lightweight Virtualization for Serverless Applications」で、NSDI '20 で発表されたです。
+  出典: [Firecracker: Lightweight Virtualization for Serverless Applications https://www.usenix.org/conference/nsdi20/presentation/agache]
+ 論文の要旨は、強い隔離で重い仮想化と、軽いけれど隔離の弱いコンテナの、どちらかを選ぶしかない、という見方から始まるです。
+  公開のクラウドを提供する側には、強い隔離と小さなオーバーヘッドの両方が要る……それで Firecracker を作った、という流れです。
+  出典: [Firecracker: Lightweight Virtualization for Serverless Applications https://www.usenix.org/conference/nsdi20/presentation/agache]
+ Firecracker は、AWS Lambda と AWS Fargate で使われている、と論文の要旨に書かれているです。
+  出典: [Firecracker: Lightweight Virtualization for Serverless Applications https://www.usenix.org/conference/nsdi20/presentation/agache]
+ microVM という言葉を最初に使ったのが Firecracker なのかは、わからないです。
+
+仕組み
+ Firecracker は、ユーザー空間で動き、Linux の KVM を使って microVM を作るです。
+  出典: [Firecracker https://firecracker-microvm.github.io/]
+ エミュレートする装置は5つだけで、攻撃されうる面を小さくしているです。
+  ネットワーク、ブロックデバイス、vsock の virtio と、シリアルコンソール、最小限のキーボードコントローラーです。
+  出典: [Firecracker https://firecracker-microvm.github.io/]
+ 公式サイトには、起動は125ms未満、1台あたりのメモリのオーバーヘッドは5 MiB 未満、と書かれているです。
+  出典: [Firecracker https://firecracker-microvm.github.io/]
+ Firecracker は Rust で書かれていて、Chromium OS の VMM である crosvm から出発した、と説明されているです。
+  出典: [Firecracker https://firecracker-microvm.github.io/]
+
+似た概念との違い
+ コンテナは、ホストのカーネルを共有し、namespaces で見える範囲を分けるです。
+  microVM は、hypervisor の上で別のカーネルを動かすので、分け方が一段深いです。
+  出典: [Architecture - Docker Sandboxes https://docs.docker.com/ai/sandboxes/architecture/]
+ QEMU にも microvm という machine type があり、Firecracker に着想を得て、その machine model に沿って作られたと書かれているです。
+  PCI も ACPI も持たない最小限の形で、短い時間だけ動くゲスト向けだと説明されているです。
+  出典: [QEMU microvm machine type https://www.qemu.org/docs/master/system/i386/microvm.html]
+ ふつうの VM との境目は、装置の数や起動の速さの程度の差で、はっきりした定義があるのかは、わからないです(ここは私の推測です)。
+
+出会った記事
+ [2026年11月29日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-29.html]
+  電通総研の記事で、エージェントを Docker Sandboxes の microVM の中で動かし、ホストから切り離していると読んだです。
+  [さくさく作れる毎日を支える、AI 時代の開発環境 https://tech.dentsusoken.com/entry/2026/11/27/133501]
