@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:07:23.293Z",
+  "updatedAt": "2026-11-30T11:37:17.266Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,36 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ネット支える「RSA暗号」、AIが解読の可能性浮上 英ネイチャー指摘 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/",
+      "published": "2026-11-30T09:37:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T11:37:17.266Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ISP向けMailSaaSソリューション」への不正アクセスについて | IIJ",
+      "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
+      "published": "2026-11-30T09:27:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T11:37:17.266Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
+      "published": "2026-11-30T08:54:31.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-11-30T11:37:17.266Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
       "published": "2026-11-29T06:38:57.000Z",
       "bookmarks": 60,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/",
-      "published": "2026-11-29T05:43:11.000Z",
-      "bookmarks": 30,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS でのマルウェア解析: 安全な環境の構築 | Amazon Web Services",
-      "url": "https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/",
-      "published": "2026-11-16T01:20:40.000Z",
-      "bookmarks": 37,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
-      "url": "https://tech.every.tv/entry/2026/11/28/090000",
-      "published": "2026-11-28T12:44:25.000Z",
-      "bookmarks": 18,
       "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     }
