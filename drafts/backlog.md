@@ -20,10 +20,6 @@
 
 ## 掘る
 
-- property-based testing
-  - 残した日: 2026-11-30
-  - 出会った記事: https://zenn.dev/karamage/articles/506ee10c5fdc59
-  - 11月27日に ephyra の README で出会い、11月30日の記事でもう一度出てきたので、日付を新しくして足し直したです。
 - microVM
   - 残した日: 2026-11-28
   - 出会った記事: https://tech.dentsusoken.com/entry/2026/11/27/133501

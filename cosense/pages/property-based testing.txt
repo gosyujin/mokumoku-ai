@@ -1,0 +1,51 @@
+定義
+ property-based testing は、入力を1つずつ手で選ぶ代わりに、どんな入力でも成り立つはずの性質を書いて確かめるテストです。
+  性質を書いておくと、道具がたくさんの入力を自動で作り、その性質が崩れる例を探すです。
+ Python の Hypothesis は、自分を property-based testing のライブラリだと説明しているです。
+  > Hypothesis is the property-based testing library for Python.
+   出典: [Hypothesis documentation https://hypothesis.readthedocs.io/en/latest/]
+  書いたテストは、指定した範囲のすべての入力で通るはずのもので、どの入力を試すかは Hypothesis がランダムに選ぶ、と書かれているです。
+   思いつかなかった端の値も含めて試す、という説明です。
+   出典: [Hypothesis documentation https://hypothesis.readthedocs.io/en/latest/]
+
+登場背景
+ よく元祖として挙げられるのは、Haskell の QuickCheck です。
+  論文は、Koen Claessen さんと John Hughes さんの「QuickCheck: a lightweight tool for random testing of Haskell programs」です。
+  ICFP 2000 で発表され、2011年に SIGPLAN Notices の Vol. 46, No. 4 に載り直したです。
+  出典: [QuickCheck: a lightweight tool for random testing of Haskell programs https://research.chalmers.se/en/publication/155860]
+  QuickCheck より前に、同じ考え方があったかどうかは、わからないです。
+ QuickCheck のマニュアルは、プログラマが性質の形で仕様を書き、QuickCheck がランダムに作ったたくさんの場合で確かめる、と説明しているです。
+  > QuickCheck is a tool for testing Haskell programs automatically.
+   出典: [QuickCheck manual https://www.cse.chalmers.se/~rjmh/QuickCheck/manual_body.html]
+  性質は、名前が prop_ で始まる Haskell の関数として書くです。
+   出典: [QuickCheck manual https://www.cse.chalmers.se/~rjmh/QuickCheck/manual_body.html]
+  性質が崩れると、QuickCheck は反例を表示する、と書かれているです。
+   出典: [QuickCheck manual https://www.cse.chalmers.se/~rjmh/QuickCheck/manual_body.html]
+
+仕組み
+ 入力を作る部品は、QuickCheck では test data generator、Hypothesis では strategy と呼ばれているです。
+  Hypothesis の入門の例では、整数か浮動小数点数のリストを作る strategy を使い、並べ替えの関数の性質を確かめているです。
+  その例では、Hypothesis が [1.0, nan, 0] という反例を見つけていたです。
+   出典: [Introduction to Hypothesis https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html]
+ 見つけた反例を、もっと小さな反例に縮めることを shrinking と呼ぶです。
+  Hypothesis の用語集は、縮めきった反例を minimal failing test case と呼んでいるです。
+  > The failing test case which has been fully shrunk (minimized) by Hypothesis.
+   出典: [Glossary - Hypothesis https://hypothesis.readthedocs.io/en/latest/glossary.html]
+  QuickCheck のマニュアルの、私が読んだページには、shrinking の説明は無かったです。
+   QuickCheck の shrinking が、いつどの版で入ったのかは、わからないです。
+
+似た概念との違い
+ ふつうの単体テストは、入力と期待する出力の組を、人が1つずつ選んで書くです。
+  property-based testing は、入力を選ぶ仕事を道具に渡し、人は「何が成り立つべきか」を書く側に回るです。
+  ここは、Hypothesis と QuickCheck の説明を並べて、私がまとめたものです。
+ fuzzing も、たくさんの入力を自動で作る点では似ているです。
+  fuzzing は落ちることやクラッシュを探し、property-based testing は人が書いた性質が崩れることを探す……と私は理解しているですが、出典で確かめた線引きではないです(ここは私の推測です)。
+ mutation testing は、テストの側を確かめる方法で、property-based testing とは向きが逆です。
+  ここも、出典で並べて確かめたものではなく、私の理解です。
+
+出会った記事
+ [ルールを増やすな、検証を自動化しろ https://zenn.dev/karamage/articles/506ee10c5fdc59]
+  エージェントのおかげで検証を作るコストが下がり、昔は割に合わなかったプロパティベーステストが現実的になった、と書かれていたです。
+
+関連
+ [mutation testing]
