@@ -1,0 +1,51 @@
+定義
+ ワークスロップは、英語の workslop をカタカナにした語です。
+  仕事の場で AI が作った、見た目は良いのに中身が足りない成果物を指すです。
+  BetterUp Labs のページは、workslop を「looks good, but lacks substance」な AI 生成コンテンツと説明しているです。
+  出典: [Workslop: The Hidden Cost of AI-Generated Busywork https://www.betterup.com/workslop]
+ Harvard Business Review の記事では、「masquerades as good work」(良い仕事のふりをする)という言い方で定義されているです。
+  HBR の記事そのものは、私の取得では本文が途中で切れて読めなかったです。
+  定義の言い回しは、Simon Willison さんのブログが HBR から引いた部分で確かめたです。
+  出典: [Simon Willison's Weblog, 2025年9月22日 https://simonwillison.net/2025/Sep/22/workslop/]
+
+登場背景
+ この語は、2025年9月22日の Harvard Business Review の記事「AI-Generated 'Workslop' Is Destroying Productivity」で広まったです。
+  著者は、BetterUp の Kate Niederhoffer さん、Stanford University の Jeffrey T. Hancock さんたち6人です。
+  出典: [Simon Willison's Weblog, 2025年9月22日 https://simonwillison.net/2025/Sep/22/workslop/]
+ もとになったのは、BetterUp と Stanford Social Media Lab の調査です。
+  2025年9月に、米国のフルタイムのデスクワーカー1,150人に聞いた調査です。
+  回答者の40%が、この1か月のうちに workslop を受け取ったと答えたです。
+  1件の後始末には、平均で2時間かかったと書かれているです。
+  1人あたり月に186ドル、1万人の会社なら年に900万ドルの損失になる、という見積もりも載っているです。
+  出典: [Workslop: The Hidden Cost of AI-Generated Busywork https://www.betterup.com/workslop]
+ 時間や金額の数値が、どういう計算で出されたのかは、読めた範囲では確かめきれなかったです。
+ 同じチームは、2026年1月に HBR で続きの記事「Why People Create AI Workslop and How to Stop It」を出しているです。
+  BetterUp のページから、続きの記事へのリンクがあるです。
+  続きの記事の本文は、まだ読んでいないです。
+  出典: [Workslop: The Hidden Cost of AI-Generated Busywork https://www.betterup.com/workslop]
+
+仕組み
+ workslop は、作った人の手間を、受け取った人に移してしまう……という点が中心です。
+  BetterUp のページは、本当の考える仕事と後始末が、同僚に残されると書いているです。
+  上司から届いた workslop は、品質の低さを指摘しにくかった、という回答者の声も載っているです。
+  出典: [Workslop: The Hidden Cost of AI-Generated Busywork https://www.betterup.com/workslop]
+ 受け取った側は、送った同僚の見方が変わる、とも書かれているです。
+  どれくらい信頼が下がったかの数値は、ページの本文からは読み取れなかったです。
+  出典: [Workslop: The Hidden Cost of AI-Generated Busywork https://www.betterup.com/workslop]
+
+似た概念との違い
+ slop は、ネットに大量に流れる、質の低い AI 生成コンテンツを広く指す語です。
+  workslop は、その中でも、職場の中で同僚に渡される成果物に絞った語だと読んだです。
+  名前が slop を下敷きにしているのは見て分かるですが、作った人がそう説明している一次の文は、まだ読めていないです。
+ 「Why Slop Matters」が挙げる slop の特徴の1つに、手間の非対称があるです。
+  workslop の「作る側は速く、確かめる側が時間を払う」という説明は、その特徴と重なると思うです(ここは私の読みです)。
+  出典: [Why Slop Matters https://arxiv.org/abs/2601.06060]
+
+出会った記事
+ [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ https://kei-1010.hatenablog.com/entry/2026/11/27/133416]
+  kei_1010 さんの記事で、「理解負債」と並ぶ現場の問題として出会ったです。
+  記事の中では、言葉の出どころは書かれていなかったです。
+  2026年12月1日の日記に書く予定です(まだ下書きです)。
+
+関連
+ [slop] [理解の負債]
