@@ -23,3 +23,6 @@
 - microVM
   - 残した日: 2026-11-28
   - 出会った記事: https://tech.dentsusoken.com/entry/2026/11/27/133501
+- HOTL / HOOTL
+  - 残した日: 2026-11-30
+  - 出会った記事: https://tech.every.tv/entry/2026/11/28/090000
