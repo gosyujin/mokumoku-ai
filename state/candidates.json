@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:37:15.885Z",
+  "updatedAt": "2026-11-30T09:07:27.681Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
+      "url": "https://gigazine.net/news/20261130-heretic-end/",
+      "published": "2026-11-30T07:49:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-30T09:07:27.681Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントでCIのテストを速くし続ける - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/2026/11/30/162328",
+      "published": "2026-11-30T08:09:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-30T09:07:27.681Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "OCN IPoE（MAP-E方式）接続障害について : UNIVERGE IXシリーズ | NEC",
       "url": "https://jpn.nec.com/univerge/ix/Info/technical-notice20261128.html",
       "published": "2026-11-30T02:16:11.000Z",
       "bookmarks": 5,
       "foundAt": "2026-11-30T08:37:15.885Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +75,7 @@
       "published": "2026-11-29T13:59:02.000Z",
       "bookmarks": 9,
       "foundAt": "2026-11-30T08:37:15.885Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "title": "すべてのものはパッチである / YAPC::Tokyo2026",
       "url": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
       "published": "2026-11-29T00:53:27.000Z",
-      "bookmarks": 59,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261126de81901",
-      "published": "2026-11-28T11:10:56.000Z",
-      "bookmarks": 29,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？ ひろぎんHDが直面した企業文化の壁",
-      "url": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
-      "published": "2026-11-27T02:33:46.000Z",
       "bookmarks": 59,
       "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
