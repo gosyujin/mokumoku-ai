@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T14:07:18.111Z",
+  "updatedAt": "2026-11-30T22:07:17.728Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+      "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+      "published": "2026-11-30T15:38:48.000Z",
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -35,6 +44,156 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
+      "published": "2026-11-30T17:25:02.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/11/unkernel-03",
+      "published": "2026-11-30T08:13:28.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む - Qiita",
+      "url": "https://qiita.com/satokan3/items/015dacd6e133c9f1327e",
+      "published": "2026-11-30T10:54:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+      "published": "2026-11-30T12:13:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "株式会社エンジニアのミカタ｜倒産速報｜株式会社 帝国データバンク[TDB]",
+      "url": "https://www.tdb.co.jp/report/bankruptcy/flash/5278/",
+      "published": "2026-11-30T10:56:46.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "非エンジニアがAI推進プロジェクトに参加したら多重下請けを抱えるSIerになってしまった話",
+      "url": "https://anond.hatelabo.jp/20261130214506",
+      "published": "2026-11-30T12:45:17.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TypeScript 製プロパティベーステストフレームワーク fast-check 入門",
+      "url": "https://azukiazusa.dev/blog/fast-check-property-based-testing/",
+      "published": "2026-11-30T13:47:46.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "能動的サイバー防御 国内通信の監視拡大を検討 「秘密侵害」懸念も：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html",
+      "published": "2026-11-30T11:31:09.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "武蔵野大学 不正アクセスで8200人余の個人情報漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83645",
+      "published": "2026-11-30T06:12:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "published": "2026-11-29T04:34:14.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/",
+      "published": "2026-11-30T08:07:00.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サイバー攻撃で実害、主要企業100社の4割 脆弱性の対応未整備は6割 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC171NE0X11C26A1000000/",
+      "published": "2026-11-30T09:11:55.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "10～100倍軽いとうたう「OpenCode Rune」、脱Electron",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2160554.html",
+      "published": "2026-11-30T08:28:40.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「iモード」の取材でケータイ業界にどっぷり 世界をリードした日本のモバイルビジネスをiPhoneが継承",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news078.html",
+      "published": "2026-11-30T11:01:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T22:07:17.728Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」",
+      "url": "https://gigazine.net/news/20261130-open-source-says-no/",
+      "published": "2026-11-30T01:07:00.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-11-30T22:07:17.728Z",
       "offered": true
     },
     {
@@ -434,166 +593,6 @@
       "url": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
       "published": "2026-11-29T11:16:35.000Z",
       "bookmarks": 367,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1枚も自分で書かずAIで提案書を作る方法｜田中 亨",
-      "url": "https://note.com/leal_impala1812/n/nacc7c05362a2",
-      "published": "2026-11-29T09:13:22.000Z",
-      "bookmarks": 121,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita",
-      "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
-      "published": "2026-11-29T22:16:02.000Z",
-      "bookmarks": 93,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html",
-      "published": "2026-11-29T21:26:00.000Z",
-      "bookmarks": 97,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita",
-      "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
-      "published": "2026-11-29T13:23:11.000Z",
-      "bookmarks": 110,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Play、個人開発者の住所・電話番号を全世界に公開へ 日本も対象に",
-      "url": "https://japan.cnet.com/article/35255565/",
-      "published": "2026-11-29T23:19:03.000Z",
-      "bookmarks": 52,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
-      "url": "https://togetter.com/li/2776710",
-      "published": "2026-11-30T01:36:54.000Z",
-      "bookmarks": 35,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
-      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
-      "published": "2026-11-29T21:56:53.000Z",
-      "bookmarks": 47,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "タイポグラフィのCSSまとめ – TAKLOG",
-      "url": "https://www.tak-dcxi.com/article/typography-css/",
-      "published": "2026-11-29T04:14:19.000Z",
-      "bookmarks": 42,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
-      "url": "https://japan.cnet.com/article/35255575/",
-      "published": "2026-11-30T01:56:48.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」] 「iPad mini（A20 Pro）」を買ったッ!!! 薄さ・軽さ・有機ELがサイコー♪",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
-      "published": "2026-11-29T21:05:56.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - dwmkerr/hacker-laws: 🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
-      "url": "https://github.com/dwmkerr/hacker-laws",
-      "published": "2019-05-20T13:34:10.000Z",
-      "bookmarks": 49,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NHK文化センターで個人情報漏えい 121万人分か | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
-      "published": "2026-11-29T13:07:19.000Z",
-      "bookmarks": 33,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「マイナアプリ」に脆弱性3件 iPhone・Androidとも最新版への更新を",
-      "url": "https://japan.cnet.com/article/35255548/",
-      "published": "2026-11-28T22:39:53.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スペースX、実態は宇宙より「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
-      "published": "2026-11-29T21:34:12.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What formal verification is in reality",
-      "url": "https://formalverification.fail/",
-      "published": "2026-11-29T22:26:22.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-      "published": "2026-11-30T02:35:52.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     }
