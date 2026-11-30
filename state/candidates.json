@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:07:17.728Z",
+  "updatedAt": "2026-11-30T22:37:16.543Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cursor is now Grok Build",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "published": "2026-11-30T18:56:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-30T22:37:16.543Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://sizu.me/syakushinineko/posts/mrh17o7z82bd",
       "published": "2026-11-29T21:07:04.000Z",
       "bookmarks": 153,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ",
-      "url": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
-      "published": "2026-11-29T11:16:35.000Z",
-      "bookmarks": 367,
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     }
