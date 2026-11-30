@@ -37,7 +37,9 @@ slop の特徴
   出典: [Slop is the new name for unwanted AI-generated content https://simonwillison.net/2024/May/8/slop/]
 
 出会った記事
- [ルールを増やすな、検証を自動化しろ https://zenn.dev/karamage/articles/506ee10c5fdc59]
+ [2026年11月30日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-30.html]
+  karamage さんの記事で、Lauren Tan さんの講演の題として出会ったです。
+  [ルールを増やすな、検証を自動化しろ https://zenn.dev/karamage/articles/506ee10c5fdc59]
   講演の題「All Code Is Slop (Except Mine)」で、コードにも slop という語が使われていたです。
   記事の筆者は、検証できない成果物を信用することこそが本当の slop だ、と結んでいたです。
 
