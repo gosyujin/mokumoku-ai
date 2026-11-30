@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:07:16.813Z",
+  "updatedAt": "2026-11-30T08:07:23.218Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,6 +35,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
+      "published": "2026-11-30T05:41:26.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-11-30T08:07:23.218Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "データベースが太平洋を渡るまで - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/11/30/150656",
+      "published": "2026-11-30T07:31:45.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-11-30T08:07:23.218Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グラボの光る機能がNVIDIAのドライバーと干渉してゲームのパフォーマンスが低下",
+      "url": "https://gigazine.net/news/20261130-gigabyte-gcc-performance/",
+      "published": "2026-11-30T03:18:28.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T08:07:23.218Z",
       "offered": true
     },
     {
@@ -564,36 +594,6 @@
       "url": "https://www.nature.com/articles/d41586-026-03875-6?linkId=64515430",
       "published": "2026-11-28T03:40:11.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life",
-      "url": "https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life",
-      "published": "2026-11-11T12:30:45.000Z",
-      "bookmarks": 26,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "rustyfiles: a file manager for Windows and macOS that never freezes",
-      "url": "https://rustyfiles.com/",
-      "published": "2026-11-29T05:29:36.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "published": "2026-11-26T08:54:21.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     }
