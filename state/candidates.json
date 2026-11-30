@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:07:15.553Z",
+  "updatedAt": "2026-11-30T23:37:16.415Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
+      "published": "2026-11-30T22:30:54.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-11-30T23:37:16.415Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「目的」って、そんなに重要ですか？",
+      "url": "https://blog.tinect.jp/?p=91634",
+      "published": "2026-11-30T01:16:00.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T23:37:16.415Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
       "published": "2026-11-30T05:47:10.000Z",
       "bookmarks": 14,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
-      "url": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
-      "published": "2026-11-30T03:32:27.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YAPC::Tokyo 2026に参加して「すべてのものはパッチである」という話をしてきた - 酒日記 はてな支店",
-      "url": "https://sfujiwara.hatenablog.com/entry/yapc-tokyo-2026",
-      "published": "2026-11-30T04:26:06.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-11-30T07:07:16.813Z",
       "offered": true
     }
