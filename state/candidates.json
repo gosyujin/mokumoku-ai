@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:07:19.525Z",
+  "updatedAt": "2026-11-30T13:37:18.231Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,56 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+      "published": "2026-11-30T05:43:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T13:37:18.231Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "第14回 日経「星新一賞」公式ウェブサイト",
+      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
+      "published": "2026-11-30T10:32:08.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-30T13:37:18.231Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】プロバイダー13社、メアド30万件流出か",
+      "url": "https://www.47news.jp/15309017.html",
+      "published": "2026-11-30T11:04:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T13:37:18.231Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIが暗号を破った」と聞いたら：CIRGをめぐる経緯と発表を読むための確認項目 - Qiita",
+      "url": "https://qiita.com/satokan3/items/01d94979529bd4806ba0",
+      "published": "2026-11-30T10:31:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T13:37:18.231Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5)",
+      "url": "https://ascii.jp/elem/000/004/455/4455991/",
+      "published": "2026-11-29T23:19:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T13:37:18.231Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,56 +593,6 @@
       "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
       "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
       "published": "2026-11-30T02:35:52.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - er2es/fuzzphony: Fuzzphony is a PostgreSQL-native search layer for PHP and Symfony: typo-tolerant, accent-insensitive, ranked full-text search with filters and a real query language, without ",
-      "url": "https://github.com/er2es/fuzzphony",
-      "published": "2026-11-29T15:15:45.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Verifiable Credentials による個人情報収集の最小化 | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html",
-      "published": "2026-11-27T09:32:27.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
-      "published": "2026-11-29T23:35:58.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
-      "url": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
-      "published": "2026-11-29T10:58:29.000Z",
-      "bookmarks": 149,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "No Review で実現する高速開発 ― レビューをする領域・しない領域",
-      "url": "https://speakerdeck.com/toshimaru/no-review-development",
-      "published": "2026-11-29T07:50:59.000Z",
       "bookmarks": 7,
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
