@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:07:27.681Z",
+  "updatedAt": "2026-11-30T09:37:16.297Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,16 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "視線誘導 - rzYarikata",
+      "url": "https://scrapbox.io/rzYarikata/%E8%A6%96%E7%B7%9A%E8%AA%98%E5%B0%8E",
+      "published": "2026-11-30T07:31:04.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-11-30T09:37:16.297Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "url": "https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika",
       "published": "2026-11-29T08:32:48.000Z",
       "bookmarks": 23,
-      "foundAt": "2026-11-29T12:03:44.171Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "すべてのものはパッチである / YAPC::Tokyo2026",
-      "url": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
-      "published": "2026-11-29T00:53:27.000Z",
-      "bookmarks": 59,
       "foundAt": "2026-11-29T12:03:44.171Z",
       "offered": true
     }
