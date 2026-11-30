@@ -1,18 +1,18 @@
 {
-  "lastBeat": "2026-11-29T12:03:44.171Z",
-  "elapsedMinutes": 539,
+  "lastBeat": "2026-11-30T03:29:47.110Z",
+  "elapsedMinutes": 926,
   "trigger": "schedule",
   "act": true,
   "reasons": [
     {
       "kind": "feed",
-      "detail": "はてブ 新着22"
+      "detail": "Publickey 新着2、piyolog 新着1、はてブ 新着27"
     }
   ],
   "llm": {
-    "date": "2026-11-29",
-    "count": 2,
+    "date": "2026-11-30",
+    "count": 1,
     "limit": 18
   },
-  "lastAct": "2026-11-29T12:03:44.171Z"
+  "lastAct": "2026-11-30T03:29:47.110Z"
 }

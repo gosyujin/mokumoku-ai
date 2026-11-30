@@ -1,40 +1,31 @@
 {
-  "updatedAt": "2026-11-29T12:03:44.171Z",
+  "updatedAt": "2026-11-30T03:29:47.110Z",
   "items": [
     {
       "feed": "publickey",
       "priority": 1,
-      "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
-      "url": "https://www.publickey1.jp/blog/26/post_311.html",
-      "published": "2026-11-26T15:50:16.000Z",
-      "foundAt": "2026-11-26T13:57:32.629Z",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "published": "2026-11-29T15:08:08.000Z",
+      "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     },
     {
       "feed": "publickey",
       "priority": 1,
-      "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
-      "url": "https://www.publickey1.jp/blog/26/post_310.html",
-      "published": "2026-11-26T15:47:22.000Z",
-      "foundAt": "2026-11-26T13:57:32.629Z",
+      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+      "published": "2026-11-29T15:06:36.000Z",
+      "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
-      "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
-      "published": "2026-11-26T15:45:31.000Z",
-      "foundAt": "2026-11-26T13:57:32.629Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "さくらインターネット、AWSやAzureなど他クラウドでバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
-      "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
-      "published": "2026-11-26T15:42:36.000Z",
-      "foundAt": "2026-11-26T13:57:32.629Z",
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
+      "published": "2026-11-30T02:33:06.000Z",
+      "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     },
     {
@@ -56,12 +47,273 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "東京都「赤ちゃんファースト」で交換したQUOカードPayが使えなくなった件についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/11/27/004031",
-      "published": "2026-11-26T15:40:31.000Z",
-      "foundAt": "2026-11-26T22:07:18.470Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko",
+      "url": "https://sizu.me/syakushinineko/posts/mrh17o7z82bd",
+      "published": "2026-11-29T21:07:04.000Z",
+      "bookmarks": 153,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ",
+      "url": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
+      "published": "2026-11-29T11:16:35.000Z",
+      "bookmarks": 367,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1枚も自分で書かずAIで提案書を作る方法｜田中 亨",
+      "url": "https://note.com/leal_impala1812/n/nacc7c05362a2",
+      "published": "2026-11-29T09:13:22.000Z",
+      "bookmarks": 121,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita",
+      "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+      "published": "2026-11-29T22:16:02.000Z",
+      "bookmarks": 93,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html",
+      "published": "2026-11-29T21:26:00.000Z",
+      "bookmarks": 97,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita",
+      "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
+      "published": "2026-11-29T13:23:11.000Z",
+      "bookmarks": 110,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google Play、個人開発者の住所・電話番号を全世界に公開へ 日本も対象に",
+      "url": "https://japan.cnet.com/article/35255565/",
+      "published": "2026-11-29T23:19:03.000Z",
+      "bookmarks": 52,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
+      "url": "https://togetter.com/li/2776710",
+      "published": "2026-11-30T01:36:54.000Z",
+      "bookmarks": 35,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "published": "2026-11-29T21:56:53.000Z",
+      "bookmarks": 47,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "タイポグラフィのCSSまとめ – TAKLOG",
+      "url": "https://www.tak-dcxi.com/article/typography-css/",
+      "published": "2026-11-29T04:14:19.000Z",
+      "bookmarks": 42,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
+      "url": "https://japan.cnet.com/article/35255575/",
+      "published": "2026-11-30T01:56:48.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[スタパ齋藤の「スタパトロニクスMobile」] 「iPad mini（A20 Pro）」を買ったッ!!! 薄さ・軽さ・有機ELがサイコー♪",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
+      "published": "2026-11-29T21:05:56.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - dwmkerr/hacker-laws: 🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "published": "2019-05-20T13:34:10.000Z",
+      "bookmarks": 49,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NHK文化センターで個人情報漏えい 121万人分か | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+      "published": "2026-11-29T13:07:19.000Z",
+      "bookmarks": 33,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「マイナアプリ」に脆弱性3件 iPhone・Androidとも最新版への更新を",
+      "url": "https://japan.cnet.com/article/35255548/",
+      "published": "2026-11-28T22:39:53.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スペースX、実態は宇宙より「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+      "published": "2026-11-29T21:34:12.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "What formal verification is in reality",
+      "url": "https://formalverification.fail/",
+      "published": "2026-11-29T22:26:22.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+      "published": "2026-11-30T02:35:52.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - er2es/fuzzphony: Fuzzphony is a PostgreSQL-native search layer for PHP and Symfony: typo-tolerant, accent-insensitive, ranked full-text search with filters and a real query language, without ",
+      "url": "https://github.com/er2es/fuzzphony",
+      "published": "2026-11-29T15:15:45.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Verifiable Credentials による個人情報収集の最小化 | blog.jxck.io",
+      "url": "https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html",
+      "published": "2026-11-27T09:32:27.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+      "published": "2026-11-29T23:35:58.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+      "url": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+      "published": "2026-11-29T10:58:29.000Z",
+      "bookmarks": 149,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "No Review で実現する高速開発 ― レビューをする領域・しない領域",
+      "url": "https://speakerdeck.com/toshimaru/no-review-development",
+      "published": "2026-11-29T07:50:59.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「犬型ロボット」が照明の明るさを自動測定 パナソニックEW、現場の効率化に向け開発",
+      "url": "https://japan.cnet.com/article/35255428/",
+      "published": "2026-11-28T22:39:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AppleのFSKitによりカーネル拡張を利用せず安全にMicrosoft NTFSボリュームの読み書きを可能にするアプリ「TT NTFS Native」が公開。",
+      "url": "https://applech2.com/archives/20261129-tt-ntfs-native-for-mac.html",
+      "published": "2026-11-29T10:28:36.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "知っているようで知らないオントロジー ～情報の意味とAIのつながり～",
+      "url": "https://www.youtube.com/watch?v=eHq61Zv9B2U",
+      "published": "2026-11-18T17:25:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "published": "2026-11-29T13:35:08.000Z",
+      "bookmarks": 31,
+      "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     },
     {
@@ -342,256 +594,6 @@
       "published": "2026-11-28T08:31:00.000Z",
       "bookmarks": 180,
       "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneやアンドロイドは脆弱…！「最強のOS」の名前",
-      "url": "https://gendai.media/articles/-/173207",
-      "published": "2026-11-28T01:57:38.000Z",
-      "bookmarks": 32,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
-      "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
-      "published": "2026-11-28T00:22:45.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ、Rustは未来永劫普及しないと言えるのか？",
-      "url": "https://zenn.dev/pdfractal/articles/b554fa07e969cc",
-      "published": "2026-11-28T11:28:30.000Z",
-      "bookmarks": 50,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？",
-      "url": "https://zenn.dev/pdfractal/articles/b8f699c229d42a",
-      "published": "2026-03-06T14:10:04.000Z",
-      "bookmarks": 25,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
-      "published": "2026-11-29T02:00:25.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アングラ・自由・非検閲プライバシー関連や情報収集のリンク・メモ集｜モロホスト厨",
-      "url": "https://note.com/molohostchu/n/n009e357ba1fa",
-      "published": "2026-11-28T15:06:48.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ESP32の横長液晶を4種のレトロ調の置き時計にするソフト「Phosphor」 - FabScene（ファブシーン）",
-      "url": "https://fabscene.com/new/make/phosphor-waveshare-esp32-s3-touch-lcd-3-49-retro-desk-clock-firmware/",
-      "published": "2026-11-28T09:45:57.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あけおめLINE 傾向とその対策",
-      "url": "https://speakerdeck.com/nasa9084/yapc-tokyo-2026",
-      "published": "2026-11-28T03:01:07.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - melihkoray/phosphor: Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer.",
-      "url": "https://github.com/melihkoray/phosphor",
-      "published": "2026-11-28T09:48:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "published": "2026-11-28T12:44:56.000Z",
-      "bookmarks": 31,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
-      "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
-      "published": "2026-11-28T12:43:49.000Z",
-      "bookmarks": 49,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog",
-      "url": "https://blog.kushii.net/archives/2026/11/28/194645",
-      "published": "2026-11-28T12:01:23.000Z",
-      "bookmarks": 32,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "published": "2026-11-28T08:05:37.000Z",
-      "bookmarks": 26,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【Win11新機能】もうインストールメディアは不要？ Windows 11「クラウドリビルド」のメリットと落とし穴",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news020.html",
-      "published": "2026-11-26T23:18:44.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Farewell · Issue #601 · p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "published": "2026-11-28T12:02:25.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-29T03:04:36.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ【小寺信良のくらしDX】",
-      "url": "https://www.watch.impress.co.jp/docs/series/kodera/2159299.html",
-      "published": "2026-11-28T01:36:42.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-11-28T13:07:35.434Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CTOからエンジニアへ",
-      "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
-      "published": "2026-11-28T08:36:55.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-11-28T13:07:35.434Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
-      "url": "https://togetter.com/li/2776106",
-      "published": "2026-11-28T12:07:43.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-28T13:07:35.434Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
-      "url": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
-      "published": "2026-11-28T09:23:13.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-11-28T13:07:35.434Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI音声による虚偽通報が深刻化",
-      "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
-      "published": "2026-11-27T23:02:45.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-28T13:07:35.434Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
-      "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
-      "published": "2026-11-28T10:03:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-28T11:37:14.884Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Androidスマホの世界シェア、7〜9月期として過去最低の74％に iPhone躍進 理由は？",
-      "url": "https://japan.cnet.com/article/35255520/",
-      "published": "2026-11-27T22:48:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-28T11:37:14.884Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "もう他人ごとじゃないイベントソーシング：社会を支える既存システムへの部分適用",
-      "url": "https://es.kosui.workers.dev/",
-      "published": "2026-11-28T06:22:48.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-28T11:07:15.966Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント中心アーキテクチャ―人の判断を仕組みに移し、チームの役割を変えるまで / architecture-con2026",
-      "url": "https://speakerdeck.com/visional_engineering_and_design/architecture-con2026",
-      "published": "2026-11-27T07:38:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-28T11:07:15.966Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知",
-      "url": "https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/",
-      "published": "2026-11-27T08:07:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-28T10:07:17.093Z",
       "offered": true
     }
   ]
