@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:37:26.446Z",
+  "updatedAt": "2026-11-30T13:07:19.525Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,6 +35,46 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "即席LTワークショップ #yapcjapan",
+      "url": "https://hitode909.github.io/appspot/sokuseki-lt/",
+      "published": "2026-11-29T08:35:03.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-11-30T13:07:19.525Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "親子で YAPC::Tokyo 2026 に初参加してきました｜kawanet",
+      "url": "https://note.com/kawanet/n/n593756d77c7e",
+      "published": "2026-11-30T10:06:27.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-11-30T13:07:19.525Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発",
+      "url": "https://speakerdeck.com/gishi_yama/jjugccc26f",
+      "published": "2026-11-30T03:57:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T13:07:19.525Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YAPC::Tokyo 2026に参加しました - weblog.yamanoku.net",
+      "url": "https://weblog.yamanoku.net/YAPC%3A%3ATokyo_2026%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+      "published": "2026-11-30T10:56:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-11-30T13:07:19.525Z",
       "offered": true
     },
     {
@@ -554,46 +594,6 @@
       "url": "https://speakerdeck.com/toshimaru/no-review-development",
       "published": "2026-11-29T07:50:59.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「犬型ロボット」が照明の明るさを自動測定 パナソニックEW、現場の効率化に向け開発",
-      "url": "https://japan.cnet.com/article/35255428/",
-      "published": "2026-11-28T22:39:43.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AppleのFSKitによりカーネル拡張を利用せず安全にMicrosoft NTFSボリュームの読み書きを可能にするアプリ「TT NTFS Native」が公開。",
-      "url": "https://applech2.com/archives/20261129-tt-ntfs-native-for-mac.html",
-      "published": "2026-11-29T10:28:36.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "知っているようで知らないオントロジー ～情報の意味とAIのつながり～",
-      "url": "https://www.youtube.com/watch?v=eHq61Zv9B2U",
-      "published": "2026-11-18T17:25:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T03:29:47.110Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cryptography Incident Review Group",
-      "url": "https://cirg.org/",
-      "published": "2026-11-29T13:35:08.000Z",
-      "bookmarks": 31,
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
     }
