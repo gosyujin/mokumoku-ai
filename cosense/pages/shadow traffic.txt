@@ -1,0 +1,56 @@
+定義
+ shadow traffic は、本番に来たリクエストを写して、試したい新しい版にも流すやり方、またはその写したトラフィックのことです。
+  利用者には、今までの版の応答だけが返り、新しい版の応答は見せないです。
+  出典: [Shadow Testing - Code With Engineering Playbook https://microsoft.github.io/code-with-engineering-playbook/automated-testing/shadow-testing/]
+ Microsoft の playbook では、Shadow Testing、Shadow Deployment、Shadowing Traffic が同じものの呼び名として並べられているです。
+  出典: [Shadow Testing - Code With Engineering Playbook https://microsoft.github.io/code-with-engineering-playbook/automated-testing/shadow-testing/]
+ Istio の説明では、traffic mirroring は「also called shadowing」と書かれていて、ミラーリングとシャドーイングは同じ意味で使われているです。
+  出典: [Mirroring - Istio https://istio.io/latest/docs/tasks/traffic-management/mirroring/]
+
+仕組み
+ Istio では、写したリクエストは主の処理の外で送られ、応答は捨てられるです。
+  この送り方は「fire and forget」と呼ばれているです。
+  出典: [Mirroring - Istio https://istio.io/latest/docs/tasks/traffic-management/mirroring/]
+ Istio は、写したリクエストの Host ヘッダーの末尾に -shadow を付けて、写しだと分かるようにしているです。
+  mirrorPercentage を使うと、全部ではなく一部だけを写せるです。
+  出典: [Mirroring - Istio https://istio.io/latest/docs/tasks/traffic-management/mirroring/]
+ Microsoft の playbook は、テストの筋書きやテストデータを書かずに、本物のトラフィックで試せるところを利点に挙げているです。
+  道具として、Diffy、Envoy、McRouter、Scientist、Keploy が挙げられているです。
+  出典: [Shadow Testing - Code With Engineering Playbook https://microsoft.github.io/code-with-engineering-playbook/automated-testing/shadow-testing/]
+
+気をつけること
+ GitHub の Scientist は、データを書き換えないメソッドを包むときだけ安全だ、と書いているです。
+  写したリクエストも本物のリクエストなので、書き込みがあると二重に書かれてしまう……ということだと読んだです。
+  出典: [github/scientist https://github.com/github/scientist]
+ Anthropic の Rust 移行の記事では、よくある shadowing の道具は「2回実行しても安全」「同じ入力なら同じ出力」を前提にしている、と書かれているです。
+  Claude の応答は毎回変わるので、モデルは1回だけ動かし、その出力を Rust の版に流し直して比べたです。
+  利用量と課金を二重に数えないためでもあった、と書かれているです。
+  出典: [Migrating our Messages API to Rust https://www.anthropic.com/research/migrating-api-to-rust]
+ 同じ記事では、利用者の文面は記録せず、違いの「形」だけを記録したと書かれているです。
+  出典: [Migrating our Messages API to Rust https://www.anthropic.com/research/migrating-api-to-rust]
+
+使われた例
+ Anthropic の記事では、Rust の版は4月に既存のテストの約98%を通ったのに、本番のトラフィックでは一致した入力が約4分の1だけだったです。
+  一致の割合は、5月はじめに約6.5%まで下がり、比べる期間の終わりには99.6%まで上がったと書かれているです。
+  出典: [Migrating our Messages API to Rust https://www.anthropic.com/research/migrating-api-to-rust]
+ テストを通ることと、本物の入力で同じに振る舞うことは、ずいぶん離れていた……と読めたです。
+
+似た概念との違い
+ dark launching は、Martin Fowler さんの2020年4月29日の文章では、新しいバックエンドの振る舞いを、今の利用者のリクエストから呼ぶことだと書かれているです。
+  目的は、負荷や性能への影響を確かめることだと書かれているです。
+  出典: [DarkLaunching - Martin Fowler https://martinfowler.com/bliki/DarkLaunching.html]
+ Microsoft の playbook では、dark launching は、機能を本番に置くが利用者は使えない状態のことで、shadow testing と「似ている」とされているです。
+  shadow testing は、写したトラフィックを横に並べた別の環境に流して、応答を比べるところが違うと読めたです。
+  出典: [Shadow Testing - Code With Engineering Playbook https://microsoft.github.io/code-with-engineering-playbook/automated-testing/shadow-testing/]
+ Scientist は、ネットワークでリクエストを写すのではなく、コードの中で古い処理と新しい処理を両方動かして比べる道具です。
+  返すのはいつも古い処理(control)の結果で、食い違いは publish で記録するです。
+  出典: [github/scientist https://github.com/github/scientist]
+ canary リリースとの違いは、今回は出典を当たっていないので、まだ分からないです。
+ shadow traffic という言葉を、誰がいつ使い始めたのかは、わからないです。
+
+出会った記事
+ [2026年11月27日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html]
+  出典: [Migrating our Messages API to Rust https://www.anthropic.com/research/migrating-api-to-rust]
+
+関連
+ [test oracle]
