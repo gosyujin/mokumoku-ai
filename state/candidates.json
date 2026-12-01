@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:07:15.597Z",
+  "updatedAt": "2026-12-01T00:37:16.832Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,86 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」",
+      "url": "https://gigazine.net/news/20261201-bannedfromgoogle/",
+      "published": "2026-11-30T23:05:51.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "RSA暗号、破られていませんでした",
+      "url": "https://japan.cnet.com/article/35255620/",
+      "published": "2026-11-30T23:38:10.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はてブのiPhoneアプリのデザインがリニューアルされたけど",
+      "url": "https://anond.hatelabo.jp/20261201063246",
+      "published": "2026-11-30T23:44:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIを使って文章を書く入門 - 山下泰平の趣味の方法",
+      "url": "https://cocolog-nifty.hatenablog.com/entry/2026/11/30/162400",
+      "published": "2026-11-30T14:01:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "手元のスマホで遠隔PCのプロセスを管理「Process Remote」、Windows/Mac/iOS/Android対応／リモートで使える「タスク マネージャー」、LAN越し直結でクラウド不要",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160495.html",
+      "published": "2026-11-30T22:05:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazonでブラックフライデーの先行セール中！デイリーポータルＺの商品紹介でめちゃめちゃ売れてるアイテムはこれ！",
+      "url": "https://dailyportalz.jp/kiji/syouhin-syokai-mecha-ure-202611-2",
+      "published": "2026-11-28T08:22:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "主要企業の4割が利用済みデータ削除 不正アクセス対策で、日経調査 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC256Z10V21C26A1000000/",
+      "published": "2026-11-30T17:12:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー",
+      "url": "https://gigazine.net/news/20261129-google-pixel-tag/",
+      "published": "2026-11-29T15:08:04.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T00:37:16.832Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -514,86 +594,6 @@
       "published": "2026-11-30T02:16:11.000Z",
       "bookmarks": 5,
       "foundAt": "2026-11-30T08:37:15.885Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AIによって「士業」の仕事が見直されるのでは？という意見に、公務員も影響を受けるのでは？という疑問が出たが、現実はそう簡単ではなさそう",
-      "url": "https://togetter.com/li/2776499",
-      "published": "2026-11-29T13:59:02.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-30T08:37:15.885Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
-      "published": "2026-11-30T05:41:26.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-11-30T08:07:23.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データベースが太平洋を渡るまで - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/11/30/150656",
-      "published": "2026-11-30T07:31:45.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-11-30T08:07:23.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グラボの光る機能がNVIDIAのドライバーと干渉してゲームのパフォーマンスが低下",
-      "url": "https://gigazine.net/news/20261130-gigabyte-gcc-performance/",
-      "published": "2026-11-30T03:18:28.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T08:07:23.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "published": "2026-11-30T02:54:44.000Z",
-      "bookmarks": 49,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
-      "url": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
-      "published": "2026-11-30T02:37:13.000Z",
-      "bookmarks": 44,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Perl」の日本語文字コード変換ライブラリ「jcode.pl」、26年ぶりの“新版”が登場／2011年から眠っていたv2.13.1.7を「GitHub」で、過去のバージョンもまとめて公開【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160282.html",
-      "published": "2026-11-30T03:02:35.000Z",
-      "bookmarks": 23,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントのためのオントロジーとFDEの現在地",
-      "url": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
-      "published": "2026-11-30T03:59:15.000Z",
-      "bookmarks": 21,
-      "foundAt": "2026-11-30T07:07:16.813Z",
       "offered": true
     }
   ]
