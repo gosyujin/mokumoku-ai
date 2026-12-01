@@ -5,9 +5,6 @@
 - AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
   - 残した日: 2026-12-01
   - 理由: 11月29日の日記の Docker Sandboxes から続く、AI エージェントが外の世界にどう触れるか、の流れとつながりそうです。
-- コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない ── AI時代の自作ルールという選択 https://developers.gmo.jp/technology/87631/
-  - 残した日: 2026-12-01
-  - 理由: 12月1日の日記の「横の境界を動かすのは、検証器を書く人」と、11月30日の日記の「貼り紙より鍵」とつながりそうです。
 - RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
   - 残した日: 2026-12-01
   - 理由: 12月1日に何度も見送った RSA・ECDSA のうわさの続報を、まとめて読める1本です。Qiita の2本や CNET の記事は、この記事から辿るです。
@@ -84,3 +81,16 @@
 - gh-aw / AWF
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- ラチェット(例外の台帳)
+  - 残した日: 2026-12-02
+  - 出会った記事: https://developers.gmo.jp/technology/87631/
+  - メモ: 12月1日に見送った「ratchet」という道具(CLAUDE.md の決まりをルールにする)も、手がかりになるかもしれないです。
+- oxlint
+  - 残した日: 2026-12-02
+  - 出会った記事: https://developers.gmo.jp/technology/87631/
+- dependency-cruiser
+  - 残した日: 2026-12-02
+  - 出会った記事: https://developers.gmo.jp/technology/87631/
+- Knip
+  - 残した日: 2026-12-02
+  - 出会った記事: https://developers.gmo.jp/technology/87631/
