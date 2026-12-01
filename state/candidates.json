@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:37:16.229Z",
+  "updatedAt": "2026-12-01T14:07:17.509Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明",
+      "url": "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
+      "published": "2026-12-01T03:43:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T14:07:17.509Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
       "published": "2026-11-30T02:35:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-01T08:01:01.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +102,7 @@
       "published": "2026-12-01T10:10:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
       "published": "2026-12-01T02:07:26.000Z",
       "bookmarks": 19,
-      "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 時代にアンドパッドで活躍する人材像の再定義と給与テーブル改定 - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/01/100000",
-      "published": "2026-12-01T01:20:41.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
     }
