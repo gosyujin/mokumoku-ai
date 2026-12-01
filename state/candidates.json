@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:07:20.367Z",
+  "updatedAt": "2026-12-01T13:37:16.229Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "published": "2026-11-30T02:35:36.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T13:37:16.229Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "BS12 トゥエルビが名称変更。'27年4月から2ch体制",
+      "url": "https://av.watch.impress.co.jp/docs/news/2160871.html",
+      "published": "2026-12-01T08:01:01.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T13:37:16.229Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+      "published": "2026-12-01T10:10:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T13:37:16.229Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://tech.andpad.co.jp/entry/2026/12/01/100000",
       "published": "2026-12-01T01:20:41.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "published": "2026-11-30T21:59:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "botterのAIエージェント活用状況まとめ｜UKI",
-      "url": "https://note.com/uki_profit/n/n02299eeb0900",
-      "published": "2026-11-30T16:35:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - itsthecsguy/ratchet: Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "url": "https://github.com/itsthecsguy/ratchet",
-      "published": "2026-11-30T23:30:12.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
     }

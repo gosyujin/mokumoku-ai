@@ -1,6 +1,7 @@
 claude -p
 coverage-guided fuzzing
 eBPF
+Elicitation
 HOTL
 metamorphic testing
 microVM
