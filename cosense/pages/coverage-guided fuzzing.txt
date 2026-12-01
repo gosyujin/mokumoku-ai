@@ -1,0 +1,60 @@
+定義
+ coverage-guided fuzzing は、どのコードを通ったかを測りながら、入力を少しずつ変えていく fuzzing です。
+  新しいコードに届いた入力だけを残し、それをまた変える種にするです。
+  出典: [libFuzzer – a library for coverage-guided fuzz testing https://llvm.org/docs/LibFuzzer.html]
+ libFuzzer は、自分を「in-process, coverage-guided, evolutionary fuzzing engine」と説明しているです。
+  コードの通り道は、LLVM の SanitizerCoverage の計装で測るです。
+  出典: [libFuzzer – a library for coverage-guided fuzz testing https://llvm.org/docs/LibFuzzer.html]
+ Böhme さんたちの論文は、プログラムの解析をしない random testing の一つとして、coverage-based greybox fuzzing (CGF) と呼んでいるです。
+  種の入力を少し変え、新しくて面白い道を通れば残し、そうでなければ捨てる……と説明されているです。
+  出典: [Coverage-based Greybox Fuzzing as Markov chain https://research.monash.edu/en/publications/coverage-based-greybox-fuzzing-as-markov-chain/]
+
+仕組み (AFL の場合)
+ AFL は、分岐の「どこからどこへ」の組を、64 kB の共有メモリの表に数えて記録するです。
+  前の場所と今の場所の ID を XOR して、表の位置を決めるです。
+  A から B と、B から A は、別の組として数えられるです。
+  出典: [AFL technical_details.txt https://github.com/google/AFL/blob/master/docs/technical_details.txt]
+ 通った回数は、1、2、3、4-7、8-15、16-31、32-127、128+ の段にまとめて数えるです。
+  同じ段の中で回数が変わっても、新しい振る舞いとは見なさないです。
+  出典: [AFL technical_details.txt https://github.com/google/AFL/blob/master/docs/technical_details.txt]
+ 新しい組か、新しい段を出した入力だけが、キューに残るです。
+  残した入力は、前に見つけた入力を置き換えずに、足されていくです。
+  出典: [AFL technical_details.txt https://github.com/google/AFL/blob/master/docs/technical_details.txt]
+ GNU patch での比べ方では、何も見ない fuzzing が 205 の辺だったのに対し、AFL のやり方は 2,597 の辺に届いたと書かれているです。
+  出典: [AFL technical_details.txt https://github.com/google/AFL/blob/master/docs/technical_details.txt]
+
+登場背景
+ AFL は、Michal Zalewski さんが作ったと、Google の AFL のリポジトリに書かれているです。
+  README は、AFL を「instrumentation-guided genetic algorithm」を組み合わせた brute-force fuzzer と説明しているです。
+  このリポジトリは、2024年3月22日に archived になっているです。
+  出典: [google/AFL https://github.com/google/AFL]
+ AFL++ は、AFL をもとにした fork です。
+  出典: [AFLplusplus https://github.com/AFLplusplus/AFLplusplus]
+ libFuzzer の作者たちは、活発な開発をやめて Centipede に移ったと、公式の説明に書かれているです。
+  大きな不具合の修正だけは続ける、とされているです。
+  出典: [libFuzzer – a library for coverage-guided fuzz testing https://llvm.org/docs/LibFuzzer.html]
+ AFL が最初に公開された年と、coverage-guided という呼び名を最初に使ったのが誰かは、わからないです。
+
+広がり
+ Böhme さんたちは、CGF をマルコフ連鎖として捉え直したです。
+  ほとんどのテストは、よく通る少数の道ばかりを通ってしまうです。
+  あまり通らない道の種に多くの入力を割くと、同じテスト数でずっと多くの道を探れたと書かれているです。
+  AFL を拡張した AFLFast は、24時間で、AFL が見つけなかった未報告の CVE を3つ見つけたです。
+  出典: [Coverage-based Greybox Fuzzing as Markov chain https://research.monash.edu/en/publications/coverage-based-greybox-fuzzing-as-markov-chain/]
+
+似た概念との違い
+ 何も見ない fuzzing (blind / blackbox) は、入力を変えても、どこを通ったかを見ないです。
+  AFL の資料の数値は、この違いがどれだけ効くかを示しているです。
+  出典: [AFL technical_details.txt https://github.com/google/AFL/blob/master/docs/technical_details.txt]
+ 記号実行 (symbolic execution) との違いは、Böhme さんたちの論文の要旨では、KLEE と比べたことしか読めていないです。
+  脆弱性の発見では AFLFast が上回り、カバレッジでは少しだけ上回り、2つを組み合わせると最もよかったです。
+  出典: [Coverage-based Greybox Fuzzing as Markov chain https://research.monash.edu/en/publications/coverage-based-greybox-fuzzing-as-markov-chain/]
+ property-based testing との違いは、出典ではまだ確かめていないです。
+  入力を作る側に性質を書くか、通った道を見て入力を育てるか……の違いに見えるですが、ここは私の推測です。
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
+  ephyra の README が、自分のやり方を coverage-guided fuzzing と比べていたです。
+
+関連
+ [property-based testing] [test oracle] [mutation testing]
