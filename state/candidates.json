@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:37:18.374Z",
+  "updatedAt": "2026-12-01T09:07:18.230Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「学マス」をやっていることを彼女に冷笑されたので、軽い感じでいさめたら、そのままエスカレートして本当に別れることになった→結末について意見・反応さまざま",
+      "url": "https://togetter.com/li/2777118",
+      "published": "2026-12-01T01:59:08.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T09:07:18.230Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由 - iimon TECH BLOG",
       "url": "https://tech.iimon.co.jp/entry/2026/12/01",
       "published": "2026-12-01T03:52:35.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T08:37:18.374Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-11-30T01:16:00.000Z",
       "bookmarks": 12,
       "foundAt": "2026-11-30T23:37:16.415Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Play、個人開発者の住所・電話番号も公開へ EU法対応で",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2160603.html",
-      "published": "2026-11-30T12:40:40.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-30T23:07:15.553Z",
       "offered": true
     }
   ]
