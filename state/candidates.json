@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:37:15.937Z",
+  "updatedAt": "2026-12-01T04:07:17.608Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
+      "url": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
+      "published": "2026-12-01T03:27:11.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-01T04:07:17.608Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
+      "url": "https://note.com/kitaniwine/n/ne4885124453c",
+      "published": "2026-12-01T03:11:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T04:07:17.608Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "UI Terms | Visual Dictionary of UI Patterns & Components",
+      "url": "https://uiterms.com/",
+      "published": "2026-10-21T06:27:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T04:07:17.608Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
       "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
       "published": "2026-12-01T02:45:54.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T03:37:15.937Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +94,7 @@
       "published": "2026-12-01T03:01:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T03:37:15.937Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-11-30T11:01:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」",
-      "url": "https://gigazine.net/news/20261130-open-source-says-no/",
-      "published": "2026-11-30T01:07:00.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
-      "published": "2026-11-30T05:43:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T13:37:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "第14回 日経「星新一賞」公式ウェブサイト",
-      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
-      "published": "2026-11-30T10:32:08.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-30T13:37:18.231Z",
       "offered": true
     }
   ]
