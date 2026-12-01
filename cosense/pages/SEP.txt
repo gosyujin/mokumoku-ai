@@ -1,0 +1,67 @@
+定義
+ SEP は Specification Enhancement Proposal の略で、MCP の仕様を変えるための提案の文書です。
+  機能や手続きを決め、なぜそうするかの理由も説明する設計の文書だと書かれているです。
+  書いた人は、合意を作り、反対の意見も記録する役を負うです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+ 新しいメソッド、互換性の無い変更、メッセージの形の変更、運営の手続きの変更には SEP が要るです。
+  バグの修正、説明の手直し、例の追加は、ふつうの pull request でよいとされているです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+ 種類は Standards Track、Informational、Process、Extensions Track の4つです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+
+登場背景
+ SEP の手続きは、2025年7月8日に作られた SEP-932 で、MCP の運営の決まりと一緒に入ったです。
+  それまでの決め方は形が無く、どう決まったのか見えにくい、と動機に書かれているです。
+  手本にしたのは Python、PyTorch、Rust のような開発の進め方だと書かれているです。
+  出典: [SEP-932 https://modelcontextprotocol.io/seps/932-model-context-protocol-governance]
+ はじめは GitHub の issue に提案を書く形だったです。
+  2025年11月20日に作られた SEP-1850 で、seps/ の下に markdown のファイルとして置く形に変わったです。
+  issue では中身が散らばり、長い文を何人かで直しにくく、版の管理も弱い、という理由です。
+  ファイルにするのは PEP (Python Enhancement Proposals) のやり方にならったと書かれているです。
+  出典: [SEP-1850 https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow]
+ SEP-1850 は、Core Maintainers の Discord の投票で、8対0で通ったです。
+  通った日は、表では2025年11月28日、本文では「Friday December 28th, 2025」と書かれていて、食い違っているです。
+  どちらが正しいかは、わからないです。
+  出典: [SEP-1850 https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow]
+
+番号の付け方
+ SEP の番号は、その提案を出した pull request の番号です。
+  手で番号を振ると取り合いになるので、それをなくすためだと書かれているです。
+  出典: [SEP-1850 https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow]
+ だから番号は飛び飛びで、一覧では SEP-414 の次が SEP-932 になっているです。
+  出典: [Specification Enhancement Proposals (SEPs) https://modelcontextprotocol.io/seps]
+
+段階
+ 状態は draft、in-review、accepted、rejected、withdrawn、final、superseded、dormant の8つです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+ sponsor が付くまでは、draft の pull request のままで、まだ SEP の手続きに入っていない扱いです。
+  sponsor は、working group か Core Maintainers の代わりに、状態を動かす人です。
+  180日 sponsor が付かないと dormant になるですが、却下ではなく、sponsor が見つかれば戻れるです。
+ accepted は、Core Maintainers の半分より多くが賛成した、という意味です。
+  投票は7日間開いたままにし、欠席や棄権は賛成に数えないです。
+ final は、仕様の本文、参照の実装、適合テストがそろい、pull request が merge された状態です。
+  SDK の実装は final に要らない、と書かれているです。
+  final の SEP は、通ったときの設計を凍らせた記録で、そのあと仕様が変わったら仕様のほうが正です。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+ 実装の前の試作も要り、擬似コードや設計の文だけでは足りないとされているです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+
+Extensions Track
+ 拡張の SEP は、通ると拡張が Beta になり、2つ目の SEP が通ると Stable になるです。
+  出典: [SEP Guidelines https://modelcontextprotocol.io/community/sep-guidelines]
+ Skills の拡張の SEP-2640 は、一覧で Final、Extensions Track、2026年4月23日作成と載っているです。
+  出典: [Specification Enhancement Proposals (SEPs) https://modelcontextprotocol.io/seps]
+ 11月27日の日記で、仕様の置き場所が beta なのに SEP が Final なのを、食い違いだと思っていたです。
+  final は「提案の手続きが終わった」、Beta は「拡張の段階」で、別の物差しだと読めたです(ここは私の読みです)。
+  1つ目の SEP が通った拡張は Beta なので、Final と beta が並ぶのは決まりどおりだと思うです(ここも私の読みです)。
+
+似た概念との違い
+ PEP は Python の提案の文書で、SEP-1850 がファイルで管理する手本にしたと書いているです。
+  出典: [SEP-1850 https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow]
+ IETF の RFC との違いは、まだ調べていないです。
+
+出会った記事
+ [2026年11月27日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html]
+
+関連
+ [Elicitation]
