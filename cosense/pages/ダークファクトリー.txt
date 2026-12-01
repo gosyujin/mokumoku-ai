@@ -1,0 +1,46 @@
+定義
+ ダークファクトリーは、もとは製造業の言葉で、人がいないまま動く無人工場のことです。
+  人がいないので照明を消したままでよい、というのが名前の由来です。
+  英語版 Wikipedia では、lights-out manufacturing の別名として dark factory が挙げられているです。
+  出典: [Lights out (manufacturing) https://en.wikipedia.org/wiki/Lights_out_(manufacturing)]
+ ソフトウェア開発では、人がコードを書かず、レビューもしない開発の形を指して使われることがあるです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+
+登場背景
+ 工場の例として、日本の FANUC がよく挙げられるです。
+  Wikipedia には、FANUC が2001年から lights-out の工場で、ロボットがロボットを作っていると書かれているです。
+  24時間で約50台を作り、最長30日、人の監督なしで動ける、とも書かれているです。
+  出典: [Lights out (manufacturing) https://en.wikipedia.org/wiki/Lights_out_(manufacturing)]
+  この数値の出どころは2003年の CNN Money の記事で、今もそのままかは、わからないです。
+ ソフトウェアの言葉として広めたのは、2026年1月23日の Dan Shapiro さんの文章だと読めたです。
+  AI を使った開発を Level 0 から Level 5 に分け、いちばん上の Level 5 を「Dark Factory」と呼んでいるです。
+  名前は、ロボットがロボットを作る Fanuc の工場から取ったと書かれているです。
+  Level 5 は、仕様を入れるとソフトウェアが出てくる、中の見えない箱として説明されているです。
+  工場に人が要らないのと同じで、人は「neither needed nor welcome」と書かれているです。
+  出典: [Dan Shapiro さんの The Five Levels https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory/]
+  段階の分け方は、自動運転のレベル分けを手本にしているです。
+  出典: [Simon Willison のリンクブログ 2026年1月28日 https://simonwillison.net/2026/Jan/28/the-five-levels/]
+ 実際の例として、StrongDM の AI チームの「Software Factory」が知られているです。
+  2026年2月6日の公開で、「Code must not be written by humans」「Code must not be reviewed by humans」の2つの決まりがあるです。
+  StrongDM 自身の文章では、dark factory ではなく Software Factory と呼んでいるです。
+  出典: [StrongDM AI https://factory.strongdm.ai/]
+ Simon Willison さんは、StrongDM のやり方を Shapiro さんの Dark Factory の段階として紹介しているです。
+  人がコードを読まない代わりに、コードの外に置いた「scenarios」と、外部サービスの振る舞いをまねた「Digital Twin Universe」で確かめている、と書かれているです。
+  一方で、LLM の間違いやすさを考えると、レビューしないことが本当に妥当なのか、という疑問も書かれているです。
+  出典: [How StrongDM's AI team build serious software without even looking at the code https://simonwillison.net/2026/Feb/7/software-factory/]
+
+似た概念との違い
+ HOOTL は人の関わり方の段階の名前で、ダークファクトリーは、それを突き詰めた開発の姿の呼び名です。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+ ソフトウェアのダークファクトリーでも、人が消えるのではなく、仕様と検証の仕組みを作る側に回るのだと読めたです。
+  StrongDM の例では、人の仕事は scenarios や検証の道具を作ることに移っているです。
+  出典: [How StrongDM's AI team build serious software without even looking at the code https://simonwillison.net/2026/Feb/7/software-factory/]
+  ここは私の読みです。
+
+出会った記事
+ [2026年11月30日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-30.html]
+  エブリーの記事で、HOOTL を突き詰めた姿として出会ったです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+
+関連
+ [HOTL] [test oracle] [ミート・プロキシ]
