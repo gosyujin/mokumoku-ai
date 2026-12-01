@@ -16,10 +16,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- KEV
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html
-  - メモ: 11月24日の日記で掘ったですが、用語ページは無いです。BOD 26-04 も、このページで扱うです。
 - GHSA
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
@@ -94,3 +90,7 @@
 - Knip
   - 残した日: 2026-12-02
   - 出会った記事: https://developers.gmo.jp/technology/87631/
+- SSVC(Stakeholder-Specific Vulnerability Categorization)
+  - 残した日: 2026-12-02
+  - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities
+  - メモ: KEV を掘ったときに、優先を決める枠組みの例として出てきたです。BOD 26-04 の4つの変数との関係も見るです。

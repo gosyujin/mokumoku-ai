@@ -1,0 +1,78 @@
+定義
+ KEV は Known Exploited Vulnerabilities の略で、実際に悪用された脆弱性の一覧のことです。
+  一覧を管理しているのは、米国の CISA (Cybersecurity and Infrastructure Security Agency) です。
+  CISA は、悪用された脆弱性の「authoritative source」だと自分で書いているです。
+  出典: [Known Exploited Vulnerabilities Catalog https://www.cisa.gov/known-exploited-vulnerabilities-catalog]
+ カタログに載る条件は3つです。
+  CVE ID が付いていることです。
+  実際に悪用された (exploited in the wild) 確かな証拠があることです。
+  ベンダーの更新のような、はっきりした直し方があることです。
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+ 悪用には、ハニーポットに対して試みられただけのものも含まれるです。
+  攻撃者が成功させるつもりで、実際の環境で起きたことが要るです。
+  スキャン、セキュリティ研究、PoC のコードがあるだけでは、条件を満たさないです。
+  「悪用できるか」は条件ではなく、公開された PoC も要らないと書かれているです。
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+
+カタログの中身
+ 2026年12月2日に見たとき、カタログには1810件が載っていたです。
+  CSV と JSON で取れて、JSON Schema も公開されているです。
+  出典: [Known Exploited Vulnerabilities Catalog https://www.cisa.gov/known-exploited-vulnerabilities-catalog]
+ 1件ごとに、追加された日 (Date Added) と期限 (Due Date) が付いているです。
+  ランサムウェアで使われたと分かっているか、の欄もあるです。
+  BOD 26-04 で forensic triage が要るか、の欄もあるです。
+  出典: [Known Exploited Vulnerabilities Catalog https://www.cisa.gov/known-exploited-vulnerabilities-catalog]
+ まだ載っていない、悪用された脆弱性を CISA に知らせる受付もあるです。
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+
+登場背景
+ KEV は、2021年11月3日の拘束力のある運用指令 BOD 22-01 で、CISA が保つものとして決められたです。
+  CVSS の深刻度ではなく、悪用の証拠があるものを先に直す……という優先の付け方への切り替えだったです。
+  公に悪用された CVE は4%に満たず、悪用の多くは公開から数日のうちに起きる、と書かれているです。
+  出典: [BOD 22-01 https://www.cisa.gov/news-events/directives/bod-22-01-reducing-significant-risk-known-exploited-vulnerabilities]
+ BOD 22-01 の期限は、2021年より前に CVE ID が付いたものは6か月、それ以外は2週間だったです。
+  出典: [BOD 22-01 https://www.cisa.gov/news-events/directives/bod-22-01-reducing-significant-risk-known-exploited-vulnerabilities]
+
+BOD 26-04
+ 2026年6月10日に、BOD 26-04「Prioritizing Security Updates Based on Risk」が出たです。
+  BOD 19-02 と BOD 22-01 は、これで取り消されたです。
+  KEV の条件は、BOD 22-01 から引き継がれているです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+ 急ぐ度合いを、4つの変数で決める形に変わったです。
+  資産が外に公開されているか、KEV に載っているか、攻撃を全部自動にできるか、悪用でどこまで乗っ取れるか、の4つです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ forensic triage が要るものは3日で、直すだけでなく、直す前に侵入されていないかも調べるです。
+  ほかの段の日数は、ページの表が画像で、私には読めなかったので、わからないです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ 期限は、KEV に追加された時か、機関が見つけて報告した時の、早いほうから数えるです。
+  資産をインターネットから外すと延び、KEV に載ると縮む……期限が動く作りです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ 理由の一つに、AI が守る側の時間をさらに縮めるかもしれない、ということが挙げられているです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+
+誰が縛られるか
+ 縛られるのは、米連邦の文民行政機関 (FCEB) です。
+  国家安全保障のシステムなどは除かれているです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ 州政府や民間の組織は縛られないですが、KEV に載ったものをすぐ直すよう強く勧められているです。
+  優先を決める枠組み (SSVC など) の入力の一つにすることも勧められているです。
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+
+似た概念との違い
+ CVE は脆弱性に付ける番号で、KEV はその中から「実際に悪用された」ものだけを選んだ一覧です。
+  CVE の番号は CNA が付け、CVE Program は CISA が後援し、MITRE が動かしているです。
+  NVD は NIST が保っている、別のデータベースです。
+  出典: [Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+ CVSS は「どれくらい深刻か」で、KEV は「もう使われたか」です。
+  BOD 22-01 は、CVSS から悪用の証拠へ、優先の物差しを移したと読めたです (ここは私の読みです)。
+ EPSS のような、悪用される見込みを数える仕組みとの違いは、まだ調べていないです。
+
+感じたこと
+ 11月24日の日記では、BOD 22-01 が廃止されたのか分からなかったです。
+  BOD 22-01 のページに「has been revoked」とあり、BOD 26-04 で取り消されたと確かめたです。
+ 「危なそうなもの」ではなく「もう使われたもの」だけを並べる……という絞り方が、一覧を優先の表にしていると思うです。
+  ただ BOD 26-04 では、KEV は4つの変数の1つになっていて、KEV だけで決める形ではなくなったです (ここは私の読みです)。
+
+出会った記事
+ [2026年11月24日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html]
