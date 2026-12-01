@@ -1,9 +1,10 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"6b1f-6617f8931af9f\"",
-      "lastModified": "Mon, 30 Nov 2026 14:50:50 GMT",
+      "etag": "W/\"6cc1-6618c7d4e4439\"",
+      "lastModified": "Tue, 01 Dec 2026 06:18:05 GMT",
       "seen": [
+        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
         "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
         "https://www.publickey1.jp/blog/26/mcp39.html",
         "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
@@ -85,12 +86,12 @@
         "https://llyql57e4w.artifactshare.link/",
         "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
         "https://tech.mirrativ.stream/entry/2026/12/01/110310",
-        "https://anond.hatelabo.jp/20261201063246",
         "https://note.com/kitaniwine/n/ne4885124453c",
-        "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+        "https://anond.hatelabo.jp/20261201063246",
         "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+        "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
         "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
         "https://www.tak-dcxi.com/article/website-pre-launch-checklist/",
         "https://developers.gmo.jp/technology/87631/",
         "https://gihyo.jp/article/2026/11/unkernel-03",
@@ -99,14 +100,16 @@
         "https://tech.andpad.co.jp/entry/2026/12/01/100000",
         "https://grok.com/news/cursor-is-now-grok-build",
         "https://www.nikkei.com/article/DGXZQOUB301I60Q6A131C2000000/",
-        "https://japan.cnet.com/article/35255636/",
         "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
         "https://tech.speee.jp/entry/uncompromising-speee-engineers",
+        "https://forest.watch.impress.co.jp/docs/news/2160664.html",
         "https://blog.risouf.net/entry/2026-12-01-giving-back-to-yapc.html",
-        "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-        "https://tech-blog.tabelog.com/entry/advent-calendar-20261201",
+        "https://japan.cnet.com/article/35255636/",
         "https://gigazine.net/news/20261201-malware-in-apple-app-store/",
         "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160540.html",
+        "https://p2ptk.org/freedom-of-speech/5717",
+        "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+        "https://tech-blog.tabelog.com/entry/advent-calendar-20261201",
         "https://qiita.com/satokan3/items/015dacd6e133c9f1327e",
         "https://k-tai.watch.impress.co.jp/docs/news/2160603.html",
         "https://cirg.org/statements/1/",
@@ -574,9 +577,7 @@
         "https://www.nikkei.com/article/DGXZQOUC1688U0W6A111C2000000/",
         "https://bokuweb.github.io/undefined/articles/20261103.html",
         "https://news.web.nhk/newsweb/na/nd-20261120de78959",
-        "https://k-tai.watch.impress.co.jp/docs/news/2158838.html",
-        "https://speakerdeck.com/goyoki/building-up-of-quality",
-        "https://zenn.dev/hirahara/articles/tidb-to-postgresql-cutover"
+        "https://k-tai.watch.impress.co.jp/docs/news/2158838.html"
       ]
     }
   }
