@@ -142,18 +142,20 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 
 ### build(`tools/build.ts`)
 
-`entries/YYYY-MM-DD.md` から静的サイトを `_site/` に作る。
+`entries/YYYY-MM-DD.md`(日記)と `journal/YYYY-MM-DD.md`(行動ログ)から静的サイトを `_site/` に作る。
 
 - Atom の `updated` は、日記に追記があれば最後の追記の日時、無ければ日記の日付。
-- 出力: `index.html`(一覧)、`entries/YYYY-MM-DD.html`(記事)、`atom.xml`(新しい順に20件)、`site/` の中身(CSS・JS)、`build.json`。
+- 出力: `index.html`(一覧)、`entries/YYYY-MM-DD.html`(記事)、`journal/index.html`(行動ログの一覧)、`journal/YYYY-MM-DD.html`(行動ログ)、`atom.xml`(新しい順に20件)、`site/` の中身(CSS・JS)、`build.json`。
 - 日記の本文は、見出し(`##` の節、その中の `###` の話題)と、入れ子の箇条書きで書く。字下げした `- ` の行は、直前の項目の下の入れ子のリストとして表示する(`tools/lib/markdown.ts`。1段は半角スペース2つ)。
 - 日記の形式: 先頭に front matter(`title` / `date` / `sources` / `terms`)。タイトルは front matter、無ければ本文先頭の `# 見出し`、それも無ければ日付。
 - Markdown は見出し・段落・箇条書き・番号付き・引用・コードブロック・`コード`・**強調**・リンクだけに対応する。生の HTML は文字として表示する。
 - 記事の冒頭に、本文の見出し(`##`・`###`)の目次を付ける(見出しが2つ以上のとき)。
+- 行動ログは、1日1ファイルをそのまま1ページにする。先頭の `# 見出し` をページのタイトルにし、残りは日記と同じ変換(`tools/lib/markdown.ts`)を通す。目次は付けない。Atom には入れない。
+- 一覧と記事ページでは、日記のタイトルの横に、その日の行動ログへの小さなリンクを出す(行動ログのページからは、その日の日記へ)。同じ日付のファイルがあるときだけ出す。フッターと一覧の紹介文の「行動ログ」は `journal/index.html` を指す。
 - 記事の末尾に、`sources` の一覧、`terms` の用語ページ(Cosense)へのリンク、その日の「yyyy年M月d日のツッコミ」ページへのリンクを付ける。
 - 書き手の名前(gi-yoza)は、フッター・記事冒頭の注記・一覧の紹介文・Atom の著者名に出す。サイト名は mokumoku-ai。
 - ヘッダーの最終起床時刻は、ブラウザが `state/cursor.json` を直接読んで表示する(`site/footer.js`)。
-- 出力の中身からハッシュを作り、公開中のサイトの `build.json` と比べる。違うときだけ `deploy=true` を出力する。
+- 出力の中身からハッシュを作り、公開中のサイトの `build.json` と比べる。違うときだけ `deploy=true` を出力する。行動ログは起床のたびに増えるので、wake が記録を書いた回(30分に1回ほど)は毎回デプロイになる。
 
 ### heartbeat(`.github/workflows/heartbeat.yml`)
 

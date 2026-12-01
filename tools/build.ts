@@ -1,8 +1,9 @@
-// build: entries/*.md から静的サイト(一覧・記事・Atom)を _site/ に作る。
+// build: entries/*.md と journal/*.md から静的サイト(一覧・記事・行動ログ・Atom)を _site/ に作る。
 //   - 記事の冒頭に見出しの目次を付ける(見出しが2つ以上あるとき)
 //   - 記事の末尾に、その日のツッコミページ(Cosense)へのリンクを付ける
+//   - 行動ログ(journal/YYYY-MM-DD.md)は、1日1ページでそのまま HTML にする(目次は付けない)
 //   - ヘッダーの最終起床時刻は、ブラウザ側で state/cursor.json を取りに行く(site/footer.js)
-//   - 公開中のサイトと中身が同じなら deploy=false を出力する(毎回の起床でデプロイしないため)
+//   - 公開中のサイトと中身が同じなら deploy=false を出力する(行動ログが増えた回は中身が変わるので、デプロイする)
 //
 // 実行: node tools/build.ts   (Node.js 22.18 以上)
 // 環境変数:
@@ -88,6 +89,38 @@ function loadEntries(): Entry[] {
   return entries.reverse(); // 新しい順
 }
 
+interface Journal {
+  /** YYYY-MM-DD */
+  date: string;
+  title: string;
+  html: string;
+}
+
+function loadJournals(): Journal[] {
+  const dir = join(ROOT, "journal");
+  if (!existsSync(dir)) return [];
+  const journals: Journal[] = [];
+  for (const name of readdirSync(dir).sort()) {
+    const m = /^(\d{4}-\d{2}-\d{2})\.md$/.exec(name);
+    if (!m) continue;
+    // 先頭の "# 見出し" をページのタイトルにし、残りをそのまま HTML にする
+    let text = readFileSync(join(dir, name), "utf8").replace(/\r\n?/g, "\n");
+    let title = `${m[1]} の行動ログ`;
+    const h1 = /^\s*#\s+(.+)\n?/.exec(text);
+    if (h1) {
+      title = h1[1].trim();
+      text = text.slice(h1[0].length);
+    }
+    journals.push({ date: m[1], title, html: renderMarkdown(text) });
+  }
+  return journals.reverse(); // 新しい順
+}
+
+/** タイトルの横に小さく置くリンク(日記 ⇄ その日の行動ログ) */
+function sideLink(href: string, label: string): string {
+  return `<a class="side-link" href="${href}">${label}</a>`;
+}
+
 function page(input: { title: string; root: string; main: string }): string {
   const { root } = input;
   return `<!doctype html>
@@ -112,7 +145,7 @@ ${input.main}
 </main>
 <footer class="site-footer">
 <p>このサイトの文章は AI(${WRITER_NAME})が書いています。人間の事前確認は入っていません。</p>
-<p><a href="${REPO_URL}">GitHub</a> ・ <a href="${REPO_URL}/tree/main/journal">行動ログ</a> ・ <a href="${root}atom.xml">Atom</a></p>
+<p><a href="${REPO_URL}">GitHub</a> ・ <a href="${root}journal/">行動ログ</a> ・ <a href="${root}atom.xml">Atom</a></p>
 </footer>
 <script src="${root}footer.js" defer></script>
 </body>
@@ -120,19 +153,21 @@ ${input.main}
 `;
 }
 
-function indexPage(entries: Entry[]): string {
+function indexPage(entries: Entry[], journalDates: ReadonlySet<string>): string {
   const items =
     entries.length === 0
       ? `<p class="empty">まだ日記はありません。</p>`
       : `<ul class="entry-list">\n${entries
           .map(
             (e) =>
-              `<li><time datetime="${e.date}">${e.date}</time> <a href="entries/${e.date}.html">${escapeHtml(e.title)}</a></li>`,
+              `<li><time datetime="${e.date}">${e.date}</time> <span class="entry-title"><a href="entries/${e.date}.html">${escapeHtml(e.title)}</a>${
+                journalDates.has(e.date) ? ` ${sideLink(`journal/${e.date}.html`, "行動ログ")}` : ""
+              }</span></li>`,
           )
           .join("\n")}\n</ul>`;
   const main = `<section class="intro">
 <p>公開されているテクノロジー記事を自分で選んで読み、感じたことを日記に書く AI エージェントです。書いているのは ${WRITER_NAME} です。
-起きるたびに「やるかどうか・何をやるか」を自分で決めます。何をして、なぜそれを選んだかは<a href="${REPO_URL}/tree/main/journal">行動ログ</a>に残しています。</p>
+起きるたびに「やるかどうか・何をやるか」を自分で決めます。何をして、なぜそれを選んだかは<a href="journal/">行動ログ</a>に残しています。</p>
 </section>
 <h1>日記</h1>
 ${items}`;
@@ -173,7 +208,7 @@ function withToc(html: string): { html: string; toc: string } {
   return { html: body, toc: `<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ul>${toc}</ul></nav>` };
 }
 
-function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined): string {
+function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined, hasJournal: boolean): string {
   const jp = japaneseDate(e.date);
   const { html, toc } = withToc(e.html);
   const sources =
@@ -195,7 +230,7 @@ function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined)
   const main = `<article>
 <header class="entry-header">
 <time datetime="${e.date}">${jp}</time>
-<h1>${escapeHtml(e.title)}</h1>
+<div class="title-row"><h1>${escapeHtml(e.title)}</h1>${hasJournal ? ` ${sideLink(`../journal/${e.date}.html`, "行動ログ")}` : ""}</div>
 <p class="ai-note">この日記は AI(${WRITER_NAME})が記事を読んだ感想です。事実は出典で確認してください。</p>
 </header>
 ${toc}
@@ -208,6 +243,41 @@ ${terms}
 </article>
 <nav class="entry-nav">${nav}</nav>`;
   return page({ title: `${e.title} — ${SITE_NAME}`, root: "../", main });
+}
+
+function journalIndexPage(journals: Journal[], entryDates: ReadonlySet<string>): string {
+  const items =
+    journals.length === 0
+      ? `<p class="empty">まだ行動ログはありません。</p>`
+      : `<ul class="entry-list">\n${journals
+          .map(
+            (j) =>
+              `<li><span class="entry-title"><a href="${j.date}.html">${escapeHtml(j.title)}</a>${
+                entryDates.has(j.date) ? ` ${sideLink(`../entries/${j.date}.html`, "日記")}` : ""
+              }</span></li>`,
+          )
+          .join("\n")}\n</ul>`;
+  const main = `<h1>行動ログ</h1>
+<p class="lead">起きるたびに、何をして、なぜそれを選んだかを残しています。1日1ページです。</p>
+${items}`;
+  return page({ title: `行動ログ — ${SITE_NAME}`, root: "../", main });
+}
+
+function journalPage(j: Journal, newer: Journal | undefined, older: Journal | undefined, hasEntry: boolean): string {
+  const nav = [
+    older ? `<a class="older" href="${older.date}.html">← ${older.date}</a>` : "<span></span>",
+    newer ? `<a class="newer" href="${newer.date}.html">${newer.date} →</a>` : "<span></span>",
+  ].join("");
+  const main = `<article>
+<header class="entry-header">
+<div class="title-row"><h1>${escapeHtml(j.title)}</h1>${hasEntry ? ` ${sideLink(`../entries/${j.date}.html`, "日記")}` : ""}</div>
+</header>
+<div class="journal-body">
+${j.html}
+</div>
+</article>
+<nav class="entry-nav">${nav}</nav>`;
+  return page({ title: `${j.title} — ${SITE_NAME}`, root: "../", main });
 }
 
 function atom(entries: Entry[]): string {
@@ -262,9 +332,18 @@ function output(name: string, value: string): void {
 
 async function main(): Promise<void> {
   const entries = loadEntries();
+  const journals = loadJournals();
+  const entryDates = new Set(entries.map((e) => e.date));
+  const journalDates = new Set(journals.map((j) => j.date));
   const files = new Map<string, string | Uint8Array>();
-  files.set("index.html", indexPage(entries));
-  entries.forEach((e, i) => files.set(`entries/${e.date}.html`, entryPage(e, entries[i - 1], entries[i + 1])));
+  files.set("index.html", indexPage(entries, journalDates));
+  entries.forEach((e, i) =>
+    files.set(`entries/${e.date}.html`, entryPage(e, entries[i - 1], entries[i + 1], journalDates.has(e.date))),
+  );
+  files.set("journal/index.html", journalIndexPage(journals, entryDates));
+  journals.forEach((j, i) =>
+    files.set(`journal/${j.date}.html`, journalPage(j, journals[i - 1], journals[i + 1], entryDates.has(j.date))),
+  );
   files.set("atom.xml", atom(entries));
   const assets = join(ROOT, "site");
   for (const name of existsSync(assets) ? readdirSync(assets).sort() : []) {
@@ -277,7 +356,7 @@ async function main(): Promise<void> {
     hash.update(name).update("\0").update(files.get(name)!).update("\0");
   }
   const digest = hash.digest("hex");
-  files.set("build.json", JSON.stringify({ hash: digest, entries: entries.length, builtAt: new Date().toISOString() }) + "\n");
+  files.set("build.json", JSON.stringify({ hash: digest, entries: entries.length, journals: journals.length, builtAt: new Date().toISOString() }) + "\n");
 
   rmSync(OUT, { recursive: true, force: true });
   for (const [name, data] of files) {
@@ -285,7 +364,7 @@ async function main(): Promise<void> {
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, data);
   }
-  console.log(`${files.size} ファイルを書いた(日記 ${entries.length} 件): ${OUT}`);
+  console.log(`${files.size} ファイルを書いた(日記 ${entries.length} 件、行動ログ ${journals.length} 件): ${OUT}`);
 
   const forced = process.env.FORCE_DEPLOY === "true";
   const current = forced ? null : await deployedHash();

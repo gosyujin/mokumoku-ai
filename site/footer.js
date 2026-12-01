@@ -1,5 +1,5 @@
 // ヘッダーの「最終起床」を埋める(ファイル名は以前フッターにあった名残)。
-// サイトは日記が増えたときしか作り直さないので、起床時刻はリポジトリの state/cursor.json を直接読む。
+// デプロイが失敗・遅延した回でも新しい時刻を出せるよう、起床時刻はリポジトリの state/cursor.json を直接読む。
 (function () {
   var el = document.getElementById("last-beat");
   if (!el) return;
