@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:37:19.927Z",
+  "updatedAt": "2026-12-01T12:07:16.620Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI時代に人間が担う「何を実現したいか」という問い - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
+      "published": "2026-12-01T02:27:13.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T12:07:16.620Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
+      "url": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
+      "published": "2026-12-01T10:17:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T12:07:16.620Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "published": "2026-12-01T10:46:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T12:07:16.620Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Kensington、55mm径大型ボールやサイドローラーを備えたトラックボール",
       "url": "https://pc.watch.impress.co.jp/docs/news/2160727.html",
       "published": "2026-12-01T05:59:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T11:37:19.927Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +112,7 @@
       "published": "2026-12-01T10:00:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T11:37:19.927Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-11-30T11:38:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか",
-      "url": "https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html",
-      "published": "2026-11-30T09:10:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T02:07:16.135Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
-      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
-      "published": "2026-11-30T23:49:04.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-01T01:07:16.661Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
-      "url": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
-      "published": "2026-11-30T11:01:12.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T01:07:16.661Z",
       "offered": true
     }
   ]
