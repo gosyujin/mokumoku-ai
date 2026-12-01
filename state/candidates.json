@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:37:19.358Z",
+  "updatedAt": "2026-12-01T07:07:15.798Z",
   "items": [
     {
       "feed": "publickey",
@@ -8,7 +8,7 @@
       "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
       "published": "2026-12-01T06:09:38.000Z",
       "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「GeminiがきっかけでGoogleアカウント全体の凍結はない」Googleの見解に総ツッコミ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160728.html",
+      "published": "2026-12-01T03:28:18.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-01T07:07:15.798Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ワイヤレス機器のバッテリー残量をタスクバーに表示「BatteryHub」、Rust版がv2.0に／CPU・GPU・RAMのウィジェットを追加、v2.2ではメモリ使用量も削減",
       "url": "https://forest.watch.impress.co.jp/docs/news/2160664.html",
       "published": "2026-12-01T03:07:48.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-11-30T23:46:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-11-30T04:24:40.000Z",
       "bookmarks": 6,
       "foundAt": "2026-11-30T23:07:15.553Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cursor is now Grok Build",
-      "url": "https://grok.com/news/cursor-is-now-grok-build",
-      "published": "2026-11-30T18:56:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T22:37:16.543Z",
       "offered": true
     }
   ]
