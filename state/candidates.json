@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:07:18.230Z",
+  "updatedAt": "2026-12-01T09:37:15.616Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「綺麗なゴミ」を燃料にせよ：AI境界マトリクスの実務運用と人間の鍛え方 - サッとぶ",
+      "url": "https://kei-1010.hatenablog.com/entry/2026/11/30/133525",
+      "published": "2026-11-30T07:30:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T09:37:15.616Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プロダクトを支える 認可基盤への要求とその解決 / bakuraku_authz_introduction",
+      "url": "https://speakerdeck.com/convto/slides-75f22941-3e0e-4b77-977b-21a7c9613f98",
+      "published": "2026-11-30T11:43:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T09:37:15.616Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-11-30T02:12:14.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T00:07:15.597Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-      "published": "2026-11-30T22:30:54.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-11-30T23:37:16.415Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「目的」って、そんなに重要ですか？",
-      "url": "https://blog.tinect.jp/?p=91634",
-      "published": "2026-11-30T01:16:00.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T23:37:16.415Z",
       "offered": true
     }
   ]
