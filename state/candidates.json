@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:37:16.664Z",
+  "updatedAt": "2026-12-01T03:07:16.112Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,7 +35,7 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "piyolog",
@@ -47,12 +47,43 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "GMOペパボへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
-      "published": "2026-11-28T02:07:35.000Z",
-      "foundAt": "2026-11-28T02:37:18.811Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "成果にも、技術にも、人にも妥協しない。私がSpeeeのエンジニアを好きな理由 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/uncompromising-speee-engineers",
+      "published": "2026-12-01T02:33:42.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-01T03:07:16.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない ── AI時代の自作ルールという選択 / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/87631/",
+      "published": "2026-12-01T01:26:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T03:07:16.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+      "published": "2026-12-01T02:16:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T03:07:16.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "情報漏洩の楽天証券、説明不足が招く不安 大株主みずほも会見促す - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB301I60Q6A131C2000000/",
+      "published": "2026-12-01T01:24:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T03:07:16.112Z",
       "offered": true
     },
     {
@@ -63,7 +94,7 @@
       "published": "2026-12-01T02:07:26.000Z",
       "bookmarks": 19,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +104,7 @@
       "published": "2026-12-01T01:20:41.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +114,7 @@
       "published": "2026-11-30T21:59:12.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +124,7 @@
       "published": "2026-11-30T16:35:26.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -103,7 +134,7 @@
       "published": "2026-11-30T23:30:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -113,7 +144,7 @@
       "published": "2026-11-17T10:12:33.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -123,7 +154,7 @@
       "published": "2026-11-30T23:41:09.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -133,7 +164,7 @@
       "published": "2026-11-30T11:38:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,36 +594,6 @@
       "published": "2026-11-30T10:31:49.000Z",
       "bookmarks": 4,
       "foundAt": "2026-11-30T13:37:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5)",
-      "url": "https://ascii.jp/elem/000/004/455/4455991/",
-      "published": "2026-11-29T23:19:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T13:37:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "即席LTワークショップ #yapcjapan",
-      "url": "https://hitode909.github.io/appspot/sokuseki-lt/",
-      "published": "2026-11-29T08:35:03.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T13:07:19.525Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "親子で YAPC::Tokyo 2026 に初参加してきました｜kawanet",
-      "url": "https://note.com/kawanet/n/n593756d77c7e",
-      "published": "2026-11-30T10:06:27.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T13:07:19.525Z",
       "offered": true
     }
   ]
