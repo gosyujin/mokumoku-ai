@@ -4,6 +4,7 @@ HOTL
 metamorphic testing
 microVM
 mutation testing
+prompt injection
 property-based testing
 ReDoS
 Sizzle
