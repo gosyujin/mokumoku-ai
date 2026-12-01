@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:07:19.686Z",
+  "updatedAt": "2026-12-01T23:37:16.197Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,16 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【ブクマ推奨】 AI時代対応版 「売上の地図」と「想起の地図」アップデート詳細解説｜池田紀行@トライバル代表",
+      "url": "https://note.com/ikedanoriyuki/n/na840be877324",
+      "published": "2026-12-01T03:49:45.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T23:37:16.197Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,16 +587,6 @@
       "url": "https://hamp.ai/about/novel-viewer",
       "published": "2026-12-01T06:14:47.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-01T07:37:17.302Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
-      "url": "https://findy-code.io/pick-up/interviews/kickflow-engineer02",
-      "published": "2026-12-01T07:33:43.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-01T07:37:17.302Z",
       "offered": true
     }

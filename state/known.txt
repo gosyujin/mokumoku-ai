@@ -3,6 +3,7 @@ coverage-guided fuzzing
 eBPF
 Elicitation
 HOTL
+KEV
 metamorphic testing
 microVM
 mutation testing
