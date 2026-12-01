@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:07:15.900Z",
+  "updatedAt": "2026-12-01T05:37:14.449Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,6 +31,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "RSA-2048がAIで破られたとする噂についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
+      "published": "2026-12-01T05:16:05.000Z",
+      "foundAt": "2026-12-01T05:37:14.449Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "米空軍のクラウド基盤「Cloud One」への不正侵入についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
       "published": "2026-12-01T02:07:44.000Z",
@@ -45,6 +54,26 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
+      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "published": "2026-12-01T01:46:40.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T05:37:14.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「カイル」くんと話せない……「Copilot Keyboard」のキャラクター会話機能に不具合／最初の報告から約2カ月、編集部でも話しかけられず【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160540.html",
+      "published": "2026-11-30T09:31:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T05:37:14.449Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +591,6 @@
       "title": "株式会社エンジニアのミカタ｜倒産速報｜株式会社 帝国データバンク[TDB]",
       "url": "https://www.tdb.co.jp/report/bankruptcy/flash/5278/",
       "published": "2026-11-30T10:56:46.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "非エンジニアがAI推進プロジェクトに参加したら多重下請けを抱えるSIerになってしまった話",
-      "url": "https://anond.hatelabo.jp/20261130214506",
-      "published": "2026-11-30T12:45:17.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "TypeScript 製プロパティベーステストフレームワーク fast-check 入門",
-      "url": "https://azukiazusa.dev/blog/fast-check-property-based-testing/",
-      "published": "2026-11-30T13:47:46.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "能動的サイバー防御 国内通信の監視拡大を検討 「秘密侵害」懸念も：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html",
-      "published": "2026-11-30T11:31:09.000Z",
       "bookmarks": 9,
       "foundAt": "2026-11-30T22:07:17.728Z",
       "offered": true
