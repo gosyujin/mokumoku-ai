@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:07:28.828Z",
+  "updatedAt": "2026-12-01T22:37:25.993Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,36 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "セキュリティ研修【MIXI 26新卒技術研修】",
+      "url": "https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27",
+      "published": "2026-07-30T04:13:47.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T22:37:25.993Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meltype",
+      "url": "https://meltype.moe/",
+      "published": "2026-10-19T11:01:21.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-01T22:37:25.993Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160915.html",
+      "published": "2026-12-01T10:29:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T22:37:25.993Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -558,36 +588,6 @@
       "published": "2026-12-01T03:07:48.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「自分を殴るのはよしなよ」――腎臓を売る自由は誰のために正当化されるのか – p2ptk[.]org",
-      "url": "https://p2ptk.org/freedom-of-speech/5717",
-      "published": "2026-11-30T23:46:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
-      "url": "https://japan.cnet.com/article/35255636/",
-      "published": "2026-12-01T02:12:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T06:07:15.124Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "僕はYAPCに何かを還元できただろうか | risou's Lithograph",
-      "url": "https://blog.risouf.net/entry/2026-12-01-giving-back-to-yapc.html",
-      "published": "2026-12-01T04:02:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T06:07:15.124Z",
       "offered": true
     }
   ]
