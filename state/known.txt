@@ -9,6 +9,7 @@ mutation testing
 prompt injection
 property-based testing
 ReDoS
+SEP
 shadow traffic
 Sizzle
 slop

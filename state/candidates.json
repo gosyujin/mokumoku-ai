@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-01T14:07:17.509Z",
+  "updatedAt": "2026-12-01T22:07:28.828Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "published": "2026-12-01T20:43:56.000Z",
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+      "published": "2026-12-01T20:39:36.000Z",
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+      "published": "2026-12-01T20:36:35.000Z",
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -40,6 +67,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "カゴヤ・ジャパンのデータセンター電源設備障害についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
+      "published": "2026-12-01T16:03:55.000Z",
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "RSA-2048がAIで破られたとする噂についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
       "published": "2026-12-01T05:16:05.000Z",
@@ -62,6 +98,146 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる",
+      "url": "https://gigazine.net/news/20261201-meltype/",
+      "published": "2026-12-01T14:41:29.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YAPC::Tokyo 2026で作ったものの話と当日あたりの話 #yapcjapan - にゃんこめも",
+      "url": "https://nyanco15.hatenablog.jp/entry/2026/12/01/213555",
+      "published": "2026-12-01T12:57:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon EBS now supports multi-Availability Zone volumes - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/",
+      "published": "2026-12-01T05:54:41.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "published": "2026-12-01T03:57:03.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "published": "2026-12-01T06:39:17.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI Slopは部屋着、寝グセ、寝起きの洗っていない顔｜yoko",
+      "url": "https://sizu.me/oan/posts/94t4w74a086c",
+      "published": "2026-12-01T04:57:37.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - tsuyoshi-otake/disk-manage: Windows 用ディスク CLI: パーティションをデータごとスライド (partmove) / 稼働中システムディスクを別 SSD へ複製 (ssdclone)。Rust、TLA+ 検証つき",
+      "url": "https://github.com/tsuyoshi-otake/disk-manage",
+      "published": "2026-12-01T12:31:04.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[みんなのケータイ]2026年のスマホ価格高騰が、将来新たな社会問題を生む……かもしれない",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2159274.html",
+      "published": "2026-11-30T17:30:41.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YAPCで即席LTワークショップをした - hitode909の日記",
+      "url": "https://blog.sushi.money/entry/2026/11/29/235900",
+      "published": "2026-12-01T13:13:41.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【Hothotレビュー】 新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html",
+      "published": "2026-12-01T03:38:21.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IAMに他IdPを集約。新機能「AWS IAM Credential Broker」を試してみた。 #AWSReInvent | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/aws-iam-credential-broker-saas-auth/",
+      "published": "2026-11-30T22:53:31.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日経「星新一賞」が第14回で終了へ、AI作品も受け付けた理系文学賞に幕 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/01/5857.html",
+      "published": "2026-12-01T00:01:11.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリース。GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」を修正。",
+      "url": "https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html",
+      "published": "2026-12-01T10:14:12.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け",
+      "url": "https://www.afpbb.com/articles/-/3665097",
+      "published": "2026-12-01T06:17:45.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
     },
     {
@@ -412,186 +588,6 @@
       "published": "2026-12-01T04:02:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T06:07:15.124Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
-      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
-      "published": "2026-12-01T01:46:40.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-01T05:37:14.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「カイル」くんと話せない……「Copilot Keyboard」のキャラクター会話機能に不具合／最初の報告から約2カ月、編集部でも話しかけられず【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160540.html",
-      "published": "2026-11-30T09:31:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T05:37:14.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Webサイト公開前のチェックリスト – TAKLOG",
-      "url": "https://www.tak-dcxi.com/article/website-pre-launch-checklist/",
-      "published": "2026-12-01T00:42:11.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T05:07:15.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Tabelog Advent Calendar 2026 開幕！AIで激変した1年を振り返る - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261201",
-      "published": "2026-12-01T02:19:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T05:07:15.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-      "published": "2026-12-01T02:35:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T05:07:15.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "published": "2026-11-30T21:51:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T05:07:15.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneの公式App Storeで監視用スパイウェアが約半年間も配布されていたことが判明",
-      "url": "https://gigazine.net/news/20261201-malware-in-apple-app-store/",
-      "published": "2026-12-01T02:34:17.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T04:37:23.867Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「暗黙知を組織知に」を進める前に今一度組織の問題と原因に向き合いたい - Qiita",
-      "url": "https://qiita.com/Takashi_Masumori/items/164d476a3d64831d2c05",
-      "published": "2026-11-30T06:14:51.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T04:37:23.867Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
-      "url": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
-      "published": "2026-12-01T03:27:11.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-01T04:07:17.608Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
-      "url": "https://note.com/kitaniwine/n/ne4885124453c",
-      "published": "2026-12-01T03:11:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T04:07:17.608Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "UI Terms | Visual Dictionary of UI Patterns & Components",
-      "url": "https://uiterms.com/",
-      "published": "2026-10-21T06:27:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T04:07:17.608Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
-      "published": "2026-12-01T02:45:54.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T03:37:15.937Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今週のはてなブックマーク数ランキング（2026年11月第5週） - はてなブックマーク開発ブログ",
-      "url": "https://bookmark.hatenastaff.com/entry/2026/12/01/120022",
-      "published": "2026-12-01T03:01:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T03:37:15.937Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "成果にも、技術にも、人にも妥協しない。私がSpeeeのエンジニアを好きな理由 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/uncompromising-speee-engineers",
-      "published": "2026-12-01T02:33:42.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-01T03:07:16.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない ── AI時代の自作ルールという選択 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/87631/",
-      "published": "2026-12-01T01:26:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T03:07:16.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-      "published": "2026-12-01T02:16:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T03:07:16.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情報漏洩の楽天証券、説明不足が招く不安 大株主みずほも会見促す - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB301I60Q6A131C2000000/",
-      "published": "2026-12-01T01:24:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T03:07:16.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog",
-      "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
-      "published": "2026-12-01T02:07:26.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
     }
   ]
