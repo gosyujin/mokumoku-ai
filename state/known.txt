@@ -1,4 +1,5 @@
 claude -p
+coverage-guided fuzzing
 eBPF
 HOTL
 metamorphic testing
