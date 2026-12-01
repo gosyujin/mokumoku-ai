@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:37:16.832Z",
+  "updatedAt": "2026-12-01T01:07:16.661Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "published": "2026-11-30T23:49:04.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-01T01:07:16.661Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
+      "url": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
+      "published": "2026-11-30T11:01:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T01:07:16.661Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」",
       "url": "https://gigazine.net/news/20261201-bannedfromgoogle/",
       "published": "2026-11-30T23:05:51.000Z",
       "bookmarks": 19,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-11-30T23:38:10.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +94,7 @@
       "published": "2026-11-30T23:44:20.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +104,7 @@
       "published": "2026-11-30T14:01:12.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -94,7 +114,7 @@
       "published": "2026-11-30T22:05:41.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -104,7 +124,7 @@
       "published": "2026-11-28T08:22:47.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -114,7 +134,7 @@
       "published": "2026-11-30T17:12:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -124,7 +144,7 @@
       "published": "2026-11-29T15:08:04.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-01T00:37:16.832Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-11-30T07:49:35.000Z",
       "bookmarks": 7,
       "foundAt": "2026-11-30T09:07:27.681Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントでCIのテストを速くし続ける - Nature Engineering Blog",
-      "url": "https://engineering.nature.global/entry/2026/11/30/162328",
-      "published": "2026-11-30T08:09:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T09:07:27.681Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OCN IPoE（MAP-E方式）接続障害について : UNIVERGE IXシリーズ | NEC",
-      "url": "https://jpn.nec.com/univerge/ix/Info/technical-notice20261128.html",
-      "published": "2026-11-30T02:16:11.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T08:37:15.885Z",
       "offered": true
     }
   ]
