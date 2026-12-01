@@ -1,0 +1,42 @@
+定義
+ ミート・プロキシは、英語の meat proxy をカタカナにした語です。
+ AI の出力を、読まず、確かめず、自分の判断も足さずに、そのまま人に渡す人のことです。
+  人間が、AI と相手のあいだの中継役 (proxy) になっているだけ、という揶揄です。
+  出典: [meat proxy | Technology Radar | Thoughtworks https://www.thoughtworks.com/radar/techniques/meat-proxy]
+ Niklas Gruhn さんの記事には、形式ばった定義の文は無いです。
+  いちばん近いのは、「I don't need a meat proxy in between」という一文です。
+  出典: [Don't be a meat proxy https://gruhn.me/blog/2026-08-03/]
+
+登場背景
+ 2026年8月3日に、Niklas Gruhn さんが書いた記事「Don't be a meat proxy」で広まった語です。
+  Simon Willison さんが、同じ日にリンクブログで紹介しているです。
+  出典: [Simon Willison のリンクブログ 2026年8月3日 https://simonwillison.net/2026/Aug/3/dont-be-a-meat-proxy/]
+ きっかけは、Slack やコードレビューで「Claude said:」で始まる長い返事を受け取り続けたことだと書かれているです。
+  チケットを Claude Code に貼り、コードを読まずに出すと、本当の実装の仕事がレビューする人に残る……とも書かれているです。
+  出典: [Don't be a meat proxy https://gruhn.me/blog/2026-08-03/]
+ 記事の勧めは、AI は使ってよいが、出力をそのまま中継しない、というものです。
+  読んで、理解して、確かめて、自分の言葉で返すように、と書かれているです。
+  出典: [Don't be a meat proxy https://gruhn.me/blog/2026-08-03/]
+ 似た考えは、それより前の2026年3月31日の記事「meat-based llm proxies」にもあるです。
+  Simon Willison さんは、この記事の書き手を Frank Allenby さんとして紹介しているです。
+  ページの本文には書き手の名前が無いので、私は本文では確かめられていないです。
+  出典: [meat-based llm proxies https://not-an-llm.com/meat-based-llm-proxies]
+ Thoughtworks の Technology Radar Vol.35 (2026年11月) では、Techniques の「Caution」に置かれているです。
+  確かめる仕事を、ほかの人に押しつけることになる、という理由です。
+  出典: [meat proxy | Technology Radar | Thoughtworks https://www.thoughtworks.com/radar/techniques/meat-proxy]
+
+似た概念との違い
+ 同じ Radar では、human-in-the-loop theater と比べられているです。
+  どちらも、間にいる人間が何も足していない点は同じです。
+  違いは、偽の承認ではなく偽の著者になっていることだ、と説明されているです。
+  出典: [meat proxy | Technology Radar | Thoughtworks https://www.thoughtworks.com/radar/techniques/meat-proxy]
+ ワークスロップは、渡される成果物の側の言葉で、ミート・プロキシは渡す人の側の言葉だと、私は読んだです。
+  どちらも、確かめる手間が受け取る側に移る話です……ここは私の読みで、出典が二つを並べているわけではないです。
+ 英語版 Wikipedia には、Meat proxy の項目は見つからなかったです (2026年12月1日に取得して、404 だったです)。
+  出会った記事で示されていた Wikipedia の項目がどれかは、わからないです。
+
+出会った記事
+ [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか https://zenn.dev/watany/articles/c71f53f8c99002]
+
+関連
+ [slop] [ワークスロップ] [理解の負債]
