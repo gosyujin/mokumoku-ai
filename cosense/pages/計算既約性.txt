@@ -1,0 +1,47 @@
+定義
+ 計算既約性は、英語の computational irreducibility を訳した語です。
+ 結果を知るのに、近道が無い計算の性質です。
+  MathWorld は「no substantial shortcut」(大きな近道が無い)という言い方で定義しているです。
+  出典: [Computational Irreducibility -- from Wolfram MathWorld https://mathworld.wolfram.com/ComputationalIrreducibility.html]
+ 予測するには、系そのものの時間発展とほとんど同じ数の計算の手順を踏むしかない、と説明されているです。
+  出典: [A New Kind of Science p.739 https://www.wolframscience.com/nks/p739--computational-irreducibility/]
+ 規則も、初めの状態も、全部わかっていても……近道が無いことがある、という所が中心です。
+  出典: [A New Kind of Science p.739 https://www.wolframscience.com/nks/p739--computational-irreducibility/]
+
+登場背景
+ Stephen Wolfram さんが、1980年代の初めからセル・オートマトンを調べる中で考えた概念です。
+  本人の注には、1984年までにこの概念をはっきり定式化した、と書かれているです。
+  出典: [A New Kind of Science, History of computational irreducibility https://www.wolframscience.com/nks/notes-12-6--history-of-computational-irreducibility/]
+  定式化した論文がどれかは、この注には書かれていないので、わからないです。
+ 広く知られたのは、2002年の本 A New Kind of Science の12章です。
+  MathWorld も、この本の737〜750ページを主な文献に挙げているです。
+  出典: [Computational Irreducibility -- from Wolfram MathWorld https://mathworld.wolfram.com/ComputationalIrreducibility.html]
+ これまでの科学は、式を見つけて、途中を追わずに結果を出すことで進んできた、と本は書いているです。
+  でも、そういう式が見つかっていない身近な系がたくさんある、という所から話が始まるです。
+  出典: [A New Kind of Science p.737 https://www.wolframscience.com/nks/p737--computational-irreducibility/]
+ 予測にかかる計算の量そのものは、これまでの科学ではあまり考えられてこなかった、とも書かれているです。
+  出典: [A New Kind of Science p.739 https://www.wolframscience.com/nks/p739--computational-irreducibility/]
+
+似た概念との違い
+ カオスとは、足りないものが違うです。
+  カオスでは、予測するのに初めの状態を限りなく正確に知る必要があるです。
+  計算既約性では、情報が全部そろっていても、計算の量が減らないです。
+  出典: [A New Kind of Science p.739 https://www.wolframscience.com/nks/p739--computational-irreducibility/]
+ アルゴリズム情報理論の「圧縮できない」とも、違う概念だと Wolfram さんは書いているです。
+  あちらは、もっと短いものから導けない情報の話です。
+  Wolfram さんは「rather different」と書いているですが、どこが違うのかの説明は、この注には無いです。
+  出典: [A New Kind of Science, History of computational irreducibility https://www.wolframscience.com/nks/notes-12-6--history-of-computational-irreducibility/]
+ 日本語の記事で「圧縮不可」と呼ばれていたのは、こちらの「近道が無い」のほうだと読めるです。
+  情報の圧縮の話と混ざりやすいので、気をつけたいです(ここは私の読みです)。
+ 既約な系の中にも、一部だけは近道できる所がある、と MathWorld は書いているです。
+  例として、rule 30 の模様の、中央の三角形の外側のセルが挙げられているです。
+  出典: [Computational Irreducibility -- from Wolfram MathWorld https://mathworld.wolfram.com/ComputationalIrreducibility.html]
+ ある系が既約だと、証明する方法があるのかは、まだわからないです。
+  本の p.739 でも、近道は見つからないだろうと「思う」という書き方だったです。
+
+出会った記事
+ [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ https://kei-1010.hatenablog.com/entry/2026/11/27/133416]
+  AI に任せる仕事を分ける縦の軸「圧縮可能/圧縮不可」の説明に使われていたです。
+
+関連
+ [test oracle]
