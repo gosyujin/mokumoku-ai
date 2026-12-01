@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:07:15.798Z",
+  "updatedAt": "2026-12-01T07:37:17.302Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "青空文庫ビューアー（Windows・Mac）｜hamp Novel Viewer",
+      "url": "https://hamp.ai/about/novel-viewer",
+      "published": "2026-12-01T06:14:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T07:37:17.302Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+      "url": "https://findy-code.io/pick-up/interviews/kickflow-engineer02",
+      "published": "2026-12-01T07:33:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T07:37:17.302Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -570,26 +590,6 @@
       "title": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外）（BUSINESS INSIDER JAPAN） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/d31a7c8d356d69b047497a975202f6e7097da065",
       "published": "2026-11-30T02:50:15.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T23:07:15.553Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "published": "2026-11-30T01:03:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T23:07:15.553Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NHK文化センター、不正アクセスで受講者の氏名・住所など個人情報約121万人分漏えい、サイトは閉鎖中",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160435.html",
-      "published": "2026-11-30T04:24:40.000Z",
       "bookmarks": 6,
       "foundAt": "2026-11-30T23:07:15.553Z",
       "offered": true
