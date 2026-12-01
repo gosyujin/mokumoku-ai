@@ -36,7 +36,9 @@
   出会った記事で示されていた Wikipedia の項目がどれかは、わからないです。
 
 出会った記事
- [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか https://zenn.dev/watany/articles/c71f53f8c99002]
+ [2026年12月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-01.html]
+  watany さんの記事で、AI の出力で登壇する話の中で出会ったです。
+  出典: [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか https://zenn.dev/watany/articles/c71f53f8c99002]
 
 関連
  [slop] [ワークスロップ] [理解の負債]
