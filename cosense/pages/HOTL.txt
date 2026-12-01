@@ -1,0 +1,44 @@
+定義
+ HOTL は、Human-on-the-Loop の略です。
+  エージェントが自分で進め、人は見ていて、必要なときだけ割り込む形として説明されているです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+ HOOTL は、Human-out-of-the-Loop の略です。
+  人は作業の流れに入らず、エージェントだけで完結する形として説明されているです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+ どちらも、HITL (Human-in-the-Loop) と並べて、人の関わり方の3つの段階として使われているです。
+  HITL は、作業の節目ごとに人が確かめて承認する形です。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+
+登場背景
+ 3つの段階の分け方は、AI の開発より前に、自律型の兵器をめぐる議論で使われていたです。
+  2012年11月19日の報告書「Losing Humanity」が、ロボット兵器を in / on / out-of-the-loop の3つに分けているです。
+  報告書は、Human Rights Watch と Harvard Law School の International Human Rights Clinic が出したものです。
+  出典: [Losing Humanity: The Case against Killer Robots https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots]
+ 報告書では、on-the-loop は、人の監督のもとで標的を選んで攻撃でき、人が止めに入れる兵器です。
+  out-of-the-loop は、人の入力もやり取りも無しに、標的を選んで攻撃できる兵器です。
+  出典: [Losing Humanity: The Case against Killer Robots https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots]
+ 報告書は、on-the-loop でも、監督が形だけなら、実質は out-of-the-loop と同じだと扱っているです。
+  「fully autonomous weapon」という語が、その両方を含むと書かれているです。
+  出典: [Losing Humanity: The Case against Killer Robots https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots]
+ 2013年4月15日の HRW の解説では、米国防総省の指令 3000.09 の「human-supervised autonomous weapon system」が、on-the-loop に当たると書かれているです。
+  出典: [Review of the 2012 US Policy on Autonomy in Weapons Systems https://www.hrw.org/news/2013/04/15/review-2012-us-policy-autonomy-weapons-systems]
+ この3つの言い方を、誰が最初に使い始めたのかは、わからないです。
+  2012年より前の用例は、まだ探せていないです。
+ HOTL / HOOTL という略し方が、いつ AI エージェントの話に持ち込まれたのかも、わからないです。
+
+似た概念との違い
+ HITL と HOTL の違いは、人が承認しないと進まないか、人が止めない限り進むか、です。
+  兵器の報告書でも、エブリーの記事でも、この線の引き方は同じだと読めたです。
+ HOOTL を突き詰めた姿は、ソフトウェアの世界で「ダークファクトリー」と呼ばれることがあるです。
+  もとは製造業の言葉で、照明を消したまま動く無人工場のことだ、と書かれているです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+ 報告書の「監督が形だけなら out-of-the-loop と同じ」という見方は、ミート・プロキシのページの human-in-the-loop theater と近いです……ここは私の読みです。
+  人がループの中や上にいても、何も足していなければ、いないのと同じ、という所が重なって見えたです。
+
+出会った記事
+ [2026年11月30日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-30.html]
+  エブリーの記事で、ソフトウェアファクトリーでの人の関わり方として出会ったです。
+  出典: [ソフトウェアファクトリーと信頼 https://tech.every.tv/entry/2026/11/28/090000]
+
+関連
+ [ミート・プロキシ]

@@ -19,9 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HOTL / HOOTL
-  - 残した日: 2026-11-30
-  - 出会った記事: https://tech.every.tv/entry/2026/11/28/090000
 - ダークファクトリー
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-30.html
