@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:37:16.415Z",
+  "updatedAt": "2026-12-01T00:07:15.597Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "pstackのアーキテクチャ解説と日本語リファレンス：スキル設計を読み解き、別ドメインへ移植する",
+      "url": "https://llyql57e4w.artifactshare.link/",
+      "published": "2026-11-30T22:46:32.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T00:07:15.597Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "url": "https://cirg.org/statements/1/",
+      "published": "2026-11-30T23:07:39.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T00:07:15.597Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "硫黄島に東京ドーム11個分の新たな陸地 日本の宇宙ベンチャーが連続観測",
+      "url": "https://japan.cnet.com/article/35255572/",
+      "published": "2026-11-30T05:06:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T00:07:15.597Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【福田昭のセミコン業界最前線】 ついに500層を超えた3D NANDフラッシュ、来年2月のISSCCで概要を公表へ",
+      "url": "https://pc.watch.impress.co.jp/docs/column/semicon/2160305.html",
+      "published": "2026-11-30T02:12:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T00:07:15.597Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
       "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
       "published": "2026-11-30T22:30:54.000Z",
       "bookmarks": 13,
       "foundAt": "2026-11-30T23:37:16.415Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +104,7 @@
       "published": "2026-11-30T01:16:00.000Z",
       "bookmarks": 12,
       "foundAt": "2026-11-30T23:37:16.415Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -553,46 +593,6 @@
       "url": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
       "published": "2026-11-30T03:59:15.000Z",
       "bookmarks": 21,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
-      "url": "https://tech.smarthr.jp/entry/2026/11/30/132234",
-      "published": "2026-11-30T04:33:07.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160456.html",
-      "published": "2026-11-30T05:09:38.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
-      "published": "2026-11-30T03:40:30.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-11-30T07:07:16.813Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-      "published": "2026-11-30T05:47:10.000Z",
-      "bookmarks": 14,
       "foundAt": "2026-11-30T07:07:16.813Z",
       "offered": true
     }
