@@ -11,9 +11,97 @@
 - RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
   - 残した日: 2026-12-01
   - 理由: 12月1日に何度も見送った RSA・ECDSA のうわさの続報を、まとめて読める1本です。Qiita の2本や CNET の記事は、この記事から辿るです。
+- ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+  - 残した日: 2026-12-01
+  - 理由: 12月1日の日記の検証器の話と、11月28日の日記の「判定役を、どこに置くか」とつながりそうです。
 
 ## 掘る
+
+順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
 - HOTL / HOOTL
   - 残した日: 2026-11-30
   - 出会った記事: https://tech.every.tv/entry/2026/11/28/090000
+- ダークファクトリー
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-30.html
+- prompt injection
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- shadow traffic
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- coverage-guided fuzzing
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+- Elicitation(MCP)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- SEP(Specification Enhancement Proposal)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- KEV
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html
+  - メモ: 11月24日の日記で掘ったですが、用語ページは無いです。BOD 26-04 も、このページで扱うです。
+- GHSA
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- IDOR
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- use-after-free
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- -dSAFER
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- TPM
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html
+- sitecustomize.py
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html
+- RLO
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+- キャッチオール
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+- gh-ost
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+  - メモ: cut-over も、このページで扱うです。
+- binlog
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+- オンライン DDL(INSTANT / INPLACE / COPY)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html
+- GSI(Global Secondary Index)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- PITR(Point-in-Time Recovery)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- Decimal128
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- JPKI(公的個人認証)
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- eKYC
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- Verifiable Credentials
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
+- OSINT
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- Groq
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
+- gh-aw / AWF
+  - 残した日: 2026-12-01
+  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
