@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:37:23.867Z",
+  "updatedAt": "2026-12-01T05:07:15.900Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Webサイト公開前のチェックリスト – TAKLOG",
+      "url": "https://www.tak-dcxi.com/article/website-pre-launch-checklist/",
+      "published": "2026-12-01T00:42:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T05:07:15.900Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Tabelog Advent Calendar 2026 開幕！AIで激変した1年を振り返る - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261201",
+      "published": "2026-12-01T02:19:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T05:07:15.900Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+      "published": "2026-12-01T02:35:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T05:07:15.900Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "published": "2026-11-30T21:51:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T05:07:15.900Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "iPhoneの公式App Storeで監視用スパイウェアが約半年間も配布されていたことが判明",
       "url": "https://gigazine.net/news/20261201-malware-in-apple-app-store/",
       "published": "2026-12-01T02:34:17.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-01T04:37:23.867Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +104,7 @@
       "published": "2026-11-30T06:14:51.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T04:37:23.867Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "title": "能動的サイバー防御 国内通信の監視拡大を検討 「秘密侵害」懸念も：朝日新聞",
       "url": "https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html",
       "published": "2026-11-30T11:31:09.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "武蔵野大学 不正アクセスで8200人余の個人情報漏えい | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83645",
-      "published": "2026-11-30T06:12:25.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "published": "2026-11-29T04:34:14.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/",
-      "published": "2026-11-30T08:07:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サイバー攻撃で実害、主要企業100社の4割 脆弱性の対応未整備は6割 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC171NE0X11C26A1000000/",
-      "published": "2026-11-30T09:11:55.000Z",
       "bookmarks": 9,
       "foundAt": "2026-11-30T22:07:17.728Z",
       "offered": true
