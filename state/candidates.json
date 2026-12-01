@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:37:16.470Z",
+  "updatedAt": "2026-12-01T02:07:16.135Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか",
+      "url": "https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html",
+      "published": "2026-11-30T09:10:19.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T02:07:16.135Z",
       "offered": true
     },
     {
@@ -584,16 +594,6 @@
       "published": "2026-11-30T07:31:04.000Z",
       "bookmarks": 9,
       "foundAt": "2026-11-30T09:37:16.297Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
-      "url": "https://gigazine.net/news/20261130-heretic-end/",
-      "published": "2026-11-30T07:49:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-30T09:07:27.681Z",
       "offered": true
     }
   ]
