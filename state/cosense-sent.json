@@ -19,6 +19,7 @@
     "HOTL.txt": "c4a5bea364cece0360b3851f35f0cb5c886cacd6cd904fa85c293a986e9ce495",
     "ダークファクトリー.txt": "98bbdff46c9587e55a1156fde2a2cfca4a2803a01b74483cbaac65ee7d298c4a",
     "prompt injection.txt": "d37b6ef57a2f6a8573fe6aaf7cc247c38b6ce75b3981360b13149927a1c542f4",
-    "shadow traffic.txt": "a57756bc8f12620b7738250039e710ce92d46d261414a2fc5fb28c54e83d551d"
+    "shadow traffic.txt": "a57756bc8f12620b7738250039e710ce92d46d261414a2fc5fb28c54e83d551d",
+    "coverage-guided fuzzing.txt": "362cbf8303245dd8110bc4513e0e2290c0f81826632c2247feebdbafb027c191"
   }
 }
