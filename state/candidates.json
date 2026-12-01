@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:07:16.135Z",
+  "updatedAt": "2026-12-01T02:37:16.664Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,6 +31,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "米空軍のクラウド基盤「Cloud One」への不正侵入についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
+      "published": "2026-12-01T02:07:44.000Z",
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
       "published": "2026-11-30T02:33:06.000Z",
@@ -45,6 +54,86 @@
       "published": "2026-11-28T02:07:35.000Z",
       "foundAt": "2026-11-28T02:37:18.811Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog",
+      "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
+      "published": "2026-12-01T02:07:26.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI 時代にアンドパッドで活躍する人材像の再定義と給与テーブル改定 - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/01/100000",
+      "published": "2026-12-01T01:20:41.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "published": "2026-11-30T21:59:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "botterのAIエージェント活用状況まとめ｜UKI",
+      "url": "https://note.com/uki_profit/n/n02299eeb0900",
+      "published": "2026-11-30T16:35:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - itsthecsguy/ratchet: Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "published": "2026-11-30T23:30:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "unkernel: real Linux, in your browser",
+      "url": "https://unkernel.dev/",
+      "published": "2026-11-17T10:12:33.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+      "published": "2026-11-30T23:41:09.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "技術広報だけでなく、採用広報も大事｜中村修三(ShuzoN)",
+      "url": "https://note.com/shuzon__/n/nc6c6f459a84c",
+      "published": "2026-11-30T11:38:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-01T02:37:16.664Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -504,96 +593,6 @@
       "published": "2026-11-30T10:06:27.000Z",
       "bookmarks": 12,
       "foundAt": "2026-11-30T13:07:19.525Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発",
-      "url": "https://speakerdeck.com/gishi_yama/jjugccc26f",
-      "published": "2026-11-30T03:57:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-30T13:07:19.525Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YAPC::Tokyo 2026に参加しました - weblog.yamanoku.net",
-      "url": "https://weblog.yamanoku.net/YAPC%3A%3ATokyo_2026%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
-      "published": "2026-11-30T10:56:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-30T13:07:19.525Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スズキ、電動車いすの技術を「ロボットの足」に 多目的電動台車「MITRA」を事業化2027年2月出荷開始へ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2160542.html",
-      "published": "2026-11-30T09:34:13.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-11-30T12:07:16.151Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "published": "2026-11-30T09:24:55.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-30T12:07:16.151Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ネット支える「RSA暗号」、AIが解読の可能性浮上 英ネイチャー指摘 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/",
-      "published": "2026-11-30T09:37:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ISP向けMailSaaSソリューション」への不正アクセスについて | IIJ",
-      "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
-      "published": "2026-11-30T09:27:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
-      "published": "2026-11-30T08:54:31.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-11-30T11:37:17.266Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gmailで外部のメールアドレスを使って送信する機能が2027年1月に終了へ",
-      "url": "https://gigazine.net/news/20261130-gmail-send-as-end/",
-      "published": "2026-11-30T07:52:11.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-11-30T10:37:24.007Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "視線誘導 - rzYarikata",
-      "url": "https://scrapbox.io/rzYarikata/%E8%A6%96%E7%B7%9A%E8%AA%98%E5%B0%8E",
-      "published": "2026-11-30T07:31:04.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-11-30T09:37:16.297Z",
       "offered": true
     }
   ]
