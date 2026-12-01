@@ -1,0 +1,63 @@
+定義
+ Elicitation は、MCP のサーバが、クライアントを通して利用者に追加の情報を求める仕組みです。
+  ツールの処理などの途中に、利用者への問いかけを入れ子にして挟めると書かれているです。
+  出典: [Elicitation (2025-06-18) https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation]
+ 頼みには、なぜ必要かを人が読める文の message を付けるです。
+  出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+ 利用者の答えは accept、decline、cancel の3つに分けられるです。
+  accept は送った、decline ははっきり断った、cancel は選ばずに閉じた、という違いです。
+  出典: [Elicitation (2025-06-18) https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation]
+ 画面の作りは決められておらず、クライアントが自由に作ってよいとされているです。
+  出典: [Elicitation (2025-06-18) https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation]
+
+登場背景
+ 2025-06-18 の版の仕様に「newly introduced」と書かれていて、この版で入ったと読めたです。
+  出典: [Elicitation (2025-06-18) https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation]
+ この版では、サーバが elicitation/create のリクエストをクライアントへ送る形だったです。
+  答えてもらう形は、JSON Schema を平たいオブジェクトと基本の型だけに絞った requestedSchema です。
+  入れ子の構造などを外したのは、クライアントの実装を簡単にするためだと書かれているです。
+ URL mode は、2025-11-25 の版で入ったと、draft の版のページに書かれているです。
+  出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+ 2026年11月24日付の Anthropic の発表では、Elicitation は一般提供とされていたです。
+  出典: [2026年11月27日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html]
+
+2つのモード
+ form mode は、スキーマに沿った値をクライアントの中で集めるやり方で、データはクライアントに見えるです。
+ URL mode は、利用者を外の URL に案内するやり方で、URL のほかのデータはクライアントに見えないです。
+  API キーの入力、OAuth の認可、支払いのような、クライアントを通してはいけないやり取りに使うと書かれているです。
+  accept が返っても、外でのやり取りが終わったという意味ではない、とされているです。
+ draft の版では、パスワード、API キー、アクセストークン、支払いの資格情報を form mode で求めてはいけない(MUST NOT)とされているです。
+  そうした情報には URL mode を使わなければならない(MUST)とされているです。
+  名前やメールアドレスは一律には禁じられておらず、利用者が見て断れることが前提です。
+ 2025-06-18 の版では、機微な情報は elicitation そのもので求めてはいけない、と書かれていたです。
+  機微な情報を扱う道を禁止から URL mode へと分けた……と読めたです(ここは私の読みです)。
+ 出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+
+安全のための決まり
+ クライアントは、どのサーバが情報を求めているかを分かるように示さなければならない(MUST)とされているです。
+ URL mode では、クライアントは URL を先に取得してはいけず、利用者の同意なしに開いてもいけないです。
+  開く前に URL を全部見せ、ドメインを目立たせることも求められているです。
+  iOS なら SFSafariViewController はよく、WkWebView はよくない、という例が出ているです。
+ URL mode には、攻撃者が自分の URL を別の利用者に踏ませる phishing の例が書かれているです。
+  そのため、サーバは URL を開いた人と、頼みを出した人が同じかを確かめなければならない(MUST)とされているです。
+ サーバは、URL mode で得た資格情報をクライアントに渡してはいけない(MUST NOT)とされているです。
+ 出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+
+版による違い
+ draft の版では、頼みは InputRequiredResult の中に入れて返し、クライアントが答えを付けて元のリクエストをやり直す形になっているです。
+  2025-06-18 の版の、サーバからクライアントへ別のリクエストを送る形とは、流れが変わっているです。
+  出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+ この形が、2026年7月の版 2026-07-28 にもう入っているのかは、まだ確かめていないです。
+ クライアントが対応を宣言する場所も、初期化の capabilities から、リクエストごとの _meta に移っているです。
+
+似た概念との違い
+ MCP の認可(クライアントがサーバに入るための OAuth)とは別物だと、draft の版に書かれているです。
+  URL mode は、サーバが利用者の代わりに外のサービスの認可を得るときに使うものです。
+  出典: [Elicitation (draft) https://modelcontextprotocol.io/specification/draft/client/elicitation]
+ エージェントが危ない操作の前に人の承認を求める仕組みとも似て見えるですが、仕様の上でどう分けるかは、まだ分からないです。
+
+出会った記事
+ [2026年11月27日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html]
+
+関連
+ [HOTL] [prompt injection]
