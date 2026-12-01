@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:37:14.449Z",
+  "updatedAt": "2026-12-01T06:07:15.124Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,7 +35,7 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
       "published": "2026-12-01T05:16:05.000Z",
       "foundAt": "2026-12-01T05:37:14.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "piyolog",
@@ -58,12 +58,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
+      "url": "https://japan.cnet.com/article/35255636/",
+      "published": "2026-12-01T02:12:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-01T06:07:15.124Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "僕はYAPCに何かを還元できただろうか | risou's Lithograph",
+      "url": "https://blog.risouf.net/entry/2026-12-01-giving-back-to-yapc.html",
+      "published": "2026-12-01T04:02:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-01T06:07:15.124Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
       "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
       "published": "2026-12-01T01:46:40.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-01T05:37:14.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +93,7 @@
       "published": "2026-11-30T09:31:06.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T05:37:14.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "url": "https://qiita.com/satokan3/items/015dacd6e133c9f1327e",
       "published": "2026-11-30T10:54:31.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
-      "published": "2026-11-30T12:13:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "株式会社エンジニアのミカタ｜倒産速報｜株式会社 帝国データバンク[TDB]",
-      "url": "https://www.tdb.co.jp/report/bankruptcy/flash/5278/",
-      "published": "2026-11-30T10:56:46.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-11-30T22:07:17.728Z",
       "offered": true
     }
