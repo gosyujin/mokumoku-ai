@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:37:19.509Z",
+  "updatedAt": "2026-12-02T02:07:18.195Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/remote-2026",
+      "published": "2026-12-02T01:28:19.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-02T02:07:18.195Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Introducing Laravel Rust | Laravel Blog",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "published": "2026-12-01T21:10:39.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T02:07:18.195Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "切符のQRコード化、思った以上のパラダイムシフトで磁気券の時は切符の側に全ての利用情報があったのがQR券では丸ごとサーバーで管理するのか これシステムダウンした時に切符使えなくならない？何らかの形で別に支払って後か ら無手数料で払い戻し？途中下車が絡むとややこしくなりそう🤔→「改札機の前に駅員が立って1枚1枚目視したらいかがでやんしょ」",
+      "url": "https://posfie.com/@petaritape/p/vmbnZVI",
+      "published": "2026-12-01T15:34:15.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T02:07:18.195Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "米メタ、キーホルダー型のAI端末発売 4万8000円で「ミューズ」専用 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOGN01CPM0R01C26A2000000/",
       "published": "2026-12-01T22:10:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T01:37:19.509Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +148,7 @@
       "published": "2026-12-01T14:50:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T01:37:19.509Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -128,7 +158,7 @@
       "published": "2026-12-01T14:09:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T01:37:19.509Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -138,7 +168,7 @@
       "published": "2026-12-01T00:07:01.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-02T01:37:19.509Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -148,7 +178,7 @@
       "published": "2026-12-01T22:12:09.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-02T01:37:19.509Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,36 +588,6 @@
       "published": "2026-12-01T10:17:35.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-01T12:07:16.620Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
-      "published": "2026-12-01T10:46:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T12:07:16.620Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Kensington、55mm径大型ボールやサイドローラーを備えたトラックボール",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2160727.html",
-      "published": "2026-12-01T05:59:29.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T11:37:19.927Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "キーボードもスティックも備えた8型ゲーミングPC「GPD WIN Mini Ultra」が出資受付",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2160920.html",
-      "published": "2026-12-01T10:00:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T11:37:19.927Z",
       "offered": true
     }
   ]
