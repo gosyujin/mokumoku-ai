@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:37:15.943Z",
+  "updatedAt": "2026-12-02T01:07:15.838Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Googleがアカウント無効化措置の発生を減らすためシステム改善を決定、SMS認証を大幅拡大へ",
+      "url": "https://gigazine.net/news/20261201-google-account-sms-verification/",
+      "published": "2026-12-01T08:30:42.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-02T01:07:15.838Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon-FMR/Ergo · Hugging Face",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "published": "2026-12-01T19:28:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T01:07:15.838Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新しいAWS Amplify（Amplify Gen 3）を試してみた | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/aws-amplify-gen3-getting-started/",
+      "published": "2026-12-01T12:36:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T01:07:15.838Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
       "url": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
       "published": "2026-12-02T00:11:30.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-02T00:37:15.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +148,7 @@
       "published": "2026-12-01T10:17:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T00:37:15.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,36 +588,6 @@
       "published": "2026-12-01T00:54:11.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T10:37:17.563Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Next.jsにおけるHonoを活用した認証設計に関する一考察 - プププなテクブ",
-      "url": "https://blog.inorinrinrin.com/entry/de67b683-84b5-a1dc-ed76-3b91a8cc4ef5",
-      "published": "2026-12-01T07:41:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T10:37:17.563Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "A Better UTF-8 Automaton | orlp.net",
-      "url": "https://orlp.net/blog/utf8-dfa/",
-      "published": "2026-12-01T07:55:16.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T10:07:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアファクトリーのセカンドシステム症候群 - ちなみに",
-      "url": "https://blog.nishimu.land/entry/2026/11/28/140708",
-      "published": "2026-12-01T08:00:03.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-01T10:07:17.875Z",
       "offered": true
     }
   ]
