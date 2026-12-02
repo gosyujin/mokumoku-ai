@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:07:15.554Z",
+  "updatedAt": "2026-12-02T06:37:19.568Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
+      "published": "2026-12-02T05:56:32.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T06:37:19.568Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Laravel Rust: the full-stack Rust framework | Laravel",
+      "url": "https://laravel.com/rust",
+      "published": "2026-12-01T17:26:16.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T06:37:19.568Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "使わなくなったAndroidを音楽専用機に「reTONE」が正式版に。iOS/Windows Mobile版開発中",
+      "url": "https://av.watch.impress.co.jp/docs/news/2161137.html",
+      "published": "2026-12-02T04:03:36.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-02T06:37:19.568Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントをつないだら、人が暗黙でやっていたことが分かった - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+      "published": "2026-12-02T04:56:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T06:37:19.568Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -545,46 +585,6 @@
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "published": "2026-11-30T21:39:04.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-02T00:07:15.372Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/",
-      "published": "2026-12-01T06:22:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T00:07:15.372Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apache-2.0はモデルウェイトの公開に適しているのか？",
-      "url": "https://shujisado.com/2026/12/02/apache_2_0_model_weights/",
-      "published": "2026-12-01T23:37:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T00:07:15.372Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フジテレビ、AIで番組企画書を採点 「鉄板ネタばかり評価」から脱却 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC134Y60T11C26A0000000/",
-      "published": "2026-12-01T22:15:55.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T00:07:15.372Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情報漏洩の楽天証券、顧客が億円単位の他社移管 新事業延期で成長に影 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/",
-      "published": "2026-12-01T22:16:27.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-02T00:07:15.372Z",
       "offered": true
     }
