@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:37:17.875Z",
+  "updatedAt": "2026-12-02T12:07:16.198Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Chrome」で「XSLT」が効かなくて困った！――以前の表示を取り戻す「XMLNest」／RSSフィードやサイトマップなども見やすく表示可能、困ってなくても割と便利【レビュー】",
+      "url": "https://forest.watch.impress.co.jp/docs/review/2161043.html",
+      "published": "2026-12-02T02:09:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T12:07:16.198Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "published": "2026-12-02T06:00:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T12:07:16.198Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Jellykit: 540+ Free Online Tools, No Upload",
       "url": "https://jellykit.site/",
       "published": "2026-11-30T14:34:41.000Z",
       "bookmarks": 16,
       "foundAt": "2026-12-02T11:37:17.875Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +165,7 @@
       "published": "2026-12-02T07:14:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T11:37:17.875Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -155,7 +175,7 @@
       "published": "2026-12-02T02:11:53.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T11:37:17.875Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "published": "2026-12-02T01:40:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T03:07:27.803Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ブラウザ向けの追記専用のストレージエンジンを公開した",
-      "url": "https://voluntas.ghost.io/publish-ake/",
-      "published": "2026-12-01T21:27:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T03:07:27.803Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】AWSのゼロ知識証明への取り組み - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-zero-knowledge-proof",
-      "published": "2026-12-02T01:58:56.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T02:37:24.199Z",
       "offered": true
     }
   ]
