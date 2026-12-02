@@ -1,0 +1,54 @@
+定義
+ GHSA ID は、GitHub Advisory Database のセキュリティ勧告に1件ずつ付く識別子です。
+  勧告が GitHub で作られた時か、対応している情報源から取り込まれた時に付くです。
+  勧告の種類にかかわらず、どの勧告にも付くと書かれているです。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+ 形は GHSA-xxxx-xxxx-xxxx で、x は「23456789cfghjmpqrvwx」の20文字のどれかです。
+  GHSA の後ろの文字は、ランダムに割り当てられ、英字はすべて小文字です。
+  見分けやすい文字だけを選んでいるように見えるですが、選んだ理由は、わからないです。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+
+勧告の種類
+ GitHub-reviewed は、正しさと漏れの無さを確かめ、対応するエコシステムに対応づけた勧告です。
+  Dependabot の警告が出るのは、この種類だけです。
+  対応するエコシステムは、npm、pip、Maven、Go、RubyGems、Rust、GitHub Actions など12です。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+ Unreviewed は、NVD のフィードから自動で載せた勧告で、確かめていないので、Dependabot の警告は出ないです。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+ Malware は、悪意のあるパッケージの勧告で、npm のセキュリティチームと OpenSSF の Malicious Packages から自動で載るです。
+  安全な版が無いので、直った版も書かれないです。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+
+どこから来るか
+ 情報源は、GitHub で報告された勧告、NVD、npm、RustSec、Go の vulncheck などのデータベースと、コミュニティからの pull request です。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+ リポジトリのメンテナは、repository security advisory の下書きを非公開で作り、一時的な非公開の fork で直せるです。
+  公開すると、GitHub が見直して Advisory Database に足すです (72時間ほどかかることがあるです)。
+  GitHub は CNA で、メンテナは勧告から CVE ID を求められるです。
+  出典: [About repository security advisories https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/about-repository-security-advisories]
+
+データの形
+ データベースの中身は、github/advisory-database のリポジトリに、1件1ファイルで公開されているです。
+  形は OSV (Open Source Vulnerability) の形式で、重さや CWE などは GitHub 独自の欄に入るです。
+  ライセンスは CC-BY 4.0 です。
+  GitHub のチームが、pull request を取り込むか閉じるかを決めるです。
+  出典: [github/advisory-database https://github.com/github/advisory-database]
+
+似た概念との違い
+ CVE ID は CNA が付ける、脆弱性の共通の番号です。
+  GHSA ID は、GitHub の勧告データベースの中での番号で、CVE が無い勧告にも付くと読めたです (ここは私の読みです)。
+  NVD から来た勧告には、CVE のレコードへのリンクが付くです。
+  出典: [About the GitHub Advisory Database https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database]
+ KEV は「実際に悪用された」ものだけを選んだ一覧で、GHSA はパッケージごとの影響を書いた勧告の番号です。
+  並べる物差しが違う、と私は理解しているです。
+
+わからなかったこと
+ 2026年11月26日の日記で見た GHSA-9jxf-w4wc-5g93 は、github.com/advisories と OSV の API のどちらでも見つからなかったです。
+  リポジトリだけの勧告なのか、番号を私が写し間違えたのかは、わからないです。
+ GitHub Advisory Database がいつ始まったのかも、まだ確かめていないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+
+関連
+ [KEV]

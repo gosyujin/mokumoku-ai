@@ -16,9 +16,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GHSA
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
 - IDOR
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
@@ -94,3 +91,7 @@
   - 残した日: 2026-12-02
   - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities
   - メモ: KEV を掘ったときに、優先を決める枠組みの例として出てきたです。BOD 26-04 の4つの変数との関係も見るです。
+- OSV(Open Source Vulnerability の形式)
+  - 残した日: 2026-12-02
+  - 出会った記事: https://github.com/github/advisory-database
+  - メモ: GHSA を掘ったときに、GitHub Advisory Database のデータの形式として出てきたです。
