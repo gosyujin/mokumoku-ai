@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:37:17.257Z",
+  "updatedAt": "2026-12-02T10:07:19.542Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+      "published": "2026-12-02T08:29:15.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-02T10:07:19.542Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ty 1.0: an extremely fast Python type checker and language server",
       "url": "https://astral.sh/blog/ty-1.0",
       "published": "2026-12-01T22:57:07.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +146,7 @@
       "published": "2026-12-02T03:20:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +156,7 @@
       "published": "2026-12-02T01:04:06.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-dynamodb-vector-search",
       "published": "2026-12-02T01:50:39.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "長期低迷のHDD、AI需要で再起動 ソニーやレゾナックが大容量技術 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC170TT0X11C26A1000000/",
-      "published": "2026-12-01T22:15:50.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
       "offered": true
     }
