@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:37:27.947Z",
+  "updatedAt": "2026-12-02T08:07:17.859Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "published": "2026-12-02T02:51:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T08:07:17.859Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Core Ultraシリーズ4まもなく登場、Intelがカウントダウン動画",
       "url": "https://pc.watch.impress.co.jp/docs/news/2161100.html",
       "published": "2026-12-02T02:27:39.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T07:37:27.947Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "published": "2026-12-01T12:36:25.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T01:07:15.838Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
-      "published": "2026-12-02T00:11:30.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-02T00:37:15.943Z",
       "offered": true
     }
   ]
