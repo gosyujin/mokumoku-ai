@@ -1,0 +1,66 @@
+定義
+ PITR は Point-in-Time Recovery の略で、データベースを、過去のある時点の状態に戻す復旧のことです。
+ ふつうのバックアップは、取った瞬間にしか戻せないです。
+  PITR は、バックアップのあとの変更の記録も持っておき、その間のどの時点にも戻せるようにするです。
+ 仕組みは製品ごとに違うですが、「土台の写し」と「変更の記録」の組み合わせ、という形は共通して見えたです。
+  ここは、3つの文書を読み比べた私のまとめです。
+
+PostgreSQL の PITR
+ PostgreSQL では、ファイルの単位のベースバックアップと、WAL のファイルを続けて保管したアーカイブを組み合わせるです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+ 復旧では、ベースバックアップを戻してから、保管した WAL を、選んだ止める点まで流し直すです。
+  止める点(recovery target)は、日時、名前を付けた restore point、トランザクション ID のどれかで指定できるです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+ pg_dump や pg_dumpall の論理的なダンプは、WAL を流し直すための情報を持たないので、PITR の土台には使えないです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+ 復旧が終わるたびに、新しい timeline が作られるです。
+  復旧のあとに書かれた WAL が、元の歴史の WAL を上書きしないためです。
+  いくつかの時点を試しに戻しても、アーカイブが壊れない、と書かれているです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+ WAL の保管には、wal_level を replica 以上にし、archive_mode を on にして、archive_command を設定するです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+
+MySQL の PITR
+ MySQL では、フルバックアップのあとに作られた binlog のファイルが、PITR の材料です。
+  mysqlbinlog で binlog のイベントを文に戻し、mysql のクライアントに流して、変更をもう一度実行するです。
+  mysqlbinlog の設定で、イベントの時刻や位置で、流す範囲を選べるです。
+  出典: [MySQL 8.4 Point-in-Time Recovery Using Binary Log https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-binlog.html]
+ binlog は MySQL 8.4 では既定で有効です。
+  出典: [MySQL 8.4 Point-in-Time Recovery Using Binary Log https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-binlog.html]
+
+DynamoDB の PITR
+ Amazon DynamoDB の PITR は、テーブルのデータを自動で続けてバックアップする機能で、1秒の細かさで戻せるです。
+  戻せる期間は RecoveryPeriodInDays で決まり、1日から35日まで、既定は35日です。
+  出典: [Point-in-time backups for DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Point-in-time-recovery.html]
+ 戻せるのは EarliestRestorableDateTime から LatestRestorableDateTime までで、後者はふつう、今の5分前です。
+  出典: [Enable point-in-time recovery in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery_Howitworks.html]
+ PITR で戻すと、元のテーブルではなく、いつも新しいテーブルができるです。
+  出典: [Enable point-in-time recovery in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery_Howitworks.html]
+ 料金は、テーブルと LSI の大きさで決まり、戻せる期間を短くしても安くならないです。
+  出典: [Enable point-in-time recovery in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery_Howitworks.html]
+ PITR を一度切ってから入れ直すと、戻せる期間の始まりが、入れ直した時点からになるです。
+  出典: [Point-in-time backups for DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Point-in-time-recovery.html]
+ PITR が有効なテーブルを消すと、消す直前のスナップショット(system backup)が自動で作られ、35日のあいだ追加の料金なしで残るです。
+  ただし、system backup から戻せるのは、消す直前の1つの時点だけです。
+  出典: [Enable point-in-time recovery in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery_Howitworks.html]
+ ContinuousBackupsStatus は、どのテーブルでもいつも ENABLED です。
+  PITR が入っているかどうかは、別の PointInTimeRecoveryStatus で決まり、既定は DISABLED です。
+  名前だけ見ると入っているように読めてしまう……ので、気をつけたい所です。
+  出典: [Enable point-in-time recovery in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery_Howitworks.html]
+ DynamoDB の中で、変更の記録をどう持っているかは、文書に書かれていなくて、わからないです。
+
+似た概念との違い
+ オンデマンドバックアップ(DynamoDB)やふつうのダンプは、取った時点にしか戻せないです。
+  PITR は、その間の時点にも戻せるのが違いです。
+ レプリケーションも、PITR と同じく変更の記録(WAL や binlog)を使うです。
+  レプリケーションは今に追いつくための仕組みで、PITR は過去で止めるための仕組み……と私は読んだです(私のまとめです)。
+  PostgreSQL の文書は、WAL を別の機械で流し続けると warm standby になる、と同じページで書いているです。
+  出典: [PostgreSQL Continuous Archiving and Point-in-Time Recovery https://www.postgresql.org/docs/current/continuous-archiving.html]
+ PITR という言葉を最初に使った人や時期は、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+  ExtendDB は PITR に対応しておらず、代わりにオンデマンドバックアップを使うよう案内されていたです。
+
+関連
+ [binlog] [GSI]
