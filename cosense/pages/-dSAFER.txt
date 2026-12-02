@@ -1,0 +1,47 @@
+定義
+ -dSAFER は、Ghostscript の起動オプションで、ファイルへのアクセス、出力デバイスの選択、一部のデバイスの設定に制限をかけるです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+ ファイルの制限は、読める所、書ける所、消したり名前を変えたりできる所(control)の3つに分けられているです。
+  許す場所は --permit-file-read、--permit-file-write、--permit-file-control、--permit-file-all で足すです。
+  -I や -sFONTPATH で渡したパスは、読める所に自動で足されるです。
+  パスの照合は大文字と小文字を区別し、Windows でも区別するです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+ デバイスは --permit-devices の一覧に無いものを選ぶと、invalidaccess のエラーになるです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+ .setsafe が呼ばれたあとは、インタープリターが終わるまで、ファイルの制限は外れないです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+
+既定と、外し方
+ Ghostscript 9.50 からは、何も指定しなくても SAFER が有効です。
+  9.50 は2019年10月15日のリリースです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+  出典: [History of Ghostscript versions 9.n https://ghostscript.com/doc/9.54.0/History9.htm]
+ -dNOSAFER は -dDELAYSAFER と同じで、.setsafe が呼ばれるまで SAFER を止めるです。
+  止めている間は、PostScript のプログラムが、OS の権限で守られていない任意のファイルを読み書き・改名・削除できると書かれているです。
+  中身の分からない PostScript を動かす前には、.setsafe を呼ぶように、と書かれているです。
+  出典: [Ghostscript Use https://ghostscript.readthedocs.io/en/latest/Use.html]
+
+登場背景
+ 9.50 で、SAFER は作り直されたです。
+  新しい SAFER は、ファイルの制限のほかは、標準の PostScript の機能を変えないと書かれているです。
+  古い SAFER と新しい SAFER の間には、細かい非互換が2つあると書かれているです。
+  出典: [Ghostscript News https://ghostscript.readthedocs.io/en/latest/News.html]
+ 作り直す前は、-dSAFER を越える穴が何度も報告されていたです。
+  CVE-2019-14869 は、.charkeys の中で落ちたところから .forceput を拾い直して、-dSAFER を止められる穴です。
+  Red Hat の Bugzilla には、SAFER の作り直しのおかげで 9.50 には効かないと書かれているです。
+  出典: [Red Hat Bugzilla 1768911 https://bugzilla.redhat.com/show_bug.cgi?id=1768911]
+ 9.28 になるはずだった版を 9.50 にした理由は、公式の文書では確かめられなかったので、わからないです。
+
+似た概念との違い
+ -dSAFER は、Ghostscript のインタープリターの中で確かめる仕組みです。
+  カーネルのシステムコールを絞る仕組みとは別のものだと、11月26日の日記で読んだ記事に書かれていたです。
+  公式の Use のページも、ファイル、デバイス、デバイスの設定への制限として説明しているです。
+  だから、インタープリター自身のメモリの穴(use-after-free など)を突かれると、チェックごと越えられることがある……と読めるです。
+  ここは私の読みです。
+ 2026年の Upload2Shell が、どのように -dSAFER を越えたのかは、公式の文書では見つけられず、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+
+関連
+ [use-after-free] [KEV]
