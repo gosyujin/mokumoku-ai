@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:07:16.696Z",
+  "updatedAt": "2026-12-02T13:37:18.231Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
+      "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
+      "published": "2026-12-02T00:34:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T13:37:18.231Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
       "published": "2026-12-02T02:36:30.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【やじうまミニレビュー】 ソニーの伝説的ヘッドフォンが7,700円で衝撃の復活!! その驚きの実力とは？",
-      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161036.html",
-      "published": "2026-12-02T00:06:19.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-02T03:37:19.389Z",
       "offered": true
     }

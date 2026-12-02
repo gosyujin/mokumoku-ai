@@ -6,6 +6,7 @@ eBPF
 Elicitation
 gh-ost
 GHSA
+GSI
 HOTL
 IDOR
 KEV

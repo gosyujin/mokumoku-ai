@@ -1,8 +1,8 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"6bc3-66198bfad06f7\"",
-      "lastModified": "Tue, 01 Dec 2026 20:55:38 GMT",
+      "etag": "W/\"6bad-661a6b64621aa\"",
+      "lastModified": "Wed, 02 Dec 2026 13:35:10 GMT",
       "seen": [
         "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
         "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
@@ -85,36 +85,37 @@
     },
     "hatebu": {
       "seen": [
-        "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
         "https://wirelesswire.jp/2026/12/95023/",
-        "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
+        "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
         "https://note.com/profkoichirito/n/n9a424deffb7e",
+        "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
         "https://forest.watch.impress.co.jp/docs/news/2161046.html",
         "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
-        "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
         "https://speakerdeck.com/makoga/yapc-tokyo-2026",
         "https://developers.freee.co.jp/entry/remote-2026",
+        "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
         "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html",
-        "https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27",
         "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
-        "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
-        "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160706.html",
-        "https://jellykit.site/",
         "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
-        "https://meltype.moe/",
+        "https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27",
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+        "https://jellykit.site/",
+        "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160706.html",
+        "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
         "https://dc.watch.impress.co.jp/docs/news/2161362.html",
         "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
         "https://forest.watch.impress.co.jp/docs/review/2161043.html",
         "https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e",
-        "https://note.com/ikedanoriyuki/n/na840be877324",
+        "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
+        "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
         "https://gihyo.jp/article/2026/12/laravel-rust",
         "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-        "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+        "https://note.com/ikedanoriyuki/n/na840be877324",
         "https://github.com/QuixiAI/nvdriver",
         "https://www.meta.com/jp/muse-charm/",
-        "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
-        "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
         "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+        "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
+        "https://meltype.moe/",
         "https://pc.watch.impress.co.jp/docs/news/2161064.html",
         "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
         "https://www.cnn.co.jp/fringe/35255698.html",
@@ -583,8 +584,7 @@
         "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
         "https://gigazine.net/news/20261126-cogentic-6-research-papers/",
         "https://forest.watch.impress.co.jp/docs/review/2158342.html",
-        "https://forest.watch.impress.co.jp/docs/news/2159305.html",
-        "https://modelcontextprotocol.io/extensions/skills/overview"
+        "https://forest.watch.impress.co.jp/docs/news/2159305.html"
       ]
     }
   }
