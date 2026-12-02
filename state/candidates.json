@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:07:15.593Z",
+  "updatedAt": "2026-12-02T09:37:17.257Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "published": "2026-12-01T22:57:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T09:37:17.257Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "published": "2026-12-02T03:20:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T09:37:17.257Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub Packages の npm 認証トークンを安全に扱うための工夫 - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/02",
+      "published": "2026-12-02T01:04:06.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T09:37:17.257Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-01T22:15:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】コンピューティングサービスのプロが語る大規模推論エンジンの裏側 - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-inference-engine-tips",
-      "published": "2026-12-01T23:20:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/remote-2026",
-      "published": "2026-12-02T01:28:19.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-02T02:07:18.195Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Laravel Rust | Laravel Blog",
-      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
-      "published": "2026-12-01T21:10:39.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T02:07:18.195Z",
       "offered": true
     }
   ]
