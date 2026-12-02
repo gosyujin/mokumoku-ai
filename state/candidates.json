@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:07:19.542Z",
+  "updatedAt": "2026-12-02T10:37:11.513Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,6 +67,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "カナダ外務省の輸出管理システム「NEXCOL」へのサイバー攻撃についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721",
+      "published": "2026-12-02T10:07:21.000Z",
+      "foundAt": "2026-12-02T10:37:11.513Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "メディカルノートへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235",
       "published": "2026-12-02T02:52:35.000Z",
@@ -117,6 +126,16 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenStackを食べた - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
+      "published": "2026-12-02T00:13:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-02T10:37:11.513Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,26 +584,6 @@
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-governed-agent-search",
       "published": "2026-12-01T23:20:40.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】AWSでAIの推論コストを格段に抑えよう - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-cpu-inference-cost",
-      "published": "2026-12-02T01:58:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】DynamoDB のベクトル検索はどう動いているのか (DAT441 参加レポート) - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-dynamodb-vector-search",
-      "published": "2026-12-02T01:50:39.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-02T02:37:24.199Z",
       "offered": true
     }
