@@ -15,6 +15,7 @@ property-based testing
 ReDoS
 SEP
 shadow traffic
+sitecustomize.py
 Sizzle
 slop
 SRP
