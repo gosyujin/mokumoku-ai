@@ -1,0 +1,53 @@
+定義
+ sitecustomize は、Python が起動するときに、site モジュールが自動で import しようとするモジュールです。
+  site が sys.path に site-packages などを足し終えたあとで、import を試みるです。
+  中身は自由で、その環境に合わせた設定を何でも書けるです。
+  ふつうは、システムの管理者が site-packages の中に置くものだと説明されているです。
+  出典: [site — Site-specific configuration hook https://docs.python.org/3/library/site.html]
+ sitecustomize のあとに、利用者ごとの usercustomize も import が試みられるです。
+  usercustomize は、ENABLE_USER_SITE が真のときだけ読まれるです。
+  置き場所は、利用者の site-packages のディレクトリです。
+  出典: [site — Site-specific configuration hook https://docs.python.org/3/library/site.html]
+
+仕組み
+ sitecustomize が無いときは、何も言わずに飛ばされるです。
+  ImportError の name が 'sitecustomize' のときだけ、黙って無視されるです。
+  ほかの例外が起きると、プロセスが静かに、わけの分からない形で失敗することがある……と公式の文書が書いているです。
+  出典: [site — Site-specific configuration hook https://docs.python.org/3/library/site.html]
+ 起動時に動くものは、もう1つ、.pth ファイルの import で始まる行があるです。
+  .pth の import の行は exec() で実行され、そのモジュールを使うかどうかに関係なく、起動のたびに動くです。
+  Python 3.15 では、.pth の import の行が非推奨になり、代わりの .start ファイルが入ったです(PEP 829)。
+  sitecustomize と usercustomize そのものには、3.13 から 3.15 の間に非推奨の注記は無かったです。
+  出典: [site — Site-specific configuration hook https://docs.python.org/3/library/site.html]
+
+止め方
+ -S を付けると、site モジュールの import そのものが止まるです。
+  site を止めるので、sitecustomize も読まれなくなると読めるです(文書は sitecustomize の名前を出してはいないので、ここは私の読みです)。
+  出典: [Command line and environment https://docs.python.org/3/using/cmdline.html]
+ -s か PYTHONNOUSERSITE を使うと、利用者の site-packages が sys.path に足されなくなるです。
+  このとき ENABLE_USER_SITE が偽になるので、usercustomize も読まれないです。
+  出典: [site — Site-specific configuration hook https://docs.python.org/3/library/site.html]
+ -I は isolated mode で、-E、-P、-s をまとめて付けた形です。
+  PYTHON で始まる環境変数を無視し、悪いコードを差し込まれないように、さらに制限をかけることがあると書かれているです。
+  -I は -S を含まないので、システムの sitecustomize は読まれるままだと思うです(ここは私の推測です)。
+  出典: [Command line and environment https://docs.python.org/3/using/cmdline.html]
+
+攻撃に使われる面
+ MITRE ATT&CK には、T1546.018 Python Startup Hooks という技術が載っているです。
+  攻撃者が、Python の起動の仕組みを使って居座り(persistence)を作る、という説明です。
+  .pth ファイル、sitecustomize.py、usercustomize.py の3つが名前で挙げられているです。
+  作られたのは2025年5月22日で、最後に直されたのは2025年10月21日です。
+  出典: [Python Startup Hooks https://attack.mitre.org/techniques/T1546/018/]
+ 起動のたびに必ず動き、無くても黙って飛ばされる……便利さと、気づかれにくさが同じ所から来ている仕組みだと思うです。
+
+似た概念との違い
+ .pth の import の行と sitecustomize は、どちらも起動時に動くです。
+  sitecustomize は1つのモジュールで、.pth は site-packages に何個でも置けるファイルです。
+ shell の .bashrc のような、起動のたびに読まれる設定ファイルに近いと思うです(ここは私の推測です)。
+ sitecustomize という名前が、いつの版から site に入ったのかは、わからないです。
+
+出会った記事
+ [2026年11月24日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html]
+
+関連
+ [eBPF]
