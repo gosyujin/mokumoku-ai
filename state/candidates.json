@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-02T13:37:18.231Z",
+  "updatedAt": "2026-12-02T14:07:21.333Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "published": "2026-12-02T15:55:58.000Z",
+      "foundAt": "2026-12-02T14:07:21.333Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "published": "2026-12-02T15:53:35.000Z",
+      "foundAt": "2026-12-02T14:07:21.333Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -130,12 +148,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
+      "url": "https://www.jnsa.org/result/isms/2026/index.html",
+      "published": "2026-12-02T10:17:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T14:07:21.333Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YouTubeが「2026年の年間ヒット曲」など再生リスト18種類を公開、M!LK「好きすぎて滅！」など約900本のMVがまとめて視聴可能",
+      "url": "https://gigazine.net/news/20261202-youtube-hits-of-2026/",
+      "published": "2026-12-02T03:33:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T14:07:21.333Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
       "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
       "published": "2026-12-02T00:34:58.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T13:37:18.231Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -545,46 +583,6 @@
       "published": "2026-11-30T11:16:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-02T04:07:17.701Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html",
-      "published": "2026-12-01T21:21:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T04:07:17.701Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みんなどこへ通ってる？ どこから通勤してる？ 一目でわかる「通勤流出入マップ」／市区町村を選ぶと流入・流出を矢印で表示、通学版も【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160706.html",
-      "published": "2026-12-01T22:58:45.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今夜、『ヤバい日本の住所』を書いた元アップルのエンジニアが『マツコの知らない世界』に登場 | Dig-it [ディグ・イット]",
-      "url": "https://dig-it.media/thundervolt/article/919146/",
-      "published": "2026-12-01T13:03:44.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
-      "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
-      "published": "2026-12-02T02:36:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T03:37:19.389Z",
       "offered": true
     }
   ]
