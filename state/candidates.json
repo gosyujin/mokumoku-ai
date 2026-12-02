@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:07:21.333Z",
+  "updatedAt": "2026-12-02T22:07:17.857Z",
   "items": [
     {
       "feed": "publickey",
@@ -143,6 +143,136 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita",
+      "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+      "published": "2026-12-02T15:22:54.000Z",
+      "bookmarks": 40,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "変化するLLM、壊れるハーネス — 品質を守るための評価と構造化",
+      "url": "https://speakerdeck.com/nrslib/llms-evolve-harnesses-break",
+      "published": "2026-12-02T06:24:39.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で",
+      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
+      "published": "2026-12-02T15:24:39.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Epic Gamesのバージョン管理システム「Lore」、デスクトップクライアントがオープンソース化。VS Code向けの拡張機能も登場した｜ゲームメーカーズ",
+      "url": "https://gamemakers.jp/article/2026_12_02_152596/",
+      "published": "2026-12-02T07:38:01.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "KV Cache Deep Dive",
+      "url": "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
+      "published": "2026-12-02T09:41:04.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
+      "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
+      "published": "2026-12-02T15:18:14.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "published": "2026-12-02T17:10:11.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Microsoft To Do」の代替アプリ4選--2027年のサービス終了前に試すべし",
+      "url": "https://japan.zdnet.com/article/35255380/",
+      "published": "2026-12-02T13:14:28.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "playground/2026-12-01-software-factory-hackathon-recap/article.md at main · mizchi/playground",
+      "url": "https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md",
+      "published": "2026-12-02T12:22:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソニー、写真がAIではなく実写だと証明できるサービス 個人にも開放",
+      "url": "https://japan.cnet.com/article/35255709/",
+      "published": "2026-12-02T05:59:32.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
+      "url": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a",
+      "published": "2026-12-02T11:28:11.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的に停止されている」という警告と国際電話の番号…Amazonに確認するも一時停止ではなかった",
+      "url": "https://togetter.com/li/2777654",
+      "published": "2026-12-02T09:01:27.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-02T22:07:17.857Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+      "url": "https://gigazine.net/news/20261202-crowdgpt/",
+      "published": "2026-12-02T09:13:32.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-02T22:07:17.857Z",
       "offered": true
     },
     {
@@ -453,136 +583,6 @@
       "published": "2026-12-02T05:13:24.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T07:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog",
-      "url": "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
-      "published": "2026-12-02T05:56:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T06:37:19.568Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Laravel Rust: the full-stack Rust framework | Laravel",
-      "url": "https://laravel.com/rust",
-      "published": "2026-12-01T17:26:16.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T06:37:19.568Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "使わなくなったAndroidを音楽専用機に「reTONE」が正式版に。iOS/Windows Mobile版開発中",
-      "url": "https://av.watch.impress.co.jp/docs/news/2161137.html",
-      "published": "2026-12-02T04:03:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-02T06:37:19.568Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントをつないだら、人が暗黙でやっていたことが分かった - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
-      "published": "2026-12-02T04:56:25.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T06:37:19.568Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "やるだけだよ【YAPC::Tokyo 2026 に行って考えたこと】｜河村 綾祐 (r-kawamura, clonable-eden)",
-      "url": "https://note.com/ryosuke_kawamura/n/n6453c7620e8a",
-      "published": "2026-12-02T04:17:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T06:07:15.554Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/87369/",
-      "published": "2026-12-01T22:27:06.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-02T05:37:17.862Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ日本の「オープンイノベーション」は下請けいじめに変質するのか？──ピッチで絶賛された元社長が解剖する「日・米・中アクセラレーター」の残酷な構造差【ゆっくりB級地政学・特別解説】｜そうきゅう",
-      "url": "https://note.com/ura_handagote/n/ne15726641c76",
-      "published": "2026-12-02T01:39:24.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T05:37:17.862Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
-      "published": "2026-12-02T03:03:03.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-02T05:07:18.897Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "published": "2026-12-02T00:16:31.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T05:07:18.897Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Synology NASのCVE-2026-120382とは 侵入を疑った2つの事例と対策 – 渋川パソコンサポート",
-      "url": "https://shibukawa-pc.com/synology-dsm-cve-2026-120382/",
-      "published": "2026-12-02T02:34:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T04:37:17.078Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "published": "2026-11-30T20:44:54.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-02T04:07:17.701Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS Context is now generally available - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-      "published": "2026-12-01T17:59:51.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T04:07:17.701Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ITエンジニア求人の10年 職種と年収の変化 2026年版 - Forkwell 記事",
-      "url": "https://jobs.forkwell.com/medias/engineer-job-trends-2026",
-      "published": "2026-11-30T11:16:47.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-02T04:07:17.701Z",
       "offered": true
     }
   ]
