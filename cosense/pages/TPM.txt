@@ -1,0 +1,60 @@
+定義
+ TPM は Trusted Platform Module の略で、暗号の処理をするための、改ざんに強いチップです。
+  鍵を作る、しまう、使い方を縛る、起動の測定を記録する、の働きがあると書かれているです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview
+ TCG は、TPM を、鍵を安全に作ってしまうための、ハードウェアの信頼の起点として説明しているです。
+  出典: https://trustedcomputinggroup.org/resource/trusted-platform-module-tpm-summary/
+ TPM の外に出せない鍵を作ることもできるです。
+  鍵が写し取られて、TPM の無い所で使われるのを防げると書かれているです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview
+
+仕様
+ 仕様は Trusted Computing Group (TCG) が決めているです。
+  TPM 2.0 Library Specification は、2015年に ISO/IEC 11889:2015 (Part 1 から Part 4) として国際規格になったです。
+  ページの「Latest Version」には、Version 185 (2026年3月) が載っていたです。
+  出典: https://trustedcomputinggroup.org/resource/tpm-library-specification/
+ TPM 2.0 は、1.2 より多くの暗号アルゴリズムを使えるようにしたと書かれているです。
+  2008年の TCG の文書では、1.2 のアルゴリズムは RSA、SHA1、HMAC と書かれていたです。
+  出典: https://trustedcomputinggroup.org/resource/trusted-platform-module-tpm-summary/
+ Windows 11 では、新しい機械も、アップグレードした機械も、TPM 2.0 が必要です。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview
+
+PCR と extend
+ PCR (Platform Configuration Register) は、TPM の中にある、値をしまう場所です。
+  入る値の大きさは、ハッシュの大きさで決まり、SHA-1 の PCR なら20バイトです。
+  同じハッシュを使う PCR のまとまりを、PCR bank と呼ぶです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/switch-pcr-banks-on-tpm-2-0-devices
+ PCR に値を足すときは、上書きではなく、今の値と新しい値をつないでハッシュした値に置き換えるです。
+  式は PCR[N] = HASHalg( PCR[N] || ArgumentOfExtend) と書かれているです。
+  この操作を extend と呼ぶです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/switch-pcr-banks-on-tpm-2-0-devices
+ PC 向けの決まりでは、24個の PCR の bank が少なくとも1つあるです。
+  最初の16個は、TPM ごとリセットしないと戻せないので、extend でしか変えられないです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/switch-pcr-banks-on-tpm-2-0-devices
+
+記録の検証
+ 起きたことは、記録 (ログ) に書くと同時に、PCR にも extend していくです。
+  あとで確かめる人は、ログから PCR の値を計算し直して、TPM の実際の値と比べるです。
+  値が合えば、ログが書き換えられていないと言えるです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/switch-pcr-banks-on-tpm-2-0-devices
+ Linux の文書では、起動前のファームウェアが、PCR にハッシュを入れるたびに event log に1件足すと書かれているです。
+  主な使い道は remote attestation で、PCR の値がログの正しさを確かめる役だと書かれているです。
+  出典: https://docs.kernel.org/security/tpm/tpm_event_log.html
+ 鍵を、決まった PCR の値のときだけ使えるように縛ることもできるです (seal)。
+  BitLocker の鍵は、起動の途中の決まった時点でだけ使えると書かれているです。
+  PCR bank のハッシュを変えると、前の値に縛った鍵は使えなくなるです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/switch-pcr-banks-on-tpm-2-0-devices
+
+似た概念との違い
+ HSM やスマートカードとの違いは、まだ調べていないので、わからないです。
+  Microsoft の文書には、TPM をスマートカードの代わりに使えると書かれているです。
+  出典: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview
+ チップとして載る TPM と、ファームウェアで作る TPM の違いも、まだ確かめていないです。
+
+出会った記事
+ [2026年11月24日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-24.html]
+  Shirudo の防御プログラムで、適用と解除の記録を TPM で検証できる、と書かれていたです。
+  extend は足すことしかできないので、記録をあとから消したり並べ替えたりすると、PCR の値と合わなくなる……という使い方だと思うです (ここは私の推測です)。
+
+関連
+ [eBPF] [KEV]
