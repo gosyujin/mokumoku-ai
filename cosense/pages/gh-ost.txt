@@ -1,0 +1,72 @@
+定義
+ gh-ost は、GitHub が作った、MySQL のテーブル定義を動かしたまま変える道具です。
+  リポジトリでは「GitHub's Online Schema-migration Tool for MySQL」と説明されているです。
+  出典: [github/gh-ost https://github.com/github/gh-ost]
+ ライセンスは MIT です。
+  出典: [github/gh-ost https://github.com/github/gh-ost]
+
+仕組み
+ 変更後の定義で、ゴーストテーブルという写しを作り、元のテーブルから行を少しずつコピーするです。
+  出典: [github/gh-ost https://github.com/github/gh-ost]
+ コピーしている間の書き込みは、トリガーではなく、binlog(ROW 形式)を読んで、ゴーストテーブルに追いかけて当てるです。
+  行のコピーと binlog の当て込みは、交互に、1本の接続から書かれるです。
+  出典: [triggerless-design.md https://github.com/github/gh-ost/blob/master/doc/triggerless-design.md]
+ ゴーストテーブルに書くのは gh-ost だけなので、書き込みの取り合いが起きにくいです。
+  出典: [triggerless-design.md https://github.com/github/gh-ost/blob/master/doc/triggerless-design.md]
+ 仕事を MySQL に任せず自分で持っているので、移行をまるごと一時停止できるです。
+  出典: [github/gh-ost https://github.com/github/gh-ost]
+
+cut-over
+ cut-over は、元のテーブルをどけて、ゴーストテーブルを同じ名前に入れ替える最後の段です。
+  出典: [cut-over.md https://github.com/github/gh-ost/blob/master/doc/cut-over.md]
+ 既定のやり方では、1つ目の接続が元のテーブルをロックし、2つ目の接続が RENAME で2つのテーブルを一度に入れ替えるです。
+  MySQL は、自分がロックしているテーブルの入れ替えを許さないので、接続が2つ要るです。
+  sentry テーブルが、準備ができるまで RENAME を待たせておくです。
+  出典: [cut-over.md https://github.com/github/gh-ost/blob/master/doc/cut-over.md]
+ ロックしている間に、残った binlog の分を当て切ってから入れ替えるです。
+  出典: [triggerless-design.md https://github.com/github/gh-ost/blob/master/doc/triggerless-design.md]
+ 時間切れや接続の切断が起きたら、cut-over の前の状態に戻り、元のテーブルが残って、もう一度試せるです。
+  出典: [cut-over.md https://github.com/github/gh-ost/blob/master/doc/cut-over.md]
+ --cut-over=two-step では、2回の RENAME の間、テーブルが一瞬無くなり、その間のクエリは失敗するです。
+  文書は、既定の一度に入れ替えるやり方を勧めているです。
+  出典: [cut-over.md https://github.com/github/gh-ost/blob/master/doc/cut-over.md]
+
+登場背景
+ pt-online-schema-change などの以前の道具は、トリガーで変更をゴーストテーブルへ写していたです。
+  出典: [why-triggerless.md https://github.com/github/gh-ost/blob/master/doc/why-triggerless.md]
+ トリガーは書き込みごとに余計な処理を足し、元のクエリと同じトランザクションの中でロックを取り合うです。
+  文書には、本番でほぼ全部、あるいは全部が止まるロックを見た、と書かれているです。
+  出典: [why-triggerless.md https://github.com/github/gh-ost/blob/master/doc/why-triggerless.md]
+ 行のコピーは止められても、トリガーは止められないので、primary が重いときも動き続けるです。
+  トリガーを止めると、変更が失われ、データが正しくなくなるためです。
+  出典: [why-triggerless.md https://github.com/github/gh-ost/blob/master/doc/why-triggerless.md]
+ ROW 形式のレプリケーションでは、replica でトリガーが動かないので、replica で試すこともできなかったです。
+  出典: [why-triggerless.md https://github.com/github/gh-ost/blob/master/doc/why-triggerless.md]
+ gh-ost が公開された時期は、GitHub のブログがリダイレクトで取れず、わからないです。
+
+条件と制約
+ MySQL 5.7 以降と、ROW 形式で binlog_row_image が FULL の binlog が要るです。
+  出典: [requirements-and-limitations.md https://github.com/github/gh-ost/blob/master/doc/requirements-and-limitations.md]
+ 外部キーとトリガーのあるテーブルには、使えないです。
+  出典: [requirements-and-limitations.md https://github.com/github/gh-ost/blob/master/doc/requirements-and-limitations.md]
+ 変更の前後で、NULL を含まない PRIMARY KEY か UNIQUE KEY が共通していなければならないです。
+  出典: [requirements-and-limitations.md https://github.com/github/gh-ost/blob/master/doc/requirements-and-limitations.md]
+ 暗号化された binlog と、ALTER TABLE ... RENAME TO は扱えないです。
+  出典: [requirements-and-limitations.md https://github.com/github/gh-ost/blob/master/doc/requirements-and-limitations.md]
+
+わからないこと
+ Findy の記事には、実行中に同じテーブルへ足したインデックスが、cut-over のあとに消えたと書かれていたです。
+  記事は、gh-ost が行の変更(RowsEvent)は当て、DDL が記録される QueryEvent は読み飛ばすためだと説明していたです。
+  公式の文書は、当てるのは DML のイベントだと書くだけで、DDL のイベントをどう扱うかには触れていなかったです。
+  なので、この説明は記事の側の説明で、公式の文書では確かめられていないです。
+  出典: [gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話 https://tech.findy.co.jp/entry/2026/11/27/070000]
+
+似た概念との違い
+ MySQL のオンライン DDL(INSTANT / INPLACE / COPY)は、MySQL の中で定義を変える仕組みです。
+  gh-ost は、MySQL の外から、写しを作って入れ替える道具です。
+  オンライン DDL の側は、まだ公式の文書を当たっていないです。
+ pt-online-schema-change は、同じくゴーストテーブルを作るですが、変更を写すのにトリガーを使うです。
+  出典: [why-triggerless.md https://github.com/github/gh-ost/blob/master/doc/why-triggerless.md]
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
