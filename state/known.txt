@@ -19,6 +19,7 @@ Sizzle
 slop
 SRP
 test oracle
+TPM
 use-after-free
 ダークファクトリー
 ハーネス
