@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:07:17.857Z",
+  "updatedAt": "2026-12-02T22:37:17.313Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,26 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はてなブックマークって代表作ないよね？",
+      "url": "https://anond.hatelabo.jp/20261202173105",
+      "published": "2026-12-02T09:21:46.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-02T22:37:17.313Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GooseとRust・C++の違いとは？メモリ管理・処理速度・安全性を比較",
+      "url": "https://paiza.jp/works/knowledge/article-goose-rust-kn",
+      "published": "2026-12-02T02:48:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T22:37:17.313Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,26 +582,6 @@
       "url": "https://note.com/profkoichirito/n/n9a424deffb7e",
       "published": "2026-12-02T04:54:00.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-02T07:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【レビュー】 実家に本格オーディオをセッティングしたが使われなかったので、マランツ「MODEL M1」を買ってみた",
-      "url": "https://av.watch.impress.co.jp/docs/review/review/2157565.html",
-      "published": "2026-12-02T03:27:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T07:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "published": "2026-12-02T05:13:24.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-02T07:07:20.231Z",
       "offered": true
     }
