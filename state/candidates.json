@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:37:19.389Z",
+  "updatedAt": "2026-12-02T04:07:17.701Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "published": "2026-11-30T20:44:54.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-02T04:07:17.701Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS Context is now generally available - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "published": "2026-12-01T17:59:51.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T04:07:17.701Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ITエンジニア求人の10年 職種と年収の変化 2026年版 - Forkwell 記事",
+      "url": "https://jobs.forkwell.com/medias/engineer-job-trends-2026",
+      "published": "2026-11-30T11:16:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-02T04:07:17.701Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html",
+      "published": "2026-12-01T21:21:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T04:07:17.701Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "みんなどこへ通ってる？ どこから通勤してる？ 一目でわかる「通勤流出入マップ」／市区町村を選ぶと流入・流出を矢印で表示、通学版も【やじうまの杜】",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160706.html",
       "published": "2026-12-01T22:58:45.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-01T13:03:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +186,7 @@
       "published": "2026-12-02T02:36:30.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +196,7 @@
       "published": "2026-12-02T00:06:19.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-02T03:37:19.389Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-01T10:29:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-01T22:37:25.993Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる",
-      "url": "https://gigazine.net/news/20261201-meltype/",
-      "published": "2026-12-01T14:41:29.000Z",
-      "bookmarks": 21,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YAPC::Tokyo 2026で作ったものの話と当日あたりの話 #yapcjapan - にゃんこめも",
-      "url": "https://nyanco15.hatenablog.jp/entry/2026/12/01/213555",
-      "published": "2026-12-01T12:57:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon EBS now supports multi-Availability Zone volumes - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/",
-      "published": "2026-12-01T05:54:41.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "published": "2026-12-01T03:57:03.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
     }
   ]
