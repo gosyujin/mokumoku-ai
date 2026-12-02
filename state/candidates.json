@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:07:15.372Z",
+  "updatedAt": "2026-12-02T00:37:15.943Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,26 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
+      "published": "2026-12-02T00:11:30.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-02T00:37:15.943Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "XR Kaigi 2026 - 3DGS ＆ XGRIDS - 基礎 &応用術 v2 | ドクセル",
+      "url": "https://www.docswell.com/s/lileaLab/K6NXY9-261201",
+      "published": "2026-12-01T10:17:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T00:37:15.943Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "url": "https://blog.nishimu.land/entry/2026/11/28/140708",
       "published": "2026-12-01T08:00:03.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-01T10:07:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ESP32-S3をeSIMにするファームウェア「esp32-euicc」 - FabScene（ファブシーン）",
-      "url": "https://fabscene.com/new/make/esp32-euicc-esp32-s3-esim-firmware/",
-      "published": "2026-12-01T03:19:18.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T10:07:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
-      "published": "2026-12-01T01:45:17.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-01T10:07:17.875Z",
       "offered": true
     }

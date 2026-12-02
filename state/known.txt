@@ -2,6 +2,7 @@ claude -p
 coverage-guided fuzzing
 eBPF
 Elicitation
+GHSA
 HOTL
 KEV
 metamorphic testing
