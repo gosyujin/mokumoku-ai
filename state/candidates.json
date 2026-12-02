@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:37:11.513Z",
+  "updatedAt": "2026-12-02T11:07:18.096Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,7 +71,7 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721",
       "published": "2026-12-02T10:07:21.000Z",
       "foundAt": "2026-12-02T10:37:11.513Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "piyolog",
@@ -135,7 +135,7 @@
       "published": "2026-12-02T00:13:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-02T10:37:11.513Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
