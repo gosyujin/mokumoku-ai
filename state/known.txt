@@ -18,6 +18,7 @@ Sizzle
 slop
 SRP
 test oracle
+use-after-free
 ダークファクトリー
 ハーネス
 ミート・プロキシ

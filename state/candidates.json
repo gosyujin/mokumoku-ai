@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:07:18.195Z",
+  "updatedAt": "2026-12-02T02:37:24.199Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,86 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】AWSのゼロ知識証明への取り組み - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-zero-knowledge-proof",
+      "published": "2026-12-02T01:58:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JetBrains at 26: Our Priorities - The JetBrains Blog",
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "published": "2026-12-01T22:59:14.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】自動推論チェックで構築する、正しさを証明可能なゼロトラスト AI エージェント - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/082023",
+      "published": "2026-12-01T23:20:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】AgentCoreをつかって統制されたエージェント検索をつくろう - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-governed-agent-search",
+      "published": "2026-12-01T23:20:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】AWSでAIの推論コストを格段に抑えよう - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-cpu-inference-cost",
+      "published": "2026-12-02T01:58:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】DynamoDB のベクトル検索はどう動いているのか (DAT441 参加レポート) - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-dynamodb-vector-search",
+      "published": "2026-12-02T01:50:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "長期低迷のHDD、AI需要で再起動 ソニーやレゾナックが大容量技術 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC170TT0X11C26A1000000/",
+      "published": "2026-12-01T22:15:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】コンピューティングサービスのプロが語る大規模推論エンジンの裏側 - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-inference-engine-tips",
+      "published": "2026-12-01T23:20:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T02:37:24.199Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -508,86 +588,6 @@
       "published": "2026-12-01T03:43:17.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-01T14:07:17.509Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "published": "2026-11-30T02:35:36.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "BS12 トゥエルビが名称変更。'27年4月から2ch体制",
-      "url": "https://av.watch.impress.co.jp/docs/news/2160871.html",
-      "published": "2026-12-01T08:01:01.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
-      "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
-      "published": "2026-12-01T10:10:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T13:37:16.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ",
-      "url": "https://japan.zdnet.com/article/35255606/",
-      "published": "2026-11-30T08:54:38.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T13:07:20.367Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
-      "url": "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/",
-      "published": "2026-12-01T06:13:53.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T13:07:20.367Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人は緯度と経度だけでは生きられない：自ら参加し、構築する住所システムへ",
-      "url": "https://worksight.substack.com/p/226",
-      "published": "2026-11-30T23:05:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T13:07:20.367Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代に人間が担う「何を実現したいか」という問い - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
-      "published": "2026-12-01T02:27:13.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T12:07:16.620Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
-      "url": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
-      "published": "2026-12-01T10:17:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T12:07:16.620Z",
       "offered": true
     }
   ]
