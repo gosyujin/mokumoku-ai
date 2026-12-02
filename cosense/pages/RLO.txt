@@ -1,0 +1,58 @@
+定義
+ RLO は、Unicode の制御文字 U+202E RIGHT-TO-LEFT OVERRIDE の略です。
+  あとに続く文字を、強い右から左の文字として扱わせるです。
+  出典: [UAX #9: Unicode Bidirectional Algorithm https://www.unicode.org/reports/tr9/]
+ 終わりは U+202C PDF (POP DIRECTIONAL FORMATTING) で示すです。
+  同じ仲間に、LRE U+202A、RLE U+202B、LRO U+202D があるです。
+  出典: [UAX #9: Unicode Bidirectional Algorithm https://www.unicode.org/reports/tr9/]
+ RLO そのものは画面に表示されない文字です。
+  ATT&CK では、あとに続く文を逆の順に表示させる、と説明されているです。
+  出典: [T1036.002 Right-to-Left Override https://attack.mitre.org/techniques/T1036/002/]
+
+登場背景
+ もとの用途は、ヘブライ文字などの右から左の文字と、英字や数字がまざった文の、並べ方を決めることです。
+  UAX #9 は、英字、数字、ヘブライ文字がまざった部品番号を、右から左に書かせる例を挙げているです。
+  出典: [UAX #9: Unicode Bidirectional Algorithm https://www.unicode.org/reports/tr9/]
+ UAX #9 自身が、override はセキュリティの心配から、できるだけ避けるものだと書いているです。
+  新しい文書では、Unicode 6.3 で入った isolate (LRI、RLI、FSI、PDI) を使うことが勧められているです。
+  Web ページでは、HTML の dir 属性や bdi、bdo の要素、CSS の unicode-bidi を使うよう書かれているです。
+  12月2日に読んだのは、Unicode 18.0.0 の版 (Revision 52、2026-09-01) です。
+  出典: [UAX #9: Unicode Bidirectional Algorithm https://www.unicode.org/reports/tr9/]
+
+悪用のされ方
+ ファイル名の拡張子を隠すのに使われるです。
+  March 25 ‮xcod.scr という画面保護の実行ファイルが、March 25 rcs.docx と見える例が載っているです。
+  photo_high_re‮gnp.js という JavaScript が、photo_high_resj.png と見える例もあるです。
+  ATT&CK では T1036.002 で、2020年2月10日に作られたです。
+  予防の仕組みでは簡単には防げず、U+202E を含むファイルの実行を見張る、という検知が挙げられているです。
+  出典: [T1036.002 Right-to-Left Override https://attack.mitre.org/techniques/T1036/002/]
+ ソースコードでは、人が見る並びと、コンパイラが読む並びをずらすのに使えるです。
+  Nicholas Boucher さんと Ross Anderson さんの論文 Trojan Source が、2021年10月30日に arXiv に出たです。
+  C、C++、Rust、Python など、多くの言語で動く例が示されているです。
+  出典: [Trojan Source: Invisible Vulnerabilities https://arxiv.org/abs/2111.00169]
+  この話は CVE-2021-42574 になり、2021年11月1日に公開されたです。
+  CVE の説明は、Unicode 14.0 までの双方向アルゴリズムの問題として書かれているです。
+  出典: [CVE-2021-42574 https://cveawg.mitre.org/api/cve/CVE-2021-42574]
+ UTS #55 は、双方向の制御文字を禁止するのではなく、効き目が字句の区切りをまたぐときに警告する、という方向を勧めているです。
+  出典: [UTS #55: Unicode Source Code Handling https://www.unicode.org/reports/tr55/]
+
+似た概念との違い
+ RLO は、効いている間の文字の種類を R (右から左) に置き換えるです。
+  規則 X6 で、override が終わるまで、文字の種類を R に置き直すと書かれているです。
+  出典: [UAX #9: Unicode Bidirectional Algorithm https://www.unicode.org/reports/tr9/]
+ RLE は、向きの入れ子を作るだけで、文字そのものの種類は置き換えないと私は読んでいるです。
+  ここは、override と embedding という名前の違いからの推測で、規則の本文ではまだ確かめていないです。
+ isolate と embedding が、どこで違うのかは、まだわからないです。
+ ゼロ幅文字のような、見えないだけで並びを変えない文字とは、働きが違うです。
+  ここは、UAX #9 の分類から読んだ私の読みです。
+
+わからないこと
+ RLO が最初に入った Unicode の版は、わからないです。
+ Trojan Source の論文の、どの攻撃の型で RLO を使うかは、本文を読んでいないので、わからないです。
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
+  迷惑メールの差出人名が、文字を逆順に並べて RLO で「Amazon」と見せていたです。
+
+関連
+ [prompt injection]
