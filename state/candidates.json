@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:37:16.197Z",
+  "updatedAt": "2026-12-02T00:07:15.372Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "教員や保育士らの「性犯罪歴」をチェックするシステムに深刻な脆弱性 作り直しへ--こども家庭庁",
+      "url": "https://japan.cnet.com/article/35255649/",
+      "published": "2026-12-01T06:14:34.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書",
+      "url": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
+      "published": "2026-12-01T22:35:25.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "published": "2026-11-30T21:39:04.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/",
+      "published": "2026-12-01T06:22:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Apache-2.0はモデルウェイトの公開に適しているのか？",
+      "url": "https://shujisado.com/2026/12/02/apache_2_0_model_weights/",
+      "published": "2026-12-01T23:37:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フジテレビ、AIで番組企画書を採点 「鉄板ネタばかり評価」から脱却 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC134Y60T11C26A0000000/",
+      "published": "2026-12-01T22:15:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "情報漏洩の楽天証券、顧客が億円単位の他社移管 新事業延期で成長に影 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/",
+      "published": "2026-12-01T22:16:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T00:07:15.372Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【ブクマ推奨】 AI時代対応版 「売上の地図」と「想起の地図」アップデート詳細解説｜池田紀行@トライバル代表",
       "url": "https://note.com/ikedanoriyuki/n/na840be877324",
       "published": "2026-12-01T03:49:45.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-01T23:37:16.197Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -518,76 +588,6 @@
       "published": "2026-12-01T01:45:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T10:07:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「綺麗なゴミ」を燃料にせよ：AI境界マトリクスの実務運用と人間の鍛え方 - サッとぶ",
-      "url": "https://kei-1010.hatenablog.com/entry/2026/11/30/133525",
-      "published": "2026-11-30T07:30:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T09:37:15.616Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プロダクトを支える 認可基盤への要求とその解決 / bakuraku_authz_introduction",
-      "url": "https://speakerdeck.com/convto/slides-75f22941-3e0e-4b77-977b-21a7c9613f98",
-      "published": "2026-11-30T11:43:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T09:37:15.616Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「学マス」をやっていることを彼女に冷笑されたので、軽い感じでいさめたら、そのままエスカレートして本当に別れることになった→結末について意見・反応さまざま",
-      "url": "https://togetter.com/li/2777118",
-      "published": "2026-12-01T01:59:08.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-01T09:07:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由 - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/01",
-      "published": "2026-12-01T03:52:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T08:37:18.374Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
-      "url": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
-      "published": "2026-12-01T04:36:02.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T08:07:18.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code のセッションを横で要約し続ける Mods を作った - ちなみに",
-      "url": "https://blog.nishimu.land/entry/2026/11/30/200331",
-      "published": "2026-12-01T01:00:04.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-01T08:07:18.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "青空文庫ビューアー（Windows・Mac）｜hamp Novel Viewer",
-      "url": "https://hamp.ai/about/novel-viewer",
-      "published": "2026-12-01T06:14:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-01T07:37:17.302Z",
       "offered": true
     }
   ]
