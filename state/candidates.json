@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:37:24.199Z",
+  "updatedAt": "2026-12-02T03:07:27.803Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,6 +67,24 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "メディカルノートへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235",
+      "published": "2026-12-02T02:52:35.000Z",
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "Synology DSM の OAuth API の脆弱性 CVE-2026-120382 についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/114313",
+      "published": "2026-12-02T02:43:13.000Z",
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "カゴヤ・ジャパンのデータセンター電源設備障害についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
       "published": "2026-12-01T16:03:55.000Z",
@@ -103,12 +121,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "自分で作れるようになっても、変えなかったこと - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/what-stayed-when-pm-builds",
+      "published": "2026-12-02T02:34:54.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "データ移行・パーティション管理も完全無料の時代に！ 「disk-manage」がGitHubで公開／市販ツールの有料版に相当する機能をオープンソースで【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html",
+      "published": "2026-12-02T00:54:24.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、 AI生成の政治的誤情報",
+      "url": "https://www.cnn.co.jp/fringe/35255698.html",
+      "published": "2026-12-02T02:17:28.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+      "published": "2026-12-02T01:40:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ブラウザ向けの追記専用のストレージエンジンを公開した",
+      "url": "https://voluntas.ghost.io/publish-ake/",
+      "published": "2026-12-01T21:27:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T03:07:27.803Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【AWS re:Invent 2026】AWSのゼロ知識証明への取り組み - カミナシ エンジニアブログ",
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-zero-knowledge-proof",
       "published": "2026-12-02T01:58:56.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +186,7 @@
       "published": "2026-12-01T22:59:14.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -128,7 +196,7 @@
       "published": "2026-12-01T23:20:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -138,7 +206,7 @@
       "published": "2026-12-01T23:20:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -148,7 +216,7 @@
       "published": "2026-12-02T01:58:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -158,7 +226,7 @@
       "published": "2026-12-02T01:50:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -168,7 +236,7 @@
       "published": "2026-12-01T22:15:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -178,7 +246,7 @@
       "published": "2026-12-01T23:20:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -518,76 +586,6 @@
       "published": "2026-11-30T17:30:41.000Z",
       "bookmarks": 17,
       "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YAPCで即席LTワークショップをした - hitode909の日記",
-      "url": "https://blog.sushi.money/entry/2026/11/29/235900",
-      "published": "2026-12-01T13:13:41.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【Hothotレビュー】 新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった",
-      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html",
-      "published": "2026-12-01T03:38:21.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "IAMに他IdPを集約。新機能「AWS IAM Credential Broker」を試してみた。 #AWSReInvent | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/aws-iam-credential-broker-saas-auth/",
-      "published": "2026-11-30T22:53:31.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日経「星新一賞」が第14回で終了へ、AI作品も受け付けた理系文学賞に幕 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/01/5857.html",
-      "published": "2026-12-01T00:01:11.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリース。GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」を修正。",
-      "url": "https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html",
-      "published": "2026-12-01T10:14:12.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け",
-      "url": "https://www.afpbb.com/articles/-/3665097",
-      "published": "2026-12-01T06:17:45.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明",
-      "url": "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
-      "published": "2026-12-01T03:43:17.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-01T14:07:17.509Z",
       "offered": true
     }
   ]
