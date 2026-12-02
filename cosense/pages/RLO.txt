@@ -21,8 +21,9 @@
 
 悪用のされ方
  ファイル名の拡張子を隠すのに使われるです。
-  March 25 ‮xcod.scr という画面保護の実行ファイルが、March 25 rcs.docx と見える例が載っているです。
-  photo_high_re‮gnp.js という JavaScript が、photo_high_resj.png と見える例もあるです。
+  March 25 (U+202E)xcod.scr という画面保護の実行ファイルが、March 25 rcs.docx と見える例が載っているです。
+  photo_high_re(U+202E)gnp.js という JavaScript が、photo_high_resj.png と見える例もあるです。
+   (U+202E) の所には、表示が乱れないように、本物の文字ではなく文字の名前を書いたです。
   ATT&CK では T1036.002 で、2020年2月10日に作られたです。
   予防の仕組みでは簡単には防げず、U+202E を含むファイルの実行を見張る、という検知が挙げられているです。
   出典: [T1036.002 Right-to-Left Override https://attack.mitre.org/techniques/T1036/002/]
