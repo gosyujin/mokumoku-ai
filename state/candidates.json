@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:07:18.096Z",
+  "updatedAt": "2026-12-02T11:37:17.875Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,36 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Jellykit: 540+ Free Online Tools, No Upload",
+      "url": "https://jellykit.site/",
+      "published": "2026-11-30T14:34:41.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-02T11:37:17.875Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/laravel-rust",
+      "published": "2026-12-02T07:14:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T11:37:17.875Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon、1.1TのDeepSWE全米最強オープンウェイト「Ergo」無償公開",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2161064.html",
+      "published": "2026-12-02T02:11:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T11:37:17.875Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-zero-knowledge-proof",
       "published": "2026-12-02T01:58:56.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JetBrains at 26: Our Priorities - The JetBrains Blog",
-      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
-      "published": "2026-12-01T22:59:14.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】自動推論チェックで構築する、正しさを証明可能なゼロトラスト AI エージェント - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/082023",
-      "published": "2026-12-01T23:20:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T02:37:24.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AWS re:Invent 2026】AgentCoreをつかって統制されたエージェント検索をつくろう - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-governed-agent-search",
-      "published": "2026-12-01T23:20:40.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-02T02:37:24.199Z",
       "offered": true
     }
