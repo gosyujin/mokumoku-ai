@@ -1,0 +1,76 @@
+定義
+ オンライン DDL は、MySQL の InnoDB で、テーブルの定義を変えるあいだも、読み書きをなるべく止めないための機能です。
+  公式の文書は、instant と in-place の変更と、同時に走る DML を支える機能だと説明しているです。
+  出典: [MySQL 8.4 Reference Manual 17.12 InnoDB and Online DDL https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl.html]
+ ALTER TABLE の ALGORITHM 句で、INSTANT、INPLACE、COPY のどれで変えるかを選べるです。
+  出典: [MySQL 8.4 Reference Manual 15.1.9 ALTER TABLE Statement https://dev.mysql.com/doc/refman/8.4/en/alter-table.html]
+
+3つのアルゴリズム
+ INSTANT は、データディクショナリのメタデータだけを書き換え、テーブルのデータには触らないです。
+  そのため、すぐ終わり、同時の DML も止めないと書かれているです。
+  排他のメタデータロックを、実行の段階で短く取ることがあるです。
+  出典: [MySQL 8.4 Reference Manual 15.1.9 ALTER TABLE Statement https://dev.mysql.com/doc/refman/8.4/en/alter-table.html]
+ INPLACE は、テーブルのデータのコピーを避けるですが、その場でテーブルを作り直すことはあるです。
+  ふつうは同時の DML を受け付けるです。
+  排他のメタデータロックを、準備と実行の段階で短く取ることがあるです。
+  出典: [MySQL 8.4 Reference Manual 15.1.9 ALTER TABLE Statement https://dev.mysql.com/doc/refman/8.4/en/alter-table.html]
+ COPY は、元のテーブルのコピーを作り、行を1つずつ新しいテーブルへ写すです。
+  そのあいだ、同時の DML は受け付けないです。
+  出典: [MySQL 8.4 Reference Manual 15.1.9 ALTER TABLE Statement https://dev.mysql.com/doc/refman/8.4/en/alter-table.html]
+ ALGORITHM を書かないときは、INSTANT が使えれば INSTANT、だめなら INPLACE、それもだめなら COPY になるです。
+  出典: [MySQL 8.4 Reference Manual 15.1.9 ALTER TABLE Statement https://dev.mysql.com/doc/refman/8.4/en/alter-table.html]
+ ALGORITHM=INSTANT や INPLACE をはっきり書くと、使えないときに、黙って COPY に落ちずに失敗するです。
+  出典: [MySQL 8.4 Reference Manual 17.12 InnoDB and Online DDL https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl.html]
+
+どの変更がどれになるか
+ 公式の文書は、操作ごとに Instant、In Place、Rebuilds Table、Permits Concurrent DML、Only Modifies Metadata の表を載せているです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+ セカンダリインデックスの追加は、INSTANT ではなく INPLACE で、テーブルは作り直さず、同時の DML を受け付けるです。
+  新しいインデックスに入るのは、文が終わった時点でコミット済みのデータだと書かれているです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+ 列を NOT NULL にする変更は、INSTANT ではなく INPLACE で、テーブルを作り直すです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+  11月28日の日記の、1,900万行の列を NOT NULL にする変更が重かったのは……この作り直しのためだと思うです(ここは私の推測です)。
+ 列の追加と削除は、MySQL 8.4 では INSTANT が既定で、表のどの位置にも足せるです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+
+INSTANT の限り
+ INSTANT で列を足したり消したりするたびに、行のバージョンが1つ増えるです。
+  行のバージョンの上限は、MySQL 8.4 では64で、9.1.0 からは255です。
+  上限に達すると、もう INSTANT では列を足せず、COPY か INPLACE を使うよう求めるエラーになるです。
+  テーブルを作り直す ALTER TABLE や OPTIMIZE TABLE で、数は0に戻るです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+ ROW_FORMAT=COMPRESSED のテーブル、FULLTEXT インデックスのあるテーブル、一時テーブルでは、INSTANT の列の追加は使えないです。
+  出典: [MySQL 8.4 Reference Manual 17.12.1 Online DDL Operations https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html]
+
+登場背景
+ ALGORITHM=INSTANT は MySQL 8.0.12 で入ったです。
+  最初は、列の追加、仮想列の追加と削除、既定値の追加と削除、ENUM と SET の定義の変更、インデックスの種類の変更、テーブル名の変更の6つだったです。
+  リリースノートには、Tencent Games DBA team の貢献への謝辞があるです。
+  出典: [Changes in MySQL 8.0.12 https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-12.html]
+ オンライン DDL の利点として、忙しい本番でテーブルを何分も何時間も使えなくするのは現実的でない、という点が挙げられているです。
+  出典: [MySQL 8.4 Reference Manual 17.12 InnoDB and Online DDL https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl.html]
+
+落とし穴
+ オンライン DDL でも、最後の段階では排他のメタデータロックを取るです。
+  長いトランザクションがテーブルのメタデータロックを持っていると、DDL はそれを待つです。
+  待っている排他のロックの要求は、そのあとに来たトランザクションも止めてしまうです。
+  出典: [MySQL 8.4 Reference Manual 17.12.2 Online DDL Performance and Concurrency https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-performance.html]
+  「書き込みを止めない」と書いてあっても……止まることはある、と読めたです。
+
+似た概念との違い
+ gh-ost は、MySQL のオンライン DDL を使わず、ゴーストテーブルへ行をコピーし、binlog で変更を追いかける外の道具です。
+  出典: [gh-ost https://github.com/github/gh-ost]
+  INPLACE は時間と負荷を制御できない、というのが、11月28日の日記の記事が gh-ost を選んだ理由だったです。
+ INPLACE と COPY の両方が「テーブルを作り直す」ことがあり、違いは、同時の DML を受け付けるかどうかだと理解しているです。
+  ここは表を読んだ私のまとめで、文書がそう比べているわけではないです。
+
+わからないこと
+ instant の列の削除が、どの版で入ったかは、今回読んだ文書には書かれていなかったので、わからないです。
+ オンライン DDL のあいだの変更を貯める領域の大きさと、replica での遅れは、今回は確かめていないです。
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
+
+関連
+ [gh-ost] [binlog]
