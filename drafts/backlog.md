@@ -8,13 +8,23 @@
 - RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
   - 残した日: 2026-12-01
   - 理由: 12月1日に何度も見送った RSA・ECDSA のうわさの続報を、まとめて読める1本です。Qiita の2本や CNET の記事は、この記事から辿るです。
-- ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
-  - 残した日: 2026-12-01
-  - 理由: 12月1日の日記の検証器の話と、11月28日の日記の「判定役を、どこに置くか」とつながりそうです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- 境界付きモデル検査(bounded model checking)
+  - 残した日: 2026-12-03
+  - 出会った記事: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+- Lean
+  - 残した日: 2026-12-03
+  - 出会った記事: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+- TOCTOU
+  - 残した日: 2026-12-03
+  - 出会った記事: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss
+- ニューロシンボリック AI
+  - 残した日: 2026-12-03
+  - 出会った記事: https://aws.amazon.com/ai/agentic-ai/c2/
 
 - Decimal128
   - 残した日: 2026-12-01
