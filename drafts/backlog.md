@@ -16,9 +16,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GSI(Global Secondary Index)
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
 - PITR(Point-in-Time Recovery)
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html

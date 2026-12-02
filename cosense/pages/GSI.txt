@@ -1,0 +1,75 @@
+定義
+ GSI(Global Secondary Index)は、Amazon DynamoDB のセカンダリインデックスの1つです。
+  元のテーブル(ベーステーブル)とは別のパーティションキーとソートキーで、同じデータを並べ直したものです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+ 「global」と呼ばれるのは、インデックスへの問い合わせが、テーブルの全部のパーティションにまたがるからだと書かれているです。
+  GSI は、ベーステーブルとは別のパーティションの空間に置かれ、別に伸び縮みするです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+ 1つのテーブルに、GSI は既定の上限で20個まで作れるです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+
+登場背景
+ DynamoDB は、主キーを指定すると速く読めるですが、キーでない属性で探すと Scan になるです。
+  文書の例は、ゲームの点数の表を、ユーザーではなくゲームの名前で引きたい場面です。
+  データが増えるほど、Scan は遅く、効率が悪くなると書かれているです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ GSI を作ると、キーでない属性を新しいキーにして、Query で引けるようになるです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+
+仕組み
+ GSI のキーは、ベーステーブルの最上位の String、Number、Binary の属性から選ぶです。
+  ソートキーは省けるです。
+  GSI のキーの値は、ベーステーブルと違って、一意でなくてよいです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ インデックスに写す属性(プロジェクション)は、KEYS_ONLY、INCLUDE、ALL の3つから選ぶです。
+  ベーステーブルの主キーは、いつも写されるです。
+  GSI への問い合わせは、写していない属性をベーステーブルから取ってこられないです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ GSI のキーの属性を持たない項目は、インデックスに写されないです。
+  文書の例では、TopScore の無い項目は、テーブルには4件あっても、インデックスでは3件しか返らないです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ GSI には GetItem や BatchGetItem は使えず、Query と Scan で読むです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+
+結果整合性
+ テーブルに書き込むと、GSI は非同期に、結果整合性のモデルで更新されるです。
+  アプリケーションが、インデックスに直接書くことはないです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ ふつうは1秒に満たない間に反映されるですが、まれな障害では、もっと遅れることがあると書かれているです。
+  そのため、GSI への問い合わせが古い結果を返す場合に備えるよう、文書は求めているです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ GSI への問い合わせは、結果整合性の読み取りだけで、強い整合性は選べないです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+ ExtendDB が GSI の反映をわざと10ミリ秒遅らせるのは、この「すぐには反映されない」ふるまいに合わせるためだったです。
+  10ミリ秒という値は ExtendDB の側の決めごとで、DynamoDB の文書にある数値ではないです。
+  出典: [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+
+書き込みの容量と、スロットリング
+ プロビジョンドのテーブルでは、GSI に、ベーステーブルとは別の読み書きの容量を決めるです。
+  テーブルへの書き込みで GSI が更新されると、その分は GSI の書き込み容量から引かれるです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ GSI の書き込み容量が足りないと、ベーステーブルへの書き込みまでスロットリングされるです。
+  文書は、GSI の書き込み容量を、ベーステーブルと同じか、それより大きくするよう勧めているです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ インデックスのキーの値が A から B に変わる更新は、古い項目の削除と新しい項目の書き込みで、2回の書き込みになるです。
+  出典: [Using Global Secondary Indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html]
+ 非同期で反映されるのに、容量が足りないと元の書き込みが止まる……裏の写しが、表の書き込みを押し返す形だと読めたです。
+  ここは私の読みです。
+
+似た概念との違い
+ LSI(Local Secondary Index)は、ベーステーブルと同じパーティションキーで、ソートキーだけを変えるインデックスです。
+  LSI は、テーブルを作るときにしか作れず、あとから足したり消したりできないです。
+  GSI は、あとから足すことも、消すこともできるです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+ LSI は、強い整合性の読み取りを選べ、写していない属性もテーブルから取ってこられるです。
+  LSI は、パーティションキーの値ごとに、合わせて 10 GB までという制限があるです。
+  LSI は、1つのテーブルに5個までです。
+  出典: [Improving data access with secondary indexes in DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html]
+ RDB のふつうのインデックスとの違いは、今回は確かめていないので、わからないです。
+
+わからないこと
+ GSI が DynamoDB に入った時期は、今回読んだ文書には書かれていなかったので、わからないです。
+ 非同期の反映が、内部でどう実装されているかは、文書に書かれていないので、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
