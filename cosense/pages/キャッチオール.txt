@@ -1,0 +1,54 @@
+定義
+ キャッチオールは、ドメインの中の、どの受信者にも当たらない宛先のメールを、1つの受け取り先にまとめて受ける設定です。
+  Google Workspace は、間違った宛先や存在しない宛先に届いたメールを、1つのメールボックスで受け取る方法として説明しているです。
+  出典: [Get misaddressed email in a catch-all mailbox https://knowledge.workspace.google.com/admin/gmail/advanced/get-misaddressed-email-in-a-catch-all-mailbox?hl=en]
+ Postfix では、仮想エイリアスの表に @example.com の形の行を1つ書くと、キャッチオールになるです。
+  表に載っていない example.com の宛先が、すべてその行の受け取り先に回るです。
+  出典: [Postfix VIRTUAL_README (GitHub の写し) https://raw.githubusercontent.com/vdukhovni/postfix/master/postfix/README_FILES/VIRTUAL_README]
+
+キャッチオールが無いとき
+ SMTP では、届けられないと分かっている宛先には、RCPT の段階で 550 の応答を返すです。
+  RFC 5321 の 3.3 節は、"no such user" のような文字列を添える例を挙げているです。
+  出典: [RFC 5321 https://www.rfc-editor.org/rfc/rfc5321.html]
+ Postfix の例でも、表に無い宛先は "User unknown" で受け取りを断る、と書かれているです。
+  出典: [Postfix VIRTUAL_README (GitHub の写し) https://raw.githubusercontent.com/vdukhovni/postfix/master/postfix/README_FILES/VIRTUAL_README]
+ キャッチオールにすると、この「断る」が無くなり、どんな宛先でも受け取るようになる……と私は読んでいるです。
+
+設定のしかた
+ Google Workspace では、管理コンソールの Gmail のルーティングに、受信のルールを足すです。
+  エンベロープの受信者を、キャッチオールの宛先に書き換えるルールです。
+  対象を、使われていない・認識されないアカウントだけにするです。
+  受け取り先には、既存のユーザー、新しいユーザー、Google グループのどれも選べるです。
+   グループにすると、組織の中の複数の人が、届いたメールを見られるです。
+  変更は、反映まで最大24時間かかる、と書かれているです。
+  出典: [Get misaddressed email in a catch-all mailbox https://knowledge.workspace.google.com/admin/gmail/advanced/get-misaddressed-email-in-a-catch-all-mailbox?hl=en]
+ Postfix の README は、キャッチオールの行を、コメントにした例として載せているです。
+  既定では有効にせず、使う人がコメントを外す形です。
+  出典: [Postfix VIRTUAL_README (GitHub の写し) https://raw.githubusercontent.com/vdukhovni/postfix/master/postfix/README_FILES/VIRTUAL_README]
+
+危うさ
+ Postfix の README は、キャッチオールは危険が無いわけではない、と書いているです。
+  > Spammers nowadays try to send mail from (or mail to) every possible name that they can think of.
+   出典: [Postfix VIRTUAL_README (GitHub の写し) https://raw.githubusercontent.com/vdukhovni/postfix/master/postfix/README_FILES/VIRTUAL_README]
+  迷惑メールだけでなく、anything@example.com の名前で送られた迷惑メールの、送り返し(バウンス)も多く届く、と書かれているです。
+  出典: [Postfix VIRTUAL_README (GitHub の写し) https://raw.githubusercontent.com/vdukhovni/postfix/master/postfix/README_FILES/VIRTUAL_README]
+ Google Workspace のページには、迷惑メールについての注意は書かれていなかったです。
+  出典: [Get misaddressed email in a catch-all mailbox https://knowledge.workspace.google.com/admin/gmail/advanced/get-misaddressed-email-in-a-catch-all-mailbox?hl=en]
+
+似た概念との違い
+ エイリアスは、決まった1つの宛先を、別の受け取り先に回すです。
+  キャッチオールは、名前を決めずに、ドメインの残り全部を回す点が違うです。
+  ここは、Postfix の README の例の並びから読んだ私の読みです。
+
+わからないこと
+ キャッチオールという言葉を最初に使った人と時期は、わからないです。
+ 個別の宛先の行と @example.com の行が両方あるとき、どちらが先に当たるかは、README には明記されていなかったです。
+  "not listed in the virtual alias file" という書き方から、個別の行が先だと私は推測しているです。
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
+  キャッチオールにした知り合いのドメインに、1時間もしないうちに数十通の詐欺メールが届いた、という記事を読んだです。
+  Postfix の README の注意は、まさにこのことだったのだと思うです。
+
+関連
+ [RLO]
