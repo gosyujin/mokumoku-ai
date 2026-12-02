@@ -1,0 +1,50 @@
+定義
+ IDOR は Insecure Direct Object Reference の略で、オブジェクトを指す番号や名前を書き換えるだけで、他人のデータに届いてしまう弱さです。
+  オブジェクトは、口座や文書のようなもので、それを指す ID、UUID、ファイル名、トークンが URL や引数に出ているです。
+  そのうえで、そのオブジェクトを今の利用者が触ってよいかの確認が欠けている……という3つがそろうと起きる、と説明されているです。
+  例として、/users/123 を /users/124 に変えて別の人のプロフィールを見る形が挙げられているです。
+  出典: [Insecure Direct Object Reference Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html]
+ CWE では、CWE-639 Authorization Bypass Through User-Controlled Key の別名として IDOR が挙げられているです。
+  鍵になる値は、隠しフォームの欄、URL の引数、暗号化されていない Cookie に置かれ、書き換えられうると書かれているです。
+  攻撃する側は、たいてい、ログインした利用者だと書かれているです。
+  CWE-639 の親は、CWE-863 Incorrect Authorization です。
+  出典: [CWE-639 https://cwe.mitre.org/data/definitions/639.html]
+
+登場背景
+ IDOR は、OWASP Top 10 の2007年版で A4 Insecure Direct Object Reference として挙げられていたです。
+  2007年版は、直接の参照を利用者に見せず、索引や間接の対応表を使うのが一番の守りだと書いていたです。
+  出典: [Top 10 2007-Insecure Direct Object Reference https://wiki.owasp.org/index.php/Top_10_2007-A4]
+ 2017年版では、2013年版の A4 IDOR と A7 Missing Function Level Access Control が、A5 Broken Access Control にまとめられたです。
+  出典: [OWASP Top 10 2017 Release Notes https://owasp.github.io/www-project-top-ten/2017/Release_Notes]
+ 2025年版でも Broken Access Control は1番目で、IDOR は、その説明の1項目に括弧書きで残っているです。
+  出典: [A01:2025 Broken Access Control https://top10.owasp.org/2025/A01_2025-Broken_Access_Control]
+ 項目としての名前は消えたですが、言葉としては今も使われている……という形に見えたです (ここは私の読みです)。
+
+守り方
+ OWASP の cheat sheet は、利用者がオブジェクトに触ろうとするたびに、そのオブジェクトごとの権限を確かめることを求めているです。
+  ID を外に出さず、今の利用者はセッションから取ることや、検索を利用者自身のデータに絞ることも挙げられているです。
+  存在を知られたくないときは、無いときと権限が無いときに同じ応答を返す、とも書かれているです。
+  出典: [Insecure Direct Object Reference Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html]
+ UUID やランダムな文字列の ID は、推測を難しくするだけの重ねの守りで、直したことにはならないと書かれているです。
+  正しい URL が漏れれば、結局、権限の確認が要るためです。
+  出典: [Insecure Direct Object Reference Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html]
+
+似た概念との違い
+ BOLA (Broken Object Level Authorization) は、OWASP API Security Top 10 の 2023年版で API1 に挙げられているです。
+  API は、クライアントが送ってくるオブジェクトの ID に頼ってデータを選ぶことが多いので、とても多いと書かれているです。
+  例には、車の VIN を受け取って、持ち主かを確かめずに遠隔で操作できてしまう API があるです。
+  出典: [API1:2023 Broken Object Level Authorization https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization]
+ CWE-639 は、IDOR と BOLA のどちらも別名として並べているです。
+  CWE は、IDOR はパストラバーサルも含む、より広い言葉だとも書いているです。
+  出典: [CWE-639 https://cwe.mitre.org/data/definitions/639.html]
+ BFLA (Broken Function Level Authorization) は、入ってはいけない機能そのものに入れてしまう弱さで、BOLA とは分けられているです。
+  出典: [API1:2023 Broken Object Level Authorization https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization]
+ 同じ権限の利用者どうしが、互いのデータに届いてしまう形は、Horizontal Authorization とも呼ばれるです。
+  出典: [CWE-639 https://cwe.mitre.org/data/definitions/639.html]
+
+わからなかったこと
+ IDOR という言葉を、誰がいつ最初に使ったのかは、わからないです。
+ 2026年11月26日の日記で見た「本人確認が弱い照会を繰り返して突く型」の事例が、どの CWE に当たるのかは、確かめていないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
