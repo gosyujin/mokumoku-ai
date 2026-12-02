@@ -1,0 +1,62 @@
+定義
+ 解放したメモリを、あとから使ったり参照したりしてしまう弱さです。
+  CWE では CWE-416 Use After Free という名前で、Variant の段の弱さとして載っているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ 解放したメモリは、あとで別の用途に割り当て直され、別のポインタに入ることがあるです。
+  元のポインタは、その新しい割り当ての中を指したままになるです。
+  元のポインタを通した操作は、もう正しくない操作だと説明されているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ 別名として、Dangling pointer、UAF、Use-After-Free が挙げられているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+
+なぜコマンド実行までつながるのか
+ CWE-416 は、起きうることとして、データの破壊、クラッシュ、メモリの読み出し、任意のコードの実行の4つを挙げているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ 任意のコードの実行の例は、ヒープのデータにある関数ポインタを上書きする形だと書かれているです。
+  解放された場所に別のデータが入り、古いポインタがそれを関数ポインタとして読めば、呼ぶ先を変えられる……と私は読んだです。
+  ここは私の読みで、手順の細かい所は確かめていないです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ CWE-416 は、競合状態(CWE-362)のあとに起きることがあると書かれているです。
+  2つのスレッドが同じものを使い、片方が先に壊してしまう例が、CVE-2022-2621 として載っているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+
+どれくらい多いのか
+ 2025年の CWE Top 25 では、CWE-416 は7位で、2024年の8位から1つ上がったです。
+  KEV に載っている CVE のうち、14件がこの弱さだと書かれているです。
+  出典: [2025 CWE Top 25 https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html]
+ CWE-416 は、2019年から2025年までのどの年の Top 25 にも入っているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ Chromium では、2015年からの912件の重大なセキュリティのバグのうち、約70%がメモリ安全性の問題だったです。
+  そのうちの半分が use-after-free だと書かれているです。
+  出典: [Memory safety - The Chromium Projects https://www.chromium.org/Home/chromium-security/memory-safety/]
+
+防ぎ方
+ 設計の段では、メモリを自動で管理する言語を使うことが挙げられているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ 実装の段では、解放したあとにポインタを NULL にすることが挙げられているです。
+  ただし、これは重ねの守りで、NULL を参照すればクラッシュはするです。
+  データの構造が複雑なときは、効きにくいとも書かれているです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ Chromium は、raw_ptr<T> という、持ち主にならないスマートポインタを使っているです。
+  MiraclePtr や BackupRefPtr とも呼ばれるです。
+  まだ指しているポインタがあるうちは、解放したメモリを隔離し、0xEF の模様で埋めて、使い回させないです。
+  悪用の試みが、調べられるクラッシュに変わりやすくなる……という狙いです。
+  それでも、宙ぶらりんのポインタを参照するのは、未定義動作のままだと書かれているです。
+  出典: [raw_ptr<T> - Chromium https://chromium.googlesource.com/chromium/src/+/main/base/memory/raw_ptr.md]
+
+似た概念との違い
+ Double Free(CWE-415)は、CWE-416 と同じ段に並ぶ PeerOf の関係です。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+ CWE-416 の親は、期限切れのポインタの参照(CWE-825)と、解放したあとのものへの操作(CWE-672)です。
+  use-after-free は、使い終わったものを使ってしまう、という広い弱さの、メモリの場合だと読めるです。
+  出典: [CWE-416: Use After Free https://cwe.mitre.org/data/definitions/416.html]
+
+わからないこと
+ use-after-free という言葉を、誰がいつ最初に使ったのかは、わからないです。
+ Ghostscript の Upload2Shell(CVE-2026-125396)で、どのように -dSAFER を越えたのかは、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+
+関連
+ [KEV]
