@@ -1,0 +1,72 @@
+定義
+ binlog は、MySQL のバイナリログ(binary log)のことです。
+  データベースへの変更を表す「イベント」を記録するファイルです。
+  テーブルを作る操作や、テーブルのデータの変更が、イベントとして入るです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+ SELECT や SHOW のような、データを変えない文は記録されないです。
+  文をすべて残したいときは、別の general query log を使う、と書かれているです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+
+何に使うか
+ 1つ目の使い道は、レプリケーションです。
+  source の binlog に記録された変更が、replica へ送られるです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+ 2つ目の使い道は、データの復旧です。
+  バックアップを戻したあと、バックアップより後に記録されたイベントを実行し直すです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+  mysqlbinlog がイベントをテキストに直し、時刻や位置で絞って、mysql に流し込むです。
+  出典: [MySQL 8.4 Reference Manual Point-in-Time Recovery Using Binary Log https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-binlog.html]
+ gh-ost は、3つ目の使い方として……binlog を読んで、コピー中の書き込みをゴーストテーブルに当てているです。
+  出典: [triggerless-design.md https://github.com/github/gh-ost/blob/master/doc/triggerless-design.md]
+
+記録の形式
+ 形式は STATEMENT、ROW、MIXED の3つです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4.1 Binary Logging Formats https://dev.mysql.com/doc/refman/8.4/en/binary-log-formats.html]
+ STATEMENT は、SQL の文そのものを記録するです。
+  MySQL のレプリケーションは、もともとこの形で始まったと書かれているです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4.1 Binary Logging Formats https://dev.mysql.com/doc/refman/8.4/en/binary-log-formats.html]
+ ROW は、1行ずつ、どう変わったかを記録するです。
+  いまの既定は ROW です。
+  出典: [MySQL 8.4 Reference Manual 7.4.4.1 Binary Logging Formats https://dev.mysql.com/doc/refman/8.4/en/binary-log-formats.html]
+  既定が ROW になったのは MySQL 5.7.7 で、リリースノートの、既定を変えた変数の一覧に binlog-format=ROW があるです。
+  出典: [Changes in MySQL 5.7.7 https://dev.mysql.com/doc/relnotes/mysql/5.7/en/news-5-7-7.html]
+ MIXED は、ふだんは STATEMENT で、決まった場合だけ ROW に切り替えるです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4.1 Binary Logging Formats https://dev.mysql.com/doc/refman/8.4/en/binary-log-formats.html]
+ binlog_format という変数そのものは、MySQL 8.0.34 で非推奨になったです。
+  出典: [MySQL 8.0 Reference Manual Binary Logging Options and Variables https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html]
+ ROW のとき、どの列まで残すかは binlog_row_image で決め、既定は full(全部の列)です。
+  ほかに minimal(変わった列と、行を見分けるのに要る列)と noblob があるです。
+  gh-ost が FULL を求めているのは、この変数のことです。
+  出典: [MySQL 8.0 Reference Manual Binary Logging Options and Variables https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html]
+
+ファイルと設定
+ MySQL 8.0 から、--log-bin を書かなくても binlog は既定で有効です。
+  データディレクトリを --initialize で手で作ったときは、既定で無効です。
+  出典: [MySQL 8.0 Reference Manual Binary Logging Options and Variables https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html]
+ ファイルは binlog.000001 のように番号が付き、起動、フラッシュ、max_binlog_size に達したときに、新しいファイルになるです。
+  1つのトランザクションはファイルをまたがないので、max_binlog_size より大きくなることがあるです。
+  ファイルの一覧は、.index のファイルに書かれるです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+ binlog が残る期間の既定は binlog_expire_logs_seconds の 2592000 秒(30日)です。
+  出典: [MySQL 8.0 Reference Manual Binary Logging Options and Variables https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html]
+ 既定の sync_binlog=1 では、書くたびにディスクへ同期するです。
+  いちばん安全で、いちばん遅い設定だと書かれているです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+ binlog_encryption を ON にすると、binlog と relay log が暗号化されるです。
+  gh-ost は、暗号化された binlog を扱えないです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+  出典: [requirements-and-limitations.md https://github.com/github/gh-ost/blob/master/doc/requirements-and-limitations.md]
+ binlog を有効にすると少し遅くなる、と書かれているです。
+  どれくらい遅くなるかの数値は、このページには無かったです。
+  出典: [MySQL 8.4 Reference Manual 7.4.4 The Binary Log https://dev.mysql.com/doc/refman/8.4/en/binary-log.html]
+
+わからないこと
+ binlog に DDL のイベントがどう記録されるか(QueryEvent など)は、まだ公式の文書で確かめていないです。
+  11月28日の日記の、インデックスが消えた件を確かめるには、ここを読む必要があると思うです。
+ Aurora MySQL の binlog の扱いは、AWS の文書を当たっていないので、わからないです。
+
+出会った記事
+ [2026年11月28日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-28.html]
+
+関連
+ [gh-ost]
