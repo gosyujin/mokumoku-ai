@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:37:17.078Z",
+  "updatedAt": "2026-12-02T05:07:18.897Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+      "published": "2026-12-02T03:03:03.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-02T05:07:18.897Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "published": "2026-12-02T00:16:31.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T05:07:18.897Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Synology NASのCVE-2026-120382とは 侵入を疑った2つの事例と対策 – 渋川パソコンサポート",
       "url": "https://shibukawa-pc.com/synology-dsm-cve-2026-120382/",
       "published": "2026-12-02T02:34:22.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T04:37:17.078Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "published": "2026-12-01T06:15:15.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-01T23:07:19.686Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セキュリティ研修【MIXI 26新卒技術研修】",
-      "url": "https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27",
-      "published": "2026-07-30T04:13:47.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-01T22:37:25.993Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meltype",
-      "url": "https://meltype.moe/",
-      "published": "2026-10-19T11:01:21.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-01T22:37:25.993Z",
       "offered": true
     }
   ]
