@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:07:27.803Z",
+  "updatedAt": "2026-12-02T03:37:19.389Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "みんなどこへ通ってる？ どこから通勤してる？ 一目でわかる「通勤流出入マップ」／市区町村を選ぶと流入・流出を矢印で表示、通学版も【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2160706.html",
+      "published": "2026-12-01T22:58:45.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-02T03:37:19.389Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今夜、『ヤバい日本の住所』を書いた元アップルのエンジニアが『マツコの知らない世界』に登場 | Dig-it [ディグ・イット]",
+      "url": "https://dig-it.media/thundervolt/article/919146/",
+      "published": "2026-12-01T13:03:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-02T03:37:19.389Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
+      "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
+      "published": "2026-12-02T02:36:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-02T03:37:19.389Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【やじうまミニレビュー】 ソニーの伝説的ヘッドフォンが7,700円で衝撃の復活!! その驚きの実力とは？",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161036.html",
+      "published": "2026-12-02T00:06:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-02T03:37:19.389Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -545,46 +585,6 @@
       "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
       "published": "2026-12-01T03:57:03.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "published": "2026-12-01T06:39:17.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI Slopは部屋着、寝グセ、寝起きの洗っていない顔｜yoko",
-      "url": "https://sizu.me/oan/posts/94t4w74a086c",
-      "published": "2026-12-01T04:57:37.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - tsuyoshi-otake/disk-manage: Windows 用ディスク CLI: パーティションをデータごとスライド (partmove) / 稼働中システムディスクを別 SSD へ複製 (ssdclone)。Rust、TLA+ 検証つき",
-      "url": "https://github.com/tsuyoshi-otake/disk-manage",
-      "published": "2026-12-01T12:31:04.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[みんなのケータイ]2026年のスマホ価格高騰が、将来新たな社会問題を生む……かもしれない",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2159274.html",
-      "published": "2026-11-30T17:30:41.000Z",
-      "bookmarks": 17,
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
     }
