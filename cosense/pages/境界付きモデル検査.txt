@@ -1,0 +1,55 @@
+定義
+ 境界付きモデル検査(bounded model checking、BMC)は、プログラムやシステムの動きを、決めた手順の数までに区切って、性質が破られる道すじが無いかを調べる手法です。
+  CBMC の文書は、プログラムの実行を、限られた数の手順までモデルにするのが基本の考え方だ、と書いているです。
+  出典: [CBMC Unwinding https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-unwinding.md]
+ 「境界」は、何手先まで調べるか、の上限のことです。
+  CBMC では、ループを中身の写しに展開し、--unwind B で、どのループも B 回までに展開を抑えるです。
+  出典: [CBMC Unwinding https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-unwinding.md]
+ 調べる問題を、論理式の充足可能性(SAT)の問題に置き換えて、汎用の SAT ソルバーに解かせるのが特徴です。
+  CBMC は、プログラムを訳した式を CNF にして、SAT ソルバーに渡す、と説明されているです。
+  出典: [CBMC Tutorial https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-tutorial.md]
+  性質が破られるときは、main から始まって、性質を破る状態で終わる、反例の道すじが出てくるです。
+  出典: [CBMC Tutorial https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-tutorial.md]
+
+登場背景
+ 境界付きモデル検査は、Armin Biere、Alessandro Cimatti、Edmund Clarke、Yunshan Zhu の1999年の論文「Symbolic Model Checking without BDDs」(TACAS'99)で生まれた、と紹介されているです。
+  出典: [Bounded Model Checking - FMV JKU https://fmv.jku.at/bmc]
+ その論文は、専用の決定手続きの代わりに、汎用の SAT ソルバーを使った点を評価されているです。
+  論文の立場では、モデル検査の目的はバグを見つけることだった、と書かれているです。
+  出典: [Bounded Model Checking - FMV JKU https://fmv.jku.at/bmc]
+ 題名の「without BDDs」は、それまでの記号的モデル検査が BDD という表し方に頼っていたことを指していると思うです。
+  BDD で何が困っていたのかは、論文の本文を読めず、わからないです。
+
+境界の外は、見ていない
+ 境界より深い道すじにあるバグは、見逃すことがあるです。
+  CBMC の文書は、もっと深い道すじが要るバグは見逃されるかもしれない、と書いているです。
+  出典: [CBMC Unwinding https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-unwinding.md]
+ 境界が足りているかは、unwinding assertions という検査で確かめるです(--unwinding-assertions)。
+  その検査が全部通れば、与えたループの上限で足りている、と書かれているです。
+  出典: [CBMC Unwinding https://github.com/diffblue/cbmc/blob/develop/doc/cprover-manual/cbmc-unwinding.md]
+ 入力の大きさにも上限を付けることがあり、通ったときの保証は、その範囲の入力すべてについてです。
+  出典: [CBMC https://diffblue.github.io/cbmc/]
+ つまり、境界の内側は全部の道すじを調べ、外側は何も言わない……という形だと理解しているです。
+
+道具の例
+ CBMC は、C と C++ のための境界付きモデル検査器です。
+  メモリの安全性(配列の範囲、ポインタの使い方)、未定義動作、利用者が書いた assertion を調べるです。
+  中の SAT ソルバーは MiniSat がもとで、Z3 などの SMT ソルバーも使えるです。
+  出典: [CBMC https://www.cprover.org/cbmc/]
+
+Project C2 での使われ方
+ AWS の Project C2 は、AI が Lean で書いた仕様と実際のコードが同じ動きをするかを、境界付きモデル検査で確かめようとする、と紹介されているです。
+  Publickey の記事は、境界付きモデル検査を「一種の幅優先探索」と説明しているです。
+  出典: [Publickey の Project C2 の記事 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html]
+ Project C2 が、何に、どれだけの境界を付けているのかは、わからないです。
+  AWS のページには、数百万通りの出来事の順序を確かめる、とだけ書かれていて、モデル検査という語は無かったです。
+  出典: [Project C2 https://aws.amazon.com/ai/agentic-ai/c2/]
+
+似た概念との違い
+ テストは、選んだ入力と順序だけを実際に動かすです。
+ 境界付きモデル検査は、境界の内側の入力と順序を、全部まとめて式にして調べるです。
+  ここは CBMC の文書から私がまとめたもので、二つを並べて書いた一次の出典は、まだ見つけていないです。
+ BDD を使う記号的モデル検査や、境界を付けずに性質を証明する手法との違いは、まだ分からないです。
+
+出会った記事
+ [2026年12月3日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-03.html]

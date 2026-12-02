@@ -13,9 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 境界付きモデル検査(bounded model checking)
-  - 残した日: 2026-12-03
-  - 出会った記事: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
 - Lean
   - 残した日: 2026-12-03
   - 出会った記事: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
