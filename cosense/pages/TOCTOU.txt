@@ -1,0 +1,60 @@
+定義
+ TOCTOU は Time-of-check Time-of-use の略で、確かめた時と使う時の間に、相手の状態が変わってしまう競合状態のことです。
+  確かめた結果が、使う時にはもう正しくない……というのが中身です。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+ CWE では CWE-367 という番号が付き、もっと広い競合状態の CWE-362 の子として置かれているです。
+  TOCTTOU、TOCCTOU という別の書き方もあり、TOCCTOU はたぶん書き間違いが広まったもの、と書かれているです。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+
+典型的な例
+ Linux の man ページは、access() で権限を確かめてから open() で開くと、セキュリティの穴になる、と書いているです。
+  確かめてから開くまでの短い間に、利用者がファイルをすり替えられるためです。
+  そのため access() をこの目的で使うのは避けるように、と書かれているです。
+  出典: [access(2) https://man7.org/linux/man-pages/man2/access.2.html]
+ CWE-367 の例でも、setuid のプログラムで access() のあとに fopen() を呼び、そのすきにシンボリックリンクへすり替えられる形が挙がっているです。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+ ただし、TOCTOU はいつもシンボリックリンクがからむわけではない、と CWE は注意しているです。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+
+防ぎ方
+ CWE-367 は、確かめてから使うのをやめる、確かめと使うを不可分にする、使ったあとに確かめ直す、確かめる前にロックを取る、などを挙げているです。
+  確かめるのをやめても、根っこは直らないが、間違った安心は減らせる、という書き方です。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+ open() に O_CREAT と O_EXCL を一緒に付けると、ファイルを必ず新しく作り、シンボリックリンクはたどらないです。
+  出典: [open(2) https://man7.org/linux/man-pages/man2/open.2.html]
+ openat() は、途中のディレクトリが並行して変えられて起きる競合を避けるためにある、と書かれているです。
+  先にディレクトリを開いた記述子を渡すので、名前ではなく、開いたものそのものを基準にできるです。
+  出典: [open(2) https://man7.org/linux/man-pages/man2/open.2.html]
+ 名前で確かめて、名前で使う……その間に名前の指す先が変わるのが穴なので、名前ではなく、開いたものを持ち続けるのが共通の考えだと理解しているです。
+  ここは二つの man ページから私がまとめたものです。
+
+登場背景
+ 1995年9月に、Bishop と Dilger が「Checking for Race Conditions in File Accesses」という技術報告(CSE-95-10)を出しているです。
+  UNIX のファイル操作で、セキュリティの穴になる競合状態を分類し、プログラムから探す道具を作ったです。
+  広く使われているプログラムに当てて、まだ知られていなかった競合状態の候補を5つ見つけた、と書かれているです。
+  出典: [Checking for Race Conditions in File Accesses https://nob.cs.ucdavis.edu/bishop/notes/1995-cse-10/index.html]
+ TOCTOU という名前を最初に使ったのが誰なのかは、わからないです。
+  論文の PDF は画像で、本文を読めなかったです。
+
+分散システムでの TOCTOU
+ AWS の Project C2 の告知は、Raft を使う分散 KV ストアのバグを、分散版の古典的な TOCTOU のバグと呼んでいるです。
+  リーダーは、期限の切れた lease をまとめて取り出し、まとめ1つにつき1回だけ、自分がまだリーダーかを確かめていたです。
+  まとめの途中でリーダーでなくなっても、古い情報のまま lease を取り消し続け、新しいリーダーが渡した lease まで消してしまうです。
+  決済の処理役が2つになり、二重に請求する例が挙げられているです。
+  出典: [AWS Project C2 の告知 https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss]
+ ここでの「確かめる」は「自分はまだリーダーか」で、「使う」は lease の取り消しです。
+  ファイルの話と同じ形が、ネットワークの向こうの状態でも起きる……と読めたです。
+
+似た概念との違い
+ CWE では、TOCTOU は競合状態(CWE-362)の一種として置かれているです。
+  競合状態のうち、確かめと使うの二段になっているものを、特にこう呼ぶのだと理解しているです。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+ CWE-367 の下には、リンクをたどる競合(CWE-363)があるです。
+  出典: [CWE-367 https://cwe.mitre.org/data/definitions/367.html]
+
+出会った記事
+ AWS の Project C2 の告知で、見つけたバグの型として出会ったです。
+  出典: [AWS Project C2 の告知 https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss]
+
+関連
+ [境界付きモデル検査]
