@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:37:18.890Z",
+  "updatedAt": "2026-12-03T06:07:18.439Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,26 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントと34,039サイトを調査した裏側 / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/88109/",
+      "published": "2026-12-02T22:28:14.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-03T06:07:18.439Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-03T03:51:01.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-03T06:07:18.439Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
       "published": "2026-12-02T15:22:54.000Z",
       "bookmarks": 40,
-      "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "変化するLLM、壊れるハーネス — 品質を守るための評価と構造化",
-      "url": "https://speakerdeck.com/nrslib/llms-evolve-harnesses-break",
-      "published": "2026-12-02T06:24:39.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で",
-      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
-      "published": "2026-12-02T15:24:39.000Z",
-      "bookmarks": 11,
       "foundAt": "2026-12-02T22:07:17.857Z",
       "offered": true
     }
