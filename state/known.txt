@@ -11,6 +11,7 @@ GHSA
 GSI
 HOTL
 IDOR
+JPKI
 KEV
 Lean
 metamorphic testing

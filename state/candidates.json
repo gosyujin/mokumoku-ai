@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:37:17.113Z",
+  "updatedAt": "2026-12-03T11:07:19.424Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIヌード化アプリ」に対するEUの新禁止措置が発効される",
+      "url": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
+      "published": "2026-12-03T05:19:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T11:07:19.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Appleの審査を通過した偽アプリがApp Storeの広告で公式アプリよりも上位に表示されていたことが判明",
+      "url": "https://gigazine.net/news/20261203-app-store-fake/",
+      "published": "2026-12-03T04:30:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T11:07:19.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85593",
+      "published": "2026-12-03T10:24:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T11:07:19.424Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-02T03:16:44.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放 機能も強化",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161413.html",
-      "published": "2026-12-02T22:56:49.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-03T02:07:24.139Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し”",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
-      "published": "2026-12-02T22:34:21.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T02:07:24.139Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜヒューマノイドブームは収束に向かうのか。ロボット研究者に聞く、頭で考えて動く機械の限界 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_982/",
-      "published": "2026-12-03T01:30:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T02:07:24.139Z",
       "offered": true
     }
   ]
