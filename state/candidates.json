@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:07:20.778Z",
+  "updatedAt": "2026-12-03T12:37:17.617Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い",
+      "url": "https://gigazine.net/news/20261203-anthropic-ai-wellbeing/",
+      "published": "2026-12-03T08:47:57.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/",
+      "published": "2026-12-03T01:00:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グループ内でAI製アプリを共有できるサイトを運営して1年が経ちました - KAYAC Engineers' Blog",
+      "url": "https://techblog.kayac.com/intro-zaproom",
+      "published": "2026-12-01T22:13:44.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
+      "url": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
+      "published": "2026-12-03T05:31:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「teppay」と「モバイルSuica」はどう使い分ける？ シーン別ポイント獲得術を解説",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/03/news076.html",
+      "published": "2026-12-03T08:01:06.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "published": "2026-12-03T07:58:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる",
+      "url": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
+      "published": "2026-12-03T05:49:27.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T12:37:17.617Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
       "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
       "published": "2026-12-03T08:48:14.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T12:07:20.778Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +206,7 @@
       "published": "2026-12-03T10:24:50.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T12:07:20.778Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +216,7 @@
       "published": "2026-12-03T03:16:45.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T12:07:20.778Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +226,7 @@
       "published": "2026-12-03T05:09:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T12:07:20.778Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -516,76 +586,6 @@
       "published": "2026-12-03T03:08:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T04:37:16.195Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "効率を追い求めてきたエンジニアが、育児を通じて見つけた「場所」と「手仕事」 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_979/",
-      "published": "2026-12-03T02:24:14.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T04:07:19.430Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【やじうまミニレビュー】 Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待",
-      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html",
-      "published": "2026-12-02T21:15:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T04:07:19.430Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Run Claude on premises via AWS AI Factories",
-      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-      "published": "2026-12-03T00:10:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T03:37:23.847Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-      "published": "2026-12-02T23:36:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T03:37:23.847Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アメリカで散髪をするという冒険 - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/haircut-in-america",
-      "published": "2026-12-03T02:14:05.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-03T03:07:16.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "業務オペレーションを構造化してデジタルソリューションに落とし込むまでの型 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/five-stages-from-operations-to-software",
-      "published": "2026-12-03T02:33:57.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-03T03:07:16.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代に担当領域を越えて学んだこと。モバイルアプリエンジニアのバックエンド開発への挑戦 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261203",
-      "published": "2026-12-03T02:16:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T03:07:16.405Z",
       "offered": true
     }
   ]
