@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:07:24.139Z",
+  "updatedAt": "2026-12-03T02:37:18.648Z",
   "items": [
     {
       "feed": "publickey",
@@ -143,6 +143,76 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JR東日本アプリが“全部盛り”をやめた理由──機能の大幅削減を支えた内製チームとLean XP - Agile Journey",
+      "url": "https://agilejourney.uzabase.com/entry/2026/12/03/103000",
+      "published": "2026-12-03T01:34:52.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
+      "published": "2026-12-03T01:08:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開栓で訪問したお客さんのビルトインコンロが点火せず、20年以上前のコンロで修理不可…取替の見積りの話になりお客さんがAIで調べた結果、ウチのコンロはボッタクリ扱いに",
+      "url": "https://togetter.com/li/2777975",
+      "published": "2026-12-03T00:52:28.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
+      "published": "2026-12-02T15:35:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
+      "published": "2026-12-02T23:36:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "published": "2026-12-03T01:28:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T02:37:18.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "お前らが AI と書いた記事がクソつまらん理由。 - Qiita",
+      "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
+      "published": "2026-12-02T03:16:44.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-03T02:37:18.648Z",
       "offered": true
     },
     {
@@ -513,76 +583,6 @@
       "published": "2026-12-02T09:13:32.000Z",
       "bookmarks": 17,
       "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
-      "url": "https://www.jnsa.org/result/isms/2026/index.html",
-      "published": "2026-12-02T10:17:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T14:07:21.333Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YouTubeが「2026年の年間ヒット曲」など再生リスト18種類を公開、M!LK「好きすぎて滅！」など約900本のMVがまとめて視聴可能",
-      "url": "https://gigazine.net/news/20261202-youtube-hits-of-2026/",
-      "published": "2026-12-02T03:33:52.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T14:07:21.333Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
-      "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
-      "published": "2026-12-02T00:34:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T13:37:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【ミニレビュー】視界に情報がある生活 スマートグラス「Even G2」を7カ月使ってみた",
-      "url": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
-      "published": "2026-12-02T03:43:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T13:07:16.696Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」 AFに「距離マップ」を搭載 新フィルムシミュレーションも",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2161362.html",
-      "published": "2026-12-02T10:44:04.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-02T12:37:16.832Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "published": "2026-11-29T15:13:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T12:37:16.832Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MetaのMuse Charm: ポケットに入れて持ち歩けるAIエージェントとノートテイカー",
-      "url": "https://www.meta.com/jp/muse-charm/",
-      "published": "2026-09-24T06:57:36.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-02T12:37:16.832Z",
       "offered": true
     }
   ]
