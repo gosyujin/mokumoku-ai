@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:37:17.617Z",
+  "updatedAt": "2026-12-03T13:07:18.024Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CI ガードレールによるセキュリティシフトレフトを改めて考える | CyberAgent Developers Blog",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
+      "published": "2026-12-03T05:13:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T13:07:18.024Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "published": "2026-12-03T00:02:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T05:07:17.550Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-      "published": "2026-12-03T03:08:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T04:37:16.195Z",
       "offered": true
     }
   ]

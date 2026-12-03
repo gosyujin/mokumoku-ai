@@ -33,6 +33,7 @@ test oracle
 TOCTOU
 TPM
 use-after-free
+Verifiable Credentials
 Web Bot Auth
 WebMCP
 x402
