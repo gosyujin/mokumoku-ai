@@ -18,6 +18,7 @@ Lean
 metamorphic testing
 microVM
 mutation testing
+OSINT
 PITR
 prompt injection
 property-based testing
