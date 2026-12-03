@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:37:17.875Z",
+  "updatedAt": "2026-12-03T23:07:24.700Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
+      "published": "2026-12-03T21:36:18.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T23:07:24.700Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電話による詐欺”の対策が難しい理由",
       "url": "https://internet.watch.impress.co.jp/docs/special/2159615.html",
       "published": "2026-12-03T21:42:41.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-03T22:37:17.875Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "published": "2026-12-03T04:22:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T08:37:19.739Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データはどこに置く？ 印刷にかすれがあっても大丈夫？――JRグループの「QRきっぷ」化 気になる点をJR東日本に聞いた",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/02/news092.html",
-      "published": "2026-12-03T03:01:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T08:07:16.012Z",
       "offered": true
     }
   ]
