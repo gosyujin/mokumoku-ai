@@ -13,15 +13,16 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Lean
-  - 残した日: 2026-12-03
-  - 出会った記事: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
 - TOCTOU
   - 残した日: 2026-12-03
   - 出会った記事: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss
 - ニューロシンボリック AI
   - 残した日: 2026-12-03
   - 出会った記事: https://aws.amazon.com/ai/agentic-ai/c2/
+- Calculus of Constructions
+  - 残した日: 2026-12-03
+  - 出会った記事: https://lean-lang.org/theorem_proving_in_lean4/Introduction/
+  - メモ: Lean を掘ったときに、Lean の論理のもとになっている体系として出てきたです。
 
 - Decimal128
   - 残した日: 2026-12-01

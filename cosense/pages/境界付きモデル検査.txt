@@ -52,4 +52,5 @@ Project C2 での使われ方
  BDD を使う記号的モデル検査や、境界を付けずに性質を証明する手法との違いは、まだ分からないです。
 
 出会った記事
- [2026年12月3日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-03.html]
+ Publickey の Project C2 の記事で、AI が書いた仕様とコードを比べる手法として出会ったです。
+  出典: [Publickey の Project C2 の記事 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html]

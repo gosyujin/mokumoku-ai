@@ -1,0 +1,51 @@
+定義
+ Lean は、オープンソースのプログラミング言語で、証明支援系(proof assistant)でもあるです。
+  出典: [Lean https://lean-lang.org/]
+ Lean は、ネイティブのコードにコンパイルされる関数型言語でもあるです。
+  依存型の型システムで、仕様を書き、ソフトウェアがその仕様を満たすことを証明できる、と紹介されているです。
+  出典: [Lean https://lean-lang.org/]
+ Lean の論理は依存型理論で、帰納型つきの Calculus of Constructions の一種にもとづく、と説明されているです。
+  出典: [Theorem Proving in Lean 4 の Introduction https://lean-lang.org/theorem_proving_in_lean4/Introduction/]
+
+登場背景
+ Lean は、2013年に Leonardo de Moura が Microsoft Research(Redmond)で始めた、と書かれているです。
+  出典: [Theorem Proving in Lean 4 の Introduction https://lean-lang.org/theorem_proving_in_lean4/Introduction/]
+  Lean のリポジトリの最初のコミットは、2013年7月です。
+  出典: [About the Lean FRO https://lean-lang.org/fro/about]
+ 版は、2014年6月に Lean 0.1、2017年1月に Lean 3.0、2023年9月に Lean 4.0 が出ているです。
+  Lean 4 の開発は2018年4月に始まったです。
+  出典: [About the Lean FRO https://lean-lang.org/fro/about]
+ 2023年7月に、de Moura と Sebastian Ullrich が Lean FRO(Focused Research Organization)を作ったです。
+  出典: [About the Lean FRO https://lean-lang.org/fro/about]
+ 自動推論の道具は、力と速さのために、正しさの保証を犠牲にしがちだ、と Introduction は書いているです。
+  対話的な証明は、どの主張にも公理にもとづく証明を求める側として置かれ、Lean はその二つをつなぐことを目指しているです。
+  出典: [Theorem Proving in Lean 4 の Introduction https://lean-lang.org/theorem_proving_in_lean4/Introduction/]
+
+何を信じればよいか
+ Lean の中心の型理論は、証明の項を確かめることだけをする、小さなカーネルに実装されているです。
+  出典: [The Lean Language Reference https://lean-lang.org/doc/reference/latest/]
+ エディタで証明が通った印は、カーネルがその定理の証明を受け入れた、という意味です。
+  ただ、依存しているものの中の sorry(証明の穴)までは、その印では分からないです。
+  依存先の穴や、独自に足した公理は、#print axioms で調べるです。
+  出典: [Validating a Lean Proof https://lean-lang.org/doc/reference/latest/ValidatingProofs/]
+ 悪意のある証明まで疑う場面では、lean4lean や nanoda など、別に書かれた複数のカーネルで確かめ直す手順が案内されているです。
+  出典: [Validating a Lean Proof https://lean-lang.org/doc/reference/latest/ValidatingProofs/]
+ Lean が保証できるのは、その文が証明されたことまでで、その文が意図した文かどうかは保証できない、と書かれているです。
+  出典: [Validating a Lean Proof https://lean-lang.org/doc/reference/latest/ValidatingProofs/]
+  仕様そのものの間違いは、Lean の外で、人が確かめるしかない……ということだと理解しているです。
+
+Project C2 での使われ方
+ AWS の Project C2 では、AI エージェントが、コード、文書、顧客の期待から本来の動作を割り出し、Lean で書き表す、と紹介されているです。
+  そのうえで、Lean の仕様と実際のコードの動きを、境界付きモデル検査で比べるです。
+  出典: [Publickey の Project C2 の記事 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html]
+ Project C2 の Lean の仕様が、Lean のカーネルで何かを証明しているのか、仕様を書く言葉として使っているだけなのかは、わからないです。
+
+似た概念との違い
+ 境界付きモデル検査は、決めた手順の数の内側を、全部まとめて SAT ソルバーで調べるです。
+ Lean の証明は、境界を付けずに、すべての場合について成り立つことを示すものだと理解しているです。
+  ここは二つの文書から私がまとめたもので、二つを並べて書いた一次の出典は、まだ見つけていないです。
+ Coq(Rocq)や Isabelle のような、ほかの証明支援系との違いは、まだ調べていないです。
+
+出会った記事
+ Publickey の Project C2 の記事で、AI エージェントが仕様を書く言語として出会ったです。
+  出典: [Publickey の Project C2 の記事 https://www.publickey1.jp/blog/26/awsproject_c2ailean.html]
