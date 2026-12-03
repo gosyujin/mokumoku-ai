@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:37:19.739Z",
+  "updatedAt": "2026-12-03T09:07:19.054Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,26 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
+      "published": "2026-12-03T02:12:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T09:07:19.054Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "published": "2026-12-03T03:05:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T09:07:19.054Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://laravel.com/go",
       "published": "2026-12-02T21:17:54.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog",
-      "url": "https://tech.smarthr.jp/entry/2026/12/02/170145",
-      "published": "2026-12-02T22:25:15.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
-      "published": "2026-12-02T20:34:31.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-03T00:37:15.358Z",
       "offered": true
     }
