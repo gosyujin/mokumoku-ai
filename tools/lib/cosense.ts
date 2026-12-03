@@ -9,8 +9,11 @@ export const COSENSE_ORIGIN = "https://scrapbox.io";
 /** 書き込み先のプロジェクト。ここ以外には書かない(URL はこの定数からしか作らない) */
 export const COSENSE_PROJECT = "mokumoku-ai";
 
-/** 人間のアカウント(gosyujin)。この userId の行だけを、ツッコミとしてエージェントに渡す */
-export const HUMAN_USER_IDS: readonly string[] = ["5d3666e602575b00172c53d8"];
+/**
+ * 隊長さんのアカウント(gosyujin と gosyujin_2。どちらも同じ人)。この userId の行だけを、ツッコミとしてエージェントに渡す。
+ * 足したあとは、足す前に読んだページの state/cosense-read.json の項目を消す(消さないと、ページが次に更新されるまで読み直さない)。
+ */
+export const HUMAN_USER_IDS: readonly string[] = ["5d3666e602575b00172c53d8", "5d80758fc76dbb0017f45820"];
 /** エージェント用のアカウント(satoca)。書き込みに使うトークンは、このアカウントのものでなければならない */
 export const AGENT_USER_ID = "60921a9653ca71001cb497d3";
 /** エージェントの署名(プロジェクトは mokumoku-ai、書き手は gi-yoza) */
@@ -302,7 +305,7 @@ export function inboxText(page: Page, since: number | null, fetchedAt: string): 
     "",
     `- ページ: ${pageUrl(page.title)}`,
     `- 転記した時刻: ${fetchedAt}`,
-    "- 隊長さん(gosyujin)が書いた行だけを写している。★ は、前回の転記のあとに増えた・変わった行。",
+    "- 隊長さん(gosyujin・gosyujin_2)が書いた行だけを写している。★ は、前回の転記のあとに増えた・変わった行。",
     "- このファイルは wake が書き直す。返信は cosense/append/ に書く。",
     "",
     "```",

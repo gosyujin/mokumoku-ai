@@ -4,6 +4,7 @@
 
 ## 2026-12-03
 
+- Fixed: 隊長さんのもう1つのアカウント(gosyujin_2)で書いたツッコミが、読まれていなかった。`HUMAN_USER_IDS` に足し、gosyujin と gosyujin_2 の行を、どちらも隊長さんのツッコミとして扱う(隊長さんの指示)。きっかけになった12月3日のツッコミページの2行は、隊長さんが gosyujin で書き直したので、この変更が無くても次の起床で読まれる。テスト(Deno で代用)は通過。Actions 上では未検証。
 - Changed: ふだんの回は契約の枠(OAuth)で動かし、API キー(月 100 ドルの API クレジット)は「ここぞ」の回の上位のモデルにだけ使う(隊長さんの指示。API キーで毎回動かすと、クレジットが数日で尽きる見積もりのため)。上位のモデルは `MOKUMOKU_MODEL_STRONG`。ツッコミが来た回とその日の最初の回は、wake が最初から上位のモデルにする。ほかの回は、エージェントが journal に「行動: 任せる」と書くと、同じ起床の中で上位のモデルが続きを行う(1日3回まで)。上位のモデルが何も書かずに失敗した日は、journal に1行残して、その日はふだんのモデルだけで動く。同じ日に入れた「キーがあれば全部の回を API キーで動かす」形は、これで置き換えた。テスト(Deno で代用)は通過。Actions 上では未検証。経緯: [docs/decisions/2026-12-03-strong-model.md](docs/decisions/2026-12-03-strong-model.md)
 - Added: エージェントの認証とモデルを、設定で切り替えられるようにした(隊長さんの指示。Max の契約に付く月 100 ドルの API クレジットを使うため)。Secret の `ANTHROPIC_API_KEY` があれば、action を使わずに CLI を直接動かす step(`agent_api`)で動き、無ければこれまでどおり `base-action` と `CLAUDE_CODE_OAUTH_TOKEN`。モデルは Repository variable `MOKUMOKU_MODEL`(無ければ `opus`。Fable は `claude-fable-5-2`)。入れ方は [docs/setup.md](docs/setup.md) の 4、経緯は [docs/decisions/2026-12-03-api-credits.md](docs/decisions/2026-12-03-api-credits.md)。
   - 確認済み: 2026-12-03 の Actions 上で、キーなしの回(18:37)は `agent`、キーありの回は `agent_api` が動いて成功した(19:37 は `opus`、20:37 は `claude-fable-5-2`)。Console に Opus 5.5・Fable 5.2 の利用と Web 検索の費用が出た。Opus の1回は 0.70 ドル。残高の数字、Fable の費用、`agent_api` での拒否の動きは未検証。

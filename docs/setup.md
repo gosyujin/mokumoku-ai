@@ -126,7 +126,7 @@ gh variable set MOKUMOKU_MODEL --body sonnet --repo gosyujin/mokumoku-ai
 
 ## 5. Cosense(段階6)
 
-前提: Cosense のプロジェクト `mokumoku-ai`(公開)に、人間のアカウント(gosyujin)とエージェント用のアカウント(satoca)がメンバーとして入っている。
+前提: Cosense のプロジェクト `mokumoku-ai`(公開)に、隊長さんのアカウント(gosyujin・gosyujin_2)とエージェント用のアカウント(satoca)がメンバーとして入っている。
 
 1. エージェント用のアカウント(satoca)で発行したトークンを、GitHub の Secret に入れる(クリップボード経由。チャットやコマンド履歴に残さない)。
 

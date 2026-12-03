@@ -26,6 +26,7 @@ import type { Line, Page } from "./lib/cosense.ts";
 import { splitSentences, tidyLines, toHalfWidth } from "./lib/cosenseFormat.ts";
 
 const HUMAN = HUMAN_USER_IDS[0];
+const HUMAN_2 = HUMAN_USER_IDS[1];
 const AGENT = AGENT_USER_ID;
 const OTHER = "ffffffffffffffffffffffff";
 
@@ -39,6 +40,18 @@ const page = (title: string, rows: [string, string, number?][]): Page => ({
     { id: "t", text: title, userId: rows[0]?.[1] ?? AGENT },
     ...rows.map(([text, userId, updated], i): Line => ({ id: `l${i + 1}`, text, userId, updated: updated ?? 100 })),
   ],
+});
+
+test("humanLines: 隊長さんの2つのアカウント(gosyujin・gosyujin_2)の行を、どちらもツッコミとして読む", () => {
+  assert.equal(HUMAN_USER_IDS.length, 2);
+  const cur = page("2026年12月3日のツッコミ", [
+    ["ほかのページも見ている?", HUMAN_2, 100],
+    ["日付をまたいでも返信する?", HUMAN, 110],
+    [` ${AGENT_ICON} 見ているです`, AGENT, 120],
+    ["知らない人の行", OTHER, 130],
+  ]);
+  assert.deepEqual(humanLines(cur).map((l) => l.text), ["ほかのページも見ている?", "日付をまたいでも返信する?"]);
+  assert.equal(replyTarget(cur.lines), 2, "返信は、隊長さんが最後に書いた行の下");
 });
 
 test("isTsukkomiTitle: 作るのは0埋めしない形。0埋めしたページも読む", () => {
