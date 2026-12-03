@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:07:16.590Z",
+  "updatedAt": "2026-12-03T10:37:17.113Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
+      "url": "https://anond.hatelabo.jp/20261203141652",
+      "published": "2026-12-03T05:26:35.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-03T10:37:17.113Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenMono · The open source mono font",
+      "url": "https://openmono.com/",
+      "published": "2026-12-02T02:36:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T10:37:17.113Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "狙われ続けるVPNをやめて「ゼロトラスト」へ。Cloudflare Oneとリモートアクセス専用ルータを組み合わせ、中小企業向けに低価格の安全な社内アクセスサービスを提供開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000027.000152742.html",
+      "published": "2026-12-02T23:01:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T10:37:17.113Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
+      "url": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+      "published": "2026-12-03T03:49:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T10:37:17.113Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
       "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
       "published": "2026-12-03T08:37:10.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-03T03:34:46.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +186,7 @@
       "published": "2026-12-03T08:40:43.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +196,7 @@
       "published": "2026-12-03T05:07:59.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-03T01:30:39.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T02:07:24.139Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents",
-      "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "published": "2025-02-14T21:08:41.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-03T02:07:24.139Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Laravel Go | Laravel Blog",
-      "url": "https://laravel.com/blog/introducing-laravel-for-go",
-      "published": "2026-12-02T23:23:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS helps agents do more with your data | Amazon Web Services",
-      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "published": "2026-12-02T17:11:09.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プリンターに付属するQRコードがポルノサイトへのリンクになっていたことが判明",
-      "url": "https://gigazine.net/news/20261202-xerox-qr-code-send-users-to-porn-site/",
-      "published": "2026-12-02T08:59:04.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T01:37:19.417Z",
       "offered": true
     }
   ]
