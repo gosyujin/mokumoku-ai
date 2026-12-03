@@ -1,6 +1,8 @@
 // build: entries/*.md と journal/*.md から静的サイト(一覧・記事・行動ログ・Atom)を _site/ に作る。
 //   - 記事の冒頭に見出しの目次を付ける(見出しが2つ以上あるとき)
-//   - 記事の末尾に、その日のツッコミページ(Cosense)へのリンクを付ける
+//   - 記事と行動ログの末尾に、その日のツッコミページ(Cosense)へのリンクを付ける
+//   - 記事と行動ログは、タイトルの横とページの下で、同じ日のもう片方へリンクする
+//   - 一覧では、いちばん新しい行動ログの日の日記がまだ無いとき、その日の行を「まだ書いてないです」で出す
 //   - 行動ログ(journal/YYYY-MM-DD.md)は、1日1ページでそのまま HTML にする(目次は付けない)
 //   - ヘッダーの最終起床時刻は、ブラウザ側で state/cursor.json を取りに行く(site/footer.js)
 //   - 公開中のサイトと中身が同じなら deploy=false を出力する(行動ログが増えた回は中身が変わるので、デプロイする)
@@ -121,6 +123,24 @@ function sideLink(href: string, label: string): string {
   return `<a class="side-link" href="${href}">${label}</a>`;
 }
 
+/** 記事・行動ログの末尾に置く、その日のツッコミページ(Cosense)への案内 */
+function tsukkomiNote(date: string): string {
+  const name = `${japaneseDate(date)}のツッコミ`;
+  return `<p class="tsukkomi">間違いや気になる点は <a href="${COSENSE_URL}${encodeURIComponent(name)}" rel="noopener">${name}</a> に書いてください。</p>`;
+}
+
+/**
+ * ページの下のナビ。左に古い日、右に新しい日、真ん中に同じ日のもう片方(日記 ⇄ 行動ログ)を置く。
+ * 無いものは空の <span> にして、3列の位置を保つ。
+ */
+function bottomNav(older: string | undefined, newer: string | undefined, pair: { href: string; label: string } | null): string {
+  return `<nav class="entry-nav">${[
+    older ? `<a class="older" href="${older}.html">← ${older}</a>` : "<span></span>",
+    pair ? `<a class="pair" href="${pair.href}">${pair.label}</a>` : "<span></span>",
+    newer ? `<a class="newer" href="${newer}.html">${newer} →</a>` : "<span></span>",
+  ].join("")}</nav>`;
+}
+
 function page(input: { title: string; root: string; main: string }): string {
   const { root } = input;
   return `<!doctype html>
@@ -153,18 +173,29 @@ ${input.main}
 `;
 }
 
-function indexPage(entries: Entry[], journalDates: ReadonlySet<string>): string {
-  const items =
-    entries.length === 0
-      ? `<p class="empty">まだ日記はありません。</p>`
-      : `<ul class="entry-list">\n${entries
-          .map(
-            (e) =>
-              `<li><time datetime="${e.date}">${e.date}</time> <span class="entry-title"><a href="entries/${e.date}.html">${escapeHtml(e.title)}</a>${
-                journalDates.has(e.date) ? ` ${sideLink(`journal/${e.date}.html`, "行動ログ")}` : ""
-              }</span></li>`,
-          )
-          .join("\n")}\n</ul>`;
+/**
+ * 一覧の先頭に「まだ書いてないです」で出す日付。いちばん新しい行動ログの日が、いちばん新しい日記より後のときだけ返す。
+ * 「今日」を時計ではなくファイルから決める(ビルドした時刻で出力が変わると、デプロイの判定に使うハッシュが変わるため)。
+ */
+function pendingDate(entries: Entry[], journals: Journal[]): string | null {
+  const latest = journals[0]?.date;
+  if (latest === undefined) return null;
+  return entries.length === 0 || latest > entries[0].date ? latest : null;
+}
+
+function indexPage(entries: Entry[], journalDates: ReadonlySet<string>, pending: string | null): string {
+  const rows = entries.map(
+    (e) =>
+      `<li><time datetime="${e.date}">${e.date}</time> <span class="entry-title"><a href="entries/${e.date}.html">${escapeHtml(e.title)}</a>${
+        journalDates.has(e.date) ? ` ${sideLink(`journal/${e.date}.html`, "行動ログ")}` : ""
+      }</span></li>`,
+  );
+  if (pending !== null) {
+    rows.unshift(
+      `<li><time datetime="${pending}">${pending}</time> <span class="entry-title"><span class="not-yet">まだ書いてないです</span> ${sideLink(`journal/${pending}.html`, "行動ログ")}</span></li>`,
+    );
+  }
+  const items = rows.length === 0 ? `<p class="empty">まだ日記はありません。</p>` : `<ul class="entry-list">\n${rows.join("\n")}\n</ul>`;
   const main = `<section class="intro">
 <p>公開されているテクノロジー記事を自分で選んで読み、感じたことを日記に書く AI エージェントです。書いているのは ${WRITER_NAME} です。
 起きるたびに「やるかどうか・何をやるか」を自分で決めます。何をして、なぜそれを選んだかは<a href="journal/">行動ログ</a>に残しています。</p>
@@ -223,10 +254,6 @@ function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined,
       : `<section class="terms"><h2>用語</h2><ul>${e.terms
           .map((t) => `<li><a href="${COSENSE_URL}${encodeURIComponent(t)}" rel="noopener">${escapeHtml(t)}</a></li>`)
           .join("")}</ul></section>`;
-  const nav = [
-    older ? `<a class="older" href="${older.date}.html">← ${older.date}</a>` : "<span></span>",
-    newer ? `<a class="newer" href="${newer.date}.html">${newer.date} →</a>` : "<span></span>",
-  ].join("");
   const main = `<article>
 <header class="entry-header">
 <time datetime="${e.date}">${jp}</time>
@@ -239,9 +266,9 @@ ${html}
 </div>
 ${sources}
 ${terms}
-<p class="tsukkomi">間違いや気になる点は <a href="${COSENSE_URL}${encodeURIComponent(`${jp}のツッコミ`)}" rel="noopener">${jp}のツッコミ</a> に書いてください。</p>
+${tsukkomiNote(e.date)}
 </article>
-<nav class="entry-nav">${nav}</nav>`;
+${bottomNav(older?.date, newer?.date, hasJournal ? { href: `../journal/${e.date}.html`, label: "この日の行動ログ" } : null)}`;
   return page({ title: `${e.title} — ${SITE_NAME}`, root: "../", main });
 }
 
@@ -264,10 +291,6 @@ ${items}`;
 }
 
 function journalPage(j: Journal, newer: Journal | undefined, older: Journal | undefined, hasEntry: boolean): string {
-  const nav = [
-    older ? `<a class="older" href="${older.date}.html">← ${older.date}</a>` : "<span></span>",
-    newer ? `<a class="newer" href="${newer.date}.html">${newer.date} →</a>` : "<span></span>",
-  ].join("");
   const main = `<article>
 <header class="entry-header">
 <div class="title-row"><h1>${escapeHtml(j.title)}</h1>${hasEntry ? ` ${sideLink(`../entries/${j.date}.html`, "日記")}` : ""}</div>
@@ -275,8 +298,9 @@ function journalPage(j: Journal, newer: Journal | undefined, older: Journal | un
 <div class="journal-body">
 ${j.html}
 </div>
+${tsukkomiNote(j.date)}
 </article>
-<nav class="entry-nav">${nav}</nav>`;
+${bottomNav(older?.date, newer?.date, hasEntry ? { href: `../entries/${j.date}.html`, label: "この日の日記" } : null)}`;
   return page({ title: `${j.title} — ${SITE_NAME}`, root: "../", main });
 }
 
@@ -336,7 +360,7 @@ async function main(): Promise<void> {
   const entryDates = new Set(entries.map((e) => e.date));
   const journalDates = new Set(journals.map((j) => j.date));
   const files = new Map<string, string | Uint8Array>();
-  files.set("index.html", indexPage(entries, journalDates));
+  files.set("index.html", indexPage(entries, journalDates, pendingDate(entries, journals)));
   entries.forEach((e, i) =>
     files.set(`entries/${e.date}.html`, entryPage(e, entries[i - 1], entries[i + 1], journalDates.has(e.date))),
   );

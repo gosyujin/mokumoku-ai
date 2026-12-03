@@ -170,6 +170,11 @@ li > ol {
   white-space: nowrap;
 }
 
+/* 一覧で、日記がまだ無い日のタイトルの代わりに出す文言 */
+.not-yet {
+  color: var(--muted);
+}
+
 /* 行動ログ: 箇条書きが長く続くので、日記の本文より少し詰める */
 .journal-body {
   font-size: 0.9rem;
@@ -260,11 +265,16 @@ hr {
   margin: 2rem 0;
 }
 
+/* ページの下のナビ: 左に古い日、真ん中に同じ日のもう片方(日記 ⇄ 行動ログ)、右に新しい日 */
 .entry-nav {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   gap: 1rem;
   font-size: 0.875rem;
+}
+
+.entry-nav .newer {
+  text-align: right;
 }
 
 .site-footer {
