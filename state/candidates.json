@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:07:24.700Z",
+  "updatedAt": "2026-12-03T23:37:37.965Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,26 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161417.html",
+      "published": "2026-12-03T02:26:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-03T23:37:37.965Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "published": "2026-12-03T00:23:51.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T23:37:37.965Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "title": "【ホラー】VRChatをやってもいないのにBOOTHにVRChat対応AI商品を出したら…｜せちろー",
       "url": "https://note.com/sechiro_vrc/n/nd2d0aef07cfc",
       "published": "2026-12-02T13:32:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T08:37:19.739Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ",
-      "url": "https://gigazine.net/news/20261203-post-quantum-cryptography/",
-      "published": "2026-12-03T03:10:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T08:37:19.739Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "published": "2026-12-03T04:22:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T08:37:19.739Z",
       "offered": true

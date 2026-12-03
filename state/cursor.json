@@ -1,8 +1,8 @@
 {
-  "lastBeat": "2026-12-03T23:07:24.700Z",
+  "lastBeat": "2026-12-03T23:37:37.965Z",
   "elapsedMinutes": 30,
   "trigger": "dispatch",
-  "act": true,
+  "act": false,
   "reasons": [
     {
       "kind": "feed",
