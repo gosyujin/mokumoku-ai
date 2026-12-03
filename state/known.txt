@@ -3,6 +3,7 @@ binlog
 Calculus of Constructions
 claude -p
 coverage-guided fuzzing
+Decimal128
 eBPF
 Elicitation
 gh-ost

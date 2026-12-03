@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:37:16.750Z",
+  "updatedAt": "2026-12-03T10:07:16.590Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "published": "2026-12-03T08:37:10.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-03T10:07:16.590Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+      "url": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+      "published": "2026-12-03T03:34:46.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T10:07:16.590Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/",
+      "published": "2026-12-03T08:40:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T10:07:16.590Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点 その狙いは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
+      "published": "2026-12-03T05:07:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T10:07:16.590Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-02T08:59:04.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで管理職の「やらないといけないけど、やっても価値があるわけではない仕事」を減らす - Qiita",
-      "url": "https://qiita.com/kskwtnk/items/6d759f2e4cbcaf58f381",
-      "published": "2026-12-02T20:46:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Native Languages in Next.js",
-      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
-      "published": "2026-12-02T21:32:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T01:07:17.407Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Next.js 16.5",
-      "url": "https://nextjs.org/blog/next-16-5",
-      "published": "2026-12-02T21:32:46.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T01:07:17.407Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Rust 製 Web フレームワーク Laravel Rust を試してみた",
-      "url": "https://azukiazusa.dev/blog/try-laravel-rust/",
-      "published": "2026-12-02T14:45:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T01:07:17.407Z",
       "offered": true
     }
   ]
