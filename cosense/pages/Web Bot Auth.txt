@@ -1,0 +1,64 @@
+定義
+ Web Bot Auth は、ボットや AI エージェントのような自動のクライアントが、送る HTTP の要求に署名し、サーバーが身元を確かめられるようにする仕組みです。
+  土台は、RFC 9421 の HTTP メッセージ署名です。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+ IETF の Web Bot Auth(webbotauth)という作業部会の名前でもあるです。
+  出典: [Web Bot Auth の charter https://datatracker.ietf.org/doc/charter-ietf-webbotauth/]
+
+土台の RFC 9421
+ RFC 9421(HTTP Message Signatures)は、HTTP のメッセージの選んだ部分に、署名や MAC を付けて確かめる方法を決めた文書です。
+  2024年2月に出た Standards Track の RFC で、著者は Backman(Amazon)、Richer、Sporny の3人です。
+  出典: [RFC 9421 https://www.rfc-editor.org/rfc/rfc9421.html]
+ 署名は、Signature-Input と Signature の2つのヘッダーで運ばれるです。
+  Signature-Input には、署名した部分の一覧と、created、expires、keyid、tag などのパラメーターが入るです。
+  @method、@authority、@path のように、ヘッダーではなくメッセージから取り出す部分も、署名の対象にできるです。
+  出典: [RFC 9421 https://www.rfc-editor.org/rfc/rfc9421.html]
+ 鍵をどう配るかは RFC 9421 では決めず、使う側の取り決めに任せているです。
+  出典: [RFC 9421 https://www.rfc-editor.org/rfc/rfc9421.html]
+ Web Bot Auth は、その「使う側の取り決め」の1つだと理解しているです。
+
+決まりごと
+ 2026年12月3日に読んだのは、2026年10月29日付けの -01 の Internet-Draft です。
+  著者は、Cloudflare の Thibault Meunier と、Google の Sandor Major です。
+  まだ作業中の草案で、RFC にはなっていないです。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+ 署名には、@authority か @target-uri の少なくとも1つと、signature-agent のヘッダーを含めるです。
+  created と expires は必須で、expires は created から24時間以内が勧められているです。
+  tag は web-bot-auth で、keyid は公開鍵の JWK の SHA-256 の指紋です。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+ Signature-Agent のヘッダーには、鍵を公開している https の URL を書くです。
+  鍵の一覧は JWKS の形で、/.well-known/http-message-signatures-directory に置くです。
+  確かめる側は、その一覧を取りにいくとき、リダイレクトを追わず、SSRF への備えをするように求められているです。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+
+確かめられないこと
+ 署名が正しくても分かるのは、その URL に公開された鍵の持ち主が署名した、ということだけです。
+  誰がそのエージェントを動かしているか、悪いものではないか、要求が許されているかは、分からないと書かれているです。
+  そこから先は、サイトの側の方針に任されているです。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+ 鍵の取り消しの仕組みは無く、鍵を一覧から消しても、確かめる側がキャッシュを取り直すまでは効かないです。
+ 同じ URL を使い続けると、別々のサイトへの要求を結びつけられる、とも書かれているです。
+  出典: [draft-ietf-webbotauth-httpsig-protocol-01 https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/]
+ 名前は「Auth」ですが、決めているのは認証までで、認可は決めていない……ここは名前から受ける印象とずれていたです。
+
+作業部会が扱わないこと
+ charter は、エージェントを使う人の認証、ボットの追跡や評判づけ、HTTP API のような人向けでない入口の認証を、対象外にしているです。
+  出典: [Web Bot Auth の charter https://datatracker.ietf.org/doc/charter-ietf-webbotauth/]
+ 新しい認証は、ボットとサイトの両方に負担を足しうるので、それを量り、仕組みの上の詰まり所を作らない、と書かれているです。
+  ウェブの開かれ方への影響も、扱うことに入っているです。
+  出典: [Web Bot Auth の charter https://datatracker.ietf.org/doc/charter-ietf-webbotauth/]
+
+似た概念との違い
+ User-Agent や robots.txt は、名乗るだけで確かめられないので、正しいエージェントと悪いスクレイパーを見分けられない、と記事は書いているです。
+  Web Bot Auth は、名乗りに署名を添えて、確かめられるようにするものです。
+  出典: [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+ 記事は、署名した提携先だけを通すと、新しいエージェントが締め出される、という心配も書いているです。
+  身元を明かさずに札だけを見せる案も紹介されているですが、その案は今回は掘っていないです。
+  出典: [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+ WebMCP は、ページの側が「ここでは何ができるか」を示す仕組みで、Web Bot Auth は、来た側が「自分は誰か」を示す仕組みだと理解しているです。
+
+出会った記事
+ [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+
+関連
+ [WebMCP]

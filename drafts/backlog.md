@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Web Bot Auth
-  - 残した日: 2026-12-03
-  - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
-  - メモ: RFC 9421(HTTP メッセージ署名)を当たるです。
 - x402
   - 残した日: 2026-12-03
   - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
