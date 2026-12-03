@@ -56,8 +56,16 @@ jobs:
       # エージェント。Variables の MOKUMOKU_AGENT が on のときだけ動く。
       # GitHub のトークンは渡さない。コマンド実行の道具は持たせず、読めるのはリポジトリの中だけ(--restricted)、
       # 書けるのは ops/agent/settings.json で許可した場所だけ。
-      - id: agent
+      # モデルは Variables の MOKUMOKU_MODEL(別名か正式な名前)。無ければ opus。
+      # 認証で step が2つに分かれる(動くのはどちらか片方。引数と指示は同じにしておく)。
+      #   agent     … Secret に ANTHROPIC_API_KEY が無いとき。OAuth トークン(契約の枠)で、action を使う
+      #   agent_api … ANTHROPIC_API_KEY があるとき。CLI を直接動かす(契約に付く API クレジットは、action 経由の実行を対象にしないため)
+      # step の if では secrets を読めないので、キーの有無だけを出力にする(値は出さない)
+      - id: auth
         if: steps.wake.outputs.act == 'true' && vars.MOKUMOKU_AGENT == 'on'
+        run: echo "api_key=${{ secrets.ANTHROPIC_API_KEY != '' }}" >> "$GITHUB_OUTPUT"
+      - id: agent
+        if: steps.auth.outputs.api_key == 'false'
         timeout-minutes: 10
         uses: anthropics/claude-code-action/base-action@v1
         with:
@@ -71,10 +79,36 @@ jobs:
             --tools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
             --settings ops/agent/settings.json
             --strict-mcp-config
-            --model opus
+            --model ${{ vars.MOKUMOKU_MODEL || 'opus' }}
             --max-turns 40
+      # CLI を入れる step には API キーを渡さない。版は固定する(--restricted の挙動を、確かめた版から勝手に変えない)
+      - if: steps.auth.outputs.api_key == 'true'
+        run: curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
+        env:
+          CLAUDE_CODE_VERSION: "2.1.335"
+      # やり取りはファイルに落とし、ログには出さない。成功かどうかは、最後の結果の is_error で決める
+      - id: agent_api
+        if: steps.auth.outputs.api_key == 'true'
+        timeout-minutes: 10
+        run: |
+          "$HOME/.local/bin/claude" -p "$PROMPT" \
+            --restricted \
+            --tools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
+            --settings ops/agent/settings.json \
+            --strict-mcp-config \
+            --model "$MODEL" \
+            --max-turns 40 \
+            --output-format json > "$RUNNER_TEMP/claude-execution-output.json"
+          jq -e '[.. | objects | select(.type? == "result")] | last | .is_error == false' "$RUNNER_TEMP/claude-execution-output.json" > /dev/null
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: ${{ vars.MOKUMOKU_MODEL || 'opus' }}
+          PROMPT: |
+            ops/agent/prompt.md を読んで、その手順に従ってください。
+            いまは ${{ steps.wake.outputs.date }} ${{ steps.wake.outputs.time }}(日本時間)です。
+            今日の行動ログは journal/${{ steps.wake.outputs.date }}.md、日記の下書きは drafts/${{ steps.wake.outputs.date }}.md です。
       # エージェントが失敗したら、最後の結果(失敗の理由)だけをログに出す。途中のやり取りは出さない
-      - if: failure() && steps.agent.conclusion == 'failure'
+      - if: failure() && (steps.agent.conclusion == 'failure' || steps.agent_api.conclusion == 'failure')
         run: |
           jq -r '[.. | objects | select(.type? == "result")] | last | {subtype, is_error, num_turns, result}' "$EXECUTION_FILE" || echo "実行ログを読めなかった"
         env:

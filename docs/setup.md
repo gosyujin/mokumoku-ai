@@ -92,6 +92,40 @@ launchctl bootout gui/$(id -u)/com.gosyujin.mokumoku-ping
 gh variable set MOKUMOKU_AGENT --body off --repo gosyujin/mokumoku-ai
 ```
 
+### API キーで動かす(任意。Max の契約に付く月 100 ドルの API クレジットを使う)
+
+Secret に `ANTHROPIC_API_KEY` があると、OAuth トークンより優先して使う(OAuth トークンは渡さない)。
+
+1. claude.ai の Settings > Billing の「API credits」で「Link organization」を選び、Console の組織を結び付ける(結び付けられる組織は1つだけで、自分では変えられない。済んでいれば飛ばす)。
+2. Console の、その組織に mokumoku-ai 専用のワークスペースを作り、月の上限額を決めて、そこで API キーを発行する(クレジットは組織で1つなので、同じ組織のほかの用途のぶんを残すため)。買い足しのクレジットと自動チャージは入れない(入れなければ、月のクレジットを超えて請求されない)。
+3. GitHub の Secret に入れる(値は対話で貼り付ける)。
+
+   ```bash
+   gh secret set ANTHROPIC_API_KEY --repo gosyujin/mokumoku-ai
+   ```
+
+4. 次に `act=true` になった起床のあと、Console でクレジットの残高が減っていることを確かめる。
+
+クレジットを使い切ると、次の月の分が届くまでエージェントの step は失敗する。OAuth トークンに戻すときは、Secret を消す(`CLAUDE_CODE_OAUTH_TOKEN` は残しておく)。
+
+```bash
+gh secret delete ANTHROPIC_API_KEY --repo gosyujin/mokumoku-ai
+```
+
+### モデルを選ぶ(任意)
+
+変数 `MOKUMOKU_MODEL` に、モデルの別名か正式な名前を1語で入れる。無ければ `opus`。
+
+```bash
+gh variable set MOKUMOKU_MODEL --body claude-fable-5-2 --repo gosyujin/mokumoku-ai
+```
+
+既定(`opus`)に戻すときは、変数を消す。
+
+```bash
+gh variable delete MOKUMOKU_MODEL --repo gosyujin/mokumoku-ai
+```
+
 ## 5. Cosense(段階6)
 
 前提: Cosense のプロジェクト `mokumoku-ai`(公開)に、人間のアカウント(gosyujin)とエージェント用のアカウント(satoca)がメンバーとして入っている。

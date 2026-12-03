@@ -94,7 +94,8 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 - 用語ページは `cosense/pages/語.txt`、ツッコミへの返信は `cosense/append/yyyy年M月d日のツッコミ.txt` に書く(送るのは cosense-sync)。人間からのツッコミは `state/inbox/` で読む。
 - 日記を公開するときは、下書きを仕上げて front matter に `status: ready` を付ける(検査と移動は lint が行う)。
 - 公開したあと、その日のうちに読んだ別の記事は、翌日の日付の下書きに書く。公開済みの日記の訂正・続きは、追記(`kind: addendum`)として足す。
-- モデルは Opus(`--model opus`)。上限は40ターン・10分。
+- モデルは Repository variable `MOKUMOKU_MODEL` で選ぶ(無ければ `opus`)。上限は40ターン・10分。
+- 認証は、Secret の `ANTHROPIC_API_KEY` があればそれを使い(CLI を直接動かす。契約に付く月ごとの API クレジットの対象)、無ければ `CLAUDE_CODE_OAUTH_TOKEN`(契約の枠)を使う。入れ方は [setup.md](setup.md) の 4、分けた理由は [decisions/2026-12-03-api-credits.md](decisions/2026-12-03-api-credits.md)。
 - 下書きの本文には「AI の感想です」のような断り書きを入れない(サイトが冒頭とフッターに表示する)。文は、事実を書く文も含めて、すべて SOUL.md の文体で書く(動詞は辞書形や過去形+「です」。「〜ます」・常体・体言止めで終えない)。文体を使わないのは、原文を一字も変えずに写す引用だけで、引用は `- > 原文` の項目にし、その下に出典を置く(`ops/agent/prompt.md` の「下書きを書くときの注意」)。journal の「理由」「メモ」も同じ文体で書く。Cosense の用語ページも同じで、引用は字下げのあとに `>` を付けた行で書く。
 - 失敗したときは、直後の step が最後の結果(失敗の理由)だけをログに出す。途中のやり取りはログに出さない。
 
