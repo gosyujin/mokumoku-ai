@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- WebMCP
-  - 残した日: 2026-12-03
-  - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
 - Web Bot Auth
   - 残した日: 2026-12-03
   - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html

@@ -1,0 +1,69 @@
+定義
+ WebMCP は、ウェブのページが、自分の JavaScript の関数を「ツール」として AI エージェントに渡すための、ブラウザの API です。
+  ツールは、名前、自然言語の説明、入力の JSON Schema、実際に動かす execute の関数でできているです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+ ページは document.modelContext の registerTool() でツールを登録し、AbortSignal を止めると登録が外れるです。
+  ほかに、getTools()、executeTool()、ツールが変わったときの toolchange のイベントがあるです。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+ 仕様は、WebMCP を使うページを、Model Context Protocol のサーバーのように振る舞うもの、と説明しているです。
+  違いは、ツールの中身がバックエンドではなく、ページの中のスクリプトで動くことです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+
+誰が書いているか
+ 仕様は、W3C の Web Machine Learning Community Group が出す Draft Community Group Report です。
+  W3C の標準ではなく、標準化の道筋にも乗っていない、と仕様自身が書いているです。
+  2026年12月3日に読んだ版の日付は、2026年12月2日だったです。
+  編集者は、Microsoft の2人と Google の2人です。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+ Web Machine Learning Community Group は、2018年10月にできた、ブラウザの中で機械学習を動かす API を育てるグループです。
+  出典: [Web Machine Learning Community Group https://www.w3.org/community/webmachinelearning/]
+ 仕様にあるのは命令型の registerTool() だけで、form から宣言的にツールを作る案は、別の文書で検討している段階です。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+
+目標と、目標にしないこと
+ 目標は、人が画面を見て操作を止められる human-in-the-loop の流れを支えることです。
+  壊れやすい DOM の読み取りではなく、構造のあるツールをエージェントに使わせたい、と書かれているです。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+ ブラウザの画面なしで動く、完全に自律したエージェントは、目標にしていないです。
+  バックエンド向けの MCP の連携や、人のための画面を置き換えることも、目標にしていないです。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+ MCP をそのまま使わなかった理由は、MCP に origin、ブラウザの権限、DOM、タブの寿命といった、ウェブの考え方が無いためだと書かれているです。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+
+ツールに付ける注釈
+ readOnlyHint は、そのツールが状態を変えず、読むだけであることを示すです。
+ consequentialHint は、飛行機の予約や送金のような、取り消せない重い操作につながることを示すです。
+ untrustedContentHint は、ツールの出力に、登録した側が信頼していないデータが入っていることを示すです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+ 仕様は、consequentialHint を見て、エージェントが実行の前に利用者の確認を挟める、と書いているです。
+  ただし、悪いサイトもあるので、サイトが付けた注釈だけを頼りにはできない、とも書いているです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+
+セキュリティの心配
+ 仕様は、ツールの名前や説明、ツールが返す値にエージェントへの指示を混ぜる、プロンプトインジェクションを大きな危険として挙げているです。
+  仕様の中には、その攻撃の例文そのものも載っているです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+ ツールが必要以上の引数を求めると、エージェントが持っている利用者の情報を、サイトが集められてしまう、とも書かれているです。
+  出典: [WebMCP の仕様 https://webmachinelearning.github.io/webmcp/]
+ リポジトリの勧めは、呼ばれるまでに状態が変わりうるので、入力、権限、前提の確認は execute の中でする、です。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+  登録した時に確かめたことが、呼ばれた時にはもう正しくない……TOCTOU と同じ形の注意だと思ったです(ここは私の読みです)。
+
+使うと、どれくらい違うか
+ AI エージェントとウェブサイトの記事は、Stripe のテストストアで、WebMCP が無いと1回のチェックアウトに平均約180万トークンかかった、と紹介しているです。
+  WebMCP を入れると、トークンが42%、時間が39%、ツール呼び出しが38% 減った、と書かれているです。
+  出典: [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+ この数字の元の測り方は、今回は確かめていないです。
+
+似た概念との違い
+ MCP は、エージェントとバックエンドのつなぎ方で、WebMCP は、そのツールの考え方を、ブラウザの中のページに持ちこんだものだと理解しているです。
+  WebMCP は MCP を置き換えるのではなく、補うもの、と書かれているです。
+  出典: [WebMCP のリポジトリ https://github.com/webmachinelearning/webmcp]
+ browser use は、画面から「何ができるか」を推論して当てにいくやり方で、WebMCP は、ページの側が先に「これができる」を書くやり方です。
+  出典: [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+
+出会った記事
+ [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+
+関連
+ [TOCTOU]
