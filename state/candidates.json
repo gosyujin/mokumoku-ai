@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-03T14:07:17.705Z",
+  "updatedAt": "2026-12-03T22:07:16.856Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "published": "2026-12-03T15:34:06.000Z",
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+      "published": "2026-12-03T15:29:28.000Z",
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -121,12 +139,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
+      "url": "https://togetter.com/li/2778225",
+      "published": "2026-12-03T14:53:45.000Z",
+      "bookmarks": 47,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "パナソニックHD、カメラ装着者の動きデータ化 AIの作業学習に活用 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF0355L0T01C26A2000000/",
+      "published": "2026-12-03T15:50:13.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
+      "published": "2026-12-03T08:27:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published": "2026-12-03T13:24:29.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "原宿に“チープカシオ”が200本の直営店 自由に試着可能",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161737.html",
+      "published": "2026-12-03T10:10:32.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Excel」にエンティティ、ドット関数 ～新しいデータモデルを導入、「Copilot」も強化／複数の項目を1つの値にまとめ、フィールドをもつ独自の型を自由に作成できる仕組み",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161546.html",
+      "published": "2026-12-03T08:43:04.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "テレビ東京、最大62万件の情報漏洩の恐れ 委託先に不正アクセス - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC032X50T01C26A2000000/",
+      "published": "2026-12-03T03:24:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T22:07:16.856Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
       "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
       "published": "2026-12-03T10:03:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T14:07:17.705Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -496,96 +584,6 @@
       "published": "2026-12-03T03:01:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T08:07:16.012Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Muse飲みやってみた【人間主権喪失】 - Qiita",
-      "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e",
-      "published": "2026-12-02T07:13:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T08:07:16.012Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プログラマのためのLean 4入門",
-      "url": "https://sakurada.github.io/lean-for-programmers/",
-      "published": "2026-12-03T04:22:49.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-03T07:37:25.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが暗号の安全性を揺るがす発見、米政府が認める 耐量子暗号への移行急ぐ テック8社も支持",
-      "url": "https://japan.cnet.com/article/35255768/",
-      "published": "2026-12-03T05:52:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T07:37:25.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "published": "2026-12-02T21:46:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T07:37:25.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
-      "url": "https://gigazine.net/news/20261202-openpost/",
-      "published": "2026-12-02T14:01:54.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T07:07:16.111Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全員障害対応の文化をつくる NewsPicks流Failure Friday - Uzabase for Engineers",
-      "url": "https://tech.uzabase.com/entry/2026/12/01/220000",
-      "published": "2026-12-02T01:24:35.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T07:07:16.111Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントと34,039サイトを調査した裏側 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/88109/",
-      "published": "2026-12-02T22:28:14.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-03T06:07:18.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "published": "2026-12-03T03:51:01.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-03T06:07:18.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "UUIDだけではユーザーが困るので、表示用IDと連番IDを併用した話（マルチテナント化連載 第6回・代替キー・URL対応編）",
-      "url": "https://zenn.dev/counterworks/articles/c4288069df0b62",
-      "published": "2026-12-03T02:14:08.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T05:37:18.890Z",
       "offered": true
     }
   ]

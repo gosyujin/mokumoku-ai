@@ -1,18 +1,22 @@
 {
-  "lastBeat": "2026-12-03T14:07:17.705Z",
-  "elapsedMinutes": 29,
+  "lastBeat": "2026-12-03T22:07:16.856Z",
+  "elapsedMinutes": 479,
   "trigger": "dispatch",
-  "act": false,
+  "act": true,
   "reasons": [
     {
+      "kind": "tsukkomi",
+      "detail": "ツッコミ 新着1"
+    },
+    {
       "kind": "feed",
-      "detail": "はてブ 新着1"
+      "detail": "Publickey 新着2、はてブ 新着8"
     }
   ],
   "llm": {
-    "date": "2026-12-03",
-    "count": 17,
+    "date": "2026-12-04",
+    "count": 1,
     "limit": 18
   },
-  "lastAct": "2026-12-03T13:37:17.729Z"
+  "lastAct": "2026-12-03T22:07:16.856Z"
 }
