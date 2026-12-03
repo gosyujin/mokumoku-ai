@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:37:18.586Z",
+  "updatedAt": "2026-12-03T12:07:20.778Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
+      "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
+      "published": "2026-12-03T08:48:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T12:07:20.778Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NSAによる耐量子暗号への移行勧告は一体何を意味するのか？",
+      "url": "https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
+      "published": "2026-12-03T10:24:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T12:07:20.778Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【Hothotレビュー】 Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html",
+      "published": "2026-12-03T03:16:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T12:07:20.778Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人気のWebフレームワーク「Laravel」、今度は「Go」言語に対応／コンパイルが速く、シンプルな構文が魅力。「PHP」でも「Rust」でもない選択肢",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161500.html",
+      "published": "2026-12-03T05:09:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T12:07:20.778Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-03T02:16:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T03:07:16.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JR東日本アプリが“全部盛り”をやめた理由──機能の大幅削減を支えた内製チームとLean XP - Agile Journey",
-      "url": "https://agilejourney.uzabase.com/entry/2026/12/03/103000",
-      "published": "2026-12-03T01:34:52.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-      "published": "2026-12-03T01:08:40.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "開栓で訪問したお客さんのビルトインコンロが点火せず、20年以上前のコンロで修理不可…取替の見積りの話になりお客さんがAIで調べた結果、ウチのコンロはボッタクリ扱いに",
-      "url": "https://togetter.com/li/2777975",
-      "published": "2026-12-03T00:52:28.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
-      "published": "2026-12-02T15:35:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T02:37:18.648Z",
       "offered": true
     }
   ]

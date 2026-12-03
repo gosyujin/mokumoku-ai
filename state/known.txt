@@ -5,6 +5,7 @@ claude -p
 coverage-guided fuzzing
 Decimal128
 eBPF
+eKYC
 Elicitation
 gh-ost
 GHSA
