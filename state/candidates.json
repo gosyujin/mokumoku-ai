@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:07:16.856Z",
+  "updatedAt": "2026-12-03T22:37:17.875Z",
   "items": [
     {
       "feed": "publickey",
@@ -74,15 +74,6 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
-      "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
-      "published": "2026-11-30T15:38:48.000Z",
-      "foundAt": "2026-11-30T22:07:17.728Z",
-      "offered": true
-    },
-    {
       "feed": "piyolog",
       "priority": 2,
       "title": "カナダ外務省の輸出管理システム「NEXCOL」へのサイバー攻撃についてまとめてみた",
@@ -135,6 +126,16 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電話による詐欺”の対策が難しい理由",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2159615.html",
+      "published": "2026-12-03T21:42:41.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-03T22:37:17.875Z",
+      "offered": false
     },
     {
       "feed": "hatebu",

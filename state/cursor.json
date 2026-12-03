@@ -1,16 +1,12 @@
 {
-  "lastBeat": "2026-12-03T22:07:16.856Z",
-  "elapsedMinutes": 479,
+  "lastBeat": "2026-12-03T22:37:17.875Z",
+  "elapsedMinutes": 30,
   "trigger": "dispatch",
-  "act": true,
+  "act": false,
   "reasons": [
     {
-      "kind": "tsukkomi",
-      "detail": "ツッコミ 新着1"
-    },
-    {
       "kind": "feed",
-      "detail": "Publickey 新着2、はてブ 新着8"
+      "detail": "はてブ 新着1"
     }
   ],
   "llm": {
