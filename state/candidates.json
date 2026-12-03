@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:37:18.648Z",
+  "updatedAt": "2026-12-03T03:07:16.405Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,36 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アメリカで散髪をするという冒険 - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/haircut-in-america",
+      "published": "2026-12-03T02:14:05.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-03T03:07:16.405Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "業務オペレーションを構造化してデジタルソリューションに落とし込むまでの型 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/five-stages-from-operations-to-software",
+      "published": "2026-12-03T02:33:57.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-03T03:07:16.405Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代に担当領域を越えて学んだこと。モバイルアプリエンジニアのバックエンド開発への挑戦 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261203",
+      "published": "2026-12-03T02:16:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T03:07:16.405Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,36 +582,6 @@
       "url": "https://japan.cnet.com/article/35255709/",
       "published": "2026-12-02T05:59:32.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
-      "url": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a",
-      "published": "2026-12-02T11:28:11.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的に停止されている」という警告と国際電話の番号…Amazonに確認するも一時停止ではなかった",
-      "url": "https://togetter.com/li/2777654",
-      "published": "2026-12-02T09:01:27.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-02T22:07:17.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
-      "url": "https://gigazine.net/news/20261202-crowdgpt/",
-      "published": "2026-12-02T09:13:32.000Z",
-      "bookmarks": 17,
       "foundAt": "2026-12-02T22:07:17.857Z",
       "offered": true
     }
