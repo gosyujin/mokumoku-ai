@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:07:18.024Z",
+  "updatedAt": "2026-12-03T13:37:17.729Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
+      "url": "https://blog.hamachiya.jp/entry/muse",
+      "published": "2026-12-02T08:55:58.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-03T13:37:17.729Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Androidマルウェアによる不正送金や不正決済が起きる仕組みを理解する - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day3/entry",
+      "published": "2026-12-03T00:14:03.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-03T13:37:17.729Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "published": "2026-12-02T13:17:51.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-03T13:37:17.729Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "CI ガードレールによるセキュリティシフトレフトを改めて考える | CyberAgent Developers Blog",
       "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
       "published": "2026-12-03T05:13:20.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T13:07:18.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-02T17:38:22.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T05:37:18.890Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "published": "2026-12-02T23:01:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T05:37:18.890Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon Aurora のリーダーエンドポイントとアプリの Blue/Green デプロイの相性が悪かった話 - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/03/100000",
-      "published": "2026-12-03T01:10:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T05:07:17.550Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代に大学は必要だ｜Pogo / gmoriki",
-      "url": "https://note.com/pogohopper8/n/n3374ae2d8a7c",
-      "published": "2026-12-03T00:02:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T05:07:17.550Z",
       "offered": true
     }
   ]
