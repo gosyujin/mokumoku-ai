@@ -3,6 +3,7 @@
 //   2. フィードの新着を集めて state/candidates.json に積む
 //   3. 起床理由があり、本日の上限内なら act=true を出力する
 //   4. state/cursor.json と journal/ に今回の起床を記録する
+//   月末・年末は、まとめ(月・年)が未作成であることも起床理由にし、その材料を state/summary/ に作る
 //
 // 実行: node tools/wake.ts   (Node.js 22.18 以上。TypeScript をそのまま実行する)
 // 環境変数:
@@ -10,7 +11,7 @@
 //   MOKUMOKU_NOW      現在時刻を差し替える(動作確認用。ISO 8601)
 //   MOKUMOKU_ROOT     読み書きするリポジトリの場所を差し替える(動作確認用)
 
-import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import process from "node:process";
 
@@ -32,6 +33,9 @@ import type { FeedCache } from "./lib/feed.ts";
 import { countHandoffs, HANDOFF_DAILY_LIMIT, strongUnavailable } from "./lib/handoff.ts";
 import { updateFromCosense } from "./lib/cosenseInbox.ts";
 import type { CosenseReadState } from "./lib/cosenseInbox.ts";
+import { duePeriods } from "./lib/period.ts";
+import type { Period } from "./lib/period.ts";
+import { buildDigest } from "./lib/summary.ts";
 import { gate, jst } from "./lib/time.ts";
 
 interface Cursor {
@@ -81,6 +85,34 @@ function triggerLabel(raw: string | undefined): string {
   if (raw === "workflow_dispatch") return "dispatch";
   if (raw === "schedule") return "schedule";
   return "local";
+}
+
+/** そのディレクトリの .md のファイル名から、拡張子を除いたもの */
+function markdownKeys(dir: string): string[] {
+  return existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith(".md")).map((n) => n.slice(0, -3)).sort() : [];
+}
+
+/**
+ * まとめの材料(state/summary/キー.md)を、書く時期に来ている期間のぶんだけ置く。
+ * 中身が同じなら書き直さない。時期を過ぎた・公開されたまとめの材料は消す。
+ */
+function syncDigests(due: readonly Period[], entryKeys: readonly string[]): void {
+  const dir = path("state", "summary");
+  const inbox = new Set(existsSync(path("state", "inbox")) ? readdirSync(path("state", "inbox")) : []);
+  // 期間の外の日記も渡す(期間の中の日記への言及を数えるのに使う)
+  const docs = due.length === 0 ? [] : entryKeys.map((key) => ({ key, source: readFileSync(path("entries", `${key}.md`), "utf8") }));
+  for (const p of due) {
+    const file = join(dir, `${p.key}.md`);
+    const digest = buildDigest(p, docs, inbox);
+    if (existsSync(file) && readFileSync(file, "utf8") === digest) continue;
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(file, digest);
+    console.log(`まとめの材料を書いた: state/summary/${p.key}.md`);
+  }
+  const keep = new Set(due.map((p) => p.key));
+  for (const key of markdownKeys(dir)) {
+    if (!keep.has(key)) rmSync(join(dir, `${key}.md`));
+  }
 }
 
 async function main(): Promise<void> {
@@ -156,6 +188,11 @@ async function main(): Promise<void> {
     console.warn(`Cosense: 取得失敗 ${message}`);
   }
 
+  // --- まとめ(月・年): 期間の最後の日から数日のあいだ、未公開なら起床理由にし、材料を作る
+  const entryKeys = markdownKeys(path("entries"));
+  const due = duePeriods(today.date, entryKeys);
+  syncDigests(due, entryKeys);
+
   // --- 起床理由と判定
   const questionsFile = path("state", "questions.md");
   const questions = existsSync(questionsFile) ? countQuestions(readFileSync(questionsFile, "utf8")) : 0;
@@ -166,6 +203,7 @@ async function main(): Promise<void> {
     diaryExists: existsSync(path("entries", `${today.date}.md`)),
     now,
     tsukkomi,
+    summaries: due.map((p) => p.label),
   });
   const llmToday = prev.llm?.date === today.date ? (prev.llm.count ?? 0) : 0;
   const lastAct = prev.lastAct ?? null;

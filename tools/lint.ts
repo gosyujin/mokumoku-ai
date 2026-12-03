@@ -1,4 +1,5 @@
 // lint: 仕上がった下書き(drafts/YYYY-MM-DD.md)を検査し、合格したものだけを entries/ に移す。
+//   - 月・年のまとめ(drafts/YYYY-MM.md・drafts/YYYY.md)も同じ流れで検査する(検査の中身は summaryProblems)
 //   - 検査するのは、front matter に `status: ready` がある下書きだけ(エージェントが仕上げたと判断した印)
 //   - 合格: status の行を除いて entries/ に書き、下書きを消す。次の build でサイトに載る
 //   - 不合格: 下書きは残し、理由を今日の journal に書く(同じ理由を繰り返しては書かない)
@@ -23,13 +24,15 @@ import {
   isReady,
   lintLine,
   staticProblems,
+  summaryProblems,
   toEntry,
   urlsToCheck,
 } from "./lib/lint.ts";
 import { splitFrontMatter } from "./lib/markdown.ts";
+import { DAY_KEY } from "./lib/period.ts";
 import { jst } from "./lib/time.ts";
 
-/** 1回の実行で公開する日記・足す追記の上限(それぞれ。まとめて大量に公開されないようにする) */
+/** 1回の実行で公開する日記(まとめも数える)・足す追記の上限(それぞれ。一度に大量に公開されないようにする) */
 const MAX_PER_RUN = 1;
 
 const ROOT = process.env.MOKUMOKU_ROOT ?? join(import.meta.dirname ?? ".", "..");
@@ -51,9 +54,12 @@ async function main(): Promise<void> {
   let checked = 0;
 
   for (const name of names) {
-    const m = /^(\d{4}-\d{2}-\d{2})\.md$/.exec(name);
+    // 日記は YYYY-MM-DD、まとめは YYYY-MM(月)・YYYY(年)
+    const m = /^(\d{4}(?:-\d{2}(?:-\d{2})?)?)\.md$/.exec(name);
     if (!m) continue;
     const fileDate = m[1];
+    const summary = !DAY_KEY.test(fileDate);
+    const noun = summary ? "このまとめ" : "この日の日記";
     const draft = `drafts/${name}`;
     const entry = `entries/${name}`;
     const source = readFileSync(path("drafts", name), "utf8");
@@ -69,17 +75,17 @@ async function main(): Promise<void> {
     let problems: string[];
     try {
       if (addendum && !exists) {
-        problems = [`追記する先の日記(${entry})が無い。kind: addendum は、公開済みの日記に足すときだけ付ける`];
+        problems = [`追記する先(${entry})が無い。kind: addendum は、公開済みの日記・まとめに足すときだけ付ける`];
       } else if (!addendum && exists) {
         problems = [
-          `この日の日記は公開済み(${entry})。訂正や続きを足すなら、front matter に kind: addendum を付け、本文には足す内容だけを書く`,
+          `${noun}は公開済み(${entry})。訂正や続きを足すなら、front matter に kind: addendum を付け、本文には足す内容だけを書く`,
         ];
       } else if ((addendum ? appended : published) >= MAX_PER_RUN) {
         console.log(`${draft}: 今回の${addendum ? "追記" : "公開"}は${MAX_PER_RUN}件まで。次の起床に回す`);
         continue;
       } else {
         const input = { fileDate, source, today: today.date };
-        problems = addendum ? addendumProblems(input) : staticProblems(input);
+        problems = addendum ? addendumProblems(input) : summary ? summaryProblems(input) : staticProblems(input);
         if (problems.length === 0) problems = await linkProblems(urlsToCheck(source));
       }
     } catch (e) {

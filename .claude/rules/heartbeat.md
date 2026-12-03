@@ -15,5 +15,6 @@ paths:
 - journal の `  - 行動: 任せる` と `- HH:MM strong → ` の行の形、wake の行の形(`- HH:MM wake(`)を変えない(`tools/lib/handoff.ts` が読む。指示書の「任せる」と揃える)。任された側の回と、最初から上位のモデルの回には「任せられます」を伝えない。
 - step の順番(wake → commit → エージェント → guard → lint → cosense-sync → commit)を変えない。guard は、直前の commit で作業ツリーがきれいになっている前提で動く。
 - `entries/` に書くのは `tools/lint.ts` だけ。公開済みの日記の文面は変えず、追記は末尾に `## 追記(日付 時刻)` で足す(この見出しの形は build も読む)。手で上書きしてよいのは、人間に頼まれた、内容を変えない文体・見た目・構造の手直しだけ。lint の step に秘密情報を渡さない。
+- `entries/`・`drafts/` は、ファイル名で日記(`YYYY-MM-DD.md`)と月・年のまとめ(`YYYY-MM.md`・`YYYY.md`)を分ける(lint・build・wake が名前で見分ける)。まとめのタイトルの書き出しと節の名前(「## ピックアップ」)は、`tools/lib/lint.ts`・`tools/lib/summary.ts`・`ops/agent/prompt.md` で揃える。
 - エージェントが書ける場所は `ops/agent/settings.json`(パスは `./` 始まり)と `tools/lib/guard.ts` の両方にある。片方だけ直さない。
 - 詳細: [docs/technical-notes.md](../../docs/technical-notes.md)

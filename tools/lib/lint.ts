@@ -1,8 +1,9 @@
 // lint の判定部分(ファイルもネットワークも触らない純粋な関数)。
-// 下書き(drafts/YYYY-MM-DD.md)を公開(entries/)に移してよいかを決める。
+// 下書き(日記は drafts/YYYY-MM-DD.md、まとめは drafts/YYYY-MM.md・drafts/YYYY.md)を公開(entries/)に移してよいかを決める。
 
 import { splitFrontMatter } from "./markdown.ts";
 import type { FrontMatter } from "./markdown.ts";
+import { coversKey, hasSummaryTitle, parsePeriod, titlePrefix } from "./period.ts";
 
 /** 下書きの front matter にこの印があるものだけを検査する(エージェントが「仕上げた」と判断したときに付ける) */
 export const READY_STATUS = "ready";
@@ -30,6 +31,12 @@ export const ADDENDUM_HEADING = /^## 追記\((\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\)
 
 /** 本文に無ければならない節 */
 export const REQUIRED_SECTIONS: readonly string[] = ["## 読んだ記事", "## 感じたこと"];
+
+/** まとめ(月・年)の本文に無ければならない節 */
+export const SUMMARY_SECTIONS: readonly string[] = ["## ピックアップ", "## 感じたこと"];
+
+/** 公開した日記・まとめの URL の前半。まとめは、ここから期間の中の日記へ1つはリンクする */
+export const ENTRY_URL_PREFIX = "https://gosyujin.com/mokumoku-ai/entries/";
 
 const URL_PATTERN = /https?:\/\/[^\s<>()「」、。]+/g;
 
@@ -116,6 +123,24 @@ function bodyProblems(body: string): string[] {
   return problems;
 }
 
+/** 節があり、空でないこと */
+function sectionProblems(body: string, headings: readonly string[]): string[] {
+  const problems: string[] = [];
+  const lines = body.split("\n");
+  for (const heading of headings) {
+    const at = lines.findIndex((l) => l.trim() === heading);
+    if (at < 0) {
+      problems.push(`本文に「${heading}」の節が無い`);
+      continue;
+    }
+    const rest = lines.slice(at + 1);
+    const end = rest.findIndex((l) => /^##\s/.test(l));
+    const section = (end < 0 ? rest : rest.slice(0, end)).join("\n").trim();
+    if (section === "") problems.push(`「${heading}」の節が空`);
+  }
+  return problems;
+}
+
 function sourceProblems(meta: FrontMatter): string[] {
   const problems: string[] = [];
   for (const s of asList(meta.sources)) {
@@ -129,7 +154,7 @@ function sourceProblems(meta: FrontMatter): string[] {
 }
 
 export interface DraftInput {
-  /** ファイル名の日付(YYYY-MM-DD) */
+  /** ファイル名のキー。日記は YYYY-MM-DD、まとめは YYYY-MM・YYYY */
   fileDate: string;
   /** ファイルの中身 */
   source: string;
@@ -152,20 +177,44 @@ export function staticProblems(input: DraftInput): string[] {
   if (asList(meta.sources).length === 0) problems.push("front matter に sources(出典の URL)が無い");
   problems.push(...sourceProblems(meta));
 
-  for (const heading of REQUIRED_SECTIONS) {
-    const at = body.split("\n").findIndex((l) => l.trim() === heading);
-    if (at < 0) {
-      problems.push(`本文に「${heading}」の節が無い`);
-      continue;
-    }
-    const rest = body.split("\n").slice(at + 1);
-    const end = rest.findIndex((l) => /^##\s/.test(l));
-    const section = (end < 0 ? rest : rest.slice(0, end)).join("\n").trim();
-    if (section === "") problems.push(`「${heading}」の節が空`);
+  problems.push(...sectionProblems(body, REQUIRED_SECTIONS));
+  problems.push(...bodyProblems(body));
+
+  return problems;
+}
+
+/**
+ * まとめ(月・年)の検査。ファイル名のキーは YYYY-MM か YYYY。
+ * 日記と違うのは、タイトルの書き出し、期間が終わっているか、節の名前、期間の中の日記へのリンク。
+ */
+export function summaryProblems(input: DraftInput): string[] {
+  const { meta, body } = splitFrontMatter(input.source);
+  const period = parsePeriod(input.fileDate);
+  if (period === null) return [`ファイル名(${input.fileDate})が、月(YYYY-MM)・年(YYYY)の形ではない`];
+  const problems: string[] = [];
+  const what = period.kind === "month" ? "月" : "年";
+
+  if (typeof meta.title !== "string" || !hasSummaryTitle(period, meta.title)) {
+    problems.push(`title は「${titlePrefix(period)} 」で始め、そのあとに自由なタイトルを書く`);
+  }
+  if (meta.date !== input.fileDate) problems.push(`front matter の date がファイル名(${input.fileDate})と違う`);
+  if (input.today < period.end) {
+    problems.push(`${period.label}は、まだ終わっていない(まとめは、${what}の最後の日から公開できる)`);
+  }
+
+  if (asList(meta.sources).length === 0) problems.push("front matter に sources(出典の URL)が無い");
+  problems.push(...sourceProblems(meta));
+  problems.push(...sectionProblems(body, SUMMARY_SECTIONS));
+
+  const linked = extractUrls(body).some((u) => {
+    const m = /^([\d-]+)\.html(?:#.*)?$/.exec(u.startsWith(ENTRY_URL_PREFIX) ? u.slice(ENTRY_URL_PREFIX.length) : "");
+    return m !== null && coversKey(period, m[1]);
+  });
+  if (!linked) {
+    problems.push(`本文に、${period.label}の日記へのリンク(${ENTRY_URL_PREFIX}YYYY-MM-DD.html)が1つも無い`);
   }
 
   problems.push(...bodyProblems(body));
-
   return problems;
 }
 

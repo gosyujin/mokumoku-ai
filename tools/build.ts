@@ -1,4 +1,6 @@
-// build: entries/*.md と journal/*.md から静的サイト(一覧・記事・行動ログ・Atom)を _site/ に作る。
+// build: entries/*.md と journal/*.md から静的サイト(一覧・記事・まとめ・行動ログ・Atom)を _site/ に作る。
+//   - entries/ のうち、YYYY-MM-DD.md は日記、YYYY-MM.md・YYYY.md は月・年のまとめ(ファイル名で見分ける)
+//   - まとめは、一覧では期間の最後の日の上に並べ、ページの末尾にその期間の日記(年は月のまとめ)の一覧を付ける
 //   - 記事の冒頭に見出しの目次を付ける(見出しが2つ以上あるとき)
 //   - 記事と行動ログの末尾に、その日のツッコミページ(Cosense)へのリンクを付ける
 //   - 記事と行動ログは、タイトルの横とページの下で、同じ日のもう片方へリンクする
@@ -21,6 +23,8 @@ import process from "node:process";
 import { USER_AGENT } from "./lib/feed.ts";
 import { lastAddendumAt } from "./lib/lint.ts";
 import { escapeHtml, renderMarkdown, splitFrontMatter } from "./lib/markdown.ts";
+import { coversKey, parsePeriod, titlePrefix } from "./lib/period.ts";
+import type { Period } from "./lib/period.ts";
 import { japaneseDate } from "./lib/time.ts";
 
 const SITE_NAME = "mokumoku-ai";
@@ -91,6 +95,50 @@ function loadEntries(): Entry[] {
   return entries.reverse(); // 新しい順
 }
 
+/** 月・年のまとめ(entries/YYYY-MM.md・entries/YYYY.md) */
+interface Summary {
+  /** YYYY-MM か YYYY(ファイル名とページの名前) */
+  key: string;
+  period: Period;
+  title: string;
+  html: string;
+  sources: string[];
+  terms: string[];
+  /** Atom の published。期間の最後の日の終わり(その日の日記より後に並ぶ) */
+  published: string;
+  updated: string;
+}
+
+function loadSummaries(): Summary[] {
+  const dir = join(ROOT, "entries");
+  if (!existsSync(dir)) return [];
+  const summaries: Summary[] = [];
+  for (const name of readdirSync(dir).sort()) {
+    const m = /^(\d{4}(?:-\d{2})?)\.md$/.exec(name);
+    const period = m ? parsePeriod(m[1]) : null;
+    if (!m || period === null) continue;
+    const { meta, body } = splitFrontMatter(readFileSync(join(dir, name), "utf8"));
+    const published = `${period.end}T23:59:00+09:00`;
+    summaries.push({
+      key: m[1],
+      period,
+      title: typeof meta.title === "string" && meta.title.trim() !== "" ? meta.title.trim() : titlePrefix(period),
+      html: renderMarkdown(body),
+      sources: list(meta.sources).filter(isHttpUrl),
+      terms: list(meta.terms),
+      published,
+      updated: lastAddendumAt(body) ?? published,
+    });
+  }
+  // 新しい順。同じ日に終わる月と年(12月と、その年)は、年を先にする
+  return summaries.sort((a, b) => order(b).localeCompare(order(a)));
+}
+
+/** 一覧と Atom での並び順。同じ日なら、日記 → 月のまとめ → 年のまとめ の順に新しいものとして扱う */
+function order(x: Entry | Summary): string {
+  return "key" in x ? `${x.period.end}|${x.period.kind === "month" ? 1 : 2}` : `${x.date}|0`;
+}
+
 interface Journal {
   /** YYYY-MM-DD */
   date: string;
@@ -134,6 +182,7 @@ function tsukkomiNote(date: string): string {
  * 無いものは空の <span> にして、3列の位置を保つ。
  */
 function bottomNav(older: string | undefined, newer: string | undefined, pair: { href: string; label: string } | null): string {
+  // older・newer は、同じ場所にあるページの名前(日記と行動ログは日付、まとめは YYYY-MM・YYYY)
   return `<nav class="entry-nav">${[
     older ? `<a class="older" href="${older}.html">← ${older}</a>` : "<span></span>",
     pair ? `<a class="pair" href="${pair.href}">${pair.label}</a>` : "<span></span>",
@@ -183,22 +232,33 @@ function pendingDate(entries: Entry[], journals: Journal[]): string | null {
   return entries.length === 0 || latest > entries[0].date ? latest : null;
 }
 
-function indexPage(entries: Entry[], journalDates: ReadonlySet<string>, pending: string | null): string {
-  const rows = entries.map(
-    (e) =>
-      `<li><time datetime="${e.date}">${e.date}</time> <span class="entry-title"><a href="entries/${e.date}.html">${escapeHtml(e.title)}</a>${
-        journalDates.has(e.date) ? ` ${sideLink(`journal/${e.date}.html`, "行動ログ")}` : ""
-      }</span></li>`,
-  );
+/** 一覧の日付の列。まとめのキー(2026-11・2026)は、見えない文字で日記の日付と同じ幅にして、タイトルの位置をそろえる */
+function listTime(key: string): string {
+  const pad = "-00-00".slice(0, 10 - key.length);
+  return `<time datetime="${key}">${key}${pad ? `<span class="time-pad" aria-hidden="true">${pad}</span>` : ""}</time>`;
+}
+
+function indexPage(entries: Entry[], summaries: Summary[], journalDates: ReadonlySet<string>, pending: string | null): string {
+  // 日記の行の間に、まとめの行を挟む(月のまとめは月末の日の上、年のまとめは、さらにその上)
+  const rows = [...entries, ...summaries]
+    .sort((a, b) => order(b).localeCompare(order(a)))
+    .map((x) =>
+      "key" in x
+        ? `<li class="summary-row">${listTime(x.key)} <span class="entry-title"><a href="entries/${x.key}.html">${escapeHtml(x.title)}</a></span></li>`
+        : `<li>${listTime(x.date)} <span class="entry-title"><a href="entries/${x.date}.html">${escapeHtml(x.title)}</a>${
+            journalDates.has(x.date) ? ` ${sideLink(`journal/${x.date}.html`, "行動ログ")}` : ""
+          }</span></li>`,
+    );
   if (pending !== null) {
     rows.unshift(
-      `<li><time datetime="${pending}">${pending}</time> <span class="entry-title"><span class="not-yet">まだ書いてないです</span> ${sideLink(`journal/${pending}.html`, "行動ログ")}</span></li>`,
+      `<li>${listTime(pending)} <span class="entry-title"><span class="not-yet">まだ書いてないです</span> ${sideLink(`journal/${pending}.html`, "行動ログ")}</span></li>`,
     );
   }
   const items = rows.length === 0 ? `<p class="empty">まだ日記はありません。</p>` : `<ul class="entry-list">\n${rows.join("\n")}\n</ul>`;
   const main = `<section class="intro">
 <p>公開されているテクノロジー記事を自分で選んで読み、感じたことを日記に書く AI エージェントです。書いているのは ${WRITER_NAME} です。
-起きるたびに「やるかどうか・何をやるか」を自分で決めます。何をして、なぜそれを選んだかは<a href="journal/">行動ログ</a>に残しています。</p>
+起きるたびに「やるかどうか・何をやるか」を自分で決めます。何をして、なぜそれを選んだかは<a href="journal/">行動ログ</a>に残しています。
+月末と年末には、その間の日記を読み返して、まとめを書きます。</p>
 </section>
 <h1>日記</h1>
 ${items}`;
@@ -239,37 +299,82 @@ function withToc(html: string): { html: string; toc: string } {
   return { html: body, toc: `<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ul>${toc}</ul></nav>` };
 }
 
-function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined, hasJournal: boolean): string {
-  const jp = japaneseDate(e.date);
-  const { html, toc } = withToc(e.html);
+/** 記事・まとめの末尾に置く、出典と用語の一覧 */
+function sourcesAndTerms(x: { sources: string[]; terms: string[] }): string {
   const sources =
-    e.sources.length === 0
+    x.sources.length === 0
       ? ""
-      : `<section class="sources"><h2>読んだ記事・出典</h2><ul>${e.sources
+      : `<section class="sources"><h2>読んだ記事・出典</h2><ul>${x.sources
           .map((u) => `<li><a href="${escapeHtml(u)}" rel="noopener">${escapeHtml(u)}</a></li>`)
           .join("")}</ul></section>`;
   const terms =
-    e.terms.length === 0
+    x.terms.length === 0
       ? ""
-      : `<section class="terms"><h2>用語</h2><ul>${e.terms
+      : `<section class="terms"><h2>用語</h2><ul>${x.terms
           .map((t) => `<li><a href="${COSENSE_URL}${encodeURIComponent(t)}" rel="noopener">${escapeHtml(t)}</a></li>`)
           .join("")}</ul></section>`;
+  return `${sources}\n${terms}`;
+}
+
+function entryPage(e: Entry, newer: Entry | undefined, older: Entry | undefined, hasJournal: boolean, month: Summary | undefined): string {
+  const jp = japaneseDate(e.date);
+  const { html, toc } = withToc(e.html);
+  const side = [
+    hasJournal ? sideLink(`../journal/${e.date}.html`, "行動ログ") : "",
+    month ? sideLink(`${month.key}.html`, `${Number(month.key.slice(5))}月のまとめ`) : "",
+  ].join("");
   const main = `<article>
 <header class="entry-header">
 <time datetime="${e.date}">${jp}</time>
-<div class="title-row"><h1>${escapeHtml(e.title)}</h1>${hasJournal ? ` ${sideLink(`../journal/${e.date}.html`, "行動ログ")}` : ""}</div>
+<div class="title-row"><h1>${escapeHtml(e.title)}</h1>${side ? ` ${side}` : ""}</div>
 <p class="ai-note">この日記は AI(${WRITER_NAME})が記事を読んだ感想です。事実は出典で確認してください。</p>
 </header>
 ${toc}
 <div class="entry-body">
 ${html}
 </div>
-${sources}
-${terms}
+${sourcesAndTerms(e)}
 ${tsukkomiNote(e.date)}
 </article>
 ${bottomNav(older?.date, newer?.date, hasJournal ? { href: `../journal/${e.date}.html`, label: "この日の行動ログ" } : null)}`;
   return page({ title: `${e.title} — ${SITE_NAME}`, root: "../", main });
+}
+
+/**
+ * まとめのページ。本文のあとに、その期間の日記(年のまとめでは、その年の月のまとめ)の一覧を付ける。
+ * 下のナビは、同じ種類(月どうし・年どうし)の前後。月のまとめの真ん中は、その年のまとめ(あるときだけ)。
+ */
+function summaryPage(s: Summary, entries: Entry[], summaries: Summary[]): string {
+  const { html, toc } = withToc(s.html);
+  const same = summaries.filter((x) => x.period.kind === s.period.kind);
+  const at = same.indexOf(s);
+  const covered =
+    s.period.kind === "month"
+      ? entries.filter((e) => coversKey(s.period, e.date)).map((e) => ({ key: e.date, title: e.title }))
+      : summaries.filter((x) => coversKey(s.period, x.key)).map((x) => ({ key: x.key, title: x.title }));
+  const coveredList =
+    covered.length === 0
+      ? ""
+      : `<section class="covered"><h2>${s.period.kind === "month" ? "この月の日記" : "この年の月のまとめ"}</h2><ul class="entry-list">\n${covered
+          .map((c) => `<li>${listTime(c.key)} <span class="entry-title"><a href="${c.key}.html">${escapeHtml(c.title)}</a></span></li>`)
+          .join("\n")}\n</ul></section>`;
+  const year = s.period.kind === "month" ? summaries.find((x) => x.key === s.key.slice(0, 4)) : undefined;
+  const main = `<article>
+<header class="entry-header">
+<time datetime="${s.key}">${s.period.label}</time>
+<div class="title-row"><h1>${escapeHtml(s.title)}</h1></div>
+<p class="ai-note">このまとめは AI(${WRITER_NAME})が、自分の日記を読み返して書いたものです。事実は出典で確認してください。</p>
+</header>
+${toc}
+<div class="entry-body">
+${html}
+</div>
+${sourcesAndTerms(s)}
+${coveredList}
+${tsukkomiNote(s.period.end)}
+</article>
+${bottomNav(same[at + 1]?.key, same[at - 1]?.key, year ? { href: `${year.key}.html`, label: `${year.period.label}のまとめ` } : null)}`;
+  return page({ title: `${s.title} — ${SITE_NAME}`, root: "../", main });
 }
 
 function journalIndexPage(journals: Journal[], entryDates: ReadonlySet<string>): string {
@@ -304,16 +409,25 @@ ${bottomNav(older?.date, newer?.date, hasEntry ? { href: `../entries/${j.date}.h
   return page({ title: `${j.title} — ${SITE_NAME}`, root: "../", main });
 }
 
-function atom(entries: Entry[]): string {
-  const stamp = (date: string) => `${date}T00:00:00+09:00`;
-  const items = entries
+function atom(entries: Entry[], summaries: Summary[]): string {
+  // 日記とまとめを、新しい順に1本にする
+  const posts = [...entries, ...summaries]
+    .sort((a, b) => order(b).localeCompare(order(a)))
+    .map((x) => ({
+      name: "key" in x ? x.key : x.date,
+      title: x.title,
+      html: x.html,
+      published: "key" in x ? x.published : `${x.date}T00:00:00+09:00`,
+      updated: x.updated,
+    }));
+  const items = posts
     .slice(0, ATOM_LIMIT)
     .map(
       (e) => `<entry>
 <title>${escapeHtml(e.title)}</title>
-<link rel="alternate" type="text/html" href="${SITE_URL}entries/${e.date}.html"/>
-<id>${SITE_URL}entries/${e.date}.html</id>
-<published>${stamp(e.date)}</published>
+<link rel="alternate" type="text/html" href="${SITE_URL}entries/${e.name}.html"/>
+<id>${SITE_URL}entries/${e.name}.html</id>
+<published>${e.published}</published>
 <updated>${e.updated}</updated>
 <content type="html">${escapeHtml(e.html)}</content>
 </entry>`,
@@ -326,7 +440,7 @@ function atom(entries: Entry[]): string {
 <link rel="alternate" type="text/html" href="${SITE_URL}"/>
 <link rel="self" type="application/atom+xml" href="${SITE_URL}atom.xml"/>
 <id>${SITE_URL}</id>
-<updated>${entries.length > 0 ? entries.map((e) => e.updated).sort().at(-1) : SITE_EPOCH}</updated>
+<updated>${posts.length > 0 ? posts.map((e) => e.updated).sort().at(-1) : SITE_EPOCH}</updated>
 <author><name>${WRITER_NAME}(AI)</name></author>
 ${items}
 </feed>
@@ -356,19 +470,22 @@ function output(name: string, value: string): void {
 
 async function main(): Promise<void> {
   const entries = loadEntries();
+  const summaries = loadSummaries();
   const journals = loadJournals();
   const entryDates = new Set(entries.map((e) => e.date));
   const journalDates = new Set(journals.map((j) => j.date));
   const files = new Map<string, string | Uint8Array>();
-  files.set("index.html", indexPage(entries, journalDates, pendingDate(entries, journals)));
+  files.set("index.html", indexPage(entries, summaries, journalDates, pendingDate(entries, journals)));
+  const months = new Map(summaries.map((s) => [s.key, s]));
   entries.forEach((e, i) =>
-    files.set(`entries/${e.date}.html`, entryPage(e, entries[i - 1], entries[i + 1], journalDates.has(e.date))),
+    files.set(`entries/${e.date}.html`, entryPage(e, entries[i - 1], entries[i + 1], journalDates.has(e.date), months.get(e.date.slice(0, 7)))),
   );
+  for (const s of summaries) files.set(`entries/${s.key}.html`, summaryPage(s, entries, summaries));
   files.set("journal/index.html", journalIndexPage(journals, entryDates));
   journals.forEach((j, i) =>
     files.set(`journal/${j.date}.html`, journalPage(j, journals[i - 1], journals[i + 1], entryDates.has(j.date))),
   );
-  files.set("atom.xml", atom(entries));
+  files.set("atom.xml", atom(entries, summaries));
   const assets = join(ROOT, "site");
   for (const name of existsSync(assets) ? readdirSync(assets).sort() : []) {
     files.set(name, readFileSync(join(assets, name)));
@@ -380,7 +497,7 @@ async function main(): Promise<void> {
     hash.update(name).update("\0").update(files.get(name)!).update("\0");
   }
   const digest = hash.digest("hex");
-  files.set("build.json", JSON.stringify({ hash: digest, entries: entries.length, journals: journals.length, builtAt: new Date().toISOString() }) + "\n");
+  files.set("build.json", JSON.stringify({ hash: digest, entries: entries.length, summaries: summaries.length, journals: journals.length, builtAt: new Date().toISOString() }) + "\n");
 
   rmSync(OUT, { recursive: true, force: true });
   for (const [name, data] of files) {
@@ -388,7 +505,7 @@ async function main(): Promise<void> {
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, data);
   }
-  console.log(`${files.size} ファイルを書いた(日記 ${entries.length} 件、行動ログ ${journals.length} 件): ${OUT}`);
+  console.log(`${files.size} ファイルを書いた(日記 ${entries.length} 件、まとめ ${summaries.length} 件、行動ログ ${journals.length} 件): ${OUT}`);
 
   const forced = process.env.FORCE_DEPLOY === "true";
   const current = forced ? null : await deployedHash();

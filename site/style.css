@@ -152,6 +152,24 @@ li > ol {
   font-variant-numeric: tabular-nums;
 }
 
+/* 一覧の、月・年のまとめの行。日記の行と見分けられるように地を付ける */
+.entry-list .summary-row {
+  margin: 0 -0.6rem;
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+  background: var(--note-bg);
+}
+
+/* 太字にするのはタイトルだけ(日付まで太くすると幅が変わり、タイトルの位置が日記の行とずれる) */
+.entry-list .summary-row .entry-title {
+  font-weight: 600;
+}
+
+/* まとめの日付(2026-11・2026)を、日記の日付と同じ幅にするための見えない文字 */
+.time-pad {
+  visibility: hidden;
+}
+
 /* タイトルと、その横に小さく置くリンク(日記 ⇄ 行動ログ)を同じ行に流す */
 .title-row {
   margin: 0.25rem 0 1rem;

@@ -36,7 +36,7 @@ export interface Candidate {
 }
 
 export interface Reason {
-  kind: "tsukkomi" | "feed" | "questions" | "diary";
+  kind: "tsukkomi" | "feed" | "questions" | "diary" | "summary";
   detail: string;
 }
 
@@ -101,6 +101,8 @@ export function buildReasons(input: {
   now: Date;
   /** 人間の行が増えた・変わったツッコミページの数(Cosense) */
   tsukkomi?: number;
+  /** まとめを書く時期に来ていて、まだ公開されていない期間の名前(「2026年11月」「2026年」。lib/period.ts の duePeriods) */
+  summaries?: readonly string[];
 }): Reason[] {
   const reasons: Reason[] = [];
   // ツッコミは人間からの指摘なので、最初に挙げる。ページ名や中身は理由に入れない(外部のテキストを行動ログに混ぜない)
@@ -115,6 +117,7 @@ export function buildReasons(input: {
   if (!input.diaryExists && jst(input.now).hour >= DIARY_HOUR) {
     reasons.push({ kind: "diary", detail: "今日の日記が未作成" });
   }
+  for (const label of input.summaries ?? []) reasons.push({ kind: "summary", detail: `${label}のまとめが未作成` });
   return reasons;
 }
 
