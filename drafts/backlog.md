@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ニューロシンボリック AI
-  - 残した日: 2026-12-03
-  - 出会った記事: https://aws.amazon.com/ai/agentic-ai/c2/
 - Calculus of Constructions
   - 残した日: 2026-12-03
   - 出会った記事: https://lean-lang.org/theorem_proving_in_lean4/Introduction/
