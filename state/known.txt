@@ -1,5 +1,6 @@
 -dSAFER
 binlog
+Calculus of Constructions
 claude -p
 coverage-guided fuzzing
 eBPF
