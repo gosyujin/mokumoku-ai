@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:07:18.100Z",
+  "updatedAt": "2026-12-03T00:37:15.358Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,66 @@
       "published": "2026-11-30T02:33:06.000Z",
       "foundAt": "2026-11-30T03:29:47.110Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Laravel Go: the full-stack Go framework | Laravel",
+      "url": "https://laravel.com/go",
+      "published": "2026-12-02T21:17:54.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/12/02/170145",
+      "published": "2026-12-02T22:25:15.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
+      "published": "2026-12-02T20:34:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローソン、調理ロボで作る本格ラーメンを399円から 東京・神奈川の3店舗で",
+      "url": "https://japan.cnet.com/article/35255731/",
+      "published": "2026-12-02T09:53:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "published": "2026-12-01T20:30:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "発売150日で1億本 「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2158985.html",
+      "published": "2026-12-02T03:55:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T00:37:15.358Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -523,66 +583,6 @@
       "published": "2026-12-02T08:02:26.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-02T09:07:15.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
-      "url": "https://wirelesswire.jp/2026/12/95023/",
-      "published": "2026-12-02T07:37:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T09:07:15.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "通学流出入マップ",
-      "url": "https://school-commuter-flow-map.idoajob.chatgpt.site/",
-      "published": "2026-12-02T04:55:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T09:07:15.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、検索履歴を残したままAIの学習に使わせない設定を追加",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2161132.html",
-      "published": "2026-12-02T03:15:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T09:07:15.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
-      "published": "2026-12-02T03:15:23.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-02T09:07:15.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「愛人に〈バカ〉〈死ね〉と罵詈雑言を…」 GMO・熊谷代表と美人モデルの不倫 「家賃200万円のマンションを用意」（デイリー新潮） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e",
-      "published": "2026-12-02T04:44:56.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-02T08:37:15.577Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
-      "published": "2026-12-02T06:45:23.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-02T08:37:15.577Z",
       "offered": true
     }
   ]

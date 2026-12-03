@@ -10,6 +10,7 @@ GSI
 HOTL
 IDOR
 KEV
+Lean
 metamorphic testing
 microVM
 mutation testing
@@ -33,5 +34,6 @@ use-after-free
 ハーネス
 ミート・プロキシ
 ワークスロップ
+境界付きモデル検査
 計算既約性
 理解の負債

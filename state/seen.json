@@ -1,8 +1,8 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"6baf-661a7120dad08\"",
-      "lastModified": "Wed, 02 Dec 2026 14:00:50 GMT",
+      "etag": "W/\"6baf-661af93903e80\"",
+      "lastModified": "Thu, 03 Dec 2026 00:09:43 GMT",
       "seen": [
         "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
         "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
@@ -89,24 +89,30 @@
       "seen": [
         "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
         "https://speakerdeck.com/nrslib/llms-evolve-harnesses-break",
-        "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
         "https://anond.hatelabo.jp/20261202173105",
-        "https://gamemakers.jp/article/2026_12_02_152596/",
+        "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
         "https://japan.zdnet.com/article/35255380/",
+        "https://gamemakers.jp/article/2026_12_02_152596/",
         "https://japan.cnet.com/article/35255709/",
-        "https://wirelesswire.jp/2026/12/95023/",
-        "https://www.itmedia.co.jp/business/articles/2612/03/news032.html",
         "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161262.html",
+        "https://www.itmedia.co.jp/business/articles/2612/03/news032.html",
         "https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
         "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-        "https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md",
-        "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-        "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
         "https://togetter.com/li/2777851",
-        "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
-        "https://www.jnsa.org/result/isms/2026/index.html",
+        "https://wirelesswire.jp/2026/12/95023/",
         "https://note.com/inunosenakaza/n/nbc5ce7589610",
+        "https://laravel.com/go",
+        "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+        "https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md",
+        "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
+        "https://tech.smarthr.jp/entry/2026/12/02/170145",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+        "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
+        "https://japan.cnet.com/article/35255731/",
         "https://forest.watch.impress.co.jp/docs/news/2161158.html",
+        "https://www.jnsa.org/result/isms/2026/index.html",
+        "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+        "https://www.watch.impress.co.jp/docs/topic/2158985.html",
         "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a",
         "https://paiza.jp/works/knowledge/article-goose-rust-kn",
         "https://forest.watch.impress.co.jp/docs/news/2161046.html",
@@ -580,13 +586,7 @@
         "https://gigazine.net/news/20261126-xnu-linux/",
         "https://internet.watch.impress.co.jp/docs/yajiuma/2159409.html",
         "https://pc.watch.impress.co.jp/docs/news/2159488.html",
-        "https://www.sakura.ad.jp/corporate/information/announcements/2026/11/26/1968226380/",
-        "https://www.nikkei.com/article/DGXZQOUB266I30W6A121C2000000/",
-        "https://xtech.nikkei.com/atcl/nxt/column/18/03815/112400006/",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81692",
-        "https://news.mynavi.jp/techplus/article/20261125-5406233/",
-        "https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e",
-        "https://finance.biggo.jp/news/86bd3431-ad2e-4b18-b885-4fb6393beb46"
+        "https://www.sakura.ad.jp/corporate/information/announcements/2026/11/26/1968226380/"
       ]
     }
   }
