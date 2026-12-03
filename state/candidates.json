@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:37:19.417Z",
+  "updatedAt": "2026-12-03T02:07:24.139Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放 機能も強化",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161413.html",
+      "published": "2026-12-02T22:56:49.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-03T02:07:24.139Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し”",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
+      "published": "2026-12-02T22:34:21.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T02:07:24.139Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜヒューマノイドブームは収束に向かうのか。ロボット研究者に聞く、頭で考えて動く機械の限界 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_982/",
+      "published": "2026-12-03T01:30:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T02:07:24.139Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "published": "2025-02-14T21:08:41.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-03T02:07:24.139Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Introducing Laravel Go | Laravel Blog",
       "url": "https://laravel.com/blog/introducing-laravel-for-go",
       "published": "2026-12-02T23:23:43.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +203,7 @@
       "published": "2026-12-02T17:11:09.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +213,7 @@
       "published": "2026-12-02T08:59:04.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -183,7 +223,7 @@
       "published": "2026-12-02T20:46:46.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T01:37:19.417Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -543,46 +583,6 @@
       "published": "2026-09-24T06:57:36.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-02T12:37:16.832Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Chrome」で「XSLT」が効かなくて困った！――以前の表示を取り戻す「XMLNest」／RSSフィードやサイトマップなども見やすく表示可能、困ってなくても割と便利【レビュー】",
-      "url": "https://forest.watch.impress.co.jp/docs/review/2161043.html",
-      "published": "2026-12-02T02:09:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T12:07:16.198Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-      "published": "2026-12-02T06:00:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T12:07:16.198Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Jellykit: 540+ Free Online Tools, No Upload",
-      "url": "https://jellykit.site/",
-      "published": "2026-11-30T14:34:41.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-02T11:37:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/laravel-rust",
-      "published": "2026-12-02T07:14:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T11:37:17.875Z",
       "offered": true
     }
   ]
