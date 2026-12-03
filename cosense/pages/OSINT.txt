@@ -1,0 +1,54 @@
+定義
+ OSINT は、open-source intelligence の略で、公開されている情報から作るインテリジェンスです。
+  米国の法律は、公開情報を集め、活用し、ふさわしい相手に間に合うように届けて、特定の情報要求に答えるもの、と書いているです。
+  この文は、2006年1月6日に成立した Pub. L. 109-163 の第931条の、議会の認定(findings)の中にあるです。
+  出典: [Cornell LII 50 U.S. Code § 3038 の注記 https://www.law.cornell.edu/uscode/text/50/3038]
+ 米国のインテリジェンス・コミュニティ(IC)の2024年の戦略は、OSINT を、公開または商用で手に入る情報だけから作るインテリジェンスだと書いているです。
+  特定の優先事項、要求、欠けている所に答えるもの、という条件も付いているです。
+  出典: [CIA ODNI and CIA Release the IC OSINT Strategy for 2024-2026 https://www.cia.gov/stories/story/ic-osint-strategy-rollout]
+ 集めただけの公開情報は、まだ OSINT ではなく、要求に答える形にして届けたものが OSINT だと私は理解しているです。
+  ここは2つの定義を読んだ私の理解です。
+
+公開情報の範囲
+ 2006年の法律の定義は「公開情報」だけで、2024年の戦略の定義には「商用で手に入る情報」が加わっているです。
+  買ったデータも OSINT の材料に入る、と2024年の戦略からは読めるです。
+  出典: [CIA ODNI and CIA Release the IC OSINT Strategy for 2024-2026 https://www.cia.gov/stories/story/ic-osint-strategy-rollout]
+ 商用で手に入る情報(CAI)は、一般の人や政府でない組織に、売る、貸す、ライセンスする形でふつうに出回っている種類の情報だと説明されているです。
+  裁判所の命令のような、強制の手続きで得た情報は入らないです。
+  CAI には、個人についての機微な情報が分かってしまう危険がある、とも書かれているです。
+  IC の CAI の枠組みは、2024年5月に承認されたです。
+  出典: [INTEL.gov Commercially Available Information https://www.intel.gov/cai]
+ CAI のページには、OSINT や公開情報という語との関係は書かれていなかったです。
+ 「公開情報」という語そのものの、法律の上での定義は、わからないです。
+
+登場背景
+ 2005年5月20日付けの法案(H.R. 1815)の第931条は、公開情報の量と大切さと手に入れやすさが大きく増えたのに、IC の取り組みが追いついていない、と書いているです。
+  確かめた OSINT は、機微な情報源や手段を明かさずに共有できる、とも書いているです。
+  機密ではないので、国民や同盟国とも共有できる、という理由です。
+  出典: [FAS H.R. 1815 Sec. 931 https://irp.fas.org/congress/2005_cr/dod-osint.html]
+  読んだのは委員会が報告した時点の法案で、成立した法律の認定の全文は確かめていないです。
+ 成立した法律は、国防長官に、OSINT を国防のインテリジェンスの流れに組み込む戦略を作るよう求めたです。
+  成立から180日以内に、議会へ報告する決まりです。
+  出典: [Cornell LII 50 U.S. Code § 3038 の注記 https://www.law.cornell.edu/uscode/text/50/3038]
+ 2022年3月15日の法律(Pub. L. 117-103)は、open-source intelligence などの語の定義を作って公表するよう、国家情報長官たちに求めたです。
+  期限は2023年9月30日です。
+  出典: [U.S. Code 50 U.S.C. 3316c https://uscode.house.gov/us/usc/119-118/t50/s3316c/]
+  この条文にもとづいて公表された定義は、見つけていないので、わからないです。
+
+IC OSINT Strategy 2024-2026
+ ODNI と CIA が、2024年3月8日に出した戦略です。
+  柱は4つで、データの入手の調整と共有、収集の管理の統合、新しい能力のための革新、次の世代の人材と tradecraft です。
+  CIA の長官が、IC の OSINT の Functional Manager だと書かれているです。
+  出典: [CIA ODNI and CIA Release the IC OSINT Strategy for 2024-2026 https://www.cia.gov/stories/story/ic-osint-strategy-rollout]
+ 戦略の本文の PDF は、取得できなかったので、読んでいないです。
+
+似た概念との違い
+ HUMINT や SIGINT のような、ほかの「INT」との正式な分け方は、出典を当たっていないので、わからないです。
+ セキュリティの分野で、攻撃の前の下調べを OSINT と呼ぶ使い方は、出典を当たっていないので、確かめていないです。
+ 公開情報を扱う仕組みでも、守るものが無いわけではないです。
+  2026年11月の報道について、分析者が何を調べているかが見えれば、情報収集の優先度や死角が分かりうる、という専門家の指摘があったです。
+  出典: [CyberScoop https://cyberscoop.com/cia-odni-osint-data-breach/]
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+ [piyolog https://piyolog.hatenadiary.jp/entry/2026/11/25/120114]
