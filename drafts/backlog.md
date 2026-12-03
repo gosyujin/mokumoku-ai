@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Calculus of Constructions
-  - 残した日: 2026-12-03
-  - 出会った記事: https://lean-lang.org/theorem_proving_in_lean4/Introduction/
-  - メモ: Lean を掘ったときに、Lean の論理のもとになっている体系として出てきたです。
 - WebMCP
   - 残した日: 2026-12-03
   - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html

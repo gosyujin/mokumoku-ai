@@ -1,0 +1,56 @@
+定義
+ Calculus of Constructions は、構成的な証明を自然演繹の形で書くための、高階の形式体系です。
+  証明の一つ一つがλ式で、その型が命題になる、と論文の要旨は説明しているです。
+  出典: [The Calculus of Constructions(Rocq の論文ページ) https://rocq-prover.org/papers/the-calculus-of-constructions]
+ Coquand と Huet の論文は、この体系の基本の理論を作り、強正規化定理を証明したです。
+  強正規化は、計算がいつかは必ず止まる、という性質だと理解しているです。
+  出典: [The Calculus of Constructions(Rocq の論文ページ) https://rocq-prover.org/papers/the-calculus-of-constructions]
+ 論文は、Information and Computation の76巻2号、95-120 ページ、1988年です。
+  出典: [The Calculus of Constructions(Rocq の論文ページ) https://rocq-prover.org/papers/the-calculus-of-constructions]
+
+登場背景
+ Rocq の文書は、Martin-Löf の直観主義型理論と、Girard の多相λ計算を、Automath の高階の拡張の中で組み合わせたもの、と書いているです。
+  出典: [Rocq の History https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+ Thierry Coquand が、1985年1月31日に審査された博士論文で、最初の版を示したです。
+  最初の実装は、1984年に Gérard Huet と Coquand が始めた、と書かれているです。
+  出典: [Rocq の History https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+ 最初の体系では、帰納的な定義を直接は書けず、関数による符号化で表していたです。
+  1989年に Coquand と C. Paulin が、帰納的な定義を体系に組み込んだです。
+  これが、いまの Calculus of Inductive Constructions(CIC)になったです。
+  出典: [Rocq の History https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+
+命題と型
+ 命題を型とみなすと、p ならば q の証明は、p の証明を受け取って q の証明を返す関数になるです。
+  だから、含意のために別の記号を用意せず、関数の型をそのまま使えるです。
+  この方針は Calculus of Constructions のもので、Lean も同じだ、と書かれているです。
+  出典: [Theorem Proving in Lean 4 の Propositions and Proofs https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/]
+ Lean では、Prop は Sort 0 の別名で、型の階層のいちばん下にあるです。
+  Type u は Sort (u+1) の別名です。
+  出典: [Theorem Proving in Lean 4 の Propositions and Proofs https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/]
+ Lean のカーネルは、同じ命題の二つの証明を、定義の上で等しいものとして扱うです。
+  これは proof irrelevance と呼ばれているです。
+  出典: [Theorem Proving in Lean 4 の Propositions and Proofs https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/]
+ Lean には Type 0、Type 1……と、自然数ごとに一つずつ、限りの無い型の宇宙の階層があるです。
+  出典: [Theorem Proving in Lean 4 の Dependent Type Theory https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/]
+
+使っている証明支援系
+ Lean は、帰納型つきの Calculus of Constructions の一種にもとづく、と説明されているです。
+  出典: [Theorem Proving in Lean 4 の Introduction https://lean-lang.org/theorem_proving_in_lean4/Introduction/]
+ Rocq(旧 Coq)の土台の言語は、Calculus of Inductive Constructions です。
+  Rocq の sort は SProp、Prop、Set、Type(i) です。
+  Set の型の値はプログラムとして取り出せ、Prop の型の値は取り出せない、と書かれているです。
+  出典: [Rocq の Calculus of Inductive Constructions https://rocq-prover.org/doc/V9.0.0/refman/language/cic.html]
+
+似た概念との違い
+ Calculus of Constructions は、帰納型を持たない最初の体系です。
+ Calculus of Inductive Constructions は、そこに帰納的な定義を組み込んだ後の体系です。
+  出典: [Rocq の History https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+ Lean の体系と Rocq の CIC が、細かいところでどう違うのかは、まだわからないです。
+  Lean の Prop と Rocq の Prop が同じ性質かどうかも、確かめていないです。
+
+出会った記事
+ Lean を掘ったときに、Lean の論理のもとになる体系として出会ったです。
+  出典: [Theorem Proving in Lean 4 の Introduction https://lean-lang.org/theorem_proving_in_lean4/Introduction/]
+
+関連
+ [Lean]
