@@ -1,0 +1,72 @@
+定義
+ x402 は、HTTP の上で、クライアントとサーバーが直接お金を払ったり受け取ったりできるようにする、開かれた決済の標準です。
+  出典: [x402 https://www.x402.org/]
+ 名前の 402 は、HTTP の状態コード 402 Payment Required から来ていると理解しているです。
+  RFC 9110 では、402 は「将来のために予約」とだけ書かれていて、中身は決まっていないです。
+  出典: [RFC 9110 https://www.rfc-editor.org/rfc/rfc9110.html]
+  x402 は、その空いていた 402 に、払い方の取り決めを載せたもの……と読めたです。
+
+流れ
+ クライアントが資源を求めると、サーバーは 402 と、払い方の条件を返すです。
+  条件は、v2 の HTTP では PAYMENT-REQUIRED のヘッダーに base64 で入るです。
+  出典: [coinbase/x402 https://github.com/coinbase/x402]
+ クライアントは条件を1つ選んで支払いの中身を作り、PAYMENT-SIGNATURE のヘッダーに入れて、同じ要求を送り直すです。
+ サーバーは、自分で、または facilitator の /verify で、中身を確かめるです。
+ 正しければ資源を返し、自分で、または facilitator の /settle で、チェーンの上で精算するです。
+  返すときは、200 OK と、精算の結果を入れた PAYMENT-RESPONSE のヘッダーを付けるです。
+  出典: [coinbase/x402 https://github.com/coinbase/x402]
+ 公式サイトは、アカウントも API キーも無しに、エージェントがステーブルコインで払ってすぐ使える、と説明しているです。
+  出典: [x402 https://www.x402.org/]
+
+仕様の形
+ 仕様 v2 は、型、ロジック、表現の3つに分けて書かれているです。
+  型は PaymentRequirements や PaymentPayload のようなデータの形です。
+  ロジックは、scheme(払い方)と network ごとの、作り方と確かめ方です。
+  表現は transport ごとの運び方で、HTTP のほかに MCP と A2A が挙げられているです。
+  出典: [x402 Specification v2 https://github.com/coinbase/x402/blob/main/specs/x402-specification-v2.md]
+ 払い方の条件には、scheme、network、amount、asset、payTo、maxTimeoutSeconds が入るです。
+  network は CAIP-2 の形(eip155:84532 など)で書くです。
+  asset は、トークンの契約のアドレスか、法定通貨なら ISO 4217 の符号です。
+  出典: [x402 Specification v2 https://github.com/coinbase/x402/blob/main/specs/x402-specification-v2.md]
+ scheme には、決まった額を払う exact、上限まで認めて使った分だけ精算する upto などがあるです。
+  出典: [coinbase/x402 https://github.com/coinbase/x402]
+ 版の履歴では、v0.1 が2025年8月29日、v2.0 が2025年12月9日です。
+  出典: [x402 Specification v2 https://github.com/coinbase/x402/blob/main/specs/x402-specification-v2.md]
+ v1 から v2 で、ヘッダーの名前がどう変わったかは、確かめきれなかったです。
+  v1 の仕様には、エラーの例に X-PAYMENT という名前が出てくるだけです。
+
+信頼の置き方
+ README は、facilitator も資源のサーバーも、クライアントの意図を超えてお金を動かせないことを、原則に挙げているです。
+  出典: [coinbase/x402 https://github.com/coinbase/x402]
+ EVM の exact では、EIP-3009 の承認に EIP-712 の署名を付けて払うです。
+  承認ごとに32バイトの nonce があり、同じ nonce はチェーンの上で二度使えないです。
+  validAfter と validBefore で、使える時間の幅も決まっているです。
+  出典: [x402 Specification v2 https://github.com/coinbase/x402/blob/main/specs/x402-specification-v2.md]
+ /verify は読むだけで、払った状態を書き込んではいけない、と仕様は書いているです。
+  出典: [x402 Specification v2 https://github.com/coinbase/x402/blob/main/specs/x402-specification-v2.md]
+ 確かめる段と払う段を分けておく……朝に掘った TOCTOU の話と、どうつながるかは、まだ分からないです。
+
+誰が育てているか
+ x402 は Coinbase で始まったものだと、Linux Foundation の告知は書いているです。
+  出典: [Linux Foundation の告知 https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications]
+ 2026年7月14日に、Linux Foundation の下で x402 Foundation が動き始めた、と告知されているです。
+  4月に立ち上げの意向を出し、Coinbase がプロトコルを渡し終えた、という流れです。
+  会員は40の組織で、AWS、Cloudflare、Google、Mastercard、Stripe、Visa などが入っているです。
+  出典: [Linux Foundation の告知 https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications]
+ Coinbase の文書は、財団が2026年4月2日に始まったと書いていて、告知の7月14日と書き方が違うです。
+  4月が発表、7月が実際に動き始めた日、と読めるですが、ここは私の読み方です。
+  出典: [x402 Foundation (Coinbase の文書) https://docs.cdp.coinbase.com/x402/support/x402-foundation]
+ Coinbase が最初に x402 を出した年月は、読んだ一次の出典には書かれていなかったので、わからないです。
+
+似た概念との違い
+ Web Bot Auth は、来た側が「自分は誰か」を示す仕組みです。
+ x402 は、来た側が「払った」ことを示す仕組みだと理解しているです。
+  記事は、x402 を、エージェントのアクセスを一律に止めずに、取得ごとに小さな支払いを求める手段として紹介しているです。
+  出典: [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+ 名乗ることと払うことは別で、どちらで通すかを選ぶのはサイトの側だと思うです(ここは私の推測です)。
+
+出会った記事
+ [AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html]
+
+関連
+ [Web Bot Auth] [WebMCP] [TOCTOU]
