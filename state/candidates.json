@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:07:19.424Z",
+  "updatedAt": "2026-12-03T11:37:18.586Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "published": "2026-12-03T00:45:47.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-03T11:37:18.586Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+      "published": "2026-12-03T10:23:30.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-03T11:37:18.586Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
+      "url": "https://gigazine.net/news/20261203-netflix-glownet/",
+      "published": "2026-12-03T04:42:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T11:37:18.586Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「AIヌード化アプリ」に対するEUの新禁止措置が発効される",
       "url": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
       "published": "2026-12-03T05:19:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T11:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +166,7 @@
       "published": "2026-12-03T04:30:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T11:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +176,7 @@
       "published": "2026-12-03T10:24:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T11:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -555,36 +585,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
       "published": "2026-12-02T15:35:27.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-      "published": "2026-12-02T23:36:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-      "published": "2026-12-03T01:28:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T02:37:18.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "お前らが AI と書いた記事がクソつまらん理由。 - Qiita",
-      "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
-      "published": "2026-12-02T03:16:44.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-03T02:37:18.648Z",
       "offered": true
     }
