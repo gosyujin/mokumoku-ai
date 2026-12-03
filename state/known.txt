@@ -30,6 +30,7 @@ test oracle
 TOCTOU
 TPM
 use-after-free
+Web Bot Auth
 WebMCP
 オンライン DDL
 キャッチオール

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:37:17.576Z",
+  "updatedAt": "2026-12-03T07:07:16.111Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,26 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+      "url": "https://gigazine.net/news/20261202-openpost/",
+      "published": "2026-12-02T14:01:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T07:07:16.111Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全員障害対応の文化をつくる NewsPicks流Failure Friday - Uzabase for Engineers",
+      "url": "https://tech.uzabase.com/entry/2026/12/01/220000",
+      "published": "2026-12-02T01:24:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T07:07:16.111Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "published": "2026-12-02T09:21:46.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-02T22:37:17.313Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GooseとRust・C++の違いとは？メモリ管理・処理速度・安全性を比較",
-      "url": "https://paiza.jp/works/knowledge/article-goose-rust-kn",
-      "published": "2026-12-02T02:48:43.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T22:37:17.313Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita",
-      "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
-      "published": "2026-12-02T15:22:54.000Z",
-      "bookmarks": 40,
-      "foundAt": "2026-12-02T22:07:17.857Z",
       "offered": true
     }
   ]
