@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:07:16.012Z",
+  "updatedAt": "2026-12-03T08:37:19.739Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "生産性を10倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ",
+      "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
+      "published": "2026-12-03T06:34:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T08:37:19.739Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【ホラー】VRChatをやってもいないのにBOOTHにVRChat対応AI商品を出したら…｜せちろー",
+      "url": "https://note.com/sechiro_vrc/n/nd2d0aef07cfc",
+      "published": "2026-12-02T13:32:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T08:37:19.739Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ",
+      "url": "https://gigazine.net/news/20261203-post-quantum-cryptography/",
+      "published": "2026-12-03T03:10:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T08:37:19.739Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "published": "2026-12-03T04:22:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-03T08:37:19.739Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "データはどこに置く？ 印刷にかすれがあっても大丈夫？――JRグループの「QRきっぷ」化 気になる点をJR東日本に聞いた",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/02/news092.html",
       "published": "2026-12-03T03:01:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T08:07:16.012Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-02T07:13:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T08:07:16.012Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-02T20:34:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローソン、調理ロボで作る本格ラーメンを399円から 東京・神奈川の3店舗で",
-      "url": "https://japan.cnet.com/article/35255731/",
-      "published": "2026-12-02T09:53:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "The GitHub command palette, rebuilt",
-      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
-      "published": "2026-12-01T20:30:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "発売150日で1億本 「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2158985.html",
-      "published": "2026-12-02T03:55:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "XのリコメンドAI「さっき訃報をしっかり見た君はきっと訃報が好きなんだね！こっちの最新訃報も見てね！」って感じなのでここ数日全然知らん人の死亡情報を見せられてる",
-      "url": "https://togetter.com/li/2777851",
-      "published": "2026-12-02T20:09:15.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T00:07:18.100Z",
       "offered": true
     }
   ]
