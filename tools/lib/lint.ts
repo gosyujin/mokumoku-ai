@@ -277,8 +277,8 @@ export function lintLine(
   draft: string,
   outcome: { published: string } | { appended: string } | { problems: string[] },
 ): string {
-  if ("published" in outcome) return `- ${hhmm} lint ${draft} → 公開した(${outcome.published})`;
-  if ("appended" in outcome) return `- ${hhmm} lint ${draft} → 追記した(${outcome.appended})`;
+  if ("published" in outcome) return `- ${hhmm} lint ${draft} → 公開したです(${outcome.published})`;
+  if ("appended" in outcome) return `- ${hhmm} lint ${draft} → 追記したです(${outcome.appended})`;
   return `- ${hhmm} lint ${draft} → 不合格: ${outcome.problems.join(" / ")}`;
 }
 

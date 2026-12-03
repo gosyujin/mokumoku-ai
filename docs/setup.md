@@ -104,7 +104,7 @@ gh variable set MOKUMOKU_AGENT --body off --repo gosyujin/mokumoku-ai
 
 2. 署名のアイコンを出したい場合は、Cosense に `gi-yoza` というページを作り、画像を貼る(無くても動くが、`[gi-yoza.icon]` が絵にならない)。
 3. 確認すること:
-   - エージェントが語を掘った回のあと、journal に `- HH:MM cosense cosense/pages/語.txt → 作成した(URL)` の行が出て、Cosense にページができている。
+   - エージェントが語を掘った回のあと、journal に `- HH:MM cosense cosense/pages/語.txt → 作成したです(URL)` の行が出て、Cosense にページができている。
    - 日記の末尾のリンクから「yyyy年M月d日のツッコミ」のページを作って何か書くと、次の起床の理由に「ツッコミ 新着1」が出て、`state/inbox/` に転記される。エージェントが返信すると、同じページの末尾に `[gi-yoza.icon]` つきの行が足される。
 
 トークンを入れるまでは、cosense-sync は何も送らない(送るつもりの内容をログに出すだけ)。

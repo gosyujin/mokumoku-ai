@@ -125,19 +125,19 @@ async function main(): Promise<void> {
     try {
       const parsed = titleFromFileName(name);
       if ("problem" in parsed) {
-        note(file, `送らなかった: ${parsed.problem}`);
+        note(file, `送らなかったです: ${parsed.problem}`);
         continue;
       }
       const lines = toLines(readFileSync(path("cosense", "append", name), "utf8"));
       const problems = [...appendProblems(parsed.title, lines)];
       if (problems.length === 0) problems.push(...(await urlProblems(lines)));
       if (problems.length > 0) {
-        note(file, `送らなかった: ${problems.join(" / ")}`);
+        note(file, `送らなかったです: ${problems.join(" / ")}`);
         continue;
       }
       const page = await readPage(parsed.title);
       if (page === null) {
-        note(file, "送らなかった: そのツッコミのページが無い(隊長さんが書くまで、返信する先が無い)");
+        note(file, "送らなかったです: そのツッコミのページが無い(隊長さんが書くまで、返信する先が無い)");
         continue;
       }
       const changes = planAppend(page, lines, newLineId);
@@ -148,7 +148,7 @@ async function main(): Promise<void> {
       }
       await send(page.id, changes, page.title);
       unlinkSync(path("cosense", "append", name));
-      note(file, `返信した(${pageUrl(page.title)})`);
+      note(file, `返信したです(${pageUrl(page.title)})`);
     } catch (e) {
       note(file, `失敗: ${(e instanceof Error ? e.message : String(e)).slice(0, 200)}`);
     }
@@ -166,14 +166,14 @@ async function main(): Promise<void> {
       const raw = readFileSync(path("cosense", "pages", name), "utf8");
       const parsed = titleFromFileName(name);
       if ("problem" in parsed) {
-        note(file, `送らなかった: ${parsed.problem}`);
+        note(file, `送らなかったです: ${parsed.problem}`);
         continue;
       }
       const body = toLines(raw);
       const problems = [...pageProblems(parsed.title, body)];
       if (problems.length === 0) problems.push(...(await urlProblems(body)));
       if (problems.length > 0) {
-        note(file, `送らなかった: ${problems.join(" / ")}`);
+        note(file, `送らなかったです: ${problems.join(" / ")}`);
         continue;
       }
       const page = await readPage(parsed.title);
@@ -196,7 +196,7 @@ async function main(): Promise<void> {
       }
       await send(page?.id ?? null, changes, parsed.title);
       sent.pages[name] = sentKey(raw);
-      note(file, `${what}(${pageUrl(page?.title ?? parsed.title)})`);
+      note(file, `${what}です(${pageUrl(page?.title ?? parsed.title)})`);
     } catch (e) {
       note(file, `失敗: ${(e instanceof Error ? e.message : String(e)).slice(0, 200)}`);
     }

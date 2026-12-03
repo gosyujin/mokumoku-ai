@@ -133,7 +133,7 @@ test("toEntry: status の行だけを取り除く", () => {
 
 test("lintLine / lintLineKey", () => {
   const ok = lintLine("21:37", "drafts/2026-11-24.md", { published: "entries/2026-11-24.md" });
-  assert.equal(ok, "- 21:37 lint drafts/2026-11-24.md → 公開した(entries/2026-11-24.md)");
+  assert.equal(ok, "- 21:37 lint drafts/2026-11-24.md → 公開したです(entries/2026-11-24.md)");
   const ng = lintLine("21:37", "drafts/2026-11-24.md", { problems: ["A", "B"] });
   assert.equal(ng, "- 21:37 lint drafts/2026-11-24.md → 不合格: A / B");
   assert.equal(lintLineKey(ng), lintLineKey(lintLine("22:07", "drafts/2026-11-24.md", { problems: ["A", "B"] })));
@@ -207,6 +207,6 @@ test("applyAddendum: 2回目の追記も末尾に足す。リストが無い日�
 test("lintLine: 追記", () => {
   assert.equal(
     lintLine("10:07", "drafts/2026-11-24.md", { appended: "entries/2026-11-24.md" }),
-    "- 10:07 lint drafts/2026-11-24.md → 追記した(entries/2026-11-24.md)",
+    "- 10:07 lint drafts/2026-11-24.md → 追記したです(entries/2026-11-24.md)",
   );
 });
