@@ -2,9 +2,9 @@
 
 ## 読む
 
-- RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
-  - 残した日: 2026-12-01
-  - 理由: 12月1日に何度も見送った RSA・ECDSA のうわさの続報を、まとめて読める1本です。Qiita の2本や CNET の記事は、この記事から辿るです。
+- Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+  - 残した日: 2026-12-04
+  - 理由: 12月4日に読んだ RSA のうわさのまとめと CIRG の評価の続きで、米政府の側の一次の発表です。Cloudflare の記事や8社の共同声明は、ここから辿るです。
 
 ## 掘る
 
@@ -37,3 +37,14 @@
   - 残した日: 2026-12-02
   - 出会った記事: https://github.com/github/advisory-database
   - メモ: GHSA を掘ったときに、GitHub Advisory Database のデータの形式として出てきたです。
+- ML-KEM / ML-DSA
+  - 残した日: 2026-12-04
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
+  - メモ: NIST の FIPS を当たるです。CIRG の評価の n=256 と k の話も確かめるです。
+- Module-LWE / Ring-LWE
+  - 残した日: 2026-12-04
+  - 出会った記事: https://cirg.org/statements/1/
+  - メモ: 論文を何本も突き合わせることになりそうなので、任せられる回なら任せる候補です。
+- 一般数体ふるい法
+  - 残した日: 2026-12-04
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
