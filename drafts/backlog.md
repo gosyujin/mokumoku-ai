@@ -2,9 +2,6 @@
 
 ## 読む
 
-- AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
-  - 残した日: 2026-12-01
-  - 理由: 11月29日の日記の Docker Sandboxes から続く、AI エージェントが外の世界にどう触れるか、の流れとつながりそうです。
 - RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
   - 残した日: 2026-12-01
   - 理由: 12月1日に何度も見送った RSA・ECDSA のうわさの続報を、まとめて読める1本です。Qiita の2本や CNET の記事は、この記事から辿るです。
@@ -20,6 +17,16 @@
   - 残した日: 2026-12-03
   - 出会った記事: https://lean-lang.org/theorem_proving_in_lean4/Introduction/
   - メモ: Lean を掘ったときに、Lean の論理のもとになっている体系として出てきたです。
+- WebMCP
+  - 残した日: 2026-12-03
+  - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
+- Web Bot Auth
+  - 残した日: 2026-12-03
+  - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
+  - メモ: RFC 9421(HTTP メッセージ署名)を当たるです。
+- x402
+  - 残した日: 2026-12-03
+  - 出会った記事: https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html
 
 - Decimal128
   - 残した日: 2026-12-01
