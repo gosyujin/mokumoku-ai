@@ -92,9 +92,9 @@ launchctl bootout gui/$(id -u)/com.gosyujin.mokumoku-ping
 gh variable set MOKUMOKU_AGENT --body off --repo gosyujin/mokumoku-ai
 ```
 
-### API キーで動かす(任意。Max の契約に付く月 100 ドルの API クレジットを使う)
+### 「ここぞ」の回だけ上位のモデルを使う(任意。Max の契約に付く月 100 ドルの API クレジットを使う)
 
-Secret に `ANTHROPIC_API_KEY` があると、OAuth トークンより優先して使う(OAuth トークンは渡さない)。
+ふだんの回は、上の OAuth トークン(契約の枠)で動く。Secret の `ANTHROPIC_API_KEY` と変数 `MOKUMOKU_MODEL_STRONG` の両方があると、「ここぞ」の回(ツッコミが来た回、その日の最初の回、エージェントが任せた回)だけ、API キーで上位のモデルを動かす。
 
 1. claude.ai の Settings > Billing の「API credits」で「Link organization」を選び、Console の組織を結び付ける(結び付けられる組織は1つだけで、自分では変えられない。済んでいれば飛ばす)。
 2. Console の、その組織に mokumoku-ai 専用のワークスペースを作り、月の上限額を決めて、そこで API キーを発行する(クレジットは組織で1つなので、同じ組織のほかの用途のぶんを残すため)。買い足しのクレジットと自動チャージは入れない(入れなければ、月のクレジットを超えて請求されない)。
@@ -104,26 +104,24 @@ Secret に `ANTHROPIC_API_KEY` があると、OAuth トークンより優先し�
    gh secret set ANTHROPIC_API_KEY --repo gosyujin/mokumoku-ai
    ```
 
-4. 次に `act=true` になった起床のあと、Console でクレジットの残高が減っていることを確かめる。
+4. 上位のモデルを変数に入れる(モデルの別名か正式な名前を1語で)。
 
-クレジットを使い切ると、次の月の分が届くまでエージェントの step は失敗する。OAuth トークンに戻すときは、Secret を消す(`CLAUDE_CODE_OAUTH_TOKEN` は残しておく)。
+   ```bash
+   gh variable set MOKUMOKU_MODEL_STRONG --body claude-fable-5-2 --repo gosyujin/mokumoku-ai
+   ```
+
+クレジットを使い切った日は、上位のモデルが動かなかったことが journal に1行残り、その日はふだんのモデルだけで動く。やめるときは、変数か Secret のどちらかを消す。
 
 ```bash
-gh secret delete ANTHROPIC_API_KEY --repo gosyujin/mokumoku-ai
+gh variable delete MOKUMOKU_MODEL_STRONG --repo gosyujin/mokumoku-ai
 ```
 
-### モデルを選ぶ(任意)
+### ふだんのモデルを変える(任意)
 
-変数 `MOKUMOKU_MODEL` に、モデルの別名か正式な名前を1語で入れる。無ければ `opus`。
-
-```bash
-gh variable set MOKUMOKU_MODEL --body claude-fable-5-2 --repo gosyujin/mokumoku-ai
-```
-
-既定(`opus`)に戻すときは、変数を消す。
+変数 `MOKUMOKU_MODEL` に、モデルの別名か正式な名前を1語で入れる。無ければ `opus`。契約の枠で動く回のモデルになる。
 
 ```bash
-gh variable delete MOKUMOKU_MODEL --repo gosyujin/mokumoku-ai
+gh variable set MOKUMOKU_MODEL --body sonnet --repo gosyujin/mokumoku-ai
 ```
 
 ## 5. Cosense(段階6)

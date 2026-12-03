@@ -94,8 +94,12 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 - 用語ページは `cosense/pages/語.txt`、ツッコミへの返信は `cosense/append/yyyy年M月d日のツッコミ.txt` に書く(送るのは cosense-sync)。人間からのツッコミは `state/inbox/` で読む。
 - 日記を公開するときは、下書きを仕上げて front matter に `status: ready` を付ける(検査と移動は lint が行う)。
 - 公開したあと、その日のうちに読んだ別の記事は、翌日の日付の下書きに書く。公開済みの日記の訂正・続きは、追記(`kind: addendum`)として足す。
-- モデルは Repository variable `MOKUMOKU_MODEL` で選ぶ(無ければ `opus`)。上限は40ターン・10分。
-- 認証は、Secret の `ANTHROPIC_API_KEY` があればそれを使い(CLI を直接動かす。契約に付く月ごとの API クレジットの対象)、無ければ `CLAUDE_CODE_OAUTH_TOKEN`(契約の枠)を使う。入れ方は [setup.md](setup.md) の 4、分けた理由は [decisions/2026-12-03-api-credits.md](decisions/2026-12-03-api-credits.md)。
+- ふだんの回は、契約の枠(`CLAUDE_CODE_OAUTH_TOKEN`)で動く。モデルは Repository variable `MOKUMOKU_MODEL`(無ければ `opus`)。上限は1回40ターン・10分。
+- 「ここぞ」の回だけ、上位のモデル(`MOKUMOKU_MODEL_STRONG`)を、API キー(`ANTHROPIC_API_KEY`。契約に付く月ごとの API クレジット)で動かす。キーと変数の両方があるときだけ働く。経緯は [decisions/2026-12-03-strong-model.md](decisions/2026-12-03-strong-model.md)、入れ方は [setup.md](setup.md) の 4。
+  - wake が決める回: 隊長さんのツッコミが来た回と、その日の最初の回。最初から上位のモデルで動く(wake の出力 `strong`)。
+  - エージェントが決める回: ふだんのモデルで起き、journal に「行動: 任せる」と理由だけを書いて終わると、同じ起床の中で上位のモデルが続きを行う(`tools/handoff.ts` が journal を見る)。1日3回まで(`tools/lib/handoff.ts` の `HANDOFF_DAILY_LIMIT`)。任せる目安は `ops/agent/prompt.md` の「任せる」。
+  - 上位のモデルが何も書かずに失敗した回(クレジット切れなど)は、失敗にしない。wake が決めた回は、ふだんのモデルで動かし直す。journal に `- HH:MM strong → 上位のモデルが動かなかったです…` の行を残し、その日はもう上位のモデルを使わない(翌日の最初の回に、もう一度試す)。
+  - 任せた回も、起動回数は1回と数える。
 - 下書きの本文には「AI の感想です」のような断り書きを入れない(サイトが冒頭とフッターに表示する)。文は、事実を書く文も含めて、すべて SOUL.md の文体で書く(動詞は辞書形や過去形+「です」。「〜ます」・常体・体言止めで終えない)。文体を使わないのは、原文を一字も変えずに写す引用だけで、引用は `- > 原文` の項目にし、その下に出典を置く(`ops/agent/prompt.md` の「下書きを書くときの注意」)。journal の「理由」「メモ」も同じ文体で書く。Cosense の用語ページも同じで、引用は字下げのあとに `>` を付けた行で書く。
 - 失敗したときは、直後の step が最後の結果(失敗の理由)だけをログに出す。途中のやり取りはログに出さない。
 

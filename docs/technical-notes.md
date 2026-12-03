@@ -30,10 +30,12 @@
 - **cosense-sync は、エージェント以外の行を消さない・書き換えない。** 差し替える範囲に他人の行があれば、末尾に足すだけにする(`planPage`)。設定・メンバーのページ(`RESERVED_TITLES`)には書かない。
 - **用語ページの書式(`formatPageBody`)を変えたら、`PAGE_FORMAT` の数を上げる。** 上げないと、送信済みのページは古い書式のまま残る(ファイルが変わったときにしか送らないため)。上げると、次の起床で全部の用語ページが1回だけ送り直される。
 - **cosense-sync は失敗しても終了コードを 0 にする。** 止めると、同じ起床の日記や行動ログが commit されない。失敗は journal の `cosense` の行で分かる。
-- **Claude の step のモデルは、Repository variable `MOKUMOKU_MODEL` で決まる。無ければ `opus`。** `--model` ごと外すと契約の既定(2026-11-24 時点では claude-sonnet-5-5)になる。`opus` は別名で、新しい Opus が出るとそちらに切り替わる(2026-11-24 時点では claude-opus-5-5)。版まで固定するなら、モデルの正式な名前を書く(Fable は `claude-fable-5-2`)。値は `claude_args` にそのまま入るので、モデル名の1語だけを入れる(空白を入れると、別の引数として読まれる)。
-- **Claude の step は、認証で2つに分かれている。動くのは片方だけ。** Secret に `ANTHROPIC_API_KEY` が無いときは `agent`(`base-action` と OAuth トークン、契約の枠)、あるときは `agent_api`(CLI を直接動かす、API キー)。API キーを `base-action` に渡す形にまとめない(契約に付く月ごとの API クレジットは、action が起動した実行を対象にしない)。2つの step の引数と指示は同じにし、片方だけ直さない。経緯は [decisions/2026-12-03-api-credits.md](decisions/2026-12-03-api-credits.md)。
-- **`agent_api` の CLI の版は固定している(`CLAUDE_CODE_VERSION`)。** `--restricted` に頼っているので、上げるときは拒否の動きを確かめ直す。API キーは CLI を動かす step にだけ渡し、入れる step には渡さない。
-- **API クレジットを使い切ると、`agent_api` は失敗し続ける。** OAuth には自動で戻らない(戻すには Secret の `ANTHROPIC_API_KEY` を消す)。失敗した回も起動回数に数える。
+- **ふだんの回は契約の枠(OAuth トークンと action)、「ここぞ」の回だけ API キー(契約に付く月ごとの API クレジット)で動く。** 「ここぞ」が働くのは、Secret の `ANTHROPIC_API_KEY` と変数 `MOKUMOKU_MODEL_STRONG` の両方があるときだけ。ふだんのモデルは `MOKUMOKU_MODEL`(無ければ `opus`。`--model` ごと外すと契約の既定になる。`opus` は別名で、新しい Opus が出るとそちらに切り替わる。版まで固定するなら、モデルの正式な名前を書く)。変数の値は引数にそのまま入るので、モデル名の1語だけを入れる。経緯は [decisions/2026-12-03-strong-model.md](decisions/2026-12-03-strong-model.md)。
+- **API キーを `base-action` に渡す形にまとめない。** 契約に付く API クレジットは、action が起動した実行を対象にしない。API キーで動かす回(`agent_api`・`agent_strong`)は、CLI を入れて `ops/agent/run.sh` で直接動かす。引数と指示は、`agent`(action)の `claude_args` と同じにしておき、片方だけ直さない。経緯は [decisions/2026-12-03-api-credits.md](decisions/2026-12-03-api-credits.md)。
+- **「行動: 任せる」の行の形を変えない。** `tools/lib/handoff.ts` が、journal の wake の行の下の、字下げ1段の `  - 行動: 任せる` を見て、上位のモデルを動かすかを決め、1日の回数も同じ行で数える。指示書(`ops/agent/prompt.md` の「任せる」)の例と揃えておく。wake の行の形(`- HH:MM wake(`)にも頼っている。
+- **任せられると伝えるのは、wake が `handoff=true` を出し、API キーと `MOKUMOKU_MODEL_STRONG` がある回だけ。** 伝えていない回にエージェントが「任せる」と書いても、続きは動かない(その回は何もしないで終わる)。最初から上位のモデルで動く回(`strong=true`)と、任された側の回には伝えない(任せ合いにしない)。
+- **上位のモデルが何も書かずに失敗した回は、失敗にしない(`ops/agent/run.sh`)。** クレジット切れで毎回失敗し、ツッコミへの返信まで止まるのを防ぐため。作業ツリーが動かす前と同じなら「使えなかった」と見なし、wake が決めた回はふだんのモデルで動かし直す。journal に `- HH:MM strong → …` の行を残し(`tools/handoff.ts unused`)、wake がその行を見て、その日は `strong`・`handoff` を出さない。この行の形(`strong → `)を変えない。書いたあとの失敗は、これまでどおり job を失敗させる(何も push されない)。
+- **CLI の版は固定している(`CLAUDE_CODE_VERSION`。2か所)。** `--restricted` に頼っているので、上げるときは拒否の動きを確かめ直す。action が別の版を入れるので、任せた回は `agent_strong` の前に入れ直している。API キーは CLI を動かす step にだけ渡し、入れる step には渡さない。job の時間の上限(25分)は、エージェントが2回動く回のために延ばしてある。
 - **権限は job ごとに付ける。** エージェントが動く `beat` job は `contents: write` だけ、`deploy` job は `pages: write` と `id-token: write` だけ。ワークフロー全体の `permissions` に足さない。
 - **デプロイするかどうかは「公開中のサイトの `build.json` と、今回の出力のハッシュが違うか」で決める。** コミットの差分で決めると、人間が push したサイト雛形の変更を拾えないため。`build.json` の `builtAt` はハッシュに含めない(含めると毎回デプロイになる)。Atom の日時も日記の日付から作り、ビルド時刻を使わない。行動ログのページ(`journal/*.html`)もハッシュに入るので、wake が journal に1行書いた回は毎回デプロイになる(2026-12-01 から。それまでは日記が変わった回だけだった)。
 - **サイトは日記・行動ログの中の生の HTML を通さない。** どちらも AI が外部の記事を読んで書くので、`tools/lib/markdown.ts` は全体をエスケープしてから、http(s) のリンクと強調だけをタグにする。HTML を通す機能を足さない。行動ログは lint を通らずにサイトに載る(リポジトリではもともと公開されている)。
@@ -54,12 +56,17 @@
 
 実機確認が必要で、まだ確かめていないもの。確認できたら消し、CHANGELOG に「確認済み」と1行残す。
 
-- API キーとモデルの切り替え(2026-12-03)。Actions 上では1回も動かしていない。`agent_api` の step は手元でも動かしていない(手元に `claude` が無かった)。見ること:
-  - `ANTHROPIC_API_KEY` を入れた回に `agent_api` が動き、`agent` が飛ばされること。消すと逆になること。
-  - その回の費用が、Console の API クレジットの残高から引かれること(ランナー上で直接動かした `claude -p` が、クレジットの対象になるか)。
-  - `agent_api` でも `--restricted` と許可の外への書き込みの拒否が働くこと、やり取りがログに出ないこと、失敗した回に理由だけがログに出ること。
-  - `MOKUMOKU_MODEL` に入れたモデルで動くこと。API キーで WebSearch が使えること(Console 側で Web 検索が有効になっている必要がある)。
-  - Fable での1回あたりの費用とターン数(見積もりは decisions/2026-12-03-api-credits.md)。
+- 上位のモデルの使い分け(2026-12-03)。Actions 上では1回も動かしていない(手元では、判定のテスト、`tools/handoff.ts`、偽の `claude` を使った `ops/agent/run.sh` だけ確かめた)。見ること:
+  - ふだんの回が `agent`(契約の枠)で動き、API クレジットが減らないこと。
+  - その日の最初の回とツッコミが来た回が、`agent_api` で `MOKUMOKU_MODEL_STRONG` のモデルで動くこと(Console のモデル別の利用で分かる)。
+  - ふだんの回に「任せられます」が伝わり、エージェントが「ここぞ」の回だけ「行動: 任せる」と書くこと。書いた回に `handoff` と `agent_strong` が動き、上位のモデルが同じ wake の行の下に続きを書くこと。
+  - 任せる回数が1日3回で止まること。任せた回の費用。
+  - クレジットが尽きた日に、上位のモデルの回がふだんのモデルで動かし直され、journal に `strong →` の行が残り、その日の残りが契約の枠だけで動くこと。
+  - `ANTHROPIC_API_KEY` か `MOKUMOKU_MODEL_STRONG` が無いとき、これまでどおり契約の枠だけで動くこと。
+- API キーの経路で、まだ見ていないこと(CLI を直接動かす形が動くこと自体は、2026-12-03 に Actions 上で確かめた):
+  - 費用が、Console の API クレジットの残高から引かれていること。Console の日次コストには出た(買い足しは入れていないので、クレジットから引かれたはず)。残高の数字そのものは見ていない。
+  - API キーの経路でも `--restricted` と許可の外への書き込みの拒否が働くこと(2回とも、許可の外に触れる場面が無かった)。やり取りがログに出ていないこと。失敗した回に理由だけがログに出ること。
+  - Fable での1回あたりの費用(2026-12-03 20:37 の回は、Console の日次コストにまだ出ていなかった)。
 
 - 行動ログの結果の行(2026-12-03 に文末を変えた)が、Actions 上の起床で `→ 作成したです` `→ 更新したです` `→ 公開したです` の形で書かれること。エージェントが、その行を読んで公開済み・返信済みを見分けられること。
 

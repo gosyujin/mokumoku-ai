@@ -27,7 +27,7 @@ jobs:
   beat:
     if: github.repository == 'gosyujin/mokumoku-ai' && vars.MOKUMOKU_PAUSED != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25 # エージェントが2回動く回(任せる)があるので、10分+10分に余裕を足した
     permissions:
       contents: write
     outputs:
@@ -56,16 +56,45 @@ jobs:
       # エージェント。Variables の MOKUMOKU_AGENT が on のときだけ動く。
       # GitHub のトークンは渡さない。コマンド実行の道具は持たせず、読めるのはリポジトリの中だけ(--restricted)、
       # 書けるのは ops/agent/settings.json で許可した場所だけ。
-      # モデルは Variables の MOKUMOKU_MODEL(別名か正式な名前)。無ければ opus。
-      # 認証で step が2つに分かれる(動くのはどちらか片方。引数と指示は同じにしておく)。
-      #   agent     … Secret に ANTHROPIC_API_KEY が無いとき。OAuth トークン(契約の枠)で、action を使う
-      #   agent_api … ANTHROPIC_API_KEY があるとき。CLI を直接動かす(契約に付く API クレジットは、action 経由の実行を対象にしないため)
-      # step の if では secrets を読めないので、キーの有無だけを出力にする(値は出さない)
-      - id: auth
+      #
+      # ふだんの回と「ここぞ」の回で、使うものが違う(引数と指示は、action の claude_args と ops/agent/run.sh とで同じにしておく)。
+      #   ふだんの回 … agent。OAuth トークン(契約の枠)で、action を使う。モデルは Variables の MOKUMOKU_MODEL(無ければ opus)
+      #   「ここぞ」  … agent_api / agent_strong。API キー(契約に付く月ごとの API クレジット)で、CLI を直接動かす
+      #                 (クレジットは、action 経由の実行を対象にしない)。モデルは Variables の MOKUMOKU_MODEL_STRONG
+      # 「ここぞ」が働くのは、Secret の ANTHROPIC_API_KEY と MOKUMOKU_MODEL_STRONG の両方があるときだけ。次の2つの場合
+      #   1. wake が strong=true を出した回(ツッコミが来た回と、その日の最初の回)。最初から上位のモデルで動かす(agent_api)
+      #   2. ふだんのモデルで動いたエージェントが、journal に「行動: 任せる」と書いた回。同じ起床の中で、
+      #      上位のモデルが続きを行う(agent_strong。1日の回数は wake が数える)
+      # 上位のモデルが何も書かずに失敗したとき(クレジット切れなど)は、失敗にしない。1 の回はふだんのモデルで動かし直し、
+      # journal に1行残す。wake がその行を見て、その日はもう上位のモデルを使わない。
+      #
+      # step の if では secrets を読めないので、ここで出力にする(値は出さない)
+      - id: plan
         if: steps.wake.outputs.act == 'true' && vars.MOKUMOKU_AGENT == 'on'
-        run: echo "api_key=${{ secrets.ANTHROPIC_API_KEY != '' }}" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "first=$FIRST" >> "$GITHUB_OUTPUT"
+          echo "handoff=$HANDOFF" >> "$GITHUB_OUTPUT"
+        env:
+          FIRST: ${{ secrets.ANTHROPIC_API_KEY != '' && vars.MOKUMOKU_MODEL_STRONG != '' && steps.wake.outputs.strong == 'true' && 'strong' || 'normal' }}
+          HANDOFF: ${{ secrets.ANTHROPIC_API_KEY != '' && vars.MOKUMOKU_MODEL_STRONG != '' && steps.wake.outputs.handoff == 'true' }}
+      # CLI を入れる step には API キーを渡さない。版は固定する(--restricted の挙動を、確かめた版から勝手に変えない)
+      - if: steps.plan.outputs.first == 'strong'
+        run: curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
+        env:
+          CLAUDE_CODE_VERSION: "2.1.335"
+      - id: agent_api
+        if: steps.plan.outputs.first == 'strong'
+        timeout-minutes: 10
+        run: bash ops/agent/run.sh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: ${{ vars.MOKUMOKU_MODEL_STRONG }}
+          PROMPT: |
+            ops/agent/prompt.md を読んで、その手順に従ってください。
+            いまは ${{ steps.wake.outputs.date }} ${{ steps.wake.outputs.time }}(日本時間)です。
+            今日の行動ログは journal/${{ steps.wake.outputs.date }}.md、日記の下書きは drafts/${{ steps.wake.outputs.date }}.md です。
       - id: agent
-        if: steps.auth.outputs.api_key == 'false'
+        if: steps.plan.outputs.first == 'normal' || steps.agent_api.outputs.unused == 'true'
         timeout-minutes: 10
         uses: anthropics/claude-code-action/base-action@v1
         with:
@@ -74,6 +103,7 @@ jobs:
             ops/agent/prompt.md を読んで、その手順に従ってください。
             いまは ${{ steps.wake.outputs.date }} ${{ steps.wake.outputs.time }}(日本時間)です。
             今日の行動ログは journal/${{ steps.wake.outputs.date }}.md、日記の下書きは drafts/${{ steps.wake.outputs.date }}.md です。
+            ${{ steps.plan.outputs.handoff == 'true' && 'この回は、「ここぞ」と判断したら、上位のモデルに任せられます(ops/agent/prompt.md の「任せる」)。' || '' }}
           claude_args: |
             --restricted
             --tools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -81,38 +111,43 @@ jobs:
             --strict-mcp-config
             --model ${{ vars.MOKUMOKU_MODEL || 'opus' }}
             --max-turns 40
-      # CLI を入れる step には API キーを渡さない。版は固定する(--restricted の挙動を、確かめた版から勝手に変えない)
-      - if: steps.auth.outputs.api_key == 'true'
+      # エージェントが「行動: 任せる」と書いたかを見る(秘密情報は渡さない)
+      - id: handoff
+        if: steps.plan.outputs.handoff == 'true' && steps.agent.conclusion == 'success'
+        run: node tools/handoff.ts
+        env:
+          MOKUMOKU_DATE: ${{ steps.wake.outputs.date }}
+          MOKUMOKU_TIME: ${{ steps.wake.outputs.time }}
+      # action が別の版の CLI を入れているので、固定した版を入れ直す
+      - if: steps.handoff.outputs.handoff == 'true'
         run: curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
         env:
           CLAUDE_CODE_VERSION: "2.1.335"
-      # やり取りはファイルに落とし、ログには出さない。成功かどうかは、最後の結果の is_error で決める
-      - id: agent_api
-        if: steps.auth.outputs.api_key == 'true'
+      - id: agent_strong
+        if: steps.handoff.outputs.handoff == 'true'
         timeout-minutes: 10
-        run: |
-          "$HOME/.local/bin/claude" -p "$PROMPT" \
-            --restricted \
-            --tools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
-            --settings ops/agent/settings.json \
-            --strict-mcp-config \
-            --model "$MODEL" \
-            --max-turns 40 \
-            --output-format json > "$RUNNER_TEMP/claude-execution-output.json"
-          jq -e '[.. | objects | select(.type? == "result")] | last | .is_error == false' "$RUNNER_TEMP/claude-execution-output.json" > /dev/null
+        run: bash ops/agent/run.sh
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          MODEL: ${{ vars.MOKUMOKU_MODEL || 'opus' }}
+          MODEL: ${{ vars.MOKUMOKU_MODEL_STRONG }}
           PROMPT: |
             ops/agent/prompt.md を読んで、その手順に従ってください。
             いまは ${{ steps.wake.outputs.date }} ${{ steps.wake.outputs.time }}(日本時間)です。
             今日の行動ログは journal/${{ steps.wake.outputs.date }}.md、日記の下書きは drafts/${{ steps.wake.outputs.date }}.md です。
+            この回は、先に起きたあなたから任されて、上位のモデルで動いています。${{ steps.wake.outputs.time }} の wake の行の下にある「行動: 任せる」の理由を読んで、続きを行ってください。この回は、さらに任せることはできません。
       # エージェントが失敗したら、最後の結果(失敗の理由)だけをログに出す。途中のやり取りは出さない
-      - if: failure() && (steps.agent.conclusion == 'failure' || steps.agent_api.conclusion == 'failure')
+      - if: failure() && (steps.agent.conclusion == 'failure' || steps.agent_api.conclusion == 'failure' || steps.agent_strong.conclusion == 'failure')
         run: |
           jq -r '[.. | objects | select(.type? == "result")] | last | {subtype, is_error, num_turns, result}' "$EXECUTION_FILE" || echo "実行ログを読めなかった"
         env:
           EXECUTION_FILE: ${{ steps.agent.outputs.execution_file || format('{0}/claude-execution-output.json', runner.temp) }}
+      # 上位のモデルが使えなかった回は、journal に1行残す(wake が読んで、その日はもう使わない)。
+      # エージェントが書き終えたあと、guard の前に置く(journal/ は、エージェントの書ける場所なので guard を通る)
+      - if: steps.agent_api.outputs.unused == 'true' || steps.agent_strong.outputs.unused == 'true'
+        run: node tools/handoff.ts unused
+        env:
+          MOKUMOKU_DATE: ${{ steps.wake.outputs.date }}
+          MOKUMOKU_TIME: ${{ steps.wake.outputs.time }}
       # 書いてよい場所の外に変更があれば、ここで失敗させる(後ろの commit が動かないので、何も push されない)
       - run: node tools/guard.ts
       # 仕上がった下書き(status: ready)を検査し、合格したものだけ entries/ に移す。

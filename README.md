@@ -18,6 +18,7 @@
 - `tools/wake.ts`: LLM を使わない起床判定。フィードの新着を集め、起こすかどうかを決める。
 - `tools/commit.ts`: state/ と journal/ などを main に commit して push する。
 - エージェント(Claude): `ops/agent/prompt.md` の手順で行動を1つ選ぶ。いまは drafts/ と journal/ にだけ書ける。
+- `tools/handoff.ts`: エージェントが「ここぞ」と判断して上位のモデルに任せたかを見る(任せた回は、上位のモデルが続きを行う)。
 - `tools/guard.ts`: エージェントが、書いてよい場所の外を変更していたら止める。
 - `tools/lint.ts`: エージェントが仕上げた下書き(`status: ready`)を検査し、合格したものだけ entries/ に移す。
 - `tools/cosense-sync.ts`: エージェントが書いた用語ページとツッコミへの返信を、Cosense に送る。人間のツッコミは wake が読んで state/inbox/ に写す。

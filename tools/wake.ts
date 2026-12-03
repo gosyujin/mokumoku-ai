@@ -19,6 +19,7 @@ import {
   countQuestions,
   decide,
   detectNew,
+  isStrongRun,
   journalLine,
   LLM_DAILY_LIMIT,
   mergeSeen,
@@ -28,6 +29,7 @@ import {
 import type { Candidate, Reason } from "./lib/core.ts";
 import { FEEDS, fetchFeed } from "./lib/feed.ts";
 import type { FeedCache } from "./lib/feed.ts";
+import { countHandoffs, HANDOFF_DAILY_LIMIT, strongUnavailable } from "./lib/handoff.ts";
 import { updateFromCosense } from "./lib/cosenseInbox.ts";
 import type { CosenseReadState } from "./lib/cosenseInbox.ts";
 import { gate, jst } from "./lib/time.ts";
@@ -190,6 +192,7 @@ async function main(): Promise<void> {
   const journalFile = path("journal", `${today.date}.md`);
   mkdirSync(dirname(journalFile), { recursive: true });
   if (!existsSync(journalFile)) writeFileSync(journalFile, `# ${today.date} の行動ログ\n\n`);
+  const journalBefore = readFileSync(journalFile, "utf8");
   const line = journalLine({ now, trigger, elapsedMinutes: g.elapsedMinutes, lastBeat, reasons, decision, errors });
   appendFileSync(journalFile, line + "\n");
   console.log(line);
@@ -200,6 +203,14 @@ async function main(): Promise<void> {
   // 関門を通った起床か。lint は、この回だけ動かす(関門で止まった回に commit を作らないため)
   output("beat", "true");
   output("act", String(decision.act));
+  // モデルの選び方(heartbeat.yml が読む)。
+  //   strong  … 最初から上位のモデルで動かす回(ツッコミが来た回と、その日の最初の回)
+  //   handoff … ふだんのモデルで動かし、エージェントが自分で上位のモデルに任せてよい回(1日 HANDOFF_DAILY_LIMIT 回まで)
+  // 今日すでに上位のモデルが使えなかった(クレジット切れなど)なら、どちらも false にして、ふだんのモデルだけで動かす
+  const available = !strongUnavailable(journalBefore);
+  const strongRun = isStrongRun(reasons, decision);
+  output("strong", String(available && strongRun));
+  output("handoff", String(decision.act && available && !strongRun && countHandoffs(journalBefore) < HANDOFF_DAILY_LIMIT));
 }
 
 main().catch((e) => {

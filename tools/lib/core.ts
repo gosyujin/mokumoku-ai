@@ -142,6 +142,15 @@ export function decide(reasons: readonly Reason[], llmCountToday: number, minute
   return { act: true, llmCount: llmCountToday + 1, capped: false };
 }
 
+/**
+ * 最初から上位のモデルで動かす回か(隊長さんが決めた「ここぞ」)。
+ * 隊長さんのツッコミが来た回と、その日の最初の回。ほかの回は、エージェントが自分で任せるかを決める(lib/handoff.ts)。
+ */
+export function isStrongRun(reasons: readonly Reason[], decision: Decision): boolean {
+  if (!decision.act) return false;
+  return decision.llmCount === 1 || reasons.some((r) => r.kind === "tsukkomi");
+}
+
 /** journal に書く1行。フィードのタイトルは入れない(外部テキストを行動ログに混ぜないため) */
 export function journalLine(input: {
   now: Date;
