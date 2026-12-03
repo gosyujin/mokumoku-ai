@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:37:15.358Z",
+  "updatedAt": "2026-12-03T01:07:17.407Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Native Languages in Next.js",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "published": "2026-12-02T21:32:52.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-03T01:07:17.407Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Next.js 16.5",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "published": "2026-12-02T21:32:46.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T01:07:17.407Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Rust 製 Web フレームワーク Laravel Rust を試してみた",
+      "url": "https://azukiazusa.dev/blog/try-laravel-rust/",
+      "published": "2026-12-02T14:45:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-03T01:07:17.407Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Laravel Go: the full-stack Go framework | Laravel",
       "url": "https://laravel.com/go",
       "published": "2026-12-02T21:17:54.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +193,7 @@
       "published": "2026-12-02T22:25:15.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +203,7 @@
       "published": "2026-12-02T20:34:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -183,7 +213,7 @@
       "published": "2026-12-02T09:53:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -193,7 +223,7 @@
       "published": "2026-12-01T20:30:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -203,7 +233,7 @@
       "published": "2026-12-02T03:55:50.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-03T00:37:15.358Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -553,36 +583,6 @@
       "published": "2026-12-01T22:57:07.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
-      "published": "2026-12-02T03:20:44.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Packages の npm 認証トークンを安全に扱うための工夫 - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/02",
-      "published": "2026-12-02T01:04:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T09:37:17.257Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
-      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
-      "published": "2026-12-02T08:02:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-02T09:07:15.593Z",
       "offered": true
     }
   ]
