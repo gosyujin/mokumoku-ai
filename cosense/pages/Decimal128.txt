@@ -1,0 +1,50 @@
+定義
+ Decimal128 は、BSON の型の1つで、128ビットの10進の浮動小数点数です。
+  BSON の仕様では、型の番号は 19(0x13)で、16バイトの IEEE 754-2008 の10進浮動小数点数と書かれているです。
+  出典: [BSON Specification https://bsonspec.org/spec.html]
+ MongoDB の文書は、丸めが問題になる、とても大きい数やとても細かい数を入れるための型だと説明しているです。
+  金融や銀行のような、精度が大事な所で使うように勧めているです。
+  出典: [MongoDB BSON Types https://www.mongodb.com/docs/manual/reference/bson-types/]
+
+なぜ34桁なのか
+ Decimal128 の精度は、10進で34桁です。
+  出典: [BSON Decimal128 Type Handling https://github.com/mongodb/specifications/blob/master/source/bson-decimal128/decimal128.md]
+ 128ビットは、符号1ビット、組み合わせ欄5ビット、指数の続き12ビット、係数の続き110ビットに分けられるです。
+  110ビットは10ビットずつ11組で、1組に3桁が入るので33桁です。
+  組み合わせ欄から、もう1桁が出てくるので、合わせて34桁です。
+  指数は Emax が6144、Emin が-6143、bias が6176です。
+  出典: [A Summary of Densely Packed Decimal encoding https://speleotrove.com/decimal/dbspec.html]
+ この数え方は、10ビットに3桁を詰める Densely Packed Decimal(DPD)の符号化での説明です。
+
+BSON での決まり
+ MongoDB の仕様は、係数を DPD ではなく、符号なしの2進の整数(BID)で持つように決めているです。
+  バイトの並びは、ほかの BSON の型と同じリトルエンディアンです。
+  出典: [BSON Decimal128 Type Handling https://github.com/mongodb/specifications/blob/master/source/bson-decimal128/decimal128.md]
+ Decimal128 は値を正規化しないので、「2.00」は200E-2、「2.0」は20E-1のまま別々に残るです。
+  2つは等しいと比べられるけれど、表している考えは違う、と仕様は書いているです。
+  出典: [BSON Decimal128 Type Handling https://github.com/mongodb/specifications/blob/master/source/bson-decimal128/decimal128.md]
+ ドライバーは、Decimal128 を言語の10進の型へ勝手に変えず、値オブジェクトとして渡すように決められているです。
+  言語ごとの10進の型は、精度や表し方が違うので、元のデータを守るためだと書かれているです。
+  桁あふれや、丸めで値が変わるような変換は、黙って進めずにエラーにするです。
+  出典: [BSON Decimal128 Type Handling https://github.com/mongodb/specifications/blob/master/source/bson-decimal128/decimal128.md]
+
+登場背景
+ 2進の浮動小数点数は10進の値をうまく表せず、0.1 * 0.2 が 0.020000000000000004 になる例を、MongoDB の文書が挙げているです。
+  出典: [MongoDB BSON Types https://www.mongodb.com/docs/manual/reference/bson-types/]
+ IEEE 754-2008 は、2008年6月12日に承認され、2008年8月29日に出版されたです(今は 754-2019 に置き換えられているです)。
+  出典: [IEEE 754-2008 https://standards.ieee.org/ieee/754/4211/]
+ MongoDB の文書は、decimal128 を「2009年8月に IEEE 754-2008 の改訂の一部として作られた」と書いていて、IEEE のページの日付と1年ずれているです。
+  どちらが何の日付を指しているのかは、わからないです。
+  出典: [MongoDB BSON Types https://www.mongodb.com/docs/manual/reference/bson-types/]
+ MongoDB のどの版で Decimal128 が入ったのかは、読んだ公式の文書に書かれておらず、わからないです。
+
+似た概念との違い
+ DynamoDB の Number は、38桁までの精度で、超えると例外になるです。
+  DynamoDB は、数の先頭と末尾の0を落として持つです。
+  出典: [Supported data types in Amazon DynamoDB https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.NamingRulesDataTypes.html]
+ Decimal128 は34桁で、末尾の0も残すので、桁数と0の扱いの両方で DynamoDB の Number と違うです。
+  ExtendDB の MongoDB バックエンドで精度が34桁になるのは、この差のためだと読めたです。
+  出典: [ExtendDB と DynamoDB の違い https://github.com/ExtendDB/extenddb/blob/main/docs/differences-from-dynamodb.md]
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]

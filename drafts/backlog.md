@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Decimal128
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
 - JPKI(公的個人認証)
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-27.html
