@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:37:23.965Z",
+  "updatedAt": "2026-12-04T10:07:19.371Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
+      "published": "2026-12-04T08:12:27.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-04T10:07:19.371Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
+      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+      "published": "2026-12-04T03:04:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T10:07:19.371Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "published": "2026-12-04T00:42:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T10:07:19.371Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場",
+      "url": "https://gigazine.net/news/20261204-thought-transfer-into-qwen/",
+      "published": "2026-12-04T01:59:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T10:07:19.371Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
       "url": "https://togetter.com/li/2778552",
       "published": "2026-12-04T08:12:27.000Z",
       "bookmarks": 22,
       "foundAt": "2026-12-04T09:37:23.965Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-04T08:52:15.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-04T09:37:23.965Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +186,7 @@
       "published": "2026-12-03T23:52:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T09:37:23.965Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -545,46 +585,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
       "published": "2026-12-03T23:06:36.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
-      "published": "2026-12-03T22:36:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "運転免許センターをかたり、実際にはない「様式改定」の申請受付をかたる不審メール。警察庁が注意喚起 免許証の様式変更は予定されていない！",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2161408.html",
-      "published": "2026-12-03T03:12:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161592.html",
-      "published": "2026-12-03T22:30:55.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAのAIチップが中国に横流しされたことをジェンスン・フアンCEOが認める、公聴会では「覚えていない」「知らなかった」を連発",
-      "url": "https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/",
-      "published": "2026-12-03T02:58:29.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
     }
