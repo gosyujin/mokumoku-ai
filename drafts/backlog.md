@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ラチェット(例外の台帳)
-  - 残した日: 2026-12-02
-  - 出会った記事: https://developers.gmo.jp/technology/87631/
-  - メモ: 12月1日に見送った「ratchet」という道具(CLAUDE.md の決まりをルールにする)も、手がかりになるかもしれないです。
 - oxlint
   - 残した日: 2026-12-02
   - 出会った記事: https://developers.gmo.jp/technology/87631/
@@ -62,3 +58,11 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
   - メモ: ML-DSA の安全性の言い方で出てきたです。IND-CCA2 と一緒に、安全性の定義の並びとして見るとよいです。
+- Spotless
+  - 残した日: 2026-12-04
+  - 出会った記事: https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md
+  - メモ: ラチェットを掘ったときに、ratchetFrom の機能で出てきた整形の道具です。
+- Betterer
+  - 残した日: 2026-12-04
+  - 出会った記事: https://phenomnomnominal.github.io/betterer/docs/introduction
+  - メモ: ラチェットを掘ったときに、同じ形の道具として出てきたです。oxlint、Knip と一緒に見るとよいです。

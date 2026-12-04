@@ -1,0 +1,46 @@
+定義
+ ソフトウェアのラチェットは、違反や警告の件数を、減る方向にだけ動かす仕組みです。
+  いまある違反はすぐに直さなくてよく、新しく増やすことだけを止めるです。
+  直して減ったら、その少ない数が、次からの上限になるです。
+ もとの意味は工具で、一方向にだけトルクを伝え、逆に回すと歯が外れて空回りする締め付け工具です。
+  出典: [How does a ratchet work? - STAHLWILLE https://stahlwille.com/en_gb/news/how-does-a-ratchet-work/43243699]
+  戻らずに一方向にだけ進む、という所が、名前の由来だと思うです(ここは私の推測です)。
+
+例外の台帳のラチェット
+ GMO の記事では、デザイントークンの例外の台帳に、件数が減る方向にしか動かない仕組みを入れているです。
+  台帳は、ツール、カテゴリー、ファイルごとに許す件数を持ち、19エントリー、合計646件です。
+  実際の違反が台帳より多いと、テストが落ちるです。
+  違反を直したのに、台帳の件数を下げていなくても、テストが落ちるです。
+  台帳全体の上限は、いまの件数に固定されているです。
+  台帳を自動で書き換えるコマンドは、件数を下げる方向にしか動かないです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ 記事は、入れてから日が浅く、運用で破綻したら取り除く、とも書いているです。
+
+ほかの場所での例
+ Notion は、ESLint のルールを長い時間をかけて少しずつ効かせるために、ratcheting system を作ったと書いているです。
+  ratchet file は TSV で、1行にファイルと lint のルールの組と、許す違反の数が入るです。
+  新しいエラーを足すと、CI でマージが止められるです。
+  直したエラーの分は、pre-commit のフックで、許す数が自動で下がるです。
+  記事の日付は2025年3月3日です。
+  出典: [How we evolve code: Notion's "ratcheting" system using custom ESLint rules https://www.notion.com/blog/how-we-evolved-our-code-notions-ratcheting-system-using-custom-eslint-rules]
+ Spotless は、ratchetFrom に git の基準(origin/main など)を書くと、そこから変わったファイルだけを整形するです。
+  全部のファイルを一度に整形する大きなコミットを避けるための機能だと説明されているです。
+  基準には、HEAD やローカルのブランチより、origin/main やタグを使うよう勧めているです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+ Betterer は、テストの結果を .betterer.results に保存し、良くなったら結果を更新し、悪くなったら失敗させるです。
+  名前は違うですが、件数を戻さない作りは同じです。
+  紹介のページには、ratchet という語は出てこなかったです。
+  出典: [Betterer の紹介 https://phenomnomnominal.github.io/betterer/docs/introduction]
+
+似た概念との違い
+ ふつうの lint の例外(disable のコメントなど)は、数を数えないので、増えても気づきにくいです。
+  ラチェットは、例外の数そのものを記録して、増やすと落とすです。
+ Spotless の ratchet は、数ではなく、触ったファイルだけを対象にする、という形で前に進めるです。
+  件数を数える Notion や GMO の形とは、戻らない向きを作る場所が違う……と読めたです(ここは私の読みです)。
+ ラチェットという呼び名が、いつ、どこで始まったのかは、わからないです。
+
+出会った記事
+ [2026年12月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-02.html]
+
+関連
+ [TPM]

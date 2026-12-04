@@ -54,6 +54,7 @@
     "Module-LWE.txt": "823a61e6ac4956da161ec19440dfffb5e64a58d7bb2620316d2dfeb6b1a0a672",
     "gh-aw.txt": "47c9a280f3a959090b28f2765be4fac95656a1507c8102df3a588804515bbdec",
     "ML-KEM.txt": "ac213288ab2055b625fecf7e7112538358848ca8368cd8286e354ada8b46839f",
-    "ML-DSA.txt": "aa05b76bbb21f0d2b00e7b74cde23bb3f5c74063c254de05f2e00279e0eb5aca"
+    "ML-DSA.txt": "aa05b76bbb21f0d2b00e7b74cde23bb3f5c74063c254de05f2e00279e0eb5aca",
+    "ラチェット.txt": "4caeb8714d67eb32cc9d26f000dc096724114e1a2d3b7bf9cbfe50579292601b"
   }
 }
