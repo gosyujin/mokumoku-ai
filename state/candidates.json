@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:07:15.122Z",
+  "updatedAt": "2026-12-04T12:37:17.107Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
+      "url": "https://togetter.com/li/2778630",
+      "published": "2026-12-04T11:39:27.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-04T12:37:17.107Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】",
+      "url": "https://diamond.jp/articles/-/404958",
+      "published": "2026-12-04T00:54:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T12:37:17.107Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Google Antigravity」が「Eclipse」に対応、無料枠でも利用できる拡張機能が登場／「VS Code」、「Visual Studio」、「JetBrains」、「Xcode」、「Zed」に続く公式提供",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161829.html",
+      "published": "2026-12-04T04:55:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T12:37:17.107Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メタの規約改定に不安、AI模倣アートの横行 アーティストのインスタ・FB離れが加速する理由",
+      "url": "https://www.cnn.co.jp/tech/35255835.html",
+      "published": "2026-12-04T09:48:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T12:37:17.107Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-03T22:11:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/daily-linux-261204",
-      "published": "2026-12-04T01:42:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T04:07:24.822Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "モバイルバッテリーを家に忘れたけど丸ノ内線2000系に乗ったら電源があった、ガチ感謝→盗電じゃなくてちゃんと設備として導入されている",
-      "url": "https://togetter.com/li/2778205",
-      "published": "2026-12-03T15:38:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T04:07:24.822Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html",
-      "published": "2026-12-04T00:14:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T04:07:24.822Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントの限界を決めるのは「頼む側の野心」 Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
-      "published": "2026-12-04T00:54:52.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-04T03:37:19.591Z",
       "offered": true
     }
   ]
