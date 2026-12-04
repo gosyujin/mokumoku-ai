@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- forward secrecy
-  - 残した日: 2026-12-05
-  - 出会った記事: https://hnw.hatenablog.com/entry/2026/12/04/214758
-  - メモ: 一時的な鍵を捨てるので、あとでサーバの秘密鍵が漏れても過去の通信が解かれにくい、という性質です。RFC での定義を当たるです。
 - sntrup761(Streamlined NTRU Prime)
   - 残した日: 2026-12-05
   - 出会った記事: https://www.openssh.org/pq.html
@@ -30,6 +26,10 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://www.openssh.org/pq.html
   - メモ: mlkem768x25519-sha256 の、これまでの方式の側です。P-256 との違いを見るです。
+- Post-Compromise Security
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
+  - メモ: forward secrecy を掘ったときに、RFC 8446 Appendix E.1.5 で別の性質として立てられていたです。漏れた「あと」の通信が守られるか、の話だと見当を付けているです(未確認です)。
 - SSVC(Stakeholder-Specific Vulnerability Categorization)
   - 残した日: 2026-12-02
   - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities

@@ -1,0 +1,48 @@
+定義
+ 鍵交換の性質で、長く使う秘密鍵があとで漏れても、それより前のセッションの鍵は漏れない、というものです。
+  RFC 4949(Internet Security Glossary)は、これを perfect forward secrecy の項目で定義しているです。
+  出典: [RFC 4949 https://www.rfc-editor.org/rfc/rfc4949.txt]
+ TLS 1.3 の RFC 8446 は、条件として「セッションの鍵そのものが消されていること」を足しているです。
+  漏れても守られる長く使う鍵は、証明書の署名鍵や、PSK のことだと書かれているです。
+  出典: [RFC 8446 Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+
+定義が出典ごとに違うこと
+ RFC 4949 は、この語のまわりは混乱していて、専門家の意見もそろっていない、と自分で書いているです。
+  「forward」という向きの言葉が分かりにくいこと、「perfect」を付けるかどうか、対称鍵の暗号でも言えるか、で意見が分かれる、と並べているです。
+  「perfect」は外したほうがよい、という声もある、と書かれているです。
+  出典: [RFC 4949 https://www.rfc-editor.org/rfc/rfc4949.txt]
+ RFC 4949 は、公開鍵の鍵合意に絞った public-key forward secrecy という別の項目も立てているです。
+  出典: [RFC 4949 https://www.rfc-editor.org/rfc/rfc4949.txt]
+ SSH の RFC 4251 は、「セッションの鍵が漏れても、前のセッションは漏れない」まで定義に入れているです。
+  そのうえで、SSH の Diffie-Hellman の鍵交換は、あとから秘密鍵が漏れても安全だが、セッションの鍵が漏れたら安全ではない、と書いているです。
+  それでも「この定義なら SSH は PFS を持つ」と結んでいて……定義と結論が少しずれて見えるです(ここは私の読みです)。
+  出典: [RFC 4251 9.3.7 https://www.rfc-editor.org/rfc/rfc4251.txt]
+
+仕組み
+ 1回ごとに新しい Diffie-Hellman の鍵を作り、鍵交換が終わったら捨てるのが、ふつうの作り方です。
+  RFC 8446 は、接続ごとに新しい (EC)DHE の鍵を使えば、出てくる鍵は forward secret だと書いているです。
+  出典: [RFC 8446 Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+  RFC 4251 は、DH の秘密のパラメータは鍵交換が終わったらすぐ消し、swap にも残さないように、と書いているです。
+  出典: [RFC 4251 9.3.7 https://www.rfc-editor.org/rfc/rfc4251.txt]
+ TLS 1.3 では、公開鍵を使う鍵交換は、すべて forward secrecy を持つようになったです。
+  TLS 1.2 との大きな違いの1つとして挙げられているです。
+  出典: [RFC 8446 1.2 https://www.rfc-editor.org/rfc/rfc8446.html]
+ PSK だけで鍵を決める psk_ke のモードと、0-RTT のデータは、forward secrecy を持たないです。
+  0-RTT のデータは、渡された PSK から作った鍵だけで暗号化されるからだ、と書かれているです。
+  出典: [RFC 8446 2.3 と Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+
+似た概念との違い
+ forward secrecy が守るのは、長く使う鍵が「漏れた」ときです。
+  鍵交換の方式そのものが「解かれた」ときは、守れないと思うです(ここは私の読みです)。
+  OpenSSH は、録っておいた通信をあとで量子コンピュータで解く攻撃を、耐量子の鍵交換を急ぐ理由にしているです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ RFC 8446 は、forward secrecy とは別の性質として、Post-Compromise Security を立てているです。
+  中身は、まだ読んでいないです。
+  出典: [RFC 8446 Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+ 誰が最初にこの語を使ったかは、読める一次の出典で確かめていないので、わからないです。
+
+出会った記事
+ [macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記 https://hnw.hatenablog.com/entry/2026/12/04/214758]
+
+関連
+ [ML-KEM]
