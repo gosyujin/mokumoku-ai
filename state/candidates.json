@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:07:19.371Z",
+  "updatedAt": "2026-12-04T10:37:15.968Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+      "url": "https://gigazine.net/news/20261204-minimax-m4/",
+      "published": "2026-12-04T03:04:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T10:37:15.968Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "published": "2026-12-03T13:09:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T00:37:18.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ルネサス、シャープの亀山第2工場を買収へ 液晶からAI半導体に転換 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
-      "published": "2026-12-03T23:06:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
     }
   ]
