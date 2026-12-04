@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:07:13.428Z",
+  "updatedAt": "2026-12-04T13:37:18.316Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "薄型軽量メカニカルキーボード「Lofree Flow Lite 2」は初代から大きく進化 キータッチ改良にディスプレイも搭載",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news076.html",
+      "published": "2026-12-04T07:06:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T13:37:18.316Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "title": "月間はてなブックマーク数ランキング（2026年11月） - はてなブックマーク開発ブログ",
       "url": "https://bookmark.hatenastaff.com/entry/2026/12/04/123508",
       "published": "2026-12-04T03:38:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
-      "published": "2026-12-04T00:45:02.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
       "offered": true
