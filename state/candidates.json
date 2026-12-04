@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:37:23.056Z",
+  "updatedAt": "2026-12-04T02:07:16.507Z",
   "items": [
     {
       "feed": "publickey",
@@ -139,12 +139,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality",
+      "url": "https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality",
+      "published": "2026-12-03T10:57:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T02:07:16.507Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "非エンジニアがPRを出し合う「事業部の開発基盤」のつくりかた - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/04/070000",
+      "published": "2026-12-03T23:57:14.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-04T02:07:16.507Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
       "url": "https://tech.iimon.co.jp/entry/2026/12/04",
       "published": "2026-12-04T01:32:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T01:37:23.056Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +174,7 @@
       "published": "2026-12-03T16:06:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T01:37:23.056Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,26 +584,6 @@
       "published": "2026-12-03T10:23:30.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-03T11:37:18.586Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
-      "url": "https://gigazine.net/news/20261203-netflix-glownet/",
-      "published": "2026-12-03T04:42:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T11:37:18.586Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIヌード化アプリ」に対するEUの新禁止措置が発効される",
-      "url": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
-      "published": "2026-12-03T05:19:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T11:07:19.424Z",
       "offered": true
     }
   ]
