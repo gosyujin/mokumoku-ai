@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:37:13.034Z",
+  "updatedAt": "2026-12-04T09:07:16.809Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,7 +71,7 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
       "published": "2026-12-04T08:22:41.000Z",
       "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "piyolog",
@@ -121,12 +121,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
+      "url": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
+      "published": "2026-12-04T03:55:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T09:07:16.809Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
+      "published": "2026-12-04T08:16:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T09:07:16.809Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Cryptographic Algorithm Plans and Recommendations",
       "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
       "published": "2026-12-04T00:35:18.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +156,7 @@
       "published": "2026-12-03T09:21:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "published": "2026-12-03T02:26:23.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-03T23:37:37.965Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Varlock is joining Cloudflare",
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "published": "2026-12-03T00:23:51.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T23:37:37.965Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
-      "published": "2026-12-03T21:36:18.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T23:07:24.700Z",
       "offered": true
     }
   ]
