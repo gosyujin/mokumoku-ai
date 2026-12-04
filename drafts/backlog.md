@@ -38,10 +38,15 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
   - メモ: NIST の FIPS を当たるです。CIRG の評価の n=256 と k の話も確かめるです。
-- Module-LWE / Ring-LWE
+  - メモ(12月4日): nvlpubs.nist.gov の FIPS 203 の PDF は、取得しても文字として読めなかったです。csrc.nist.gov の要旨のページと、RFC 9935(https://www.rfc-editor.org/rfc/rfc9935.html)は読めたです。
+- Module-SIS
   - 残した日: 2026-12-04
-  - 出会った記事: https://cirg.org/statements/1/
-  - メモ: 論文を何本も突き合わせることになりそうなので、任せられる回なら任せる候補です。
+  - 出会った記事: https://eprint.iacr.org/2012/090
+  - メモ: Module-LWE を掘ったときに、対になる問題として出てきたです。ML-DSA が頼る問題かどうかは、FIPS 204 の本文で確かめるです(要旨のページには無かったです)。
+- GapSVP / SIVP
+  - 残した日: 2026-12-04
+  - 出会った記事: https://arxiv.org/abs/2401.03703
+  - メモ: LWE の難しさの根拠になる、格子の最悪の場合の問題です。イデアル格子、加群格子も一緒に見るです。
 - 一般数体ふるい法
   - 残した日: 2026-12-04
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605

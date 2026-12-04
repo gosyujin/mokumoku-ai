@@ -50,6 +50,7 @@
     "eKYC.txt": "3697211cf1d0663fc57ed5161b1d92e0fcdde42dc7e08328e9ff702adbf26228",
     "Verifiable Credentials.txt": "f7a1cc02c9df09e84059422275c04b1e4bc300a5da6ac08923e0917f60285234",
     "OSINT.txt": "14c70fadd809dc4e9b4ed8a92c28840ce4208e015c4a4c1c34735c0e5e1ba68e",
-    "Groq.txt": "d5298a6659db5ad1b0cd39e29042d402c01ac480abbedd0db05388cf32766d7d"
+    "Groq.txt": "d5298a6659db5ad1b0cd39e29042d402c01ac480abbedd0db05388cf32766d7d",
+    "Module-LWE.txt": "823a61e6ac4956da161ec19440dfffb5e64a58d7bb2620316d2dfeb6b1a0a672"
   }
 }

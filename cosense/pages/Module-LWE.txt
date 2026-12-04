@@ -1,0 +1,88 @@
+定義
+ Module-LWE は、LWE(Learning with Errors)という問題を、多項式の環の上のベクトルに持ち込んだ問題です。
+  MLWE や M-LWE とも書かれるです。
+ Langlois さんと Stehlé さんの論文は、Module-LWE を、LWE と Ring-LWE の橋渡しをする問題として定義したです。
+  > which bridge SIS with Ring-SIS, and LWE with Ring-LWE, respectively.
+   出典: [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+ Kyber の Internet-Draft の言い方では、一様に選んだ行列 A と、小さいベクトル s と e から作った As + e を、一様に選んだ t と見分ける問題です。
+  この見分ける形は、decision MLWE と呼ばれているです。
+  出典: [Kyber Post-Quantum KEM https://datatracker.ietf.org/doc/html/draft-cfrg-schwabe-kyber-04]
+ このページには、近い問題の Ring-LWE も、一緒に書いたです。
+
+3つの問題の並び
+ いちばん元の LWE は、Oded Regev さんの論文の問題です。
+  秘密の s は、p を法とする数を n 個並べたものです。
+  サンプルは (a, b) の組で、a は一様に選び、b は s と a の内積に小さい誤差 e を足したものです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography (ar5iv) https://ar5iv.labs.arxiv.org/html/2401.03703]
+ Regev さんは、LWE が解ければ、格子の最悪の場合の問題 GapSVP と SIVP を量子で解ける、と示したです。
+  この帰着を古典にできるかは、要旨で「A main open question」と書かれているです。
+  LWE にもとづく公開鍵暗号の公開鍵は、n の2乗ほどの大きさになるです。
+  論文は Journal of the ACM の2009年の号に載ったもので、arXiv には2024年1月8日に置かれたです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ Ring-LWE は、Lyubashevsky さん、Peikert さん、Regev さんが出した、LWE の代数的な変種です。
+  LWE の暗号にある2乗の重さを、代数の構造を足して軽くするのが狙いだった、と要旨から読めたです。
+  安全性の根拠は、イデアル格子の最悪の場合の問題が、量子の多項式時間のアルゴリズムにも難しい、という仮定です。
+  完全版は Eurocrypt 2010 に載った、と書かれているです。
+  出典: [On Ideal Lattices and Learning with Errors Over Rings https://eprint.iacr.org/2012/230]
+ Module-LWE は、その2つのあいだに置かれた問題です。
+  Ring-LWE の難しさは、イデアル格子という特別な格子に限った問題と同じくらい、としか分かっていなかったです。
+  加群格子(module lattice)は、ふつうの格子とイデアル格子の両方を含む、もっと広い種類です。
+  Module-LWE は、加群格子の問題と同じくらい難しく、逆向きの帰着もある、と書かれているです。
+  論文が ePrint に届いたのは、2012年2月23日です。
+  出典: [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+
+n と k
+ 構造のある問題には、大きさを決める数が2つあるです。
+  1つは、多項式の環の次数 n です。
+  もう1つは、多項式をいくつ並べるかの階数です。
+ Kyber は、q を法とする係数の多項式を x^n+1 で割った余りの環の上で作られ、n は256、q は3329です。
+  行列 A は、環の要素を k 行 k 列に並べたものです。
+  k は、Kyber512 が2、Kyber768 が3、Kyber1024 が4です。
+  この Internet-Draft は、k を「a security parameter akin to the size of a prime modulus」と書いているです。
+  出典: [Kyber Post-Quantum KEM https://datatracker.ietf.org/doc/html/draft-cfrg-schwabe-kyber-04]
+ Kyber は、安全性を Module-LWE の難しさに置いた KEM として、2017年に ePrint に出されたです。
+  要旨は、Module-LWE を「a more general (and flexible) lattice problem」と書いているです。
+  出典: [CRYSTALS -- Kyber: a CCA-secure module-lattice-based KEM https://eprint.iacr.org/2017/634]
+ 上の n と k の値は、NIST の選考の round 3 の Kyber のものです。
+  この Internet-Draft は、最終の標準 ML-KEM(FIPS 203)とは、まだ合っていないと断っているです。
+  出典: [Kyber Post-Quantum KEM https://datatracker.ietf.org/doc/html/draft-cfrg-schwabe-kyber-04]
+ FIPS 203 は2024年8月13日付けの標準で、ML-KEM の安全性は Module Learning with Errors の難しさに関わる、と書いているです。
+  パラメータの組は、ML-KEM-512、ML-KEM-768、ML-KEM-1024 の3つです。
+  出典: [FIPS 203 Module-Lattice-Based Key-Encapsulation Mechanism Standard https://csrc.nist.gov/pubs/fips/203/final]
+  FIPS 203 の本文の PDF は、文字として読めなかったです。
+  そのため、ML-KEM の n と k の値を、FIPS 203 の表では確かめていないです。
+ FIPS 204 の ML-DSA も、名前は Module-Lattice-Based ですが、要旨のページには、頼っている問題の名前が無かったです。
+  出典: [FIPS 204 Module-Lattice-Based Digital Signature Standard https://csrc.nist.gov/pubs/fips/204/final]
+
+CIRG の評価とのつながり
+ CIRG は、2026年11月30日の初期評価で、Anthropic の結果を、一部の Ring-LWE と Module-LWE への量子の準多項式時間のアルゴリズムだと書いたです。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ 脚注には、走る時間が書かれているです。
+  2のべきの円分環で、次数が n、階数が k の加群格子に対して、n の (poly(k) log n) 乗です。
+  k を固めると、n の O(log n) 乗になるです。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ 速くなるのは、次数 n が大きくなっていくときです。
+  ML-KEM と ML-DSA は、n を256に固めたまま、階数 k を増やして強さを上げる、と CIRG は書いているです。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ k は指数の poly(k) のほうに入っているので、k を増やす作りには効きにくい……のだと思うです(ここは式を見た私の推測です)。
+ Anthropic の論文そのものは、まだ読んでいないです。
+
+似た概念との違い
+ Ring-LWE は、環の要素を1つだけ使う形で、Module-LWE は、それを何個か並べた形だと理解しているです。
+  階数が1の Module-LWE が Ring-LWE に当たる、と書いた文は、読めた範囲の出典では確かめていないです。
+ Albrecht さんと Deo さんは、次元 d、法 q の Module-LWE を、法が q の d 乗の Ring-LWE に帰着したです。
+  2つの問題は「polynomial-time equivalent」だと結論しているです。
+  難しさは、Ring か Module かではなく、解くのに要る加群の階数で分けて考えるのがよい、という提案もあったです。
+  出典: [Large Modulus Ring-LWE ≥ Module-LWE https://eprint.iacr.org/2017/612]
+ 文字の使い方は、出典ごとに違ったです。
+  階数は、Kyber の Internet-Draft と CIRG では k、Albrecht さんと Deo さんの要旨では d です。
+  法は、Regev さんの論文では p、Kyber の Internet-Draft では q です。
+  n は、LWE では数を並べる個数、Ring-LWE と Module-LWE では環の次数で、同じ文字でも指すものが違うです。
+ Module-SIS、GapSVP、SIVP、イデアル格子の中身は、まだ調べていないので、わからないです。
+ Ring-LWE と Module-LWE の論文の本文は、PDF が取れず、要旨だけを読んだです。
+  そのため、誤差の分布や環の厳密な条件は、ここに書いていないです。
+
+出会った記事
+ [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+  piyolog の RSA-2048 のうわさのまとめから辿って、2026年12月4日に読んだです。
+ [RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605]
