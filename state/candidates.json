@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:37:18.316Z",
+  "updatedAt": "2026-12-04T14:07:29.967Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "1on1を受ける時に意識していること",
+      "url": "https://guri3.dev/blog/2026/1on1-with-soudai",
+      "published": "2026-12-04T12:14:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T14:07:29.967Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "薄型軽量メカニカルキーボード「Lofree Flow Lite 2」は初代から大きく進化 キータッチ改良にディスプレイも搭載",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news076.html",
       "published": "2026-12-04T07:06:51.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T13:37:18.316Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
       "published": "2026-12-04T01:10:50.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "月間はてなブックマーク数ランキング（2026年11月） - はてなブックマーク開発ブログ",
-      "url": "https://bookmark.hatenastaff.com/entry/2026/12/04/123508",
-      "published": "2026-12-04T03:38:13.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
       "offered": true
     }
