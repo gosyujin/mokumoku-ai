@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:37:22.100Z",
+  "updatedAt": "2026-12-04T12:07:15.122Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,72 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "一部アプリによる情報の外部送信に関するお知らせとお詫び｜LINEヤフー株式会社",
+      "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/",
+      "published": "2026-12-04T08:33:09.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "published": "2026-12-04T09:05:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161830.html",
+      "published": "2026-12-04T10:37:18.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報） - 株式会社ZOZO",
+      "url": "https://corp.zozo.com/information/20261204-742162/",
+      "published": "2026-12-04T08:39:59.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "小型ゲーミングPC「Steam Machine」のエディオンでの店頭販売が決定",
+      "url": "https://gigazine.net/news/20261204-steam-machine-edion/",
+      "published": "2026-12-04T01:35:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
+      "url": "https://gigazine.net/news/20261204-flux-3-1-image/",
+      "published": "2026-12-04T07:24:18.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T12:07:15.122Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "不正アクセス発生による個人情報漏えいのおそれに関するお知らせ | 株式会社じゃんぱら",
       "url": "https://about.janpara.co.jp/985/",
       "published": "2026-12-04T09:31:15.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +196,7 @@
       "published": "2026-12-04T09:47:01.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +206,7 @@
       "published": "2026-12-04T07:58:47.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +216,7 @@
       "published": "2026-12-04T03:03:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -526,66 +586,6 @@
       "published": "2026-12-04T00:54:52.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-04T03:37:19.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "published": "2026-12-03T14:25:34.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T03:37:19.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ビットコイン15%急落、5万ドル割れ迫る AIの暗号解読リスク浮上 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/",
-      "published": "2026-12-03T22:36:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T03:37:19.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スピードチェック｜インターネット回線のスピードテスト（通信速度測定）",
-      "url": "https://speedcheck.osakagas.co.jp/",
-      "published": "2024-07-30T07:57:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T03:37:19.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Rex. The magical, modern terminal.",
-      "url": "https://www.superlogical.com/rex",
-      "published": "2026-12-03T22:14:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T03:07:24.631Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【西川和久の不定期コラム】 メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
-      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
-      "published": "2026-12-03T23:31:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T03:07:24.631Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
-      "published": "2026-12-04T02:31:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T02:37:17.476Z",
       "offered": true
     }
   ]
