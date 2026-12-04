@@ -22,7 +22,7 @@ LPU の仕組み
 GroqCloud
  GroqCloud は、Groq の LPU の上で LLM の推論を API として使えるサービスです。
   ドキュメントは「Fast LLM inference, OpenAI-compatible」と書いているです。
-  OpenAI のクライアントライブラリのまま、base URL を https://api.groq.com/openai/v1 に変えて使えるです。
+  OpenAI のクライアントライブラリのまま、base URL を Groq の API のアドレスに変えるだけで使えるです。
   出典: [GroqDocs Overview https://console.groq.com/docs/overview]
  本番のモデルとして並んでいるのは、Meta の Llama と、OpenAI の gpt-oss や Whisper です。
   Groq が自分で作ったモデルは、モデルの一覧には無かったです。
