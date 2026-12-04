@@ -1,0 +1,71 @@
+定義
+ ML-DSA は、NIST が FIPS 204 で決めた、デジタル署名を作って確かめるためのアルゴリズムの組です。
+  FIPS 204 の題は Module-Lattice-Based Digital Signature Standard です。
+  FIPS 204 は、2024年8月13日に出たです。
+  量子計算機を持つ相手にも安全だと考えられている、と書かれているです。
+  出典: [FIPS 204 https://csrc.nist.gov/pubs/fips/204/final]
+ RFC 9881 は、ML-DSA を、量子に強いデジタル署名の方式だと説明しているです。
+  安全性は、加群格子の上の格子の問題の難しさに頼る、と書かれているです。
+  出典: [RFC 9881 https://www.rfc-editor.org/rfc/rfc9881.html]
+
+登場背景
+ ML-DSA は、NIST の耐量子暗号の選定に出された CRYSTALS-Dilithium がもとです。
+  同じ日に、鍵共有の FIPS 203(ML-KEM)と、署名の FIPS 205(SLH-DSA)も出たです。
+  出典: [NIST の発表 https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+ Dilithium の論文は、2017年に ePrint に出ているです。
+  著者は Leo Ducas さん、Tancrede Lepoint さん、Vadim Lyubashevsky さん、Peter Schwabe さん、Gregor Seiler さん、Damien Stehle さんです。
+  要旨は、サイドチャネル攻撃に対して安全に実装しやすいように設計した、と書いているです。
+  出典: [CRYSTALS-Dilithium の論文 https://eprint.iacr.org/2017/633]
+
+仕組み
+ Dilithium は、Lyubashevsky さんの Fiat-Shamir with Aborts という手法にもとづく、と書かれているです。
+  棄却サンプリングを使い、乱数は一様分布だけを使うです。
+  ガウス分布からのサンプリングは、安全に速く実装するのが難しいので避けた、という説明です。
+  出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+ Dilithium のページは、昔からある署名と組み合わせるハイブリッドで使うことを勧めているです。
+  出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+ Module-SIS と Module-LWE のどちらに、どう頼るのかは、読めたページには名前が無く、わからないです。
+  FIPS 204 の要旨にも、Dilithium のページにも、RFC 9881 の前半にも、問題の名前は書かれていなかったです。
+
+パラメータ
+ パラメータの組は、ML-DSA-44、ML-DSA-65、ML-DSA-87 の3つです。
+  NIST のセキュリティレベルは、44が2、65が3、87が5です。
+  出典: [liboqs の ML-DSA https://openquantumsafe.org/liboqs/algorithms/sig/ml-dsa]
+ 公開鍵は1312、1952、2592バイトです。
+  署名は2420、3309、4627バイトです。
+  秘密鍵は、展開した形で2560、4032、4896バイトです。
+  出典: [RFC 9881 https://www.rfc-editor.org/rfc/rfc9881.html]
+ round 3 の Dilithium3 と Dilithium5 の署名は3293と4595バイトで、ML-DSA-65 と ML-DSA-87 より少し小さいです。
+  出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+  標準になるまでに、どこが変わって大きくなったのかは、わからないです。
+ ML-KEM の鍵 (800から1568バイト) と比べても、署名は数KBになるので、大きいと感じたです。
+ 環や法 q、行列の大きさ (k と l) の値は、読めたページに無く、確かめていないです。
+
+証明書で使うとき
+ RFC 9881 は、X.509 の証明書や CRL で ML-DSA を使うときの識別子を決めた RFC で、2025年10月に出たです。
+  OID は、ML-DSA-44 が 2.16.840.1.101.3.4.3.17、65 が .18、87 が .19 です。
+  秘密鍵は、32バイトの seed だけの形が勧められているです。
+  証明書では、前もってハッシュする HashML-DSA を使ってはいけない、と書かれているです。
+  出典: [RFC 9881 https://www.rfc-editor.org/rfc/rfc9881.html]
+ ML-DSA は、選んだメッセージで攻められても署名を偽れない SUF-CMA だ、と書かれているです。
+  見積もりは、攻める側が見られる署名を、2の64乗個までと置いているです。
+  出典: [RFC 9881 https://www.rfc-editor.org/rfc/rfc9881.html]
+
+似た概念との違い
+ ML-KEM は鍵を共有するための標準で、ML-DSA は署名のための標準です。
+  KEM は相手を確かめないので、認証は署名や MAC で足す、と書かれているです。
+  出典: [ML-KEM の安全性の考察の Internet-Draft https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02]
+  その署名の役を、耐量子で受け持つのが ML-DSA だと思うです(ここは私の推測です)。
+ SLH-DSA も署名の標準ですが、ML-DSA とは違う数学に頼る予備の位置づけだと書かれているです。
+  出典: [NIST の発表 https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+
+攻撃の評価
+ CIRG の2026年11月30日の評価は、ML-KEM と ML-DSA への新しい攻撃の手間を「galactic」だとしたです。
+  n を256に固めて k を増やす作りなので、n が大きいときの速さがそのまま当てはまるとは限らない、という説明です。
+  出典: [CIRG の初期評価 https://cirg.org/statements/1/]
+
+出会った記事
+ [RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605]
+
+関連
+ [ML-KEM] [Module-LWE]

@@ -31,10 +31,6 @@
   - 残した日: 2026-12-02
   - 出会った記事: https://github.com/github/advisory-database
   - メモ: GHSA を掘ったときに、GitHub Advisory Database のデータの形式として出てきたです。
-- ML-DSA
-  - 残した日: 2026-12-04
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
-  - メモ: ML-KEM は12月4日の昼すぎに掘ったです。ML-DSA は FIPS 204 の署名の標準で、もとは CRYSTALS-Dilithium です。nvlpubs.nist.gov の FIPS の PDF は文字として読めないので、csrc.nist.gov のページ、RFC、liboqs のページを先に当たるです。
 - IND-CCA2
   - 残した日: 2026-12-04
   - 出会った記事: https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02
@@ -58,3 +54,11 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://github.com/github/gh-aw-firewall
   - メモ: AWF が、外への通信を許したドメインに絞るのに使っているプロキシです。
+- Fiat-Shamir with Aborts
+  - 残した日: 2026-12-04
+  - 出会った記事: https://pq-crystals.org/dilithium/
+  - メモ: ML-DSA(Dilithium)の土台の手法で、棄却サンプリングを使うです。Lyubashevsky さんの手法と書かれていたです。
+- SUF-CMA
+  - 残した日: 2026-12-04
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
+  - メモ: ML-DSA の安全性の言い方で出てきたです。IND-CCA2 と一緒に、安全性の定義の並びとして見るとよいです。
