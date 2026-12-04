@@ -19,6 +19,7 @@ KEV
 Lean
 metamorphic testing
 microVM
+ML-KEM
 Module-LWE
 mutation testing
 OSINT

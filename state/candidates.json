@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:07:24.822Z",
+  "updatedAt": "2026-12-04T04:37:14.336Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,56 @@
       "published": "2026-12-01T05:16:05.000Z",
       "foundAt": "2026-12-01T05:37:14.449Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+      "published": "2026-12-04T01:10:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T04:37:14.336Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "月間はてなブックマーク数ランキング（2026年11月） - はてなブックマーク開発ブログ",
+      "url": "https://bookmark.hatenastaff.com/entry/2026/12/04/123508",
+      "published": "2026-12-04T03:38:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T04:37:14.336Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
+      "published": "2026-12-04T00:45:02.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T04:37:14.336Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
+      "published": "2026-12-03T02:29:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T04:37:14.336Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "url": "https://github.com/luka0x12/Lyra",
+      "published": "2026-12-03T22:11:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T04:37:14.336Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -535,56 +585,6 @@
       "published": "2026-12-02T13:17:51.000Z",
       "bookmarks": 15,
       "foundAt": "2026-12-03T13:37:17.729Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CI ガードレールによるセキュリティシフトレフトを改めて考える | CyberAgent Developers Blog",
-      "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
-      "published": "2026-12-03T05:13:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T13:07:18.024Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い",
-      "url": "https://gigazine.net/news/20261203-anthropic-ai-wellbeing/",
-      "published": "2026-12-03T08:47:57.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-03T12:37:17.617Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/",
-      "published": "2026-12-03T01:00:38.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T12:37:17.617Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グループ内でAI製アプリを共有できるサイトを運営して1年が経ちました - KAYAC Engineers' Blog",
-      "url": "https://techblog.kayac.com/intro-zaproom",
-      "published": "2026-12-01T22:13:44.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T12:37:17.617Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
-      "url": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
-      "published": "2026-12-03T05:31:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T12:37:17.617Z",
       "offered": true
     }
   ]
