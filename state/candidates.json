@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:37:15.968Z",
+  "updatedAt": "2026-12-04T11:04:54.423Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "責任から検証へ ― AI 時代のレビューを考える - Qiita",
+      "url": "https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11",
+      "published": "2026-12-04T04:56:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T11:04:54.423Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
+      "published": "2026-12-03T22:56:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T11:04:54.423Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+      "published": "2026-12-04T03:02:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T11:04:54.423Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
+      "url": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
+      "published": "2026-12-04T06:15:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T11:04:54.423Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "published": "2026-12-04T09:23:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T11:04:54.423Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
       "url": "https://gigazine.net/news/20261204-minimax-m4/",
       "published": "2026-12-04T03:04:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T10:37:15.968Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -536,56 +586,6 @@
       "published": "2026-12-03T16:06:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T01:37:23.056Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
-      "url": "https://gigazine.net/news/20261203-atlasos/",
-      "published": "2026-12-03T14:20:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T01:07:33.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Why the NSA wants you to hurry",
-      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-      "published": "2026-12-03T08:42:16.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T01:07:33.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントのセッション履歴が長くなると性能が低下する「コンテキスト腐敗」とは？",
-      "url": "https://gigazine.net/news/20261204-ai-agent-context-rot/",
-      "published": "2026-12-03T23:00:56.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-04T00:37:18.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "公益テクノロジスト (PIT) という生き方 - Kengo's blog",
-      "url": "https://blog.kengo-toda.jp/entry/pit",
-      "published": "2026-12-02T22:39:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T00:37:18.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
-      "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
-      "published": "2026-12-03T13:09:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T00:37:18.856Z",
       "offered": true
     }
   ]
