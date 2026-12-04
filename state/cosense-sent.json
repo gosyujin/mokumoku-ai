@@ -56,6 +56,9 @@
     "ML-KEM.txt": "ac213288ab2055b625fecf7e7112538358848ca8368cd8286e354ada8b46839f",
     "ML-DSA.txt": "aa05b76bbb21f0d2b00e7b74cde23bb3f5c74063c254de05f2e00279e0eb5aca",
     "ラチェット.txt": "4caeb8714d67eb32cc9d26f000dc096724114e1a2d3b7bf9cbfe50579292601b",
-    "oxlint.txt": "4b97e0f2fdf246d4cef50d7e7e842a854fda02e87db1946115e7784ff5bb88bc"
+    "oxlint.txt": "4b97e0f2fdf246d4cef50d7e7e842a854fda02e87db1946115e7784ff5bb88bc",
+    "Betterer.txt": "c8f8588b20b0f0c5223bf390b7d68531007b0f0d81ef1765123a68a9afe7edc3",
+    "Knip.txt": "1bbaac036651883bd3772214743a7ffe76cef82eeb0235fa0d2997486af90f89",
+    "dependency-cruiser.txt": "14b2eb2ff3b1f1a14b8801b58668ad070fd0f7a1e7f3e743844965133e8d6081"
   }
 }
