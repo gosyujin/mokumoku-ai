@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:37:25.399Z",
+  "updatedAt": "2026-12-04T08:07:15.044Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も",
+      "url": "https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/",
+      "published": "2026-12-04T02:42:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T08:07:15.044Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表",
+      "url": "https://gigazine.net/news/20261204-post-quantum-wireguard-v2/",
+      "published": "2026-12-03T22:07:47.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T08:07:15.044Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
+      "published": "2026-12-04T07:27:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T08:07:15.044Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "published": "2026-12-04T06:00:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T08:07:15.044Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
       "url": "https://togetter.com/li/2778513",
       "published": "2026-12-04T06:57:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T07:37:25.399Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUF0355L0T01C26A2000000/",
       "published": "2026-12-03T15:50:13.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
-      "published": "2026-12-03T08:27:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "published": "2026-12-03T13:24:29.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "原宿に“チープカシオ”が200本の直営店 自由に試着可能",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161737.html",
-      "published": "2026-12-03T10:10:32.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Excel」にエンティティ、ドット関数 ～新しいデータモデルを導入、「Copilot」も強化／複数の項目を1つの値にまとめ、フィールドをもつ独自の型を自由に作成できる仕組み",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161546.html",
-      "published": "2026-12-03T08:43:04.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-03T22:07:16.856Z",
       "offered": true
     }
