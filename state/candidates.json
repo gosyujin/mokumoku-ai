@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:07:16.193Z",
+  "updatedAt": "2026-12-04T23:37:17.341Z",
   "items": [
     {
       "feed": "publickey",
@@ -90,6 +90,16 @@
       "published": "2026-12-02T02:43:13.000Z",
       "foundAt": "2026-12-02T03:07:27.803Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
+      "published": "2026-12-04T11:11:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T23:37:17.341Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
