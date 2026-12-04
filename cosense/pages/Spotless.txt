@@ -1,0 +1,48 @@
+定義
+ Spotless は、いろいろな言語のコードの整形を、ビルドの道具から走らせるための道具です。
+  README の一言の説明は「Keep your code spotless.」です。
+  出典: [GitHub の diffplug/spotless https://github.com/diffplug/spotless]
+ Gradle と Maven のプラグインがあり、sbt は別の人が作っている外部のプロジェクトです。
+  いちばん機能がそろっているのは Gradle の側だと説明されているです。
+  出典: [GitHub の diffplug/spotless https://github.com/diffplug/spotless]
+ ライセンスは Apache-2.0 です。
+  出典: [GitHub の diffplug/spotless https://github.com/diffplug/spotless]
+
+仕組み
+ Spotless は、自分で整形のやり方を持つより、ほかの整形の道具を呼び出してまとめる作りです。
+  呼び出せる道具の例は、google-java-format、ktlint、ktfmt、Black、Prettier、clang-format、Biome などです。
+  対象の言語は、Java、Kotlin、Scala、Groovy、TypeScript、JSON、YAML、SQL、Python など、たくさん並んでいるです。
+  出典: [GitHub の diffplug/spotless https://github.com/diffplug/spotless]
+ Gradle では、spotlessCheck が整形の違反を知らせてビルドを失敗させ、spotlessApply が整形を書き込むです。
+  spotlessCheck は、初めから check の依存に入っているので、ふつうのビルドで走るです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+ Maven では、spotless:check と spotless:apply を使うです。
+  出典: [GitHub の diffplug/spotless https://github.com/diffplug/spotless]
+ toggleOffOn() を有効にすると、spotless:off と spotless:on で挟んだ所は、整形から外れるです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+ Gradle のプラグインは、JRE 17 以上と Gradle 7.3 以上が要るです。
+  README のバッジに出ていた版は 8.12.0 ですが、これが最新かは確かめていないです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+
+ratchetFrom
+ 整形をまだ強制していないプロジェクトで入れると、全部を整形するコミットが大きくなり、レビューしにくいです。
+  README は、この移り変わりを「a noisy transition」と書いているです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+ ratchetFrom に origin/main などの git の基準を書くと、そこから変わったファイルだけが整形の対象になるです。
+  触ったファイルから順に整っていくので、整っていないファイルは減る向きにだけ動くです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+ 基準には、手元のブランチではなく、みんなで共有する ref を使うよう勧めているです。
+  共有の ref なら、変えたファイルが前より整っていない限り、CI が失敗するからです。
+  出典: [Spotless の Gradle プラグインの README https://github.com/diffplug/spotless/blob/main/plugin-gradle/README.md]
+
+似た概念との違い
+ Spotless の ratchet は、Betterer や Notion の台帳と違って、件数を数えないです。
+  対象を、触ったファイルに絞ることで、前に進める形です(ここは私の読みです)。
+ Prettier や ktlint のような整形の道具そのものではなく、それらをビルドの中で呼び出す側の道具です。
+ 最初の版の年は、確かめていないです。
+
+出会った記事
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+
+関連
+ [ラチェット] [Betterer] [oxlint]
