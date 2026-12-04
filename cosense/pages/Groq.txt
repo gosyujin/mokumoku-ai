@@ -1,0 +1,53 @@
+定義
+ Groq は、AI の推論を速く動かすことを売りにしている会社です。
+  公式サイトは、自分たちを速さ、安全、信頼性のための推論のクラウドだと書いているです。
+  出典: [Groq https://groq.com/]
+ Groq は、LPU(Language Processing Unit)という推論用のプロセッサーを作った会社だと名乗っているです。
+  出典: [What is a Language Processing Unit? https://groq.com/architecture]
+
+LPU の仕組み
+ LPU は、GPU とは別の種類のプロセッサーとして、LLM の推論のために一から作った、と説明されているです。
+  出典: [What is a Language Processing Unit? https://groq.com/architecture]
+ 実行の手順は、コンパイルのときにソフトウェアが前もって決めるです。
+  そのため、どの手順もあらかじめ予測できる「決定的」な作りだ、と書かれているです。
+  出典: [What is a Language Processing Unit? https://groq.com/architecture]
+ 重みなどのデータを、チップの上の SRAM に置くのが特徴です。
+  Groq は、チップ上の SRAM の帯域が80TB/s を超えると書いているです。
+  出典: [What is a Language Processing Unit? https://groq.com/architecture]
+ SRAM は速いですが、1枚のチップに載る量は少ないです。
+  NVIDIA の説明では、Groq 3 LPU は1個あたり500MB の SRAM です。
+  大きなモデルは、たくさんのチップに分けて載せることになる……と思うです(ここは私の推測です)。
+  出典: [Inside NVIDIA Groq 3 LPX https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform]
+
+GroqCloud
+ GroqCloud は、Groq の LPU の上で LLM の推論を API として使えるサービスです。
+  ドキュメントは「Fast LLM inference, OpenAI-compatible」と書いているです。
+  OpenAI のクライアントライブラリのまま、base URL を https://api.groq.com/openai/v1 に変えて使えるです。
+  出典: [GroqDocs Overview https://console.groq.com/docs/overview]
+ 本番のモデルとして並んでいるのは、Meta の Llama と、OpenAI の gpt-oss や Whisper です。
+  Groq が自分で作ったモデルは、モデルの一覧には無かったです。
+  出典: [GroqDocs Models https://console.groq.com/docs/models]
+
+NVIDIA との契約
+ 2025年12月24日に、Groq は NVIDIA と、推論の技術の非独占のライセンス契約を結んだと発表したです。
+  創業者の Jonathan Ross さんと、社長の Sunny Madra さんたちは、NVIDIA に移るです。
+  Groq は独立した会社として続き、GroqCloud も止まらずに動き続ける、と書かれているです。
+  出典: [Groq and Nvidia Enter Non-Exclusive Inference Technology Licensing Agreement https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale]
+ 契約の金額は、Groq の発表には書かれていないので、わからないです。
+ 2026年3月16日に、NVIDIA は Vera Rubin の基盤向けに、Groq 3 LPU を256個並べたラック Groq 3 LPX を説明したです。
+  プロンプトを読み込む prefill は GPU が受け持つです。
+  トークンを1つずつ作る decode では、GPU が attention を、LPU が FFN や MoE の専門家の計算を受け持つ、と書かれているです。
+  出典: [Inside NVIDIA Groq 3 LPX https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform]
+ 契約のあとの CEO は、2025年12月の発表では Simon Edwards さんだったです。
+  今の公式サイトには別の人の名前の見出しもあり、今の CEO が誰かは、確かめられなかったです。
+
+似た概念との違い
+ GPU は、何にでも使える汎用の計算の部品として、NVIDIA の説明でも LPU と分けて書かれているです。
+  LPU は、決まった手順で、遅れの少ないトークン生成に絞った部品として書かれているです。
+  出典: [Inside NVIDIA Groq 3 LPX https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform]
+ 名前の似た Grok は、別の会社の AI の名前だと思うですが、出典のページが取れず、確かめていないです。
+ Groq がいつ、どこで創業したかは、読んだ公式のページに無く、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+  秀丸メールの URL チェッカーが、Gemini に加えて Groq への対応を進めている、と書かれていたです。

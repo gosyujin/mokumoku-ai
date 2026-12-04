@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Groq
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
 - gh-aw / AWF
   - 残した日: 2026-12-01
   - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
