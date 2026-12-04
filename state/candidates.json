@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:07:16.061Z",
+  "updatedAt": "2026-12-04T00:37:18.856Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,36 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントのセッション履歴が長くなると性能が低下する「コンテキスト腐敗」とは？",
+      "url": "https://gigazine.net/news/20261204-ai-agent-context-rot/",
+      "published": "2026-12-03T23:00:56.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-04T00:37:18.856Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "公益テクノロジスト (PIT) という生き方 - Kengo's blog",
+      "url": "https://blog.kengo-toda.jp/entry/pit",
+      "published": "2026-12-02T22:39:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T00:37:18.856Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
+      "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
+      "published": "2026-12-03T13:09:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T00:37:18.856Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "published": "2026-12-02T02:36:56.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T10:37:17.113Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "狙われ続けるVPNをやめて「ゼロトラスト」へ。Cloudflare Oneとリモートアクセス専用ルータを組み合わせ、中小企業向けに低価格の安全な社内アクセスサービスを提供開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000027.000152742.html",
-      "published": "2026-12-02T23:01:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T10:37:17.113Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
-      "url": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
-      "published": "2026-12-03T03:49:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T10:37:17.113Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "published": "2026-12-03T08:37:10.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-03T10:07:16.590Z",
       "offered": true
     }
   ]
