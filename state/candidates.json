@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:37:14.336Z",
+  "updatedAt": "2026-12-04T05:07:23.532Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+      "published": "2026-12-04T03:11:04.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T05:07:23.532Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
+      "published": "2026-12-04T03:38:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T05:07:23.532Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ZOZOのAWSマルチアカウント管理 ── 定型業務以外で直近3年間にやったこと - ZOZO TECH BLOG",
+      "url": "https://techblog.zozo.com/entry/aws-multi-account-management",
+      "published": "2026-12-04T02:18:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T05:07:23.532Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
+      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
+      "published": "2026-12-03T14:17:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T05:07:23.532Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
       "published": "2026-12-04T01:10:50.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +185,7 @@
       "published": "2026-12-04T03:38:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -155,7 +195,7 @@
       "published": "2026-12-04T00:45:02.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -165,7 +205,7 @@
       "published": "2026-12-03T02:29:41.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -175,7 +215,7 @@
       "published": "2026-12-03T22:11:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T04:37:14.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -545,46 +585,6 @@
       "published": "2026-12-03T03:24:35.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
-      "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
-      "published": "2026-12-03T10:03:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T14:07:17.705Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
-      "url": "https://blog.hamachiya.jp/entry/muse",
-      "published": "2026-12-02T08:55:58.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-03T13:37:17.729Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Androidマルウェアによる不正送金や不正決済が起きる仕組みを理解する - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day3/entry",
-      "published": "2026-12-03T00:14:03.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-03T13:37:17.729Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
-      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
-      "published": "2026-12-02T13:17:51.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-03T13:37:17.729Z",
       "offered": true
     }
   ]
