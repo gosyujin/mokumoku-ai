@@ -1,0 +1,53 @@
+定義
+ Betterer は、コードベースを少しずつ良くしていくための道具です。
+  ゴールから、これ以上遠ざからないように止めるもの、と紹介されているです。
+  出典: [Betterer の紹介 https://phenomnomnominal.github.io/betterer/docs/introduction]
+ 作った人は Craig Spence さんで、GitHub のアカウントは phenomnomnominal です。
+  出典: [npm registry の @betterer/cli https://registry.npmjs.org/@betterer/cli/latest]
+ ライセンスは MIT です。
+  出典: [GitHub の phenomnomnominal/betterer https://github.com/phenomnomnominal/betterer]
+
+登場背景
+ 大きな書き直しは、長く生きるブランチになってマージしにくくなるか、少しずつ直すという約束が忘れられて止まるか、になりやすいです。
+  Betterer は、その2つの困りごとを相手にする道具として説明されているです。
+  出典: [GitHub の phenomnomnominal/betterer https://github.com/phenomnomnominal/betterer]
+
+仕組み
+ テストは .betterer.ts に書き、測った値と、良し悪しの決め方(constraint)を組にするです。
+  constraint の例は、@betterer/constraints の smaller と bigger で、値が減るか増えるかで良し悪しを決めるです。
+  goal を書くと、その値に届いたテストは「completed」になるです。
+  deadline を書くと、その日を過ぎたテストは「expired」になるです。
+  出典: [Betterer の Tests https://phenomnomnominal.github.io/betterer/docs/tests]
+ 最初に走らせたときの値を、.betterer.results というファイルに保存するです。
+  次からは保存した値と比べ、良くなったら結果を書き換え、悪くなったらエラーで失敗させるです。
+  出典: [Betterer の紹介 https://phenomnomnominal.github.io/betterer/docs/introduction]
+ 良くなった値は、そのあとの基準になるです。
+  .betterer.results はコードと一緒にコミットするファイルで、Jest のスナップショットに例えられているです。
+  ファイルの単位で数える BettererFileTest では、ファイルのハッシュと問題のハッシュも保存するので、中身がよく変わるです。
+  出典: [Betterer の Results file https://phenomnomnominal.github.io/betterer/docs/results-file]
+ 組み込みのテストとして、TypeScript、ESLint、RegExp、Stylelint が挙げられているです。
+  出典: [Betterer の Tests https://phenomnomnominal.github.io/betterer/docs/tests]
+
+ふだんの使い方
+ pre-commit のフックでは betterer precommit を走らせるよう勧めているです。
+ ビルドのサーバーでは betterer ci を走らせ、結果が .betterer.results と少しでも違うとエラーにするです。
+  結果のファイルが、いまのコードの状態と合っていることを確かめるため、と説明されているです。
+ 結果のファイルがマージでぶつかったら、betterer merge で直すです。
+  出典: [Betterer の Workflow https://phenomnomnominal.github.io/betterer/docs/workflow]
+ betterer merge は「a fairly naive merge」と書かれていて、自動でマージする設定は experimental です。
+  出典: [Betterer の Results file https://phenomnomnominal.github.io/betterer/docs/results-file]
+
+似た概念との違い
+ Notion や GMO の記事の仕組みと同じく、数を戻さない向きで進めるです。
+  紹介のページにも Results file のページにも、ratchet という語は出てこなかったです。
+ betterer ci が「良くなった」場合も失敗させるのは、良くなった値を結果のファイルに書き戻させるため、と読めたです(ここは私の読みです)。
+  GMO の台帳で、直したのに件数を下げていないとテストが落ちる作りと、同じ形に見えるです。
+ oxlint や ESLint のような linter そのものではなく、linter などの結果を測って、その推移を見張る側の道具です。
+ npm の latest の版は 6.0.0-alpha.1 だったですが、版の出た日は、確かめていないです。
+  出典: [npm registry の @betterer/cli https://registry.npmjs.org/@betterer/cli/latest]
+
+出会った記事
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+
+関連
+ [ラチェット] [oxlint]
