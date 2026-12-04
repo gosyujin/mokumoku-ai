@@ -26,10 +26,6 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
   - メモ: FIPS 205 の署名の標準で、もとは SPHINCS+ です。ML-DSA と違う数学に頼る、予備の位置づけだと書かれていたです。
-- Module-SIS
-  - 残した日: 2026-12-04
-  - 出会った記事: https://eprint.iacr.org/2012/090
-  - メモ: Module-LWE を掘ったときに、対になる問題として出てきたです。ML-DSA が頼る問題かどうかは、FIPS 204 の本文で確かめるです(要旨のページには無かったです)。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
@@ -54,3 +50,7 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://cado-nfs.gitlabpages.inria.fr/
   - メモ: 一般数体ふるい法の線形代数の段階で使われる方法です。RSA-768、RSA-240、RSA-260 のどれでも使われていたです。
+- QROM(quantum random oracle model)
+  - 残した日: 2026-12-04
+  - 出会った記事: https://arxiv.org/abs/2312.16619
+  - メモ: Module-SIS を掘ったときに、Dilithium の安全性の証明の場として出てきたです。古典の巻き戻しの証明がなぜ通らないか、collapsing なハッシュ関数とは何かも、一緒に見るです。

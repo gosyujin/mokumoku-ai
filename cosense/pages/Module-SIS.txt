@@ -1,0 +1,96 @@
+定義
+ Module-SIS は、SIS (Short Integer Solution) という問題を、多項式の環の上の行列に持ち込んだ問題です。
+  MSIS とも書かれるです。
+ Langlois さんと Stehlé さんの論文は、Module-SIS を、SIS と Ring-SIS の橋渡しをする問題として定義したです。
+  同じ論文で、Module-LWE も、LWE と Ring-LWE の橋渡しとして定義されているです。
+  > which bridge SIS with Ring-SIS, and LWE with Ring-LWE, respectively.
+   出典: [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+ Jackson さん、Miller さん、Wang さんの論文は、MSIS を、環の上で一様に選んだ連立1次方程式の、短い解を見つける問題だと書いているです。
+  環は、q を法とする係数の多項式を X^n+1 で割った余りの環で、q は奇数の素数、n は2のべきです。
+  環の要素を m 行 k 列に並べた行列 A を、一様に選ぶです。
+  単位行列と A を横に並べた行列に掛けると 0 になる、0 でないベクトル y を見つけるのが問題です。
+  y は、係数の絶対値のいちばん大きいもの (無限大ノルム) が、決めた値 γ 以下でなければならないです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model (HTML) https://arxiv.org/html/2312.16619v2]
+
+登場背景
+ SIS と LWE は、格子にもとづく暗号の土台になる2つの問題です。
+  Peikert さんのサーベイの要旨は、この2つを foundational な問題として、中心に置いているです。
+  出典: [A Decade of Lattice Cryptography https://eprint.iacr.org/2015/939]
+ SIS と LWE を Ring-SIS と Ring-LWE に替えると、方式はずっと小さく速くなるです。
+  その代わりに、難しさの根拠が弱くなるかもしれない、と Langlois さんと Stehlé さんの要旨は書いているです。
+  SIS と LWE は、ふつうの格子の最悪の場合の問題と、少なくとも同じくらい難しいと分かっているです。
+  Ring-SIS と Ring-LWE は、イデアル格子という特別な格子に限った問題と同じくらい、としか分かっていないです。
+  出典: [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+ Module-SIS と Module-LWE は、その2つのあいだに置くために定義されたです。
+  どちらも、加群格子に限った格子の問題と、少なくとも同じくらい難しいと証明されているです。
+  加群格子は、ふつうの格子とイデアル格子の両方を含む、もっと広い種類です。
+  逆向きの帰着もあるので、この結びつきは sharp だと書かれているです。
+  論文が ePrint に届いたのは2012年2月23日で、改訂は2013年8月15日です。
+  出典: [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+ SIS のいちばん元は、Ajtai さんの1996年の論文だと、検索の要約には書かれていたです。
+  Ajtai さんの報告の要旨は、ランダムな格子で短いベクトルを見つけられれば、どの格子でも3つの問題が解ける、という内容です。
+  要旨には SIS という名前が無く、この論文の問題がいまの SIS と同じ形かは、本文で確かめていないです。
+  出典: [Generating Hard Instances of Lattice Problems (ECCC TR96-007) https://eccc.weizmann.ac.il/report/1996/007/]
+
+ML-DSA とのつながり
+ Dilithium (ML-DSA のもと) の安全性の解析は、3つの計算の問題にもとづく、と Jackson さんたちの論文は書いているです。
+  3つは、MLWE (Module-LWE)、MSIS (Module-SIS)、SelfTargetMSIS です。
+  この3つは、Dilithium の仕様書の解析のものとして紹介されているです。
+  MLWE と MSIS は、よく調べられていて、安全だと広く信じられている、と書かれているです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model https://arxiv.org/abs/2312.16619]
+ この論文の式では、署名を偽る側の有利さが、MLWE、SelfTargetMSIS、MSIS の3つの項の和で押さえられているです。
+  どの項がどの役 (鍵を隠す、偽造を防ぐ) に当たるかは、読めた範囲の本文には書かれていなかったです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model (HTML) https://arxiv.org/html/2312.16619v2]
+ SelfTargetMSIS は、MSIS にハッシュ関数 H を足した問題です。
+  解 y とメッセージ M を出し、H の値が、y の最後の成分と同じになるようにするです。
+  ハッシュの的が、解そのものの中にあるので self-target と呼ぶ……のだと思うです (名前の由来は私の読みです)。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model (HTML) https://arxiv.org/html/2312.16619v2]
+ SelfTargetMSIS は、古典の計算では MSIS と同じくらい難しいが、量子での難しさははっきりしない、と要旨は書いているです。
+  古典の帰着は巻き戻しを使い、量子のランダムオラクルモデル (QROM) ではそのまま通らない、という説明です。
+  この論文は、q を 2n で割った余りが 1 のときに、MLWE から SelfTargetMSIS への帰着を QROM で初めて示した、としているです。
+  その証明に合うパラメータでは、公開鍵が約2.9倍、署名が約1.3倍になるです (Kiltz さんたちの2018年の結果と比べた数です)。
+  論文は、arXiv に2023年12月27日に出て、2024年3月7日に改訂されたです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model https://arxiv.org/abs/2312.16619]
+ Kiltz さん、Lyubashevsky さん、Schaffner さんの論文は、公開鍵を作り替えた Dilithium が、QROM で Module-LWE にきつく帰着できると示したです。
+  その形では、公開鍵が7.7KB、署名が5.7KBで、元の1.5KBと2.7KBより大きいです。
+  元の Dilithium については、新しい非対話の仮定を置けば QROM で安全だ、と要旨は書いているです。
+  この新しい仮定が SelfTargetMSIS だと思うですが、要旨には名前が無いです (ここは私の推測です)。
+  出典: [A Concrete Treatment of Fiat-Shamir Signatures in the Quantum Random-Oracle Model https://eprint.iacr.org/2017/916]
+ 出典ごとに、頼る問題の書き方が違ったです。
+  ML-DSA の安全性の考察の Internet-Draft (2026年3月19日の -02) は、Module Learning with Errors だけを名前で挙げているです。
+  この Internet-Draft には、MSIS も SelfTargetMSIS も出てこなかったです。
+  出典: [Security Considerations for ML-DSA https://www.ietf.org/archive/id/draft-connolly-cfrg-ml-dsa-security-considerations-02.html]
+ FIPS 204 の本文が、どの問題の名前を挙げているかは、確かめていないです。
+  FIPS 204 の PDF も、Dilithium の round 3 の仕様書の PDF も、文字として読めなかったです。
+
+パラメータ
+ ML-DSA-44、65、87 という名前は、加群の階数 k と l から来ている、と Internet-Draft に書かれているです。
+  44 なら k が4で l が4、65 なら6と5、87 なら8と7、と読めるです (値の表では確かめていない、私の読みです)。
+  出典: [Security Considerations for ML-DSA https://www.ietf.org/archive/id/draft-connolly-cfrg-ml-dsa-security-considerations-02.html]
+ ML-DSA の n と q の値は、読めた出典に無く、確かめていないです。
+
+似た概念との違い
+ Module-LWE は見分ける問題で、Module-SIS は見つける問題です。
+  MLWE は、行列 A と、小さいベクトルから作った t の組を、一様なものと見分ける問題として書かれているです。
+  MSIS は、行列 A に対して、短い解 y を見つける問題です。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model (HTML) https://arxiv.org/html/2312.16619v2]
+ MLWE と MSIS は、それぞれ LWE と SIS より難しくはない、と知られているです。
+  > MLWE and MSIS are known to be no harder than LWE and SIS, respectively.
+   出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model (HTML) https://arxiv.org/html/2312.16619v2]
+  構造を足した分だけ、解く側の手がかりが増えるかもしれない、という向きだと理解したです (ここは私の読みです)。
+ Ring-SIS は、環の要素を1列だけ使う形で、Module-SIS は、それを何個か並べた形だと理解しているです。
+  階数が1の Module-SIS が Ring-SIS に当たる、と書いた文は、読めた範囲の出典では確かめていないです。
+ 文字の使い方は、出典ごとに違ったです。
+  Jackson さんたちの論文では、行列は m 行 k 列で、Dilithium の階数は k と l です。
+  Module-LWE のページに書いた Kyber では、行列は k 行 k 列だったです。
+ Langlois さんと Stehlé さんの論文の本文は、PDF が取れず、要旨だけを読んだです。
+  そのため、Module-SIS の元の定義の式や、帰着の条件は、ここに書いていないです。
+ QROM と、ハッシュ関数が collapsing であることの中身は、まだ調べていないので、わからないです。
+
+出会った記事
+ [Worst-Case to Average-Case Reductions for Module Lattices https://eprint.iacr.org/2012/090]
+  2026年12月4日に Module-LWE を掘ったときに、対になる問題として出会ったです。
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+
+関連
+ [Module-LWE] [ML-DSA] [ML-KEM]

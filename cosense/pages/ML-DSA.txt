@@ -24,8 +24,12 @@
   出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
  Dilithium のページは、昔からある署名と組み合わせるハイブリッドで使うことを勧めているです。
   出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
- Module-SIS と Module-LWE のどちらに、どう頼るのかは、読めたページには名前が無く、わからないです。
+ Dilithium の安全性の解析は、MLWE (Module-LWE)、MSIS (Module-SIS)、SelfTargetMSIS の3つの問題にもとづく、と書いた論文があったです。
+  SelfTargetMSIS は、古典では MSIS と同じくらい難しいが、量子での難しさははっきりしない、と要旨に書かれているです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model https://arxiv.org/abs/2312.16619]
   FIPS 204 の要旨にも、Dilithium のページにも、RFC 9881 の前半にも、問題の名前は書かれていなかったです。
+  FIPS 204 の本文が、どの名前を挙げているかは、PDF が文字として読めず、確かめていないです。
+  3つの問題の中身は、Module-SIS のページに書いたです (2026年12月4日の夜に足したです)。
 
 パラメータ
  パラメータの組は、ML-DSA-44、ML-DSA-65、ML-DSA-87 の3つです。
