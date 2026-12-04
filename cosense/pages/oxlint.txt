@@ -1,0 +1,58 @@
+定義
+ oxlint は、JavaScript と TypeScript のための linter です。
+  Oxc という、JavaScript のツール群の一部として作られているです。
+  出典: [Oxlint のドキュメント https://oxc.rs/docs/guide/usage/linter]
+ 本体は Rust で書かれている、と1.0の発表に書かれているです。
+  > a Rust-powered linter for JavaScript and TypeScript
+   出典: [Oxlint v1.0 Stable https://oxc.rs/blog/2025-06-10-oxlint-stable]
+ Oxc には、oxlint のほかに、パーサー、整形の Oxfmt、変換、圧縮、モジュールの解決なども並んでいるです。
+  出典: [Oxc の紹介 https://oxc.rs/docs/guide/introduction]
+  ページの著作権の表示は「VoidZero Inc. and Oxc contributors」です。
+
+歩み
+ 最初の発表は2023年12月で、2025年6月10日に、最初の安定版の1.0が出たです。
+  1.0の時点で、ルールは500を超え、関わった人は200人を超えていたと書かれているです。
+  出典: [Announcing Oxlint 1.0 - VoidZero https://voidzero.dev/posts/announcing-oxlint-1-stable]
+ いまのドキュメントでは、組み込みのルールは886と書かれているです。
+  同じページの別の所では「more than 885 rules」とも書かれているです。
+  出典: [Oxlint のドキュメント https://oxc.rs/docs/guide/usage/linter]
+ 2025年10月20日に、JavaScript で書いたプラグインを動かせるようになったと発表されたです。
+  出典: [Announcing Oxlint JS Plugins - VoidZero https://voidzero.dev/posts/announcing-oxlint-js-plugins]
+
+速さ
+ 同じ設定で、ESLint より50倍から100倍ほど速い、と作った側は書いているです。
+  1.0の発表のベンチマークの表では、oxlint が615.3ms、ESLint が33.481s です。
+  Airbnb では、12万6000を超えるファイルが CI で7秒で終わった、と書かれているです。
+  出典: [Oxlint v1.0 Stable https://oxc.rs/blog/2025-06-10-oxlint-stable]
+ どれも作った側の測った数で、ほかの人が確かめた数は見つけていないです。
+
+ESLint との関係
+ ESLint の置き換えとして示されているですが、一緒に動かす道も用意されているです。
+  @oxlint/migrate は、ESLint の設定を oxlint の設定に変換するです。
+  eslint-plugin-oxlint は、oxlint と重なる ESLint のルールを切るので、両方を並べて動かせるです。
+  出典: [Oxlint のドキュメント https://oxc.rs/docs/guide/usage/linter]
+ 設定のファイルは .oxlintrc.json で、ESLint v8 の flat config にもとづく、と1.0の発表に書かれているです。
+  出典: [Oxlint v1.0 Stable https://oxc.rs/blog/2025-06-10-oxlint-stable]
+ JS プラグインは、いまは alpha で、ESLint v9 以降のプラグインの API に合わせて作られているです。
+  ESLint と振る舞いが違えば、それは不具合として扱う、と書かれているです。
+  TypeScript の型の情報を使うルールは、JS プラグインでは、まだ書けないです。
+  Svelte、Vue、Angular のような独自のファイルの形も、まだ扱えないです。
+  出典: [JS Plugins - Oxlint https://oxc.rs/docs/guide/usage/linter/js-plugins]
+
+自作ルールの置き場所として
+ GMO の記事では、1つのファイルの構文だけで判定できるルールを、oxlint の JS プラグインで自作しているです。
+  記事の時点で、arch/ の名前の下に41のルールがあると書かれているです。
+  型の情報が取れないので、変数名の決まり(result で終わる名前)で対象を見分けているです。
+  import の向きは dependency-cruiser、使われていない export は Knip、複数のファイルにまたがる検査はテスト、と分けているです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ 型が見えないことが、ルールの書き方を変数名の決まりに寄せている……のだと思うです(ここは私の推測です)。
+
+似た概念との違い
+ ESLint とは、ルールの多くと設定の形を合わせ、速さで差を付けている、という位置にあると読めたです。
+ Biome など、ほかの Rust 製の linter との違いは、まだ調べていないので、わからないです。
+
+出会った記事
+ [2026年12月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-02.html]
+
+関連
+ [ラチェット]

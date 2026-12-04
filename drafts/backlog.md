@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- oxlint
-  - 残した日: 2026-12-02
-  - 出会った記事: https://developers.gmo.jp/technology/87631/
 - dependency-cruiser
   - 残した日: 2026-12-02
   - 出会った記事: https://developers.gmo.jp/technology/87631/
