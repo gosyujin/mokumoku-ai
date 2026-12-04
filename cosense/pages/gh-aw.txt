@@ -1,0 +1,68 @@
+定義
+ gh-aw は、GitHub Agentic Workflows を書いて動かすための、GitHub CLI の拡張です。
+  AI のエージェントに、リポジトリの作業を GitHub Actions の中でさせる仕組みです。
+  出典: [GitHub Agentic Workflows are now in technical preview https://blog.github.com/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/]
+ ワークフローは、YAML の frontmatter が付いた Markdown のファイルで書くです。
+  frontmatter に、きっかけ、権限、道具、AI のエンジンを書き、本文にエージェントへの頼みごとを書くです。
+  gh aw compile で、GitHub Actions が動かす .lock.yml のファイルに変換されるです。
+  エンジンには、GitHub Copilot、Claude Code、OpenAI Codex、Google Gemini、Pi が並んでいるです。
+  出典: [github/gh-aw https://github.com/github/gh-aw]
+ ビルドやテストのような決まった作業の CI/CD を、置き換えるものではないと書かれているです。
+  出典: [github/gh-aw https://github.com/github/gh-aw]
+
+AWF
+ AWF は、エージェントの外への通信を、許したドメインの一覧だけに絞るファイアウォールです。
+  > A network firewall for agentic workflows that restricts outbound HTTP/HTTPS to an allowlist of domains.
+   出典: [github/gh-aw-firewall https://github.com/github/gh-aw-firewall]
+ awf は、コマンドを、3つのコンテナの Docker のサンドボックスの中で動かすです。
+  Squid のプロキシが、外への通信を許したドメインの一覧と照らし合わせるです。
+  エージェントのコンテナの HTTP と HTTPS の通信は、Squid を通るです。
+  API プロキシのコンテナが LLM の API の鍵を持ち、鍵がエージェントの側に渡らないようにしているです。
+  出典: [github/gh-aw-firewall https://github.com/github/gh-aw-firewall]
+ AWF の正式な名前は、ページによって書き方が違うです。
+  リポジトリの README の見出しは「Agentic Workflow Firewall」です。
+   出典: [github/gh-aw-firewall https://github.com/github/gh-aw-firewall]
+  GitHub のアーキテクチャのページと、一般提供の changelog では「Agent Workflow Firewall」です。
+   出典: [Security Architecture https://github.github.com/gh-aw/introduction/architecture/]
+
+守りの作り
+ エージェントのジョブは、読むだけの最小の権限で動くです。
+  書き込みは、エージェントのジョブが終わったあとの、別のジョブに回されるです。
+  この書き込みの仕組みは safe outputs と呼ばれ、書く中身をためて、確かめてから、絞った権限で書くです。
+  出典: [github/gh-aw https://github.com/github/gh-aw]
+ エージェントの出力を調べる、別の検出のジョブもあるです。
+  秘密の漏れ、悪意のあるパッチ、ポリシー違反を探すです。
+  既定は警告だけで、止める動きにするには設定が要るです。
+  この検出は多層の守りの1つで、安全の証明ではない、とページ自身が書いているです。
+  出典: [Security Architecture https://github.github.com/gh-aw/introduction/architecture/]
+ MCP のサーバーは、ゲートウェイが別のコンテナで動かし、その外への通信も AWF が仲立ちするです。
+  出典: [Security Architecture https://github.github.com/gh-aw/introduction/architecture/]
+ README は、こうした守りは設定で変えられるので、権限や通信先を書いた人が見直すように……と注意しているです。
+  出典: [github/gh-aw https://github.com/github/gh-aw]
+
+歩み
+ 2026年2月13日に、technical preview として gh aw の CLI 拡張で使えるようになったです。
+  出典: [GitHub Agentic Workflows are now in technical preview https://blog.github.com/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/]
+ 2026年10月28日に、一般提供になったです。
+  GitHub Free、Team、Enterprise で使えるです。
+  既定の GitHub Copilot CLI のエンジンで動かすには、Copilot のライセンスが要るです。
+  エージェントは、AWF で守られたサンドボックスのコンテナで動く、と書かれているです。
+  出典: [GitHub Agentic Workflows generally available https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/]
+ 2026年6月11日に public preview になった、という changelog も検索で見つけたですが、本文は読んでいないです。
+
+わからないこと
+ id:onk さんの記事に出てきた GHSA-9jxf-w4wc-5g93 は、GitHub の Advisory のページが 404 で、中身はわからないです。
+ gh-aw の README には、別のアドバイザリ GHSA-8h78-hpm7-29gg で、0.83.3 から 0.85.4 の前までの版を引っ込めた、と書かれているです。
+  出典: [github/gh-aw https://github.com/github/gh-aw]
+
+似た概念との違い
+ ふつうの GitHub Actions のワークフローは、YAML で手順を書くです。
+  gh-aw は、Markdown で頼みごとを書き、それを Actions のワークフローに変換するです。
+  手順を決めるのが人か、エージェントか……の違いだと理解しているです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+ [AI に文章を書かせるときは、ネストした箇条書きで取捨選択させる https://onk.hatenablog.jp/entry/2026/11/25/022804]
+
+関連
+ [GHSA]

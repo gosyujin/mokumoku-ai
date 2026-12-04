@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- gh-aw / AWF
-  - 残した日: 2026-12-01
-  - 出会った記事: https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html
 - ラチェット(例外の台帳)
   - 残した日: 2026-12-02
   - 出会った記事: https://developers.gmo.jp/technology/87631/
@@ -50,3 +47,7 @@
 - 一般数体ふるい法
   - 残した日: 2026-12-04
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
+- Squid
+  - 残した日: 2026-12-04
+  - 出会った記事: https://github.com/github/gh-aw-firewall
+  - メモ: AWF が、外への通信を許したドメインに絞るのに使っているプロキシです。
