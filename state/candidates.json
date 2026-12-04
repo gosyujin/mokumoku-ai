@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:07:29.967Z",
+  "updatedAt": "2026-12-04T22:07:14.466Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,6 +67,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+      "published": "2026-12-04T18:29:43.000Z",
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
       "published": "2026-12-04T08:22:41.000Z",
@@ -116,6 +125,156 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+      "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+      "published": "2026-12-04T14:22:56.000Z",
+      "bookmarks": 43,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "後藤真希、音声合成ソフト「OИE」の声担当だと公表 11年前の開発秘話が明らかに",
+      "url": "https://kai-you.net/article/97341",
+      "published": "2026-12-04T11:14:32.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
+      "published": "2026-12-04T12:31:36.000Z",
+      "bookmarks": 41,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い",
+      "url": "https://togetter.com/li/2778673",
+      "published": "2026-12-04T17:13:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "published": "2026-12-04T11:19:26.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+      "url": "https://gigazine.net/news/20261204-winhance/",
+      "published": "2026-12-04T14:07:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ 国交省が指針",
+      "url": "https://japan.cnet.com/article/35255842/",
+      "published": "2026-12-04T09:28:23.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している",
+      "url": "https://togetter.com/li/2778527",
+      "published": "2026-12-04T08:05:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
+      "published": "2026-12-04T13:47:07.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+      "published": "2026-12-04T14:33:32.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
+      "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
+      "published": "2026-12-04T13:29:28.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "勢いに乗るゲームエンジン「Godot」、コンソール向け移植機能を無償化へ。最低でも“年間約13万円”の利用料がタダに - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261204-482805/",
+      "published": "2026-12-04T09:05:50.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」",
+      "url": "https://togetter.com/li/2777776",
+      "published": "2026-12-04T11:00:21.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備 金銭的被害発生の際には補償を検討",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162186.html",
+      "published": "2026-12-04T10:27:26.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "published": "2026-12-04T11:10:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     },
     {
@@ -426,166 +585,6 @@
       "published": "2026-12-03T23:52:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T09:37:23.965Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
-      "url": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
-      "published": "2026-12-04T03:55:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T09:07:16.809Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
-      "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
-      "published": "2026-12-04T08:16:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T09:07:16.809Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cryptographic Algorithm Plans and Recommendations",
-      "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
-      "published": "2026-12-04T00:35:18.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "IT大手8社が耐量子暗号への移行加速を要請 すぐにしないといけない事などを整理｜morin_river",
-      "url": "https://note.com/morin_river/n/na9a58af821bb",
-      "published": "2026-12-03T09:21:36.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も",
-      "url": "https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/",
-      "published": "2026-12-04T02:42:56.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T08:07:15.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表",
-      "url": "https://gigazine.net/news/20261204-post-quantum-wireguard-v2/",
-      "published": "2026-12-03T22:07:47.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T08:07:15.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
-      "published": "2026-12-04T07:27:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T08:07:15.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "published": "2026-12-04T06:00:53.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T08:07:15.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
-      "url": "https://togetter.com/li/2778513",
-      "published": "2026-12-04T06:57:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T07:37:25.399Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "published": "2026-12-03T09:06:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T07:07:29.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Terraform provider",
-      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
-      "published": "2026-12-03T23:12:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T06:07:25.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
-      "published": "2026-12-04T03:11:04.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T05:07:23.532Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
-      "published": "2026-12-04T03:38:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T05:07:23.532Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ZOZOのAWSマルチアカウント管理 ── 定型業務以外で直近3年間にやったこと - ZOZO TECH BLOG",
-      "url": "https://techblog.zozo.com/entry/aws-multi-account-management",
-      "published": "2026-12-04T02:18:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T05:07:23.532Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
-      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
-      "published": "2026-12-03T14:17:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T05:07:23.532Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-      "published": "2026-12-04T01:10:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T04:37:14.336Z",
       "offered": true
     }
   ]

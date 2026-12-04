@@ -25,6 +25,7 @@ microVM
 ML-DSA
 ML-KEM
 Module-LWE
+Module-SIS
 mutation testing
 OSINT
 oxlint
