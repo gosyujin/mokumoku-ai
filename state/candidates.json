@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:07:15.044Z",
+  "updatedAt": "2026-12-04T08:37:13.034Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,6 +67,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
+      "published": "2026-12-04T08:22:41.000Z",
+      "foundAt": "2026-12-04T08:37:13.034Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
@@ -108,6 +117,26 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cryptographic Algorithm Plans and Recommendations",
+      "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+      "published": "2026-12-04T00:35:18.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T08:37:13.034Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IT大手8社が耐量子暗号への移行加速を要請 すぐにしないといけない事などを整理｜morin_river",
+      "url": "https://note.com/morin_river/n/na9a58af821bb",
+      "published": "2026-12-03T09:21:36.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T08:37:13.034Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,36 +586,6 @@
       "published": "2026-12-03T21:36:18.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T23:07:24.700Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電話による詐欺”の対策が難しい理由",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2159615.html",
-      "published": "2026-12-03T21:42:41.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-03T22:37:17.875Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
-      "url": "https://togetter.com/li/2778225",
-      "published": "2026-12-03T14:53:45.000Z",
-      "bookmarks": 47,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "パナソニックHD、カメラ装着者の動きデータ化 AIの作業学習に活用 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUF0355L0T01C26A2000000/",
-      "published": "2026-12-03T15:50:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T22:07:16.856Z",
       "offered": true
     }
   ]
