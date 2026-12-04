@@ -10,9 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Knip
-  - 残した日: 2026-12-02
-  - 出会った記事: https://developers.gmo.jp/technology/87631/
 - SSVC(Stakeholder-Specific Vulnerability Categorization)
   - 残した日: 2026-12-02
   - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities

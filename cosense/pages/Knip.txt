@@ -1,0 +1,69 @@
+定義
+ Knip は、JavaScript と TypeScript のプロジェクトで、使われていない依存、export、ファイルを見つけて直す道具です。
+  README の一行目には、こう書かれているです。
+  > Knip finds and fixes unused dependencies, exports and files in your JavaScript and TypeScript projects.
+   出典: [Knip の README https://github.com/webpro-nl/knip]
+ npm に出ている版は 6.51.1 で、作った人は Lars Kappert さん、ライセンスは ISC です。
+  2026年12月4日に npm の registry の情報を取得して確かめたです。
+  出典: [npm registry の knip https://registry.npmjs.org/knip/latest]
+ Knip v6 は、Node.js v20.19.0 以降か Bun で動くです。
+  npx knip で、入れずに走らせることもできるです。
+  出典: [Getting started https://knip.dev/overview/getting-started]
+
+仕組み
+ Knip は、入口のファイル(entry files)からたどって、プロジェクトの module のグラフを作り、そのグラフに問い合わせるです。
+  作る段では、入口から import を1つずつ解決して、届いたファイルを足していくです。
+  調べる段では、ファイルを読み直さずに、できたグラフだけを見るです。
+  出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+ 「使われていない」の意味は、ものごとに違うです。
+  ファイルは、どの入口からも届かないものです。
+  export は、ほかのどのファイルからも import されていないものです。
+  依存は、どのファイルからも import されていないものです。
+  import されているのに package.json に無い依存は、unlisted として知らせるです。
+  出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+ グラフに入るのは、入口から届くものだけです。
+  > The graph contains only what’s reachable from an entry file.
+   出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+  入口が抜けていると、その先のファイル、export、依存が、まとめて使われていないように見えるです。
+  そのため、ファイル、export、依存の順に、上から読んで、元の原因から直すように勧めているです。
+  出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+ プラグインは、フレームワークや道具ごとの入口を足すです(Vitest のテストのファイル、Astro のページなど)。
+  出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+ 思いがけない結果は、たいていバグではなく、グラフの穴だと書かれているです。
+  知らせを黙らせるより、入口を足すなどして Knip に教えるほうを勧めているです。
+  出典: [How Knip works https://knip.dev/explanations/how-knip-works]
+
+production mode
+ --production を付けると、出荷するコードだけを見るです。
+  テストのファイルや Storybook の stories は、見る範囲から外れるです。
+  依存は dependencies だけを見て、devDependencies は見ないです。
+  テストや道具の設定からしか使われていない依存は、使われていない、と知らせるです。
+  出典: [Production Mode https://knip.dev/features/production-mode]
+ export に JSDoc の @internal を付けると、production mode では使われていないと知らせなくなるです。
+  テストのような、中だけで使う export のための印です。
+  @public を付けると、production mode でなくても知らせなくなるです。
+  出典: [JSDoc & TSDoc Tags https://knip.dev/reference/jsdoc-tsdoc-tags]
+
+GMO の記事での使い方
+ GMO の記事では、使われていないファイルや export を見つける役に、Knip を使っているです。
+  --production を付けて、テストや Storybook からしか使われていない export も見つけているです。
+  AI はテストを書きやすくするために export を増やしがちなので、不要な export を外し、公開の API からテストする形に書き直した、と書かれているです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ 自動で作られたコードから呼ばれる関数は、いまの設定では使われていると分からないので、@internal を付けて、残す理由を1行書いているです。
+  除外の設定も見直し、当たるファイルが無くなった除外や、Next.js のプラグインと重なる指定を消したそうです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ @internal の印は、黙らせる代わりに、残す理由を書く場所になっている……と読めたです。
+
+似た概念との違い
+ GMO の記事は、3つの道具を、見るものの違いで分けているです。
+  oxlint は、1つのファイルの構文を見るです。
+  dependency-cruiser は、ディレクトリのあいだの import の向きを見るです。
+  Knip は、export されたものが、実際にどこから使われているかを見るです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ TypeScript のコンパイラの、使われていない変数の検査との違いは、まだ分からないです。
+
+出会った記事
+ [2026年12月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-02.html]
+
+関連
+ [oxlint] [ラチェット]
