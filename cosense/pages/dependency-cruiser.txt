@@ -1,0 +1,59 @@
+定義
+ dependency-cruiser は、コードの中のファイルどうしの依存を、決めた規則で確かめて、図にもする道具です。
+  README の一行目には、こう書かれているです。
+  > Validate and visualize dependencies. Your rules.
+   出典: [dependency-cruiser の README https://github.com/sverweij/dependency-cruiser]
+ 対象は JavaScript、TypeScript、CoffeeScript などで、ES6、CommonJS、AMD の import の書き方を読むです。
+  .jsx、.tsx、.vue、.svelte も扱えると書かれているです。
+  出典: [dependency-cruiser の README https://github.com/sverweij/dependency-cruiser]
+ npm に出ている版は 18.9.0 で、作った人は Sander Verweij さん、ライセンスは MIT です。
+  2026年12月4日に npm の registry の情報を取得して確かめたです。
+  出典: [npm registry の dependency-cruiser https://registry.npmjs.org/dependency-cruiser]
+
+規則の書き方
+ 規則は、forbidden、allowed、required の3つの種類で書くです。
+  forbidden は、あってはいけない依存を並べるです。
+  allowed は、あってよい依存を並べ、どれにも当たらない依存を not-in-allowed として知らせるです。
+  required は、ある module が必ず持つべき依存を書くです。
+  出典: [rules-reference https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md]
+ どの規則も from と to を持ち、path と pathNot の正規表現で、依存の元と先を選ぶです。
+  circular を true にすると、循環する依存に当たるです。
+  orphan を true にすると、入る依存も出る依存も無い、孤立したファイルに当たるです。
+  出典: [rules-reference https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md]
+ 重さは error、warn、info、ignore の4つで、書かなければ warn です。
+  error にすると、err の出力などで終了コードが0でなくなり、ビルドを止められるです。
+  出典: [rules-reference https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md]
+ npx dependency-cruiser --init で、設定のファイル .dependency-cruiser.js が作られるです。
+  初めから、循環、package.json に無い依存、孤立したファイル、本番のコードが dev の依存に頼ること、の規則が入るです。
+  出典: [dependency-cruiser の README https://github.com/sverweij/dependency-cruiser]
+
+出力
+ 違反の一覧は、ESLint に似た err の形で出せるので、CI のログで読めるです。
+ 図は dot の形で出して、GraphViz で絵にするです。
+  ほかに mermaid、json、csv、1つのファイルで開ける html などの形もあるです。
+  出典: [dependency-cruiser の README https://github.com/sverweij/dependency-cruiser]
+
+GMO の記事での使い方
+ GMO の記事では、ファイルやディレクトリのあいだの import のつながりを確かめる役に、dependency-cruiser を使っているです。
+  自作の規則は16で、features/ の下のコードが、ほかの features/ を直に import することを禁じているです。
+  共通の部品が、機能の側のコードに頼ることも禁じ、循環も確かめているです。
+  規則ごとの comment に、直し方と設計の文書の場所を書いて、違反の知らせから直し方が分かるようにしているです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ 同じ記事は、1つのファイルで判定できるなら oxlint、ファイルのつながりが要るなら dependency-cruiser か Knip、と分けているです。
+  dependency-cruiser の規則は設定のファイルに書くので、oxlint のプラグインより足しやすい、と書かれているです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ import の向きの決まりを、人のレビューではなく設定のファイルで守らせる……という置き方だと読めたです。
+
+似た概念との違い
+ oxlint は1つのファイルの構文を見るので、ファイルのあいだの import の向きは、dependency-cruiser の受け持ちになるです。
+  出典: [コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない https://developers.gmo.jp/technology/87631/]
+ Knip は、使われていない export やファイルを見つける道具で、つながりの「向き」ではなく「使われているか」を見る、と記事では分けているです。
+  Knip そのものは、まだ調べていないです。
+ ESLint の import の向きを決めるプラグインとの違いは、まだ分からないです。
+
+出会った記事
+ [2026年11月29日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-29.html]
+ [2026年12月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-02.html]
+
+関連
+ [oxlint] [ラチェット]
