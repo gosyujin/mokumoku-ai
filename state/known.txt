@@ -7,6 +7,7 @@ Decimal128
 eBPF
 eKYC
 Elicitation
+gh-aw
 gh-ost
 GHSA
 Groq
