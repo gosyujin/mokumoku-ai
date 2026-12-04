@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:37:17.712Z",
+  "updatedAt": "2026-12-04T07:07:29.100Z",
   "items": [
     {
       "feed": "publickey",
@@ -65,15 +65,6 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-      "published": "2026-12-01T06:09:38.000Z",
-      "foundAt": "2026-12-01T06:37:19.358Z",
-      "offered": true
-    },
-    {
       "feed": "piyolog",
       "priority": 2,
       "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた",
@@ -116,6 +107,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "published": "2026-12-03T09:06:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T07:07:29.100Z",
       "offered": true
     },
     {
