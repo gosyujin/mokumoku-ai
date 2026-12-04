@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:07:14.466Z",
+  "updatedAt": "2026-12-04T22:37:16.377Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,33 +35,6 @@
       "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
       "published": "2026-12-02T15:53:35.000Z",
       "foundAt": "2026-12-02T14:07:21.333Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-      "published": "2026-12-01T20:43:56.000Z",
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
-      "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
-      "published": "2026-12-01T20:39:36.000Z",
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
-      "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
-      "published": "2026-12-01T20:36:35.000Z",
-      "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
     },
     {
@@ -119,13 +92,14 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "カゴヤ・ジャパンのデータセンター電源設備障害についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
-      "published": "2026-12-01T16:03:55.000Z",
-      "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Pullfrog",
+      "url": "https://pullfrog.com/",
+      "published": "2025-12-11T00:21:36.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-04T22:37:16.377Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
