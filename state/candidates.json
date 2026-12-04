@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:37:18.966Z",
+  "updatedAt": "2026-12-04T06:07:25.047Z",
   "items": [
     {
       "feed": "publickey",
@@ -116,6 +116,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Terraform provider",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "published": "2026-12-03T23:12:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T06:07:25.047Z",
       "offered": true
     },
     {
