@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:07:16.507Z",
+  "updatedAt": "2026-12-04T02:37:17.476Z",
   "items": [
     {
       "feed": "publickey",
@@ -128,13 +128,14 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "米空軍のクラウド基盤「Cloud One」への不正侵入についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
-      "published": "2026-12-01T02:07:44.000Z",
-      "foundAt": "2026-12-01T02:37:16.664Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+      "published": "2026-12-04T02:31:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T02:37:17.476Z",
+      "offered": false
     },
     {
       "feed": "hatebu",

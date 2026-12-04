@@ -18,6 +18,7 @@ KEV
 Lean
 metamorphic testing
 microVM
+Module-LWE
 mutation testing
 OSINT
 PITR
