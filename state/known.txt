@@ -1,9 +1,11 @@
 -dSAFER
+Betterer
 binlog
 Calculus of Constructions
 claude -p
 coverage-guided fuzzing
 Decimal128
+dependency-cruiser
 eBPF
 eKYC
 Elicitation
@@ -16,6 +18,7 @@ HOTL
 IDOR
 JPKI
 KEV
+Knip
 Lean
 metamorphic testing
 microVM
