@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:07:23.532Z",
+  "updatedAt": "2026-12-04T05:37:18.966Z",
   "items": [
     {
       "feed": "publickey",
@@ -116,15 +116,6 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "RSA-2048がAIで破られたとする噂についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
-      "published": "2026-12-01T05:16:05.000Z",
-      "foundAt": "2026-12-01T05:37:14.449Z",
       "offered": true
     },
     {
