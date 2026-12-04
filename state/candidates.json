@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:07:16.809Z",
+  "updatedAt": "2026-12-04T09:37:23.965Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
+      "url": "https://togetter.com/li/2778552",
+      "published": "2026-12-04T08:12:27.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-04T09:37:23.965Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "健康診断予約システムに不正アクセス 保険証番号など漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86424",
+      "published": "2026-12-04T08:52:15.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-04T09:37:23.965Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JR6社の「長距離QRコード切符」はどう実現されるのか 不正利用も対策【鈴木淳也のPay Attention】",
+      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2161215.html",
+      "published": "2026-12-03T23:52:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T09:37:23.965Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-03T02:58:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "遺族が最も困る「スマホが開かない」問題を解決へ――死後発動型終活アプリ「SouSou」が実装したパスワード伝達機能「キーバンク」の実力",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
-      "published": "2026-12-03T03:03:24.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-      "published": "2026-12-03T00:59:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161417.html",
-      "published": "2026-12-03T02:26:23.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-03T23:37:37.965Z",
       "offered": true
     }
   ]
