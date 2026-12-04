@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:37:37.965Z",
+  "updatedAt": "2026-12-04T00:07:16.061Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,6 +76,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+      "published": "2026-12-03T23:59:06.000Z",
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "カナダ外務省の輸出管理システム「NEXCOL」へのサイバー攻撃についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721",
       "published": "2026-12-02T10:07:21.000Z",
@@ -130,12 +139,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ルネサス、シャープの亀山第2工場を買収へ 液晶からAI半導体に転換 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
+      "published": "2026-12-03T23:06:36.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "published": "2026-12-03T22:36:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "運転免許センターをかたり、実際にはない「様式改定」の申請受付をかたる不審メール。警察庁が注意喚起 免許証の様式変更は予定されていない！",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2161408.html",
+      "published": "2026-12-03T03:12:19.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161592.html",
+      "published": "2026-12-03T22:30:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIAのAIチップが中国に横流しされたことをジェンスン・フアンCEOが認める、公聴会では「覚えていない」「知らなかった」を連発",
+      "url": "https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/",
+      "published": "2026-12-03T02:58:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "遺族が最も困る「スマホが開かない」問題を解決へ――死後発動型終活アプリ「SouSou」が実装したパスワード伝達機能「キーバンク」の実力",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
+      "published": "2026-12-03T03:03:24.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
+      "published": "2026-12-03T00:59:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処",
       "url": "https://forest.watch.impress.co.jp/docs/news/2161417.html",
       "published": "2026-12-03T02:26:23.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-03T23:37:37.965Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +224,7 @@
       "published": "2026-12-03T00:23:51.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-03T23:37:37.965Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -505,86 +584,6 @@
       "published": "2026-12-03T08:37:10.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
-      "url": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
-      "published": "2026-12-03T03:34:46.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/",
-      "published": "2026-12-03T08:40:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点 その狙いは",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-      "published": "2026-12-03T05:07:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T10:07:16.590Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OSIRIS — The Open-Source Palantir Alternative | Live Flights, CCTV, Satellites & OSINT Tools",
-      "url": "https://osirisai.live/",
-      "published": "2026-05-22T09:15:17.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-03T09:37:16.750Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-      "published": "2026-12-03T02:12:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T09:07:19.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-      "published": "2026-12-03T03:05:52.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-03T09:07:19.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生産性を10倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ",
-      "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
-      "published": "2026-12-03T06:34:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T08:37:19.739Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【ホラー】VRChatをやってもいないのにBOOTHにVRChat対応AI商品を出したら…｜せちろー",
-      "url": "https://note.com/sechiro_vrc/n/nd2d0aef07cfc",
-      "published": "2026-12-02T13:32:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T08:37:19.739Z",
       "offered": true
     }
   ]
