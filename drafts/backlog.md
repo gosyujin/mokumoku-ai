@@ -10,6 +10,26 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- forward secrecy
+  - 残した日: 2026-12-05
+  - 出会った記事: https://hnw.hatenablog.com/entry/2026/12/04/214758
+  - メモ: 一時的な鍵を捨てるので、あとでサーバの秘密鍵が漏れても過去の通信が解かれにくい、という性質です。RFC での定義を当たるです。
+- sntrup761(Streamlined NTRU Prime)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.openssh.org/pq.html
+  - メモ: OpenSSH 9.0 でデフォルトになった、最初の耐量子の鍵交換です。ML-KEM と何が違うか、なぜ 10.0 で入れ替わったかを見るです。
+- store now, decrypt later
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.openssh.org/pq.html
+  - メモ: いま録って、あとで解く攻撃です。harvest now, decrypt later という言い方との関係も確かめるです。
+- FIPS 140
+  - 残した日: 2026-12-05
+  - 出会った記事: https://hnw.hatenablog.com/entry/2026/12/04/214758
+  - メモ: macOS の ssh が P-256 を先にする理由として出てきた、暗号モジュールの認証です。記事は「FIPS 認証」とだけ書いていて、140 という番号は私の見当なので、掘るときに確かめるです。
+- X25519
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.openssh.org/pq.html
+  - メモ: mlkem768x25519-sha256 の、これまでの方式の側です。P-256 との違いを見るです。
 - SSVC(Stakeholder-Specific Vulnerability Categorization)
   - 残した日: 2026-12-02
   - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities
