@@ -40,9 +40,6 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
   - メモ: LWE の難しさの根拠になる、格子の最悪の場合の問題です。イデアル格子、加群格子も一緒に見るです。
-- 一般数体ふるい法
-  - 残した日: 2026-12-04
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
 - Squid
   - 残した日: 2026-12-04
   - 出会った記事: https://github.com/github/gh-aw-firewall
@@ -63,3 +60,11 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://phenomnomnominal.github.io/betterer/docs/introduction
   - メモ: ラチェットを掘ったときに、同じ形の道具として出てきたです。oxlint、Knip と一緒に見るとよいです。
+- 2次ふるい法(quadratic sieve)
+  - 残した日: 2026-12-04
+  - 出会った記事: https://infoscience.epfl.ch/handle/20.500.14299/65953
+  - メモ: 一般数体ふるい法を掘ったときに、それより前の方法として出てきたです。何桁あたりで速さが入れ替わるかを確かめるです。
+- block Wiedemann
+  - 残した日: 2026-12-04
+  - 出会った記事: https://cado-nfs.gitlabpages.inria.fr/
+  - メモ: 一般数体ふるい法の線形代数の段階で使われる方法です。RSA-768、RSA-240、RSA-260 のどれでも使われていたです。

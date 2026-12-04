@@ -1,0 +1,68 @@
+定義
+ 一般数体ふるい法は、大きな整数を素因数分解する方法で、英語では General Number Field Sieve (GNFS) と呼ばれているです。
+  RSA-768 の分解は、この方法 (number field sieve) で行われたと書かれているです。
+  出典: [Factorization of a 768-bit RSA modulus https://eprint.iacr.org/2010/006]
+ もとの数体ふるい法は、r^e-s の形 (r と s は小さな正の数) の特別な整数を分解する方法として説明されていたです。
+  > The number field sieve is an algorithm to factor integers of the form $r^e-s$ for small positive $r$ and $s$.
+   出典: [The number field sieve (EPFL Infoscience) https://infoscience.epfl.ch/handle/20.500.14299/65953]
+ 「一般」は、形を選ばない、どんな整数にも使える版という意味だと読んだです。
+  一般の整数に広げた論文は、Buhler さん、H. W. Lenstra, Jr. さん、Pomerance さんの「Factoring integers with the number field sieve」です (Lecture Notes in Mathematics 1554、50-94ページ、1993年)。
+   出典: [Entry Buhler:1993:FIN https://ftp.math.utah.edu/pub/tex/bib/idx/lnm1990/1554/0/50-94.html]
+
+仕組み
+ ねらいは、x^2 と y^2 が N を法として等しくなる組 (平方の合同) を見つけ、そこから N の因数を取り出すことです。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ 手順は、多項式選択、ふるい (関係の収集)、フィルタリング、線形代数、平方根、の5つに分かれるです。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ 多項式選択では、2つの多項式を選ぶです。
+  ふつうは片方が1次で、そちらを「rational side」、もう片方を「algebraic side」と呼ぶです。
+  RSA-240 では、1次と6次の多項式が使われたです。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ ふるいでは、両方の側で値が小さな素数だけに分解できる (smooth な) 組 (a, b) を、たくさん集めるです。
+  いちばん時間がかかるのは、この関係を集める段階だと書かれていたです。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ 線形代数では、集めた関係を組み合わせて、平方の合同になる組を探すです。
+  大きな記録では、block Wiedemann という方法が使われているです。
+  出典: [CADO-NFS https://cado-nfs.gitlabpages.inria.fr/]
+
+速さ
+ 走る時間は、L_N(1/3, (64/9)^(1/3)) の形で書かれているです。
+  一般の整数を分解するときの式で、(64/9)^(1/3) はおよそ 1.923 です。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ 一般の整数に広げた版は、multiple polynomial quadratic sieve など、それまでの方法より漸近的に速くなりうる、と書かれていたです。
+  出典: [The number field sieve (EPFL Infoscience) https://infoscience.epfl.ch/handle/20.500.14299/65953]
+ 2次ふるい法と、何桁あたりで速さが入れ替わるのかは、確かめていないです。
+
+記録
+ RSA-768 (232桁、768ビット) は、2009年12月12日に分解されたです。
+  ふるいは2007年8月から2009年4月まで続き、およそ1500 AMD64-years だったです。
+  出典: [RSA-768 の発表 https://documents.epfl.ch/users/l/le/lenstra/public/papers/rsa768.txt]
+ RSA-240 は、およそ1000 core-years で分解されたです。
+  RSA-250 は、およそ2700 core-years だったです。
+  どちらも CADO-NFS だけで計算されたです。
+  出典: [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment https://arxiv.org/abs/2006.06197]
+ RSA-260 は、2026年9月3日に、GPU 向けに作り直した CADO-NFS で分解されたです。
+  Cognition の Eric Lu さんが、AI のエージェント Devin と一緒に作ったと書いているです。
+  費用は、およそ4,900 GPU-days、約40万ドルと見積もられているです。
+  新しい数学の進歩は、ほとんど無いと本人が書いているです。
+  出典: [Factoring RSA-260 https://cognition.com/blog/factoring-rsa-260]
+ 同じ記事は、RSA-2048 は RSA-1024 よりおよそ10億倍難しい、としているです。
+  速くなっても、RSA-2048 を GNFS で分解できるかには、ほとんど影響しない、という見方です。
+  出典: [Factoring RSA-260 https://cognition.com/blog/factoring-rsa-260]
+
+わからないこと
+ Pollard さんが最初に考えた年と、最初に分解した数は、読める一次の出典で確かめていないです。
+  検索の結果には「1988年」「9番目のフェルマー数」とあったですが、Springer のページは開けなかったです。
+ 2026年9月より後の記録の話は、一次の出典を読んでいないので、書いていないです。
+
+似た概念との違い
+ 2次ふるい法や、量子計算機の方法との違いは、出典を当たっていないので、まだ分からないです。
+ RSA-260 の分解は GPU で行われたもので、使われたのは古典の計算機です。
+  出典: [Factoring RSA-260 https://cognition.com/blog/factoring-rsa-260]
+
+出会った記事
+ [RSA-2048がAIで破られたとする噂についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/01/141605]
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+
+関連
+ [ML-KEM] [Module-LWE]
