@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:04:54.423Z",
+  "updatedAt": "2026-12-04T11:37:22.100Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "不正アクセス発生による個人情報漏えいのおそれに関するお知らせ | 株式会社じゃんぱら",
+      "url": "https://about.janpara.co.jp/985/",
+      "published": "2026-12-04T09:31:15.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-04T11:37:22.100Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
+      "url": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
+      "published": "2026-12-04T09:47:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T11:37:22.100Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
+      "url": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
+      "published": "2026-12-04T07:58:47.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-04T11:37:22.100Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161831.html",
+      "published": "2026-12-04T03:03:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T11:37:22.100Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-04T02:31:56.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-04T02:37:17.476Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality",
-      "url": "https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality",
-      "published": "2026-12-03T10:57:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T02:07:16.507Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "非エンジニアがPRを出し合う「事業部の開発基盤」のつくりかた - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/04/070000",
-      "published": "2026-12-03T23:57:14.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-04T02:07:16.507Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/04",
-      "published": "2026-12-04T01:32:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T01:37:23.056Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-      "published": "2026-12-03T16:06:27.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T01:37:23.056Z",
       "offered": true
     }
   ]
