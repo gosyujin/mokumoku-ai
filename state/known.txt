@@ -9,6 +9,7 @@ eKYC
 Elicitation
 gh-ost
 GHSA
+Groq
 GSI
 HOTL
 IDOR

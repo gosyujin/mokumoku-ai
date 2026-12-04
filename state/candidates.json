@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:07:33.698Z",
+  "updatedAt": "2026-12-04T01:37:23.056Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,26 @@
       "published": "2026-12-01T02:07:44.000Z",
       "foundAt": "2026-12-01T02:37:16.664Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/04",
+      "published": "2026-12-04T01:32:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-04T01:37:23.056Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+      "published": "2026-12-03T16:06:27.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T01:37:23.056Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "url": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
       "published": "2026-12-03T05:19:49.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-03T11:07:19.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Appleの審査を通過した偽アプリがApp Storeの広告で公式アプリよりも上位に表示されていたことが判明",
-      "url": "https://gigazine.net/news/20261203-app-store-fake/",
-      "published": "2026-12-03T04:30:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-03T11:07:19.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85593",
-      "published": "2026-12-03T10:24:58.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-03T11:07:19.424Z",
       "offered": true
     }
