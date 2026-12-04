@@ -24,6 +24,7 @@ ML-KEM
 Module-LWE
 mutation testing
 OSINT
+oxlint
 PITR
 prompt injection
 property-based testing

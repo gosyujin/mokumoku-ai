@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:07:29.100Z",
+  "updatedAt": "2026-12-04T07:37:25.399Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,16 @@
       "published": "2026-12-01T16:03:55.000Z",
       "foundAt": "2026-12-01T22:07:28.828Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+      "url": "https://togetter.com/li/2778513",
+      "published": "2026-12-04T06:57:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-04T07:37:25.399Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "url": "https://forest.watch.impress.co.jp/docs/news/2161546.html",
       "published": "2026-12-03T08:43:04.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テレビ東京、最大62万件の情報漏洩の恐れ 委託先に不正アクセス - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC032X50T01C26A2000000/",
-      "published": "2026-12-03T03:24:35.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-03T22:07:16.856Z",
       "offered": true
     }
