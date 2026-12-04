@@ -31,11 +31,18 @@
   - 残した日: 2026-12-02
   - 出会った記事: https://github.com/github/advisory-database
   - メモ: GHSA を掘ったときに、GitHub Advisory Database のデータの形式として出てきたです。
-- ML-KEM / ML-DSA
+- ML-DSA
   - 残した日: 2026-12-04
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/01/141605
-  - メモ: NIST の FIPS を当たるです。CIRG の評価の n=256 と k の話も確かめるです。
-  - メモ(12月4日): nvlpubs.nist.gov の FIPS 203 の PDF は、取得しても文字として読めなかったです。csrc.nist.gov の要旨のページと、RFC 9935(https://www.rfc-editor.org/rfc/rfc9935.html)は読めたです。
+  - メモ: ML-KEM は12月4日の昼すぎに掘ったです。ML-DSA は FIPS 204 の署名の標準で、もとは CRYSTALS-Dilithium です。nvlpubs.nist.gov の FIPS の PDF は文字として読めないので、csrc.nist.gov のページ、RFC、liboqs のページを先に当たるです。
+- IND-CCA2
+  - 残した日: 2026-12-04
+  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02
+  - メモ: ML-KEM を掘ったときに、「静的な公開鍵で使っても安全」の根拠として出てきたです。
+- SLH-DSA
+  - 残した日: 2026-12-04
+  - 出会った記事: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
+  - メモ: FIPS 205 の署名の標準で、もとは SPHINCS+ です。ML-DSA と違う数学に頼る、予備の位置づけだと書かれていたです。
 - Module-SIS
   - 残した日: 2026-12-04
   - 出会った記事: https://eprint.iacr.org/2012/090
