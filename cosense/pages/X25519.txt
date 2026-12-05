@@ -1,0 +1,81 @@
+定義
+ X25519 は、Curve25519 という楕円曲線の上で、Diffie-Hellman の鍵共有をするための関数です。
+  曲線のモンゴメリー形の上で、スカラー倍を計算する関数として定義されているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ Curve25519 は曲線の名前で、X25519 はその曲線を使う関数の名前です。
+  RFC 7748 は、この2つを分けて名前を付けているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ 入力はスカラーと u 座標で、出力は u 座標です。
+  入力も出力も、32 バイトのバイト列です。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+
+仕組み
+ Curve25519 は、素数 p = 2^255 - 19 の体の上の、v^2 = u^3 + A*u^2 + u という形の曲線です。
+  A は 486662、基点の u は 9、余因子は 8 です。
+  名前の 25519 は、この素数の 2^255 - 19 から来ていると読めるです(ここは私の読みです)。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ 鍵共有では、2人がそれぞれ 32 バイトの乱数を秘密のスカラーにするです。
+  相手には、自分のスカラーと基点 9 で計算した X25519 の値を送るです。
+  自分のスカラーと相手から来た値で X25519 を計算すると、2人とも同じ共有の秘密 K になるです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ K がすべて 0 になったら、やめてよいと書かれているです。
+  位数の小さい点を入力されると、片方の鍵が結果に効かなくなるためです。
+  プロトコルを作る側は、両方の鍵がいつも結果に効くと仮定してはいけない、と書かれているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ 安全性の水準は、およそ 128 ビットです。
+  RFC は、標準的な 128 ビットよりわずかに下だと自分で書き、その選び方の理由も書いているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+
+登場背景
+ Curve25519 は、Bernstein さんの2006年の論文「Curve25519: new Diffie-Hellman speed records」で出たです。
+  RFC 7748 の参考文献に、この論文が挙がっているです。
+  論文の本文は、取得できず、読めていないです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ RFC 7748 は2016年1月に、IRTF の Informational として出たです。
+  著者は Adam Langley さん、Mike Hamburg さん、Sean Turner さんです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ RFC 7748 の序論は、最初の楕円曲線暗号の標準化のあとで、速さと安全性の研究が進んだことを理由に挙げているです。
+  NIST の曲線の作られ方についての懸念にも、触れているです。
+  定数時間で実装しやすく、例外の無いスカラー倍ができるので、タイミングやキャッシュを使う攻撃に強い、という説明です。
+  曲線のパラメータは、書かれた条件から決まった手順で選ばれているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+
+SSH での使われ方
+ OpenSSH 6.5 で、Curve25519 を使う鍵交換が足されたです。
+  クライアントとサーバの両方が対応していれば、それがデフォルトになる、と書かれているです。
+  出典: [OpenSSH 6.5 のリリースノート https://www.openssh.org/txt/release-6.5]
+ SSH の鍵交換の curve25519-sha256 は、2020年2月の RFC 8731 で標準になったです。
+  前から OpenSSH と libssh で広く使われていた curve25519-sha256@libssh.org と、同じものだと書かれているです。
+  X25519 の出力をビッグエンディアンの整数として読み、SSH の mpint にしてハッシュに入れるです。
+  出典: [RFC 8731 https://www.rfc-editor.org/rfc/rfc8731.html]
+ いまの OpenSSH のデフォルトの mlkem768x25519-sha256 では、X25519 はハイブリッドの、これまでの方式の側です。
+  ML-KEM にあとで穴が見つかっても、X25519 より弱くならないようにするための組み合わせです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+
+似た概念との違い
+ X448 は、同じ RFC 7748 にある、もう1つの関数です。
+  素数は 2^448 - 2^224 - 1 で、入力と出力は 56 バイト、安全性はおよそ 224 ビットです。
+  楕円曲線の解析が将来進んだときへの備えで、そのぶん遅い、と書かれているです。
+  出典: [RFC 7748: Elliptic Curves for Security https://www.rfc-editor.org/rfc/rfc7748.html]
+ RFC 8731 は、SSH では curve448-sha512 より curve25519-sha256 を勧めているです。
+  Curve448 は、Curve25519 ほど暗号の検討を受けていない、と書かれているです。
+  出典: [RFC 8731 https://www.rfc-editor.org/rfc/rfc8731.html]
+ macOS の ssh が先にしていた ecdh-sha2-nistp256 は、NIST の P-256 という別の曲線を使う鍵交換です。
+  P-256 と X25519 の安全性を比べた一次の出典は、この回には読めていないです。
+  NIST の SP 800-186 のページは 503 で読めず、NIST が Curve25519 をどう扱っているかは、わからないです。
+ Ed25519 は、同じ系統の曲線を使う署名の方式で、X25519 は鍵共有の方式です。
+  OpenSSH 6.5 で、Ed25519 の鍵も一緒に足されたです。
+  出典: [OpenSSH 6.5 のリリースノート https://www.openssh.org/txt/release-6.5]
+ X25519 は、量子コンピュータに強い方式ではないです。
+  だから OpenSSH は、ML-KEM と組んで使っているのだと思うです(ここは私の推測です)。
+
+わからないこと
+ OpenSSH 6.5 が出た日は、リリースノートに書かれておらず、わからないです。
+ Bernstein さんの論文の速さの数字は、本文が読めず、わからないです。
+
+出会った記事
+ [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ [macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記 https://hnw.hatenablog.com/entry/2026/12/04/214758]
+
+関連
+ [ML-KEM] [sntrup761] [forward secrecy] [store now, decrypt later] [FIPS 140]

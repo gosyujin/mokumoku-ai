@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- X25519
+- P-256
   - 残した日: 2026-12-05
-  - 出会った記事: https://www.openssh.org/pq.html
-  - メモ: mlkem768x25519-sha256 の、これまでの方式の側です。P-256 との違いを見るです。
+  - 出会った記事: https://hnw.hatenablog.com/entry/2026/12/04/214758
+  - メモ: X25519 を掘ったときに、比べる一次の出典が読めなかったです。NIST SP 800-186(csrc.nist.gov は 503 だった)と、RFC 7748 が触れた「NIST の曲線の作られ方の懸念」を見るです。
+- Ed25519
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.openssh.org/txt/release-6.5
+  - メモ: X25519 と同じ系統の曲線を使う署名です。edwards25519 との関係も見るです。
 - Post-Compromise Security
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
