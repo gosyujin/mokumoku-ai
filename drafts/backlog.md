@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- store now, decrypt later
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.openssh.org/pq.html
-  - メモ: いま録って、あとで解く攻撃です。harvest now, decrypt later という言い方との関係も確かめるです。OpenSSH 9.0 のリリースノートは「capture now, decrypt later」と書いていたです。
 - NTRU
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/2016/461

@@ -1,0 +1,54 @@
+定義
+ 暗号化された通信を、いま録って保存しておき、あとで量子コンピュータを手に入れてから解く攻撃です。
+  OpenSSH の耐量子暗号のページは、この攻撃をリアルタイムで行う必要は無い、と説明しているです。
+  攻撃する側は、暗号化された SSH のセッションをいま集めておき、量子コンピュータが使えるようになってから解けばよい、と書かれているです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ 同じページは、harvest now, decrypt later という別の呼び方も併記しているです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+
+呼び方の揺れ
+ 名前は1つに決まっていないようです。
+  OpenSSH のページは「store now, decrypt later」を主にして、「harvest now, decrypt later」を別名として挙げているです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+  2022年4月8日の OpenSSH 9.0 のリリースノートは、「capture now, decrypt later」と書いているです。
+  出典: [OpenSSH 9.0 release notes https://www.openssh.org/txt/release-9.0]
+  英国の NCSC の文書は、名前を付けずに、いまデータを集めて保存し、将来のどこかで解く攻撃のおそれ、と書いているです。
+  出典: [Next steps in preparing for post-quantum cryptography https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography]
+ 誰が最初にこの言い方を使ったかは、一次の出典で確かめられず、わからないです。
+ NIST の IR 8547 は、ページの要旨にはこの語が出てこなかったです(本文の PDF は読んでいないです)。
+
+どこが危ないか
+ OpenSSH のページは、SSH の接続の秘密は、すべて鍵交換(key agreement)に頼っている、と書いているです。
+  だから、鍵交換が解かれると、録られていたセッションの中身が読めてしまうです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ 署名については、すでに流れた通信へのリスクは無い、と同じページは書いているです。
+  署名で急ぐのは、量子コンピュータが来る前に、これまでの署名の鍵をやめることだ、という説明です。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ NCSC の文書も、このおそれを鍵の確立と暗号化に限っているです。
+  こうした攻撃が行われそうなのは、価値の高い情報だけだろう、とも書いているです。
+  出典: [Next steps in preparing for post-quantum cryptography https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography]
+
+対策
+ OpenSSH は、9.0 で sntrup761x25519-sha512 をデフォルトにし、この攻撃を防ぐためだと理由を書いたです。
+  出典: [OpenSSH 9.0 release notes https://www.openssh.org/txt/release-9.0]
+ OpenSSH 10.0 からは mlkem768x25519-sha256 がデフォルトで、10.1 からは耐量子でない鍵交換に警告が出るです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+ 録られた時点で守られていないと手遅れなので、量子コンピュータが来る「前」に鍵交換を替える必要がある……というのが、この攻撃から出てくる順番です。
+  ここは、上の出典を合わせた私の読みです。
+
+いつまでに替えるか
+ 2015年の Mosca さんの論文は、長く秘密を保ちたいシステムほど、移行を早めるべきだと要旨に書いているです。
+  同じ要旨で、RSA-2048 が2031年までに破られる見込みを1/2 と見積もっているです。
+  出典: [Cybersecurity in an era with quantum computers: will we be ready? https://eprint.iacr.org/2015/1075]
+ 守りたい年数と移行にかかる年数を、量子コンピュータが来るまでの年数と比べる考え方があるのかは、要旨からは読めず、わからないです。
+
+似た概念との違い
+ forward secrecy は、長く使う鍵が「漏れた」ときに、前のセッションを守る性質です。
+  鍵交換そのものが「解かれる」この攻撃には、forward secrecy だけでは足りず、耐量子の鍵交換が要る、と私は読んでいるです(推測です)。
+ Post-Compromise Security との違いは、まだ分からないです。
+
+出会った記事
+ [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+
+関連
+ [forward secrecy] [sntrup761] [ML-KEM]
