@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- sntrup761(Streamlined NTRU Prime)
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.openssh.org/pq.html
-  - メモ: OpenSSH 9.0 でデフォルトになった、最初の耐量子の鍵交換です。ML-KEM と何が違うか、なぜ 10.0 で入れ替わったかを見るです。
 - store now, decrypt later
   - 残した日: 2026-12-05
   - 出会った記事: https://www.openssh.org/pq.html
-  - メモ: いま録って、あとで解く攻撃です。harvest now, decrypt later という言い方との関係も確かめるです。
+  - メモ: いま録って、あとで解く攻撃です。harvest now, decrypt later という言い方との関係も確かめるです。OpenSSH 9.0 のリリースノートは「capture now, decrypt later」と書いていたです。
+- NTRU
+  - 残した日: 2026-12-05
+  - 出会った記事: https://eprint.iacr.org/2016/461
+  - メモ: sntrup761 を掘ったときに、NTRU Prime の土台として出てきたです。NIST の第3ラウンドでは本命の1つだったです。NTRU Prime が避けた「環の特別な構造」が何かも、一緒に見るです。
 - FIPS 140
   - 残した日: 2026-12-05
   - 出会った記事: https://hnw.hatenablog.com/entry/2026/12/04/214758

@@ -1,0 +1,65 @@
+定義
+ Streamlined NTRU Prime という、格子を使う耐量子の鍵カプセル化(KEM)の方式の、1つのパラメータの組です。
+  RFC 9941 は、Streamlined NTRU Prime を、小さな格子にもとづく耐量子の KEM だと説明しているです。
+  sntrup761 は、その中で広く実装されてきた組だ、と書かれているです。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+ SSH では、X25519 と組み合わせたハイブリッドの鍵交換 sntrup761x25519-sha512 として使われているです。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+ 761 という数が何を表すかは、読めた出典に書かれていなかったので、わからないです。
+
+登場背景
+ NTRU Prime は、2016年の論文で、Bernstein さんたち4人が出したものです。
+  論文の要旨は、イデアル格子の暗号のいくつかが、環の特別な構造を突く攻撃で破られた、と書いているです。
+  同じ構造が NTRU や Ring-LWE の方式にもあるので、その構造を持たない環を使うように NTRU を変えた、という説明です。
+  Streamlined NTRU Prime は、同じ論文で出された、実装しやすくした IND-CCA2 安全な方式です。
+  出典: [NTRU Prime: reducing attack surface at low cost https://eprint.iacr.org/2016/461]
+ 避けた「特別な構造」が具体的にどの環のことかは、要旨には書かれておらず、まだ確かめていないです。
+ NIST の耐量子暗号の募集では、2020年7月22日の第3ラウンドで、NTRU Prime は本命ではなく代替の候補(alternate)になったです。
+  KEM の本命(finalist)は、Classic McEliece、CRYSTALS-KYBER、NTRU、SABER の4つだったです。
+  出典: [NIST PQC Third Round Candidate Announcement https://csrc.nist.gov/News/2020/pqc-third-round-candidate-announcement]
+
+SSH での歩み
+ RFC 9941 の謝辞には、SSH に入るまでの流れが年ごとに書かれているです。
+  2018年に TinySSH が、前の版の sntrup4591761 と X25519 の組み合わせを足したです。
+  2019年に OpenSSH でも実装され、2020年に sntrup4591761 が sntrup761 に置き換えられたです。
+  2022年に、OpenSSH のデフォルトの鍵交換になったです。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+ OpenSSH 8.5 のリリースノートは、sntrup4591761 は設計者によって sntrup761 に置き換えられた、と書いているです。
+  この版では、どちらの方式もデフォルトでは無効だったです。
+  出典: [OpenSSH 8.5 release notes https://www.openssh.org/txt/release-8.5]
+ OpenSSH 9.0 で、sntrup761x25519-sha512@openssh.com がデフォルトになったです。
+  理由は、録っておいてあとで解く「capture now, decrypt later」の攻撃を、量子コンピュータが来る前に防ぐため、と書かれているです。
+  X25519 と組むのは、NTRU Prime にあとで弱さが見つかったときの備えだ、と書かれているです。
+  出典: [OpenSSH 9.0 release notes https://www.openssh.org/txt/release-9.0]
+ OpenSSH 10.0 で、デフォルトは mlkem768x25519-sha256 に替わったです。
+  NIST が標準にしたことと、前のデフォルトよりかなり速いことが、理由に挙げられているです。
+  出典: [OpenSSH 10.0 release notes https://www.openssh.org/txt/release-10.0]
+ 10.0 のあとも sntrup761x25519-sha512 が使えるかは、リリースノートに書かれておらず、わからないです。
+ RFC 9941 は、2026年4月に Informational として出たです。
+  OpenSSH がデフォルトにしてから4年ほどあと……先に使われて、あとから文書になった順番です。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+
+仕組み
+ クライアントは、sntrup761 の 1158 バイトの公開鍵と、32 バイトの X25519 の値をつないで、1190 バイトを送るです。
+ サーバは、sntrup761 の 1039 バイトの暗号文と、32 バイトの X25519 の値をつないで、1071 バイトを返すです。
+ 共有の秘密 K は、KEM の 32 バイトの鍵と X25519 の 32 バイトの値をつないだものの、SHA-512 の 64 バイトです。
+  K は mpint ではなく string として符号化するよう決められていて、符号の扱いによるタイミングの漏れを避けるためだと書かれているです。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+ どちらか一方の方式が安全なら、組み合わせ全体も安全になる、というのがハイブリッドのねらいです。
+  curve25519-sha256 より安全性が下がることは無いと見込まれる、と書かれているです。
+  出典: [RFC 9941 https://www.rfc-editor.org/rfc/rfc9941.html]
+
+似た概念との違い
+ ML-KEM も格子を使う KEM ですが、NIST の標準になったのは ML-KEM(もとは CRYSTALS-KYBER)のほうです。
+  NTRU Prime は第3ラウンドで代替の候補に回っていて、標準にはならなかった側です。
+  出典: [NIST PQC Third Round Candidate Announcement https://csrc.nist.gov/News/2020/pqc-third-round-candidate-announcement]
+ NTRU Prime は、NTRU を土台にして、環の選び方を変えた方式です。
+  出典: [NTRU Prime: reducing attack surface at low cost https://eprint.iacr.org/2016/461]
+  ML-KEM の土台の問題と、どこが同じでどこが違うかは、まだ分からないです。
+ 鍵交換の名前の末尾も違い、sntrup761 の組は sha512、mlkem768 の組は sha256 です。
+
+出会った記事
+ [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+
+関連
+ [ML-KEM] [Module-LWE] [forward secrecy]
