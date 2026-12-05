@@ -10,14 +10,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Executive Order 14412
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-  - メモ: 2026年6月に署名された、耐量子暗号への移行を速める大統領令です。期限と対象を、Federal Register で確かめるです。
 - Office of the National Cyber Director
   - 残した日: 2026-12-06
   - 出会った記事: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-  - メモ: 米政府の声明を NSA・CISA と一緒に出していた所です。CISA との役割の違いを見るです。
+  - メモ: 米政府の声明を NSA・CISA と一緒に出していた所です。CISA との役割の違いを見るです。Executive Order 14412 では、OMB と一緒に耐量子暗号への移行を取りまとめる役だったです。
+- cryptographic bill of materials(CBOM)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+  - メモ: Executive Order 14412 で、CISA が NIST と一緒に、最小限の要素の指針を270日以内に出すとされていたです。SBOM との違いを見るです。
+- HVA(High Value Asset)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+  - メモ: Executive Order 14412 で、OMB の M-19-03 の定めとして引かれていたです。high impact system(FIPS 199)との違いも見るです。
+- CMVP(Cryptographic Module Validation Program)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+  - メモ: Executive Order 14412 で、NIST が確認の手続きを速めるよう見直すとされていたです。用語ページの FIPS 140 とつながるです。
 
 - SLH-DSA
   - 残した日: 2026-12-04

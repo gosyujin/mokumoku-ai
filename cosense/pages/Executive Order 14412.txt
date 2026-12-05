@@ -1,0 +1,62 @@
+定義
+ 米国の大統領令で、題は「Securing the Nation Against Advanced Cryptographic Attacks」です。
+  2026年6月22日に署名されたです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ 連邦政府のシステムを、NIST が認めた耐量子暗号(PQC)へ移すことを方針にしているです。
+  重要インフラの持ち主が同じように移るのを手伝うことも、方針に入っているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ PQC は、量子計算機と古典の計算機の両方からの攻撃に耐えるように作られた暗号の方式、と定義されているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+
+登場背景
+ 第1節は、いま集めた情報を、大きな量子計算機が動くようになってから復号する……という脅威を挙げているです。
+  store now, decrypt later と同じ形の脅威だと読んだです。
+  大統領令の中でこの脅威をどんな名前で呼んでいるかは、本文を一字ずつ確かめられず、わからないです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ 第1節には、AI の話も、RSA や ML-KEM の名前も出てこないです。
+  2026年12月2日の米政府の共同声明は、AI のモデルが暗号に関わる問題を解いた話の中で、この大統領令を挙げていたです。
+  出典: [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities]
+  大統領令そのものは、量子計算機への備えとして書かれていて、AI への備えとしては書かれていないです(本文を読んだかぎりの私の読みです)。
+
+期限
+ 各省庁の長は、30日以内に PQC migration lead を1人決めるです。
+  PQC migration lead は、その省庁の CIO に報告し、暗号の棚卸しや移行の計画を受け持つ人です。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ OMB は、90日以内に、省庁向けの指針を出すです。
+  HVA と high impact system の鍵確立は、2030年12月31日までに PQC へ移すです。
+  HVA と high impact system のデジタル署名は、2031年12月31日までに PQC へ移すです。
+  National Security Systems は、この棚卸しから外されているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ 鍵確立のほうが署名より1年早いです。
+  collect now, decrypt later で困るのは、録られた暗号文の鍵確立のほうだから……だと思うです(大統領令は理由を書いていないので、私の推測です)。
+ NIST は、180日以内に自分のシステムの一部で PQC の試しを始め、2027年12月31日までに終えるです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ NSA の長官は、180日以内と、そのあと移行が終わるまで毎年、National Security Systems の移行を大統領に報告するです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ CISA は、NIST と一緒に、270日以内に暗号の部品表(cryptographic bill of materials)の最小限の要素の指針を公表するです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ FAR Council は、180日以内に、対象の請負業者に2030年12月31日までに NIST の FIPS を守らせる規則の案を出すです。
+  270日以内に、請負業者の脆弱性開示の窓口に、暗号の弱さ(暗号化していない、FIPS でない方式を使う)も含めさせる規則の案を出すです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ NIST は、180日以内に、CMVP の確認の手続きを速めるよう見直すです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+
+誰が何をするか
+ 全体の取りまとめは、OMB の長と National Cyber Director が受け持つです。
+  技術の指針は、商務省(NIST を通して)が、NSA と CISA と一緒に出し続けるです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ ホワイトハウスのファクトシートも、OMB と National Cyber Director が国全体の移行を率いる、と書いているです。
+  出典: [Fact Sheet: President Donald J. Trump Secures the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/]
+ 国務省は、外国の政府や業界に、NIST が標準にした PQC を使うよう働きかけるです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+
+わからないこと
+ Federal Register の巻と頁の番号は、ページが読めず、わからないです。
+ OMB の指針が実際に出たかどうか、出たならいつかは、まだ調べていないです。
+ 2026年12月2日の声明が、なぜこの大統領令を「移行を速めるもの」として挙げたのかは、声明に説明が無く、わからないです。
+
+出会った記事
+ 2026年12月6日の下書きで、米政府の共同声明から出会ったです。
+
+関連
+ [store now, decrypt later] [ML-KEM] [ML-DSA] [FIPS 140]
