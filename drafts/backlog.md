@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Post-Compromise Security
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
-  - メモ: forward secrecy を掘ったときに、RFC 8446 Appendix E.1.5 で別の性質として立てられていたです。漏れた「あと」の通信が守られるか、の話だと見当を付けているです(未確認です)。
 - SSVC(Stakeholder-Specific Vulnerability Categorization)
   - 残した日: 2026-12-02
   - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities
@@ -58,3 +54,11 @@
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2312.16619
   - メモ: Module-SIS を掘ったときに、Dilithium の安全性の証明の場として出てきたです。古典の巻き戻しの証明がなぜ通らないか、collapsing なハッシュ関数とは何かも、一緒に見るです。
+- KCI 耐性(Key Compromise Impersonation)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
+  - メモ: Post-Compromise Security を掘ったときに、RFC 8446 Appendix E.1.5 で、自分の長く使う秘密が漏れたあとの保証として書き分けられていたです。
+- MLS(Messaging Layer Security)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9420.html
+  - メモ: Post-Compromise Security を掘ったときに、PCS を持つグループの鍵確立の例として出てきたです。ラチェット木、epoch、Commit も一緒に見るです。

@@ -1,0 +1,57 @@
+定義
+ 相手の秘密がすでに漏れた「あと」でも、条件しだいで通信の安全を取り戻せる、という性質です。
+  略して PCS と書かれるです。
+ Cohn-Gordon さん、Cremers さん、Garratt さんの2016年の論文が、この名前を付けているです。
+  要旨は、秘密が漏れた相手との通信は、一見すると守りようがないと思える、と書き出しているです。
+  そのうえで、ある条件のもとでは役に立つ保証が得られ、それを post-compromise security と呼ぶ、と書いているです。
+  要旨は、これが初めての、くだけた定義と形式的な定義だと書いているです。
+  出典: [eprint 2016/221 Post-Compromise Security https://eprint.iacr.org/2016/221]
+  論文は2016年の IEEE CSF に載ったです。
+  出典: [eprint 2016/221 https://eprint.iacr.org/2016/221]
+ MLS の RFC 9420 は、グループのメンバーが過去のどこかで漏れていても、メッセージが安全であること、と書いているです。
+  出典: [RFC 9420 16.6 https://www.rfc-editor.org/rfc/rfc9420.html]
+
+forward secrecy との向きの違い
+ forward secrecy は、いまの鍵があとで漏れても、それより「前」のメッセージを守る性質です。
+  出典: [RFC 9420 16.6 https://www.rfc-editor.org/rfc/rfc9420.html]
+ Post-Compromise Security は、漏れたときより「あと」のメッセージを守る性質です。
+  RFC 8446 は、backward secrecy や future secrecy と呼ばれることもある、と書いているです。
+  出典: [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+ 時間の向きで言うと、2つはちょうど逆向きの性質……だと読んだです(ここは私の読みです)。
+
+TLS 1.3 は持たないこと
+ RFC 8446 は、相手の長く使う秘密が漏れたあとのハンドシェイクは守れず、TLS は PCS を持たない、と書いているです。
+  ここで言う長く使う秘密は、署名鍵か、外から渡した PSK です。
+  出典: [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+ 同じ節は、KCI 耐性とは違う、と書き分けているです。
+  KCI 耐性は、自分自身の長く使う秘密が漏れたあとに、自分に何が守られるかの話だと書かれているです。
+  出典: [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+
+仕組み
+ Signal の Double Ratchet は、同じ考えを break-in recovery と呼んでいるです。
+  KDF の鍵を一度知られても、あとで十分なエントロピーが混ぜられれば、その先の鍵は攻撃者にはでたらめに見える、という性質です。
+  入力が一定のままの対称鍵のラチェットだけでは、break-in recovery は得られない、と書かれているです。
+  やり取りのたびに新しい Diffie-Hellman の結果を混ぜるラチェットが、これを補うです。
+  出典: [The Double Ratchet Algorithm 2.1〜2.3 https://signal.org/docs/specifications/doubleratchet/]
+ MLS では、メンバーがラチェット木の自分の葉の鍵を、定期的に新しくすることで PCS を得るです。
+  Update の提案を出しただけでは足りず、誰かがそれを Commit に入れて、メンバーが処理したときに効く、と書かれているです。
+  出典: [RFC 9420 16.6 https://www.rfc-editor.org/rfc/rfc9420.html]
+  RFC 9420 は、2023年7月の Standards Track の RFC です。
+  出典: [RFC 9420 https://www.rfc-editor.org/rfc/rfc9420.html]
+
+取り戻せない場合
+ Signal の仕様は、取り戻せるのは受け身で盗み聞く攻撃者に対してだ、と書いているです。
+  漏れた鍵を使って間に入り続ける能動的な攻撃者は、盗み聞きを続けられる、と書かれているです。
+  乱数の生成器や identity key が破られた場合も、取り戻せないと書かれているです。
+  出典: [The Double Ratchet Algorithm 8.2 https://signal.org/docs/specifications/doubleratchet/]
+ Signal の仕様は、Diffie-Hellman で取り戻す仕組みは、録っておいて量子コンピュータで解く攻撃には効かない、とも書いているです。
+  出典: [The Double Ratchet Algorithm 8.11 https://signal.org/docs/specifications/doubleratchet/]
+ 論文の要旨は、2つの脅威のモデルを立てたと書いているですが、それぞれの中身は要旨に無く、わからないです。
+  出典: [eprint 2016/221 https://eprint.iacr.org/2016/221]
+ どれくらいの時間で取り戻せるかの決まった長さは、RFC 9420 の 16.6 に書かれていなかったです。
+
+出会った記事
+ [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+
+関連
+ [forward secrecy] [store now, decrypt later]
