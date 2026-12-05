@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:07:19.681Z",
+  "updatedAt": "2026-12-05T02:37:17.112Z",
   "items": [
     {
       "feed": "publickey",
@@ -90,6 +90,36 @@
       "published": "2026-12-02T02:43:13.000Z",
       "foundAt": "2026-12-02T03:07:27.803Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "達人になるために必要なこと - そーだいなるらくがき帳",
+      "url": "https://soudai.hatenablog.com/entry/becoming-a-master",
+      "published": "2026-12-04T16:17:28.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-05T02:37:17.112Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Announcing TypeScript 7.1 RC - TypeScript",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "published": "2026-12-04T23:53:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T02:37:17.112Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "published": "2026-12-05T00:50:36.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-05T02:37:17.112Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -559,36 +589,6 @@
       "published": "2026-12-04T03:04:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T10:07:19.371Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "published": "2026-12-04T00:42:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T10:07:19.371Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場",
-      "url": "https://gigazine.net/news/20261204-thought-transfer-into-qwen/",
-      "published": "2026-12-04T01:59:49.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T10:07:19.371Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
-      "url": "https://togetter.com/li/2778552",
-      "published": "2026-12-04T08:12:27.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-04T09:37:23.965Z",
       "offered": true
     }
   ]

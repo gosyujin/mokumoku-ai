@@ -28,6 +28,7 @@ ML-KEM
 Module-LWE
 Module-SIS
 mutation testing
+NTRU
 OSINT
 oxlint
 PITR
