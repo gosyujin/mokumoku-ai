@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:37:14.733Z",
+  "updatedAt": "2026-12-05T13:07:18.231Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "misskeyドメインとその後について - アザラシの雑記",
+      "url": "https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch",
+      "published": "2026-12-04T20:16:11.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T13:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
       "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
       "published": "2026-12-05T09:02:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-04T04:30:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +102,7 @@
       "published": "2026-12-05T03:15:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261204de86256",
       "published": "2026-12-04T06:27:01.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-04T13:07:13.428Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "RTX Sparkで何ができるのか――趣味のMV制作のためにAIエージェントで“マイAI”を作ってみた",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news070.html",
-      "published": "2026-12-04T03:23:46.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-04T13:07:13.428Z",
       "offered": true
     }
