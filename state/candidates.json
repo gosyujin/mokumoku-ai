@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:07:15.072Z",
+  "updatedAt": "2026-12-05T00:37:16.158Z",
   "items": [
     {
       "feed": "publickey",
@@ -90,6 +90,16 @@
       "published": "2026-12-02T02:43:13.000Z",
       "foundAt": "2026-12-02T03:07:27.803Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
+      "url": "https://togetter.com/li/2778803",
+      "published": "2026-12-04T22:33:54.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-05T00:37:16.158Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
