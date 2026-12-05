@@ -1,0 +1,87 @@
+定義
+ OSV は、オープンソースのパッケージの脆弱性を書くための、JSON の交換用の形式です。
+  仕様のページは、自分の目的を、オープンソースのパッケージの脆弱性を書く標準の交換形式を定めること、と書いているです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ 同じ OSV という名前で、Google が始めたデータベースとクエリの API (osv.dev) も呼ばれているです。
+  形式の名前と、データベースの名前が同じなので、どちらの話かを読み分ける必要がある……と感じたです。
+  出典: [OSV.dev documentation https://google.github.io/osv.dev/]
+ いまの形式は、OpenSSF の Vulnerability Disclosures Working Group が保っているです。
+  出典: [ossf/osv-schema https://github.com/ossf/osv-schema]
+ 2026年12月5日に取得した仕様のページでは、版は 1.9.3 で、日付は2026年11月30日だったです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+
+登場背景
+ Google は、2021年2月5日に、OSV をデータベースとクエリの API として始めたです。
+  書いたのは、Oliver Chang さんと Kim Lewandowski さんです。
+  パッケージの版やコミットのハッシュを送ると、影響する脆弱性が機械で読める形で返る、という仕組みです。
+  最初のデータは、OSS-Fuzz で見つかった、380 を超えるプロジェクトの脆弱性だったです。
+  出典: [Launching OSV - Better vulnerability triage for open source https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1]
+ 困っていたのは、CVE を、プロジェクトが実際に使っている版に結び付けるのが難しいことだったです。
+  CPE の版の書き方が、オープンソースの版やタグやコミットのハッシュと合わない、と書かれていたです。
+  そのため、使う側が脆弱性を見落とすことがある、とも書かれていたです。
+  出典: [Launching OSV - Better vulnerability triage for open source https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1]
+ 導入したコミットと直したコミットが分からないときは、再現のテストケースから二分探索で探す、と書かれていたです。
+  出典: [Launching OSV - Better vulnerability triage for open source https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1]
+ 2021年6月24日に、Google は、形式そのものを統一のスキーマとして発表したです。
+  書いたのは、Oliver Chang さんと、Go チームの Russ Cox さんです。
+  いまある標準には、3つの要求をすべて満たすものが無かった、と書かれていたです。
+  1つ目は、各エコシステムの版の名前の付け方に、ぴったり合う版の指定です。
+  2つ目は、エコシステムごとの処理を書かずに、どのエコシステムも扱えることです。
+  3つ目は、機械にも人にも使いやすいことです。
+  このときは、まだ固まっておらず、意見を求めている段階だったです。
+  Go、Rust、Python、DWF のデータベースが、この形式で出す、または出す準備をしている、と書かれていたです。
+  出典: [Announcing a unified vulnerability schema for open source https://security.googleblog.com/2021/06/announcing-unified-vulnerability-schema.html?m=1]
+ OpenSSF の記事は、2021年に発表されて、その少しあとに OpenSSF のプロジェクトになった、と書いているです。
+  移った日は、この記事には書かれておらず、わからないです。
+  出典: [Getting to know the Open Source Vulnerability (OSV) format https://openssf.org/?p=2879]
+
+仕組み
+ 1つの記録には、必ず id と modified があるです。
+  id は「データベースの接頭辞-その中の番号」の形です。
+  同じ id の記録が2つあれば、modified が新しいほうを採る、と書かれているです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ aliases には、ほかのデータベースでの同じ脆弱性の id を並べるです。
+  related は近い脆弱性、upstream は上流の脆弱性の id です。
+  withdrawn の時刻があれば、その記録は取り下げられているです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ 接頭辞の一覧には、GHSA、GO、PYSEC、RUSTSEC、CVE、DEBIAN、UBUNTU などが並んでいたです。
+  共有しないローカルのデータベースは、x_ を付ける決まりです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ affected の ranges は、SEMVER、ECOSYSTEM、GIT の3つの型で書くです。
+  SEMVER は SemVer 2.0.0 の版で、ECOSYSTEM はエコシステムごとの版の文字列をそのまま使うです。
+  GIT はコミットのハッシュで、確かめるにはリポジトリのコミットの並びが要るです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ 範囲は、introduced、fixed、last_affected、limit の出来事を並べて書くです。
+  introduced の "0" は、どの版よりも前から、という意味です。
+  last_affected は、公開した時点で分かっている、最後の影響する版です。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ severity には、CVSS_V2、CVSS_V3、CVSS_V4、Ubuntu の型の値を入れられるです。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+
+使われ方
+ GitHub Advisory Database は、GitHub が認めた勧告を、1つずつ OSV の形式のファイルにしてリポジトリに置いているです。
+  出典: [github/advisory-database https://github.com/github/advisory-database]
+ osv.dev は、OSV の形式を使うデータベースを集め、影響する版を二分探索と版の解析で補っているです。
+  版の番号かコミットのハッシュで問い合わせられ、OSV-Scanner がこの API を使う自前の道具です。
+  出典: [OSV.dev documentation https://google.github.io/osv.dev/]
+ 2023年5月2日に更新された OpenSSF の記事では、18 のエコシステムが採り入れ、約 44,000 の勧告がこの形式で書かれていたです。
+  影響する版の範囲の書き方が、CVE 5.0 の標準に影響を与えた、とも書かれているです。
+  出典: [Getting to know the Open Source Vulnerability (OSV) format https://openssf.org/?p=2879]
+
+似た概念との違い
+ CVE は脆弱性に付く番号で、OSV はパッケージと版の範囲まで書く記録の形式です。
+  OSV の記録は、aliases で CVE の番号を指せるので、番号と形式は並んで使える……と読んだです(私の読みです)。
+  出典: [OSV schema https://ossf.github.io/osv-schema/]
+ CPE との違いは、版を、各エコシステムの書き方やコミットのハッシュのまま書けることです。
+  出典: [Announcing a unified vulnerability schema for open source https://security.googleblog.com/2021/06/announcing-unified-vulnerability-schema.html?m=1]
+ CSAF との関係は、一次の出典で確かめられず、まだ分からないです。
+
+わからないこと
+ OpenSSF のプロジェクトになった正確な日は、わからないです。
+ 版 1.9.3 で、1.0 から何が変わってきたかは、まだ読んでいないです。
+
+出会った記事
+ [github/advisory-database https://github.com/github/advisory-database]
+
+関連
+ [GHSA] [KEV] [SSVC]

@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- OSV(Open Source Vulnerability の形式)
-  - 残した日: 2026-12-02
-  - 出会った記事: https://github.com/github/advisory-database
-  - メモ: GHSA を掘ったときに、GitHub Advisory Database のデータの形式として出てきたです。
 - IND-CCA2
   - 残した日: 2026-12-04
   - 出会った記事: https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02
@@ -66,3 +62,15 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/
   - メモ: CISA が2024年5月から、ADP として CVE の記録に SSVC の値を足している取り組みです。ADP も一緒に見るです。
+- CPE(Common Platform Enumeration)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
+  - メモ: OSV を掘ったときに、版の書き方がオープンソースの版やコミットに合わないものとして挙げられていたです。
+- CSAF(Common Security Advisory Framework)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://ossf.github.io/osv-schema/
+  - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。
+- OSS-Fuzz
+  - 残した日: 2026-12-05
+  - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
+  - メモ: OSV の最初のデータの元で、380 を超えるプロジェクトがつながっていると書かれていたです。
