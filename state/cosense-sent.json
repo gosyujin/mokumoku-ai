@@ -65,6 +65,7 @@
     "Module-SIS.txt": "6e46164565ab13e686796f20e5deac7f002517208fd1d5ebc5a9420c8bb76903",
     "forward secrecy.txt": "206da8f96aa7d2ad2a9f99a3d0246b2a30bec9aa2a229f39be2cc768eab02d18",
     "sntrup761.txt": "397cda53b2f67a7da53ffd8da81d69f791ec135437611f635bc17ee802fd6e25",
-    "store now, decrypt later.txt": "56341eb5b61dbe8aca6251ad796fb82ef9522a9694f3639d83f31d2a45764221"
+    "store now, decrypt later.txt": "56341eb5b61dbe8aca6251ad796fb82ef9522a9694f3639d83f31d2a45764221",
+    "NTRU.txt": "4dec284b3c1f321554018240385d37f7144f8525c852e5c9841b75c843e8a1ec"
   }
 }

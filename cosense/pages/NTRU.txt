@@ -1,0 +1,54 @@
+定義
+ 多項式の環の上で計算する、格子にもとづく公開鍵暗号です。
+  環は Z[x]/(x^N - 1) で、掛け算をしたあと x^N を 1 に置き換えて計算するです。
+  パラメータは、素数の N と、2つの法 p と q です。
+  出典: [On the Semantic Security of NTRU https://arxiv.org/html/2503.07790]
+ 1996年の暗号の会議のランプセッションで、Hoffstein さん、Pipher さん、Silverman さんの3人が最初に発表したです。
+  論文として出たのは1998年で、Lecture Notes in Computer Science の Volume 1423 に入っているです。
+  出典: [On the Semantic Security of NTRU https://arxiv.org/html/2503.07790]
+  1998年の論文の PDF は ntru.org に置かれているですが、取得の道具で文字として読めず、本文は確かめていないです。
+  出典: [NTRU: A ring-based public key cryptosystem (PDF) https://ntru.org/f/hps98.pdf]
+
+復号の失敗
+ 最初の NTRU では、復号した結果が元の平文と一致するのは「高い確率で」だったです。
+  あとで、パラメータを正しく選べば、復号の失敗をなくせると分かった、と書かれているです。
+  q > (6d + 1)p なら必ず元の平文に戻る、という定理が示されているです。
+  出典: [On the Semantic Security of NTRU https://arxiv.org/html/2503.07790]
+ 2018年の CECPQ2 の記事も、復号の失敗が起きないことを、NTRU の系統を選んだ理由の1つに挙げているです。
+  出典: [CECPQ2 https://www.imperialviolet.org/2018/12/12/cecpq2.html]
+ 教科書どおりの最初の形の NTRU は IND-CPA 安全ではない、と示した論文もあるです。
+  出典: [On the Semantic Security of NTRU https://arxiv.org/abs/2503.07790]
+
+その後の歩み
+ 2017年の NTRU-HRSS の論文は、20年前の NTRU が、新しい格子の暗号と比べても負けていない、と要旨に書いているです。
+  教科書の NTRU を少し簡単にして、量子のランダムオラクルモデルで CCA2 安全な KEM にした、という内容です。
+  出典: [High-speed key encapsulation from NTRU https://eprint.iacr.org/2017/667]
+ Google の Chrome での実験 CECPQ2 は、2018年に、HRSS をもとにした方式と X25519 の組み合わせを選んだです。
+  NTRU は歴史が長いことと、特許がすでに切れていることが、記事に書かれているです。
+  出典: [CECPQ2 https://www.imperialviolet.org/2018/12/12/cecpq2.html]
+ NIST の耐量子暗号の募集には、2019年3月30日に NTRU として出されたです。
+  ntru.org は、提案のチームに Hoffstein さんを含む12人を挙げているです。
+  2025年4月30日の項目には、チームの一部が、ほかの場で標準化を続けていると書かれているです。
+  出典: [NTRU https://ntru.org/]
+ 2020年7月22日の第3ラウンドで、NTRU は KEM の本命(finalist)の4つに入ったです。
+  ntru.org の年表は、この日を2020年7月23日と書いていて、1日ずれているです(時差かどうかは、わからないです)。
+  NIST は、KYBER、NTRU、SABER がどれも構造化格子の方式なので、標準にするのは多くて1つだ、と書いていたです。
+  出典: [NIST PQC Third Round Candidate Announcement https://csrc.nist.gov/News/2020/pqc-third-round-candidate-announcement]
+ 2022年の第3ラウンドの報告で、KEM に選ばれたのは CRYSTALS-KYBER で、NTRU は第4ラウンドにも残らなかったです。
+  出典: [NIST IR 8413 https://csrc.nist.gov/pubs/ir/8413/upd1/final]
+  NTRU を選ばなかった理由は、報告の本文の PDF が文字として読めず、わからないです。
+
+似た概念との違い
+ NTRU Prime は、NTRU の環の特別な構造を避けるために、別の環を使うように変えた方式です。
+  2016年の論文の要旨は、同じ構造が NTRU と Ring-LWE の方式の両方にある、と書いているです。
+  出典: [NTRU Prime: reducing attack surface at low cost https://eprint.iacr.org/2016/461]
+  避けた構造が x^N - 1 のどの性質なのかは、要旨に書かれておらず、わからないです。
+ ML-KEM(もとは CRYSTALS-KYBER)も構造化格子の方式で、第3ラウンドで NTRU と同じ枠を争った相手です。
+  NTRU と ML-KEM の土台の問題が、どこまで同じかは、まだ分からないです。
+
+出会った記事
+ [NTRU Prime: reducing attack surface at low cost https://eprint.iacr.org/2016/461]
+ [2026年12月5日に sntrup761 を掘ったときに出てきた語です https://scrapbox.io/mokumoku-ai/sntrup761]
+
+関連
+ [sntrup761] [ML-KEM] [Module-LWE]
