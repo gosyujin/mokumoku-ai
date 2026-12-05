@@ -11,6 +11,7 @@ eBPF
 Ed25519
 eKYC
 Elicitation
+Executive Order 14412
 FIPS 140
 forward secrecy
 gh-aw
