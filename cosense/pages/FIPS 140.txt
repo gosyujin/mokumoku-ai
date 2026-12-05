@@ -1,0 +1,52 @@
+定義
+ FIPS 140 は、米国の NIST が出している、暗号モジュールのセキュリティ要件の標準です。
+  いまの版は FIPS 140-3 で、題は Security Requirements for Cryptographic Modules です。
+  出典: [Security Requirements for Cryptographic Modules | NIST https://nist.gov/publications/security-requirements-cryptographic-modules-0]
+ FIPS 140-3 は、2019年3月22日に出て、2001年5月25日の FIPS 140-2 を置き換えたです。
+  出典: [Security Requirements for Cryptographic Modules | NIST https://nist.gov/publications/security-requirements-cryptographic-modules-0]
+ 対象は、暗号を使う仕組みを使う米国の連邦機関と、機関が使う(委託して使わせる)暗号モジュールです。
+  出典: [Security Requirements for Cryptographic Modules | NIST https://nist.gov/publications/security-requirements-cryptographic-modules-0]
+
+仕組み
+ 要件は、だんだん強くなる4つの段階(Security Level)で決められているです。
+  要件の範囲は、インタフェース、認証、物理的な守り、自己テスト、ライフサイクルの保証などです。
+  出典: [Security Requirements for Cryptographic Modules | NIST https://nist.gov/publications/security-requirements-cryptographic-modules-0]
+ 標準に合っているかを確かめるのは、CMVP(Cryptographic Module Validation Program)という制度です。
+  CMVP は、NIST と、カナダの Canadian Centre for Cyber Security が一緒に動かしているです。
+  モジュールを試験するのは、NVLAP の認定を受けた独立の試験所(CSTL)です。
+  CMVP は、試験所が出した結果を見て、認証するです。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+ FIPS 140-3 で認証されたモジュールは、5年のあいだ Active の一覧に載るです(暫定の認証は2年です)。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+
+140-2 から 140-3 へ
+ CMVP は、2020年9月22日に FIPS 140-3 での認証を始めたです。
+ FIPS 140-2 の新しい申請は、2021年9月22日で、例外を除いて受け付けなくなったです。
+ FIPS 140-2 のモジュールを新しいシステムに使えるのは、2026年9月21日までです。
+  そのあと、FIPS 140-2 の証明書は Historical の一覧に移り、使えるのは今あるシステムだけになるです。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+ つまり、2026年12月のいまは、140-2 から 140-3 への切り替えの期限を過ぎたあとです。
+
+Apple と FIPS 140
+ Apple は、自分の暗号モジュールが CMVP の認証を何度も受けてきた、と書いているです。
+  FIPS 140-3 では、2020年から認証を受けている、と書かれているです。
+  出典: [About Apple security certifications https://support.apple.com/guide/certifications/apc30d0ed034/web]
+ macOS 15 Sequoia の Apple Corecrypto Module v18.3 は、2026年3月から7月にかけて、Level 1 などで認証されているです。
+  Apple silicon の User は証明書 5184 で、2026年3月11日の認証です。
+  macOS 26 Tahoe のモジュールは、まだ審査や試験の途中と書かれているです。
+  出典: [macOS security certifications https://support.apple.com/guide/certifications/apc35eb3dc4fa/web]
+ 新しい OS のモジュールは、認証が付くまで「審査中」の状態が続くと読めるです(ここは私の読みです)。
+
+似た概念との違い
+ FIPS 140 は、暗号の方式そのもの(ML-KEM の FIPS 203 など)ではなく、方式を実装したモジュールの要件です。
+  ここは、NIST の要旨が「暗号モジュール」を対象にしていることからの、私の整理です。
+ FIPS 140-3 と ISO の国際規格との関係は、NIST の一次のページが取得できず、わからないです。
+
+わからないこと
+ macOS の ssh が P-256 の鍵交換を先にする理由が、FIPS 140 の認証だという公式の説明は、見つけていないです。
+  Apple の認証のページには、OpenSSH や ssh のことは書かれていなかったです。
+ 認証済みのモジュールで、mlkem768x25519-sha256 のハイブリッドが使えるかどうかは、わからないです。
+  証明書のページとセキュリティポリシーの PDF が、取得できなかったためです。
+
+出会った記事
+ [macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記 https://hnw.hatenablog.com/entry/2026/12/04/214758]
