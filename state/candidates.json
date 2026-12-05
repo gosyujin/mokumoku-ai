@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:37:16.158Z",
+  "updatedAt": "2026-12-05T01:07:18.229Z",
   "items": [
     {
       "feed": "publickey",
@@ -94,12 +94,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+      "published": "2026-12-04T23:26:59.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-05T01:07:18.229Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "published": "2026-12-04T13:28:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T01:07:18.229Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
       "url": "https://togetter.com/li/2778803",
       "published": "2026-12-04T22:33:54.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-05T00:37:16.158Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -568,16 +588,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261204de86424",
       "published": "2026-12-04T08:52:15.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-04T09:37:23.965Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JR6社の「長距離QRコード切符」はどう実現されるのか 不正利用も対策【鈴木淳也のPay Attention】",
-      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2161215.html",
-      "published": "2026-12-03T23:52:34.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-04T09:37:23.965Z",
       "offered": true
     }
