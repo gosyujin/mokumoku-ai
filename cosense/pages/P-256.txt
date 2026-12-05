@@ -1,0 +1,104 @@
+定義
+ P-256 は、NIST が勧めている楕円曲線の1つで、256 ビットの素数の体の上の曲線です。
+  素数は p = 2^256 - 2^224 + 2^192 + 2^96 - 1 です。
+  曲線の式は y^2 = x^3 - 3x + b で、b は 256 ビットの決まった定数です。
+  出典: [RFC 5903 https://www.rfc-editor.org/rfc/rfc5903.html]
+ 安全性の水準は、およそ 128 ビットです。
+  SSH の鍵交換の勧めをまとめた RFC 9142 の表で、nistp256 と curve25519 は、どちらも 128 ビットになっているです。
+  出典: [RFC 9142 https://www.rfc-editor.org/rfc/rfc9142.html]
+ P-256 は、量子コンピュータに強い方式ではないです。
+  OpenSSH は、ECDH のような耐量子でない鍵交換に、10.1 から警告を出しているです。
+  出典: [OpenSSH: Post-Quantum Cryptography https://www.openssh.org/pq.html]
+
+名前の違い
+ 同じ曲線に、仕様ごとに違う名前が付いているです。
+  SECG の SEC 2 では secp256r1、ANSI X9.62 では prime256v1、NIST では P-256 です。
+  TLS の RFC 8422 の付録 A が、この3つを同じ行に並べているです。
+  出典: [RFC 8422 https://www.rfc-editor.org/rfc/rfc8422.html]
+ SSH では nistp256 と書くです。
+  RFC 5656 の表は、nistp256、secp256r1、OID の 1.2.840.10045.3.1.7 を同じ行に並べているです。
+  出典: [RFC 5656 https://www.rfc-editor.org/rfc/rfc5656.html]
+ IKE では、番号 19 の「256-bit random ECP group」です。
+  RFC 5903 は、この群を NIST の P-256、SECG の secp256r1 と同じものとして挙げているです。
+  出典: [RFC 5903 https://www.rfc-editor.org/rfc/rfc5903.html]
+ 証明書の公開鍵の RFC 5480 も、secp256r1 が prime256v1 や P-256 と呼ばれてきたことを、注に書いているです。
+  出典: [RFC 5480 https://www.rfc-editor.org/rfc/rfc5480.html]
+ secp256r1 の r が何の略かは、SEC 2 の PDF が文字として読めず、わからないです。
+
+決めている文書
+ いまの P-256 のパラメータは、NIST の SP 800-186 が決めているです。
+  SP 800-186 は2023年2月3日に出た、米国政府に勧める楕円曲線をまとめた文書です。
+  前からある素数の体と2の拡大体の曲線に加えて、エドワーズ曲線を2つ足した、と要旨に書かれているです。
+  足した曲線は、IETF の CFRG が決めた曲線と相互に使える、と書かれているです。
+  出典: [NIST SP 800-186 https://csrc.nist.gov/pubs/sp/800/186/final]
+ 同じ日に、署名の標準の FIPS 186-5 も出たです。
+  FIPS 186-5 は、2013年7月の FIPS 186-4 を置き換えたです。
+  出典: [FIPS 186-5 https://csrc.nist.gov/pubs/fips/186-5/final]
+ RFC 5903 は、P-256 の出どころに、FIPS 186-2 を挙げているです。
+  出典: [RFC 5903 https://www.rfc-editor.org/rfc/rfc5903.html]
+ SP 800-186 の本文の PDF は、文字として読めなかったです。
+  読んだのは NIST のページの要旨だけで、P-256 の節そのものは確かめていないです。
+
+SSH での使われ方
+ SSH の楕円曲線は、2009年12月の RFC 5656 で入ったです。
+  nistp256、nistp384、nistp521 の3つが、必ず対応する曲線になったです。
+  鍵交換の名前は、ecdh-sha2- に曲線の名前をつないだ形で、P-256 なら ecdh-sha2-nistp256 です。
+  256 ビットまでの曲線には、ハッシュに SHA-256 を使うです。
+  出典: [RFC 5656 https://www.rfc-editor.org/rfc/rfc5656.html]
+ 2022年1月の RFC 9142 で、ecdh-sha2-nistp256 の扱いは MUST から SHOULD に下がったです。
+  curve25519-sha256 は、同じ RFC で、新しく SHOULD になったです。
+  出典: [RFC 9142 https://www.rfc-editor.org/rfc/rfc9142.html]
+ macOS の ssh は、ecdh-sha2-nistp256 を候補の先頭に置いている、と hnw さんの記事に書かれているです。
+  出典: [macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記 https://hnw.hatenablog.com/entry/2026/12/04/214758]
+
+作られ方についての懸念
+ P-256 の定数 b は、seed という 160 ビットの値から、SHA-1 を使って作られているです。
+  seed は C49D3608 86E70493 6A6678E1 139D26B7 819F7E90 です。
+  RFC 5903 は、IEEE 1363 の手順で「検証できる形でランダムに」選ばれた、と書いているです。
+  出典: [RFC 5903 https://www.rfc-editor.org/rfc/rfc5903.html]
+ RFC 7748 の序論は、NIST の曲線の作られ方と、弱点があるかもしれないことに、コミュニティの懸念がある、と書いているです。
+  書かれているのは「懸念がある」までで、具体的な弱点は挙げていないです。
+  RFC 7748 の中に、P-256 や seed という語は出てこないです。
+  出典: [RFC 7748 https://www.rfc-editor.org/rfc/rfc7748.html]
+ Brainpool の曲線を決めた RFC 5639 は、いまある標準の曲線について、2つのことを書いているです。
+  曲線のパラメータのもとになった seed が、その場かぎりのやり方で選ばれている、ということです。
+  素数がとても特別な形をしている、ということです。
+  RFC 5639 のこの段落は「いまある標準」と書いていて、NIST を名指ししてはいないです。
+  出典: [RFC 5639 https://www.rfc-editor.org/rfc/rfc5639.html]
+ seed から b を計算し直すことは誰にでもできるですが、なぜその seed なのかは、計算し直しても分からない……ということだと思うです(ここは私の読みです)。
+ seed の出どころを、一次の出典では確かめられなかったです。
+  Filippo Valsorda さんの2023年10月5日のブログは、seed は NSA が出したものらしい、と書いているです。
+  同じブログは、もとの文を見つけた人に 12,288 ドルの賞金を出す、と書いているです。
+  ブログの書き方も「Apparently」「allegedly」で、伝え聞きの扱いです。
+  出典: [Announcing the $12k NIST Elliptic Curves Seeds Bounty https://words.filippo.io/dispatches/seeds-bounty/]
+ 読めた出典の中に、P-256 の実際の弱点を示したものは、無かったです。
+
+似た概念との違い
+ X25519 が使う Curve25519 は、P-256 とは別の曲線です。
+  Curve25519 の素数は 2^255 - 19 で、曲線はモンゴメリー形です。
+  P-256 の素数は 2^256 - 2^224 + 2^192 + 2^96 - 1 で、曲線は y^2 = x^3 - 3x + b の形です。
+  RFC 7748 は、定数時間で実装しやすいことと、例外の無いスカラー倍ができることを、Curve25519 の理由に挙げているです。
+  出典: [RFC 7748 https://www.rfc-editor.org/rfc/rfc7748.html]
+  出典: [RFC 5903 https://www.rfc-editor.org/rfc/rfc5903.html]
+ NIST は、P-256 をやめたのではなく、新しい曲線を足したです。
+  NIST の楕円曲線のページは、曲線ができて15年以上が経ち、安全性と実装について分かったことが増えた、と書いているです。
+  2015年に、楕円曲線の標準についてのワークショップを開いた、とも書かれているです。
+  出典: [NIST: Elliptic Curve Cryptography https://csrc.nist.gov/projects/elliptic-curve-cryptography]
+ SP 800-186 が足した2つのエドワーズ曲線の名前は、ページの要旨に書かれていなかったです。
+  Curve25519 と同じ系統の曲線かどうかは、本文が読めず、わからないです。
+ P-384 と P-521 は、同じ NIST の、もっと長い素数の曲線です。
+  SSH では nistp384、nistp521 と書くです。
+  出典: [RFC 5656 https://www.rfc-editor.org/rfc/rfc5656.html]
+
+わからないこと
+ 2026年12月に P-256 に何が起きたのかは、わからないです。
+  hnw さんの記事も、P-256 の安全性については噂の段階の情報しかない、としているです。
+ macOS が P-256 を先に置く理由を、Apple の公式の説明では確かめていないです。
+ P-256 の余因子と、基点の決め方は、この回に出典で確かめていないので、書いていないです。
+ P-256 と X25519 の速さを比べた数字は、読めた出典に無かったです。
+
+出会った記事
+ [macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記 https://hnw.hatenablog.com/entry/2026/12/04/214758]
+
+関連
+ [X25519] [FIPS 140] [ML-KEM] [forward secrecy] [store now, decrypt later]
