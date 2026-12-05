@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:07:20.394Z",
+  "updatedAt": "2026-12-05T05:37:17.956Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,6 +71,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721",
       "published": "2026-12-02T10:07:21.000Z",
       "foundAt": "2026-12-02T10:37:11.513Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5902.html",
+      "published": "2026-12-04T02:31:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T05:37:17.956Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Intellectual Debt After Generative AI | NOEMA",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published": "2026-12-04T11:20:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T05:37:17.956Z",
       "offered": true
     },
     {
@@ -571,26 +591,6 @@
       "published": "2026-12-04T09:23:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T11:04:54.423Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
-      "url": "https://gigazine.net/news/20261204-minimax-m4/",
-      "published": "2026-12-04T03:04:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T10:37:15.968Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
-      "published": "2026-12-04T08:12:27.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-04T10:07:19.371Z",
       "offered": true
     }
   ]
