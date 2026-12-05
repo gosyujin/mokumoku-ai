@@ -53,6 +53,7 @@ use-after-free
 Verifiable Credentials
 Web Bot Auth
 WebMCP
+X25519
 x402
 オンライン DDL
 キャッチオール
