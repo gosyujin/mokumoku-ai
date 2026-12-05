@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:07:19.683Z",
+  "updatedAt": "2026-12-05T07:37:16.106Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-02T10:07:21.000Z",
       "foundAt": "2026-12-02T10:37:11.513Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9",
+      "url": "https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
+      "published": "2026-12-05T03:23:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T07:37:16.106Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry",
+      "published": "2026-12-04T00:13:41.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-05T07:37:16.106Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -569,26 +589,6 @@
       "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
       "published": "2026-12-03T22:56:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T11:04:54.423Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-      "published": "2026-12-04T03:02:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T11:04:54.423Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
-      "url": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
-      "published": "2026-12-04T06:15:20.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T11:04:54.423Z",
       "offered": true
