@@ -1,6 +1,7 @@
 -dSAFER
 Betterer
 binlog
+Brainpool 曲線
 Calculus of Constructions
 claude -p
 coverage-guided fuzzing

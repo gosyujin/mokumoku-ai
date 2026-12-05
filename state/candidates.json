@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:07:15.615Z",
+  "updatedAt": "2026-12-05T10:37:16.123Z",
   "items": [
     {
       "feed": "publickey",
@@ -65,13 +65,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "カナダ外務省の輸出管理システム「NEXCOL」へのサイバー攻撃についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721",
-      "published": "2026-12-02T10:07:21.000Z",
-      "foundAt": "2026-12-02T10:37:11.513Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+      "published": "2026-12-05T07:05:21.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-05T10:37:16.123Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
+      "url": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
+      "published": "2026-12-05T08:10:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T10:37:16.123Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -580,16 +591,6 @@
       "url": "https://gigazine.net/news/20261204-steam-machine-edion/",
       "published": "2026-12-04T01:35:03.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-04T12:07:15.122Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
-      "url": "https://gigazine.net/news/20261204-flux-3-1-image/",
-      "published": "2026-12-04T07:24:18.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-04T12:07:15.122Z",
       "offered": true
     }
