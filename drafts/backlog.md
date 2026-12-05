@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Brainpool 曲線
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc5639.html
-  - メモ: P-256 を掘ったときに、seed の選び方と素数の形を理由に、別の作り方をした曲線として出てきたです。「verifiably pseudo-random」の中身を見るです。
 - Post-Compromise Security
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
