@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:07:18.231Z",
+  "updatedAt": "2026-12-05T13:37:16.986Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS Greenlight for Agentsを自動推論 as a Serviceとして使ってみる | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/",
+      "published": "2026-12-04T15:36:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T13:37:16.986Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-12-04T07:06:51.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T13:37:18.316Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人情報漏えい5億8000万件超に セキュリティー会社調査 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86256",
-      "published": "2026-12-04T06:27:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T13:07:13.428Z",
       "offered": true
     }
   ]

@@ -92,26 +92,27 @@
     },
     "hatebu": {
       "seen": [
-        "https://www.dokarefu.com/entry/jikkajimai_shobun",
         "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+        "https://www.dokarefu.com/entry/jikkajimai_shobun",
         "https://togetter.com/li/2778857",
         "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-        "https://qiita.com/murasamelabo/items/df5879377310054004a7",
         "https://qiita.com/naunari/items/654b8456e41fae0727c7",
+        "https://qiita.com/murasamelabo/items/df5879377310054004a7",
         "https://note.com/110416/n/n4bd75dd7586b",
         "https://tech.speee.jp/entry/collaborative-requirements-definition",
-        "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
         "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-        "https://soudai.hatenablog.com/entry/becoming-a-master",
+        "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
         "https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
-        "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+        "https://soudai.hatenablog.com/entry/becoming-a-master",
         "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
-        "https://togetter.com/li/2778803",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+        "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
         "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
+        "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+        "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
         "https://github.com/openai/mcpfs",
         "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
-        "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+        "https://togetter.com/li/2778803",
+        "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/",
         "https://pc.watch.impress.co.jp/docs/news/2162097.html",
         "https://japan.zdnet.com/article/35255699/",
         "https://pc.watch.impress.co.jp/docs/news/2162041.html",
@@ -590,8 +591,7 @@
         "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
         "https://gigazine.net/news/20261130-gigabyte-gcc-performance/",
         "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
-        "https://www.tak-dcxi.com/article/typography-css/",
-        "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html"
+        "https://www.tak-dcxi.com/article/typography-css/"
       ]
     }
   }

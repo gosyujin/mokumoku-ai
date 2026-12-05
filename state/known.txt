@@ -33,6 +33,7 @@ Module-SIS
 mutation testing
 NTRU
 OSINT
+OSV
 oxlint
 P-256
 PITR
