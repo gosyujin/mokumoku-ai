@@ -49,6 +49,7 @@ slop
 sntrup761
 Spotless
 SRP
+SSVC
 store now, decrypt later
 test oracle
 TOCTOU

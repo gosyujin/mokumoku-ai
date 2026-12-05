@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:07:14.240Z",
+  "updatedAt": "2026-12-05T12:37:14.733Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
+      "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
+      "published": "2026-12-05T09:02:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T12:37:14.733Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "published": "2026-12-04T04:30:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T12:37:14.733Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
+      "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
+      "published": "2026-12-05T03:15:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T12:37:14.733Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-04T03:23:46.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T13:07:13.428Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
-      "url": "https://togetter.com/li/2778630",
-      "published": "2026-12-04T11:39:27.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-04T12:37:17.107Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】",
-      "url": "https://diamond.jp/articles/-/404958",
-      "published": "2026-12-04T00:54:07.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T12:37:17.107Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Google Antigravity」が「Eclipse」に対応、無料枠でも利用できる拡張機能が登場／「VS Code」、「Visual Studio」、「JetBrains」、「Xcode」、「Zed」に続く公式提供",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161829.html",
-      "published": "2026-12-04T04:55:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T12:37:17.107Z",
       "offered": true
     }
   ]
