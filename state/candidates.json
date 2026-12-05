@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:07:27.490Z",
+  "updatedAt": "2026-12-05T22:37:23.426Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "zstd-rs に性能改善提案をいただいて約 2 倍早くなった",
+      "url": "https://voluntas.ghost.io/rapid-zstd-rs/",
+      "published": "2026-12-05T12:44:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T22:37:23.426Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://togetter.com/li/2778527",
       "published": "2026-12-04T08:05:21.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
-      "published": "2026-12-04T13:47:07.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     }
