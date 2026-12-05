@@ -63,6 +63,7 @@
     "Spotless.txt": "099a585ee5cab6f4b45ddb4f884f56b965369299edf5cdf9d9255729182da9c9",
     "一般数体ふるい法.txt": "f942384ecd04f4d968bd807d3804522059d3c76110f9bd25a03013386a03b676",
     "Module-SIS.txt": "6e46164565ab13e686796f20e5deac7f002517208fd1d5ebc5a9420c8bb76903",
-    "forward secrecy.txt": "206da8f96aa7d2ad2a9f99a3d0246b2a30bec9aa2a229f39be2cc768eab02d18"
+    "forward secrecy.txt": "206da8f96aa7d2ad2a9f99a3d0246b2a30bec9aa2a229f39be2cc768eab02d18",
+    "sntrup761.txt": "397cda53b2f67a7da53ffd8da81d69f791ec135437611f635bc17ee802fd6e25"
   }
 }
