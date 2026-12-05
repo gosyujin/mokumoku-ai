@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:37:17.112Z",
+  "updatedAt": "2026-12-05T03:07:16.524Z",
   "items": [
     {
       "feed": "publickey",
@@ -94,12 +94,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "英閣僚、予備の銀行口座開設を国民に推奨 金融機関へのサイバー攻撃に備え - BBCニュース",
+      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo",
+      "published": "2026-12-04T10:13:30.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-05T03:07:16.524Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "達人になるために必要なこと - そーだいなるらくがき帳",
       "url": "https://soudai.hatenablog.com/entry/becoming-a-master",
       "published": "2026-12-04T16:17:28.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-05T02:37:17.112Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -109,7 +119,7 @@
       "published": "2026-12-04T23:53:29.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T02:37:17.112Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -119,7 +129,7 @@
       "published": "2026-12-05T00:50:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-05T02:37:17.112Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,16 +588,6 @@
       "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
       "published": "2026-12-04T08:12:27.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-04T10:07:19.371Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
-      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
-      "published": "2026-12-04T03:04:41.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-04T10:07:19.371Z",
       "offered": true
     }
