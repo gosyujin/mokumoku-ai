@@ -96,15 +96,16 @@
         "https://qiita.com/murasamelabo/items/df5879377310054004a7",
         "https://togetter.com/li/2778857",
         "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
-        "https://togetter.com/li/2778803",
         "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+        "https://togetter.com/li/2778803",
         "https://soudai.hatenablog.com/entry/becoming-a-master",
         "https://togetter.com/li/2778673",
-        "https://togetter.com/li/2778527",
         "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+        "https://togetter.com/li/2778527",
         "https://japan.cnet.com/article/35255842/",
         "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
         "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "https://www.dokarefu.com/entry/jikkajimai_shobun",
         "https://github.com/murasamelabo/how-ad-works",
         "https://hnw.hatenablog.com/entry/2026/12/04/214758",
         "https://www.techno-edge.net/article/2026/12/04/5902.html",
@@ -114,8 +115,8 @@
         "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
         "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo",
         "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
-        "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
         "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+        "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
         "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
         "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
         "https://azukiazusa.dev/blog/tanstack-oracles/",
@@ -590,8 +591,7 @@
         "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
         "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
         "https://speakerdeck.com/toshimaru/no-review-development",
-        "https://japan.cnet.com/article/35255428/",
-        "https://applech2.com/archives/20261129-tt-ntfs-native-for-mac.html"
+        "https://japan.cnet.com/article/35255428/"
       ]
     }
   }
