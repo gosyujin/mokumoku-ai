@@ -2,13 +2,22 @@
 
 ## 読む
 
-- Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-  - 残した日: 2026-12-04
-  - 理由: 12月4日に読んだ RSA のうわさのまとめと CIRG の評価の続きで、米政府の側の一次の発表です。Cloudflare の記事や8社の共同声明は、ここから辿るです。
+- Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/05/032943
+  - 残した日: 2026-12-06
+  - 理由: 12月5日から、読む候補に挙げ続けている記事です。AI が攻める側に回る話で、12月6日に読んだ暗号の声明の「歯止め」とつながりそうです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- Executive Order 14412
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+  - メモ: 2026年6月に署名された、耐量子暗号への移行を速める大統領令です。期限と対象を、Federal Register で確かめるです。
+- Office of the National Cyber Director
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+  - メモ: 米政府の声明を NSA・CISA と一緒に出していた所です。CISA との役割の違いを見るです。
 
 - SLH-DSA
   - 残した日: 2026-12-04
