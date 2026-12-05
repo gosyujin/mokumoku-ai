@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:07:16.524Z",
+  "updatedAt": "2026-12-05T03:37:20.333Z",
   "items": [
     {
       "feed": "publickey",
@@ -74,22 +74,14 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "メディカルノートへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235",
-      "published": "2026-12-02T02:52:35.000Z",
-      "foundAt": "2026-12-02T03:07:27.803Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "Synology DSM の OAuth API の脆弱性 CVE-2026-120382 についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/114313",
-      "published": "2026-12-02T02:43:13.000Z",
-      "foundAt": "2026-12-02T03:07:27.803Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - murasamelabo/how-ad-works: How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
+      "url": "https://github.com/murasamelabo/how-ad-works",
+      "published": "2026-12-04T22:07:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T03:37:20.333Z",
+      "offered": false
     },
     {
       "feed": "hatebu",

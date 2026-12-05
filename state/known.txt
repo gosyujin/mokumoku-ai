@@ -9,6 +9,7 @@ dependency-cruiser
 eBPF
 eKYC
 Elicitation
+FIPS 140
 forward secrecy
 gh-aw
 gh-ost
