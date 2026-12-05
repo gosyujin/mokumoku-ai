@@ -20,6 +20,7 @@ Groq
 GSI
 HOTL
 IDOR
+IND-CCA2
 JPKI
 KEV
 Knip

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:07:16.203Z",
+  "updatedAt": "2026-12-05T22:07:27.490Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,24 +17,6 @@
       "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
       "published": "2026-12-03T15:29:28.000Z",
       "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-      "published": "2026-12-02T15:55:58.000Z",
-      "foundAt": "2026-12-02T14:07:21.333Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
-      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-      "published": "2026-12-02T15:53:35.000Z",
-      "foundAt": "2026-12-02T14:07:21.333Z",
       "offered": true
     },
     {
@@ -62,6 +44,106 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+      "published": "2026-12-05T13:14:41.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで失敗しがちなHTMLコーディング",
+      "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+      "published": "2026-12-05T13:17:34.000Z",
+      "bookmarks": 32,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "published": "2026-12-05T09:21:32.000Z",
+      "bookmarks": 36,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？",
+      "url": "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
+      "published": "2026-12-05T14:11:36.000Z",
+      "bookmarks": 29,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "published": "2026-12-05T18:00:26.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "#28 Rex",
+      "url": "https://blog.lai.so/2026-12-05/",
+      "published": "2026-12-05T12:26:15.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性",
+      "url": "https://togetter.com/li/2778955",
+      "published": "2026-12-05T08:28:02.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "published": "2026-12-03T04:21:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita",
+      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+      "published": "2026-12-03T12:05:38.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-05T22:07:27.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
+      "published": "2026-12-04T19:53:17.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-05T22:07:27.490Z",
       "offered": true
     },
     {
@@ -512,86 +594,6 @@
       "published": "2026-12-04T13:47:07.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
-      "published": "2026-12-04T14:33:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
-      "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
-      "published": "2026-12-04T13:29:28.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "勢いに乗るゲームエンジン「Godot」、コンソール向け移植機能を無償化へ。最低でも“年間約13万円”の利用料がタダに - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261204-482805/",
-      "published": "2026-12-04T09:05:50.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」",
-      "url": "https://togetter.com/li/2777776",
-      "published": "2026-12-04T11:00:21.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備 金銭的被害発生の際には補償を検討",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162186.html",
-      "published": "2026-12-04T10:27:26.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
-      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
-      "published": "2026-12-04T11:10:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1on1を受ける時に意識していること",
-      "url": "https://guri3.dev/blog/2026/1on1-with-soudai",
-      "published": "2026-12-04T12:14:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T14:07:29.967Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "薄型軽量メカニカルキーボード「Lofree Flow Lite 2」は初代から大きく進化 キータッチ改良にディスプレイも搭載",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news076.html",
-      "published": "2026-12-04T07:06:51.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T13:37:18.316Z",
       "offered": true
     }
   ]
