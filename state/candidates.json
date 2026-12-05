@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:07:14.965Z",
+  "updatedAt": "2026-12-05T08:37:15.990Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-02T10:07:21.000Z",
       "foundAt": "2026-12-02T10:37:11.513Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5896.html",
+      "published": "2026-12-04T03:16:10.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T08:37:15.990Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DOM Clobbering と UGC の Markdown - id:onk のはてなブログ",
+      "url": "https://onk.hatenablog.jp/entry/2026/12/05/021603",
+      "published": "2026-12-04T18:18:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T08:37:15.990Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-04T03:03:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "責任から検証へ ― AI 時代のレビューを考える - Qiita",
-      "url": "https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11",
-      "published": "2026-12-04T04:56:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T11:04:54.423Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
-      "published": "2026-12-03T22:56:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T11:04:54.423Z",
       "offered": true
     }
   ]
