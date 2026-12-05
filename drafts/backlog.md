@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SSVC(Stakeholder-Specific Vulnerability Categorization)
-  - 残した日: 2026-12-02
-  - 出会った記事: https://www.cisa.gov/known-exploited-vulnerabilities
-  - メモ: KEV を掘ったときに、優先を決める枠組みの例として出てきたです。BOD 26-04 の4つの変数との関係も見るです。
 - OSV(Open Source Vulnerability の形式)
   - 残した日: 2026-12-02
   - 出会った記事: https://github.com/github/advisory-database
@@ -62,3 +58,11 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9420.html
   - メモ: Post-Compromise Security を掘ったときに、PCS を持つグループの鍵確立の例として出てきたです。ラチェット木、epoch、Commit も一緒に見るです。
+- CVSS(Common Vulnerability Scoring System)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.sei.cmu.edu/library/prioritizing-vulnerability-response-a-stakeholder-specific-vulnerability-categorization/
+  - メモ: SSVC を掘ったときに、SSVC が避けようとした相手として出てきたです。v4 の入力の組み合わせが1500万を超える話も確かめるです。
+- Vulnrichment
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/
+  - メモ: CISA が2024年5月から、ADP として CVE の記録に SSVC の値を足している取り組みです。ADP も一緒に見るです。

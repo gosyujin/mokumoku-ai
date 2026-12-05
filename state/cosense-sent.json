@@ -72,6 +72,7 @@
     "P-256.txt": "f19a34bdc2323347c29e61cfb39cc0c1022c85ae50577578910419e70cd49a53",
     "Ed25519.txt": "47da410d4d83bb6d824ebcba9df7d6d1c0679b2dc5525a823b4aba7f1cd0b3e0",
     "Brainpool 曲線.txt": "5e1c445cfd9b5c795c6305d495a3a83dcde360632a8698b8fad654d61a591fb6",
-    "Post-Compromise Security.txt": "0756aafee406ff2b6c2c0cd3497ca6b99762ec9dbbcc30f0fc32afe6a9ec35a1"
+    "Post-Compromise Security.txt": "0756aafee406ff2b6c2c0cd3497ca6b99762ec9dbbcc30f0fc32afe6a9ec35a1",
+    "SSVC.txt": "585ce7f910e098e80138f9d5a945df6d2e59209350c69de2074bf0729a8cc745"
   }
 }

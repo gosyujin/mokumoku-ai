@@ -1,0 +1,89 @@
+定義
+ SSVC は Stakeholder-Specific Vulnerability Categorization の略で、脆弱性の対応の優先を、決定木で決める方法です。
+  CERT/CC の説明は、脆弱性の管理に関わる人たちそれぞれの必要にもとづいて優先を付ける方法、と書いているです。
+  出典: [SSVC (CERT/CC) https://certcc.github.io/SSVC/]
+ 点数を出すのではなく、いくつかの問いに答えていくと、取るべき対応の段階に行き着く形です。
+  出典: [CISA SSVC https://www.cisa.gov/ssvc]
+ 名前の Stakeholder-Specific は、立場ごとに別の決定木を使う、ということだと読んだです(ここは私の読みです)。
+  CERT/CC の説明には、供給する側、導入する側、調整する側の、別々の決定のモデルが並んでいるです。
+  出典: [SSVC (CERT/CC) https://certcc.github.io/SSVC/]
+
+登場背景
+ 最初の報告書は、カーネギーメロン大学の SEI が2019年12月4日に出したです。
+  著者は Jonathan Spring さん、Eric Hatleback さん、Allen D. Householder さん、Art Manion さん、Deana Shick さんです。
+  要旨は、多くの組織が対応の優先を CVSS で決めている、と書き出しているです。
+  そのうえで、CVSS のいくつかの問題を避けるように作った、試して確かめられる分類として SSVC を出した、と書いているです。
+  要旨には、CVSS の問題が具体的に何かは書かれておらず、わからないです。
+  出典: [SEI Prioritizing Vulnerability Response https://www.sei.cmu.edu/library/prioritizing-vulnerability-response-a-stakeholder-specific-vulnerability-categorization/]
+ 2026年1月28日の SEI のブログは、CVSS v4 の入力の組み合わせが1500万を超え、およそ100の結果にまとめられる、と書いているです。
+  それに比べて、導入する側の決定表は72通りの入力から4つの結果を出すので、人が見渡せる大きさだ、と書いているです。
+  出典: [SEI From Concept to Practice https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+ 同じブログは、2019年には CVSS を中心に回る仕組みができあがっていて、SSVC に移るのが難しかった、と振り返っているです。
+  出典: [SEI From Concept to Practice https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+
+導入する側の決定木
+ CERT/CC の、導入する側の決定木の問いは4つです。
+  Exploitation は None、Public PoC、Active の3つです。
+  System Exposure は Small、Controlled、Open の3つです。
+  Automatable は No と Yes の2つです。
+  Human Impact は Low、Medium、High、Very High の4つです。
+  組み合わせは 3 x 3 x 2 x 4 で72通りです。
+  出典: [SSVC Deployer Decision Model https://certcc.github.io/SSVC/howto/deployer_tree/]
+ 結果は Defer、Scheduled、Out-of-Cycle、Immediate の4つです。
+  Defer は、いまは対応しないことです。
+  Scheduled は、定例の保守の時間に対応することです。
+  Out-of-Cycle は、通常より早く、次に使える機会に対応することです。
+  Immediate は、ほかの仕事を止めてでも、すぐに対応することです。
+  出典: [SSVC Deployer Decision Model https://certcc.github.io/SSVC/howto/deployer_tree/]
+
+CISA の決定木
+ CISA は2020年に SEI と組んで、米政府や重要インフラ向けに、自分たちの決定木を作ったです。
+  出典: [CISA SSVC https://www.cisa.gov/ssvc]
+ CISA の決定木は、5つの値で決めるです。
+  悪用の状況、技術的な影響、自動化できるか、任務にどれだけ広く関わるか、公共の福祉への影響の5つです。
+  出典: [CISA SSVC https://www.cisa.gov/ssvc]
+ 結果は Track、Track*、Attend、Act の4つです。
+  Track と Track* は、通常の更新の予定で直すです。Track* は、変化を見張る特徴があるものです。
+  Attend は、管理職が動き、通常より早く直すものです。
+  Act は、経営層まで動き、できるだけ早く直すものです。
+  出典: [CISA SSVC https://www.cisa.gov/ssvc]
+ CISA は2022年11月10日に、SSVC のページ、ガイドの PDF、計算機を一緒に公開したです。
+  同じ記事で、CSAF と VEX と並べて、脆弱性の管理を進める取り組みの1つにしていたです。
+  出典: [CISA Transforming the Vulnerability Management Landscape https://www.cisa.gov/news-events/news/transforming-vulnerability-management-landscape]
+
+BOD 26-04 との関係
+ 2026年6月10日の BOD 26-04 は、付録 A で、直す期限の表は SSVC の仕組みにもとづく、と書いているです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ BOD 26-04 の4つの問いは、公開されているか、KEV に載っているか、自動化できるか、技術的な影響が部分か全部か、です。
+  どれも2つの値のどちらかで答える形です。
+  技術的な影響は、CVSS の基本値の severity の考えに似ている、と書かれているです。
+  出典: [BOD 26-04 https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk]
+ CERT/CC は、BOD 26-04 を実装する助けとして、CISA Response Timeline という決定木を載せているです。
+  問いは In KEV、Publicly Exposed、Automatable、Technical Impact の4つです。
+  結果は、Fix on system upgrade、60 days、14 days、3 days、3 days & forensic investigation の5つです。
+  出典: [CISA Response Timeline https://certcc.github.io/SSVC/howto/cisa_response/]
+ BOD 26-04 の期限の表は画像で、どの組み合わせが何日になるかは、まだ読めていないです。
+ CISA の2022年の決定木と比べると、悪用の状況の3つの値が、KEV に載っているかの2つの値に替わった……と読めるです(ここは私の読みです)。
+
+まわりのデータ
+ SEI のブログは、CISA が2024年5月から Vulnrichment で、CVE の記録に SSVC の値を足し始めた、と書いているです。
+  足される値は、Technical Impact、Exploitation、Automatable などです。
+  利用する側が自分で答える問いが減る、と書かれているです。
+  出典: [SEI From Concept to Practice https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+ 同じブログは、CSAF 2.1 が SSVC の値と形式を仕様に入れた、と書いているです。
+  出典: [SEI From Concept to Practice https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+
+似た概念との違い
+ CVSS は脆弱性ごとに点数を出すですが、SSVC は、対応する側がどう動くかの段階を出すです。
+  SSVC の問いには、System Exposure や Mission のように、脆弱性ではなく、使う側の事情を聞くものが入っているです。
+  出典: [SSVC Deployer Decision Model https://certcc.github.io/SSVC/howto/deployer_tree/]
+ KEV は、実際に悪用された脆弱性の一覧で、SSVC では Exploitation や In KEV の問いに答える材料になるです。
+  CISA の KEV のページは、SSVC のような枠組みが悪用されているかを考えるとき、その情報の確かな出どころは KEV だ、と書いているです。
+  出典: [CISA Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+  出典: [CISA Response Timeline https://certcc.github.io/SSVC/howto/cisa_response/]
+
+出会った記事
+ [CISA Known Exploited Vulnerabilities https://www.cisa.gov/known-exploited-vulnerabilities]
+
+関連
+ [KEV] [GHSA]
