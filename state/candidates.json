@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:37:20.333Z",
+  "updatedAt": "2026-12-05T04:07:22.330Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
+      "url": "https://togetter.com/li/2778857",
+      "published": "2026-12-05T03:01:22.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-05T04:07:22.330Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "GitHub - murasamelabo/how-ad-works: How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
       "url": "https://github.com/murasamelabo/how-ad-works",
       "published": "2026-12-04T22:07:14.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T03:37:20.333Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
