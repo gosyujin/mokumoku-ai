@@ -1,0 +1,86 @@
+定義
+ Ed25519 は、edwards25519 という曲線の上で動く、EdDSA という電子署名の方式です。
+  ハッシュには SHA-512 を使い、安全性の水準はおよそ 128 ビットです。
+  出典: [RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA) https://www.rfc-editor.org/rfc/rfc8032.html]
+ EdDSA は、Schnorr さんの署名の方式を、(ねじれた) エドワーズ曲線で使う変形として説明されているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ 秘密鍵は 32 バイト、公開鍵は 32 バイト、署名は 64 バイトです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+
+仕組み
+ edwards25519 は、素数 p = 2^255 - 19 の体の上の、-x^2 + y^2 = 1 + d*x^2*y^2 という形の曲線です。
+  d は -121665/121666 で、余因子は 8 です。
+  RFC 8032 の表では、余因子は 2^c の c = 3 として書かれているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ edwards25519 は、座標を取り替えると Curve25519 と同じものになる、と書かれているです。
+  だから、離散対数の難しさも Curve25519 と同じだという説明です。
+  基点の座標も、RFC 7748 にある edwards25519 のものを使っているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ 署名に使う乱数 r は、毎回の乱数ではなく、秘密鍵から作った値とメッセージの SHA-512 で決まるです。
+  同じ鍵で同じメッセージに署名すると、いつも同じ署名になるです。
+  RFC 8032 は、署名ごとに新しい乱数を要らないことを、利点の1つに挙げているです。
+  乱数の質が悪くても困らない、という利点だと読めるです(ここは私の読みです)。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ RFC 8032 の序論は、ほかの利点として、速いこと、サイドチャネル攻撃に強いこと、鍵と署名が小さいことを挙げているです。
+  式が完全なので、信頼できない公開の値に、手間のかかる点の検証が要らない、とも書かれているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ 変種として、メッセージを先に SHA-512 にかける Ed25519ph と、文脈の文字列を足す Ed25519ctx があるです。
+  RFC 8032 は、先にハッシュにかける変種は使うべきでない(SHOULD NOT)と書いているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+
+登場背景
+ RFC 8032 は2017年1月に、IRTF の Informational として出たです。
+  著者は S. Josefsson さんと I. Liusvaara さんです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ もとの EdDSA の論文は、Bernstein さん、Duif さん、Lange さん、Schwabe さん、Yang さんの「High-speed high-security signatures」(2011年9月)です。
+  RFC 8032 の参考文献に、この論文が挙がっているです。
+  論文の本文と、ed25519.cr.yp.to のページは、取得できず、読めていないです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+
+SSH での使われ方
+ OpenSSH 6.5 で、Ed25519 が公開鍵の種類として足されたです。
+  ユーザの鍵にもホストの鍵にも使える、と書かれているです。
+  リリースノートは、ECDSA や DSA より安全性がよく、性能もよい、と書いているです。
+  出典: [OpenSSH 6.5 のリリースノート https://www.openssh.org/txt/release-6.5]
+ 同じ 6.5 で、秘密鍵を bcrypt で守る新しい形式も入り、Ed25519 の鍵はいつもその形式になるです。
+  出典: [OpenSSH 6.5 のリリースノート https://www.openssh.org/txt/release-6.5]
+ SSH での名前の ssh-ed25519 は、2020年2月の RFC 8709 で標準になったです。
+  OpenSSH 6.5 が実装したやり方を書き起こしたもので、ssh-ed448 も一緒に足されたです。
+  OpenSSH の Ed25519 の実装は Markus Friedl さんが書いた、と書かれているです。
+  出典: [RFC 8709 https://www.rfc-editor.org/rfc/rfc8709.html]
+
+NIST での扱い
+ 2023年2月3日の FIPS 186-5 で、EdDSA は RSA、ECDSA と並ぶ、3つ目の署名の方式になったです。
+  同じ日に、DSA は、今ある署名を確かめるためだけに残されたです。
+  出典: [NIST Releases FIPS 186-5 and SP 800-186 https://csrc.nist.gov/news/2023/nist-releases-fips-186-5-and-sp-800-186]
+  出典: [Federal Register の告示 https://www.govinfo.gov/content/pkg/FR-2023-02-03/html/2023-02273.htm]
+ SP 800-186 は、EdDSA のために2つのエドワーズ曲線を足したです。
+  速さ、サイドチャネル攻撃への強さ、実装の簡単さが理由に挙がっているです。
+  出典: [NIST Releases FIPS 186-5 and SP 800-186 https://csrc.nist.gov/news/2023/nist-releases-fips-186-5-and-sp-800-186]
+ Federal Register の告示は、案の段階で Ed25519 と Ed448 という2つの曲線を足すと提案した、と書いているです。
+  最終版の SP 800-186 で、曲線がどの名前で書かれているかは、PDF が読めず、わからないです。
+  出典: [Federal Register の告示 https://www.govinfo.gov/content/pkg/FR-2023-02-03/html/2023-02273.htm]
+ NIST は、これらの署名の方式は、大きな量子コンピュータの攻撃に強いとは見込まれない、と書いているです。
+  出典: [NIST Releases FIPS 186-5 and SP 800-186 https://csrc.nist.gov/news/2023/nist-releases-fips-186-5-and-sp-800-186]
+
+似た概念との違い
+ X25519 は鍵共有の関数で、Ed25519 は署名の方式です。
+  使う曲線は、同じものを別の座標で書いたもの(Curve25519 と edwards25519)です。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ Ed448 は、同じ RFC 8032 にある、もう1つの EdDSA です。
+  公開鍵は 57 バイト、署名は 114 バイト、ハッシュは SHAKE256、安全性はおよそ 224 ビットです。
+  RFC 8032 は、128 ビットで足りるなら Ed25519、そうでなければ Ed448 を勧めているです。
+  出典: [RFC 8032 https://www.rfc-editor.org/rfc/rfc8032.html]
+ ECDSA との違いは、署名ごとの乱数を要らないことが大きいと読めるです。
+  ECDSA の署名の手順そのものは、この回には出典で確かめていないです。
+ ML-DSA は、量子コンピュータに強いことを目ざした署名の方式で、Ed25519 はそうではないです。
+
+わからないこと
+ 最終版の SP 800-186 で、2つのエドワーズ曲線がどの名前で書かれているかは、わからないです。
+ OpenSSH が ML-DSA などの耐量子の署名を、ホストの鍵にいつ使うかは、この回には調べていないです。
+
+出会った記事
+ [OpenSSH 6.5 のリリースノート https://www.openssh.org/txt/release-6.5]
+
+関連
+ [X25519] [P-256] [ML-DSA] [FIPS 140]
