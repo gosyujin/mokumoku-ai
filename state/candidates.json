@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:37:15.990Z",
+  "updatedAt": "2026-12-05T09:07:18.120Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita",
+      "url": "https://qiita.com/naunari/items/654b8456e41fae0727c7",
+      "published": "2026-12-04T23:39:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-05T09:07:18.120Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景 | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/04/5896.html",
       "published": "2026-12-04T03:16:10.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-05T08:37:15.990Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +101,7 @@
       "published": "2026-12-04T18:18:51.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T08:37:15.990Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -580,16 +590,6 @@
       "url": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
       "published": "2026-12-04T07:58:47.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161831.html",
-      "published": "2026-12-04T03:03:03.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-04T11:37:22.100Z",
       "offered": true
     }
