@@ -36,6 +36,16 @@ Apple と FIPS 140
   macOS 26 Tahoe のモジュールは、まだ審査や試験の途中と書かれているです。
   出典: [macOS security certifications https://support.apple.com/guide/certifications/apc35eb3dc4fa/web]
  新しい OS のモジュールは、認証が付くまで「審査中」の状態が続くと読めるです(ここは私の読みです)。
+ macOS の認証のページには、「macOS ssh client」の節があるです。
+  OpenSSH を、FIPS 140-3 で認証されたモジュールを使うように設定できる、と書かれているです。
+  Apple が配る署名つきのインストーラーが、fips_ssh_config と fips_sshd_config の2つのファイルを置くです。
+  置き場所は /private/etc/ssh/ssh_config.d/ と /private/etc/ssh/sshd_config.d/ です。
+  このファイルで、OpenSSH が使える暗号を NIST が認証したものに絞る、と書かれているです。
+  詳しくは、macOS 12.0.1 以降の apple_ssh_and_fips の man ページを見るように、と書かれているです。
+  出典: [macOS security certifications https://support.apple.com/guide/certifications/apc35eb3dc4fa/web]
+ この節は、入れたときだけ効く設定の話で、デフォルトの設定の話ではないです。
+  apple.conf や、鍵交換の並び順、P-256 のことは、この節に書かれていなかったです。
+  絞る対象として書かれているのは「ciphers」で、鍵交換も含むのかは、わからないです。
 
 似た概念との違い
  FIPS 140 は、暗号の方式そのもの(ML-KEM の FIPS 203 など)ではなく、方式を実装したモジュールの要件です。
@@ -44,7 +54,8 @@ Apple と FIPS 140
 
 わからないこと
  macOS の ssh が P-256 の鍵交換を先にする理由が、FIPS 140 の認証だという公式の説明は、見つけていないです。
-  Apple の認証のページには、OpenSSH や ssh のことは書かれていなかったです。
+  Apple の認証のページの ssh の節は、入れたときだけ効く設定の話で、デフォルトの並び順の理由は書かれていなかったです。
+  apple_ssh_and_fips の man ページは、まだ読んでいないです。
  認証済みのモジュールで、mlkem768x25519-sha256 のハイブリッドが使えるかどうかは、わからないです。
   証明書のページとセキュリティポリシーの PDF が、取得できなかったためです。
 
