@@ -1,0 +1,51 @@
+定義
+ 公開鍵の暗号やKEMの安全性の定義の1つで、適応的な選択暗号文攻撃のもとでの識別不能性のことです。
+  RFC 9180 は、HPKE について「(適応的な)選択暗号文攻撃に対して安全」と書き、括弧で IND-CCA2 と添えているです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+ 攻撃者が好きな暗号文を復号させて結果を見られても、それでも安全なまま……という強さを言っているです。
+  ML-KEM の安全性の文書は、固定の公開鍵に好きな暗号文を出して、できた共有の鍵を見られても安全だ、と言い換えているです。
+  出典: [draft-irtf-cfrg-ml-kem-security-considerations-01 https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-ml-kem-security-considerations-01]
+ IND は識別不能性、CCA は選択暗号文攻撃で、2 は「適応的」な方の攻撃のモデルを指すです。
+  攻撃のモデルが CPA、CCA1、CCA2 と強くなる並びで、CCA2 がいちばん強い……と理解しているです。
+  ゲームの細かい決まり(挑戦の暗号文そのものは復号させられない、など)は、一次の出典で確かめていないので、ここには書かないです。
+
+登場背景
+ 選択暗号文攻撃を、Naor さんと Yung さんの「lunchtime attack」より強いモデルで形にしたのは、Rackoff さんと Simon さんの論文です。
+  CRYPTO '91 の論文で、LNCS の 576 巻の 433 ページからです。
+  出典: [文献の目録 https://ftp.math.utah.edu/pub/tex/bib/idx/lncs1991/576/0/433-z.html]
+  lunchtime attack との関係は、検索の結果の要約で見ただけで、論文の要旨はログインのページに飛ばされて読めていないです。
+ Bellare さん、Desai さん、Pointcheval さん、Rogaway さんの1998年の論文は、定義どうしの強さを比べたです。
+  識別不能性と非展性を、選択平文攻撃と2種類の選択暗号文攻撃のもとで並べ、組ごとに、含意か分離かを示したと書かれているです。
+  出典: [eprint 1998/021 https://eprint.iacr.org/1998/021]
+  要旨は CCA1・CCA2 という名前を使っておらず、「2種類の選択暗号文攻撃」と書いているだけです。
+ 現実の攻撃の例として、RSA の PKCS #1 v1.5 の暗号化への Bleichenbacher さんの攻撃が、選択暗号文攻撃として挙げられているです。
+  RFC 8017(2016年11月)は、新しい用途には RSAES-OAEP を必須にし、v1.5 の方は互換のためだけに残しているです。
+  OAEP が CCA2 に対して安全だという証明は、Fujisaki さんたち4人によるもので、RSA を逆算するのが難しいことを前提にしているです。
+  その前に、一般的な形の証明は成り立たないと Shoup さんが示した、とも書かれているです。
+  出典: [RFC 8017 https://www.rfc-editor.org/rfc/rfc8017.html]
+
+いま使われている所
+ ML-KEM は IND-CCA2 安全だと、IRTF の CFRG の文書は書いているです。
+  実用の上では、静的な公開鍵で使っても安全だという意味だ、とまとめているです。
+  不正な暗号文を復号に回しても、関係の無い 32 バイトの値が出るだけで、攻撃者の手がかりにならないと書かれているです。
+  復号の側で暗号化をやり直して確かめる手順は、飛ばしてはいけない、とも書かれているです。
+  出典: [draft-irtf-cfrg-ml-kem-security-considerations-01 https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-ml-kem-security-considerations-01]
+  この文書は2026年11月18日の版で、IETF の標準ではなく、IRTF の Informational を目指す案です。
+ HPKE の RFC 9180(2022年2月)は、使う AEAD はすべて IND-CCA2 安全でなければならない、と書いているです。
+  KEM と AEAD が IND-CCA2 安全なら、HPKE と同じ形の方式も IND-CCA2 安全だという先行の結果を挙げているです。
+  ただし HPKE は間に KDF をはさむので、そのまま当てはまらず、別の分析で確かめた……という書き方です。
+  その分析は古典の前提のもとで、量子の攻撃者は入っていない、とも書かれているです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+
+似た概念との違い
+ forward secrecy は、長く使う鍵が漏れたあとに、前の通信が守られるかの性質です。
+  IND-CCA2 は、鍵が漏れていない間に、復号の窓口を突かれても中身が分からないかの性質で、問うていることが違うです。
+ 接続のたびに使い捨ての鍵を作る使い方では、同じ鍵に何度も暗号文を出される場面が少ないです。
+  静的な鍵で使うときにこそ IND-CCA2 が効いてくる……と読んだですが、これは私の読みです。
+ IND-CPA や非展性との細かい関係は、1998年の論文の本文を読めていないので、まだ分からないです。
+
+出会った記事
+ [draft-sfluhrer-cfrg-ml-kem-security-considerations-02 https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02]
+
+関連
+ [ML-KEM] [forward secrecy]

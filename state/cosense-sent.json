@@ -74,6 +74,7 @@
     "Brainpool 曲線.txt": "5e1c445cfd9b5c795c6305d495a3a83dcde360632a8698b8fad654d61a591fb6",
     "Post-Compromise Security.txt": "0756aafee406ff2b6c2c0cd3497ca6b99762ec9dbbcc30f0fc32afe6a9ec35a1",
     "SSVC.txt": "585ce7f910e098e80138f9d5a945df6d2e59209350c69de2074bf0729a8cc745",
-    "OSV.txt": "2d36085c21133b7200a4c760a5824f62dabd9b8bcd7b5becc516fc6051da51b6"
+    "OSV.txt": "2d36085c21133b7200a4c760a5824f62dabd9b8bcd7b5becc516fc6051da51b6",
+    "IND-CCA2.txt": "de810a2b170a5c31640818a57604e6da6b171fa257499ab161bbb7dfd22cf50b"
   }
 }

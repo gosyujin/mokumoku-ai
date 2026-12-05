@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- IND-CCA2
-  - 残した日: 2026-12-04
-  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-sfluhrer-cfrg-ml-kem-security-considerations-02
-  - メモ: ML-KEM を掘ったときに、「静的な公開鍵で使っても安全」の根拠として出てきたです。
 - SLH-DSA
   - 残した日: 2026-12-04
   - 出会った記事: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
@@ -74,3 +70,15 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
   - メモ: OSV の最初のデータの元で、380 を超えるプロジェクトがつながっていると書かれていたです。
+- Bleichenbacher の攻撃
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html
+  - メモ: IND-CCA2 を掘ったときに、RSA の PKCS #1 v1.5 の暗号化への選択暗号文攻撃として出てきたです。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)も一緒に見るです。
+- HPKE
+  - 残した日: 2026-12-05
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9180.html
+  - メモ: IND-CCA2 を掘ったときに、KEM と KDF と AEAD を組む RFC 9180 の方式として出てきたです。
+- 非展性(non-malleability)
+  - 残した日: 2026-12-05
+  - 出会った記事: https://eprint.iacr.org/1998/021
+  - メモ: IND-CCA2 を掘ったときに、1998年の論文で識別不能性と比べられていた定義です。
