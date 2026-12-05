@@ -7,6 +7,7 @@ coverage-guided fuzzing
 Decimal128
 dependency-cruiser
 eBPF
+Ed25519
 eKYC
 Elicitation
 FIPS 140

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:07:18.120Z",
+  "updatedAt": "2026-12-05T09:37:15.726Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,36 @@
       "published": "2026-12-02T10:07:21.000Z",
       "foundAt": "2026-12-02T10:37:11.513Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "published": "2026-12-05T01:48:04.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T09:37:15.726Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - openai/mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "published": "2026-12-05T00:31:39.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-05T09:37:15.726Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+      "published": "2026-12-05T03:09:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-05T09:37:15.726Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "published": "2026-12-04T07:24:18.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-04T12:07:15.122Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "不正アクセス発生による個人情報漏えいのおそれに関するお知らせ | 株式会社じゃんぱら",
-      "url": "https://about.janpara.co.jp/985/",
-      "published": "2026-12-04T09:31:15.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
-      "url": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
-      "published": "2026-12-04T09:47:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T11:37:22.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
-      "url": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
-      "published": "2026-12-04T07:58:47.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-04T11:37:22.100Z",
       "offered": true
     }
   ]
