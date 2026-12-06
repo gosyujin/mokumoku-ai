@@ -68,6 +68,7 @@ TOCTOU
 TPM
 use-after-free
 Verifiable Credentials
+Vulnerability Exploitability eXchange
 Web Bot Auth
 WebMCP
 X25519
