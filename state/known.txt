@@ -20,6 +20,7 @@ gh-ost
 GHSA
 Groq
 GSI
+High Value Asset
 HOTL
 IDOR
 IND-CCA2
