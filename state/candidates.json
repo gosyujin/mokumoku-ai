@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T13:28:51.713Z",
+  "updatedAt": "2026-12-06T14:07:24.166Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "published": "2026-12-06T15:58:21.000Z",
+      "foundAt": "2026-12-06T14:07:24.166Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -58,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "保証修理から戻ったASUSゲーミングノート、なぜか4TB SSDが1TBに。ユーザーは外したSSDの返却求めるも回答待ち | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/06/5916.html",
+      "published": "2026-12-06T08:59:42.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-06T14:07:24.166Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
+      "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
+      "published": "2026-12-06T04:34:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T14:07:24.166Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "格安AIアシスタントを作りたい | nuskey.md",
       "url": "https://www.nuskey.md/articles/building-a-low-cost-ai-assistant",
       "published": "2026-12-05T23:57:00.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T13:28:51.713Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +102,7 @@
       "published": "2026-12-06T00:23:30.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +112,7 @@
       "published": "2026-12-06T04:59:44.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +122,7 @@
       "published": "2026-12-06T09:15:27.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -103,7 +132,7 @@
       "published": "2026-12-06T09:06:52.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -113,7 +142,7 @@
       "published": "2026-12-06T04:51:32.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -562,36 +591,6 @@
       "url": "https://togetter.com/li/2778955",
       "published": "2026-12-05T08:28:02.000Z",
       "bookmarks": 14,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-      "published": "2026-12-03T04:21:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita",
-      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
-      "published": "2026-12-03T12:05:38.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
-      "published": "2026-12-04T19:53:17.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-12-05T22:07:27.490Z",
       "offered": true
     }
