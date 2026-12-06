@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:37:16.068Z",
+  "updatedAt": "2026-12-06T23:07:21.467Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "published": "2026-12-06T20:52:27.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1kg以上のPCを持ち運ぶのがツラくなった結果、今年が僕のLinuxデスクトップ元年になりました - えいのうにっき",
+      "url": "https://blog.a-know.me/entry/2026/11/23/175613",
+      "published": "2026-11-23T09:55:06.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "published": "2026-12-06T20:20:55.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オープンAIとアンソロピック、暗号の「弱点」発見 脅威は否定",
+      "url": "https://www.afpbb.com/articles/-/3665888",
+      "published": "2026-12-06T04:08:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
+      "published": "2026-12-06T02:17:46.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+      "published": "2026-12-06T20:19:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86881",
+      "published": "2026-12-05T12:57:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T23:07:21.467Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "世界中の古書店に殺到する「大量注文」 店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
       "url": "https://courrier.jp/news/archives/467623/",
       "published": "2026-12-05T10:55:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T22:37:16.068Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -523,66 +593,6 @@
       "published": "2026-11-26T09:05:23.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
-      "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
-      "published": "2026-12-05T20:29:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始 画面に丸を描いて修正を指示 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/04/5894.html",
-      "published": "2026-12-04T04:04:55.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita",
-      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
-      "published": "2026-12-04T22:54:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）",
-      "url": "https://109cinemas.net/acrp-maintenance/files/info-leak-2.html",
-      "published": "2026-12-05T09:20:39.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T01:07:16.719Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-      "published": "2026-12-05T22:47:47.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Larry WallをYAPCに招いてきた | Makoto Nozaki [blogs.perl.org]",
-      "url": "https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html",
-      "published": "2026-12-05T22:03:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T00:37:20.062Z",
       "offered": true
     }
   ]
