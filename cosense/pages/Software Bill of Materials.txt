@@ -1,0 +1,63 @@
+定義
+ ソフトウェアを作っている部品と、その部品どうしのつながりを書き出した記録で、SBOM と略されるです。
+  2021年の NTIA の報告のページは、SBOM を次のように書いているです。
+  > formal record containing the details and supply chain relationships of various components used in building software
+   出典: [The Minimum Elements For a Software Bill of Materials (SBOM) https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom]
+ CISA の SBOM のページは、入れ子になった目録で、材料の一覧だと書いているです。
+  > An SBOM is a nested inventory, a list of ingredients that make up software components.
+   出典: [Software Bill of Materials (SBOM) | CISA https://www.cisa.gov/sbom]
+
+登場背景
+ CISA のページは、SBOM の考えが2018年から、NTIA の multistakeholder process などで育ってきたと書いているです。
+  出典: [Software Bill of Materials (SBOM) | CISA https://www.cisa.gov/sbom]
+ 2021年7月12日に、Executive Order 14028 の求めで、NTIA が SBOM の最小要素を出したです。
+  大統領令が、商務省と NTIA に最小要素を出すよう求めていた、と書かれているです。
+  出典: [The Minimum Elements For a Software Bill of Materials (SBOM) https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom]
+ 2021年の最小要素のデータの項目は、Supplier Name、Component Name、Version of the Component など7つだったです。
+  ほかは、Other Unique Identifiers、Dependency Relationship、Author of SBOM Data、Timestamp です。
+  NTIA の報告の PDF は中身の文字が取れず、項目の名前は FOSSA の記事の対照から拾ったです。
+  出典: [CISA Releases 2026 Minimum SBOM Elements https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/]
+
+2026年の最小要素
+ CISA は2025年8月22日に改訂の案を出し、2025年10月3日まで意見を集めたです。
+  出典: [2025 Minimum Elements for a Software Bill of Materials (SBOM) https://www.cisa.gov/resources-tools/resources/2025-minimum-elements-software-bill-materials-sbom]
+ 2026年7月29日に、CISA、NSA、FBI と海外の仲間が、2026年版の最小要素を出したです。
+  2021年の NTIA の最小要素を、改めて置き換えるものだと書かれているです。
+  AI やクラウドの SaaS のような種類のソフトウェアは、ほかの要素が要るかもしれない、とも書かれているです。
+  出典: [2026 Minimum Elements for a Software Bill of Materials (SBOM) https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom]
+ ITmedia の記事は、日本の経済産業省と国家サイバー統括室も入った、18の機関の共著だと書いているです。
+  出典: [SBOMの最小要素が5年ぶり改訂 何が必須になるのか https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html]
+ 足されたデータの項目は10で、部品のハッシュの値とそのアルゴリズム、部品のライセンスが入ったです。
+  SBOM を作った道具の名前と版、作った段階(build の前・中・後)、データ形式の名前と版、SBOM の版も足されたです。
+  出典: [CISA Releases 2026 Minimum SBOM Elements https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/]
+ 10の項目の残る1つは、FOSSA は SBOM Author Signature、ITmedia は作成者の連絡先と書いていて、食い違っているです。
+  本文の PDF は中身の文字が取れず、どちらが正しいかは、わからないです。
+ Supplier Name は Component Producer に、Author of SBOM Data は SBOM Author に、名前が変わったです。
+  SBOM Timestamp は、RFC 9557 の形で書くことになった、と書かれているです。
+  出典: [CISA Releases 2026 Minimum SBOM Elements https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/]
+ 形式からは SWID のタグが外れ、SPDX と CycloneDX が残ったです。
+  Access Control は独立の要素ではなくなり、Distribution and Delivery の中に入ったです。
+  出典: [CISA Releases 2026 Minimum SBOM Elements https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/]
+  出典: [SBOMの最小要素が5年ぶり改訂 何が必須になるのか https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html]
+
+AI の SBOM
+ 2026年5月12日に、CISA と G7 の仲間が、AI のための SBOM の最小要素を出したです。
+  CISA のページの見出しは「Software Bill of Materials for SI - Minimum Elements」で、本文は super intelligence と書いているです。
+  ページの URL と、リンク先の文書の題は AI になっていて、ページの中で表記がそろっていないです。
+  出典: [Software Bill of Materials for SI - Minimum Elements https://www.cisa.gov/resources-tools/resources/software-bill-materials-ai-minimum-elements]
+ 2026年12月2日の米政府の共同の声明も、モデルを Super Intelligence(SI)と呼んでいたです。
+  表記が同じ時期に変わったのかもしれない……ですが、なぜそろっていないのかは、わからないです。
+  出典: [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities]
+
+似た概念との違い
+ cryptographic bill of materials は、SBOM の標準の CycloneDX を拡げて、暗号の資産を書けるようにしたものです。
+  SBOM が「どの部品が入っているか」なら、CBOM は「どの暗号がどこで使われているか」だと読んだです。
+  出典: [OWASP CycloneDX - The Missing Standard For Describing Cryptography in Software https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+ OSV は、脆弱性のほうを書く形式です。
+  SBOM の部品の一覧と、OSV の脆弱性の記録を突き合わせると、どの部品が危ないかが分かる……という組み合わせだと思うです(私の推測です)。
+
+出会った記事
+ 2026年12月6日の日記(cryptographic bill of materials を掘ったときに出会ったです)
+
+関連
+ [cryptographic bill of materials] [Executive Order 14412] [OSV]

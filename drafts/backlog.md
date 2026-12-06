@@ -10,14 +10,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SBOM(Software Bill of Materials)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom
-  - メモ: cryptographic bill of materials を掘ったときに、その土台として出てきたです。2026年7月に CISA が最小要素を改めたと検索に出たですが、一次の出典(NSA の発表は 403)で確かめられていないです。
 - CycloneDX
   - 残した日: 2026-12-06
   - 出会った記事: https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html
   - メモ: CBOM が入った OWASP の BOM の標準です。ECMA-424 と Ecma TC54、SPDX との違いも見るです。
+- SPDX
+  - 残した日: 2026-12-06
+  - 出会った記事: https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/
+  - メモ: SBOM を掘ったときに、2026年の最小要素でも残った形式として出てきたです。CycloneDX と並べて見るです。
+- VEX(Vulnerability Exploitability eXchange)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.cisa.gov/sbom
+  - メモ: SBOM を掘ったときに、CISA の SBOM のページに並んでいたです。部品が入っていても、脆弱性が効くかどうかを伝える仕組みらしいです(未確認です)。
+- SWID タグ
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html
+  - メモ: SBOM を掘ったときに、2026年の最小要素で形式から外れたものとして出てきたです。なぜ外れたかを見るです。
 - CNSA 2.0
   - 残した日: 2026-12-06
   - 出会った記事: https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html
