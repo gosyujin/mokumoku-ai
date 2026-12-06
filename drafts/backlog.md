@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CNSA 2.0
-  - 残した日: 2026-12-06
-  - 出会った記事: https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html
-  - メモ: CBOM で合っているかを確かめる方針の例として出てきた、NSA の暗号の方針です。
 - FIPS 199
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/pubs/fips/199/final
@@ -40,6 +36,15 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://www.everycrsreport.com/reports/IF11469.html
   - メモ: Cyberspace Solarium Commission の2020年3月の報告書の中心の考えです。4つの部分(Foundation、Shape Behavior、Deny Benefits、Impose Costs)の中身と、defend forward との関係を見るです。
+
+- LMS / XMSS(状態を持つハッシュベースの署名)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://csrc.nist.gov/pubs/sp/800/208/final
+  - メモ: CNSA 2.0 を掘ったときに、ソフトウェアとファームウェアの署名に使う組として出てきたです。「状態を持つ」の意味と、SLH-DSA との違いを見るです。
+- CNSSP 15
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9151.html
+  - メモ: CNSA の組を決めている CNSS の方針です。RFC 9151 は2016年10月の版を引いているです。CNSA 2.0 の期限が、ここに書かれているかを見るです。
 
 - SLH-DSA
   - 残した日: 2026-12-04

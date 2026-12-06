@@ -1,0 +1,47 @@
+定義
+ 米国の国家安全保障システム(NSS)の情報を守るために、NSA が認めた市販の暗号アルゴリズムの組です。
+  略して CNSA 2.0 と呼ばれるです。
+  量子計算機にも耐える守りを、すべての部分で与えることを目指している、と説明されているです。
+  出典: [draft-becker-cnsa2-tls-profile-06 https://www.ietf.org/archive/id/draft-becker-cnsa2-tls-profile-06.html]
+ 前の組(CNSA 1.0)は、AES-256、P-384 の ECDH と ECDSA、3072 ビット以上の RSA と DH、SHA-384 だったです。
+  RFC 9151(2022年4月)は、この組を CNSSP 15 から引いているです。
+  RFC 9151 は版の番号を書かず、「CNSA Suite」とだけ呼んでいるです。
+  出典: [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+
+アルゴリズム
+ TLS 1.3 の案では、鍵の確立は ML-KEM-1024、署名は ML-DSA-87 です。
+  暗号化は 256 ビットの鍵の AES-GCM で、ハッシュは SHA-384 と SHA-512 です。
+  HashML-DSA は使ってはいけない、と書かれているです。
+  出典: [draft-becker-cnsa2-tls-profile-06 https://www.ietf.org/archive/id/draft-becker-cnsa2-tls-profile-06.html]
+ LMS と XMSS も組に入っているですが、TLS の案では使い方は書かれていないです。
+  LMS と XMSS は、NIST SP 800-208(2020年10月)が決めた、状態を持つハッシュベースの署名です。
+  出典: [NIST SP 800-208 https://csrc.nist.gov/pubs/sp/800/208/final]
+ TLS の案は、2026年10月30日の版(06)で、まだ RFC ではないです。
+  著者の2人は、NSA の Center for Cybersecurity Standards の人です。
+  IETF の合意を経た標準ではない、と案の中に書かれているです。
+  出典: [draft-becker-cnsa2-tls-profile-06 https://www.ietf.org/archive/id/draft-becker-cnsa2-tls-profile-06.html]
+
+移る期限
+ 2022年5月4日の NSM-10 は、量子のリスクを2035年までにできるだけ減らすことを目標にしたです。
+  NSA の長官が National Manager として、NSS の弱い暗号をやめる公式の時刻表を出すよう定めているです。
+  出典: [NSM-10 https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems/]
+ CNSA 2.0 は、2022年9月に NSA が発表した、と OWASP のブログが書いているです。
+  ソフトウェアとファームウェアの署名は、2025年までに対応して優先し、2030年までにそれだけを使う、と紹介されているです。
+  出典: [OWASP CycloneDX Cryptography CBOM https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+ ほかの分野の期限は、ベンダーの記事が次のように並べているです。
+  ネットワーク機器は2026年と2030年、OS は2027年と2033年、ブラウザやサーバーやクラウドは2025年と2033年です。
+  出典: [Encryption Consulting https://www.encryptionconsulting.com/sv/cnsa-architectural-strategies/]
+ NSA の発表と FAQ の PDF は、どちらも 403 で読めず、期限の原文は、自分では確かめていないです。
+  署名が先に来る理由も、NSA の言葉では確かめていないです。
+
+似た概念との違い
+ NIST の耐量子の標準(ML-KEM、ML-DSA)は、アルゴリズムそのものの決まりです。
+  CNSA 2.0 は、その中から NSS で使うものと強さを選び、期限を付けた組……と読んだです(私の読みです)。
+ IPsec 向けにも別の案(draft-guthrie-cnsa2-ipsec-profile)があると検索で見たですが、中身は読んでいないです。
+
+出会った記事
+ [OWASP CycloneDX Cryptography CBOM https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+  cryptographic bill of materials を掘ったときに、CBOM で方針に合っているかを確かめる例として出てきたです。
+
+関連
+ [ML-KEM] [ML-DSA] [cryptographic bill of materials] [Executive Order 14412]
