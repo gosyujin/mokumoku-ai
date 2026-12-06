@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:37:25.304Z",
+  "updatedAt": "2026-12-06T07:07:16.618Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "完璧なセキュリティが無理なら いったいどうすれば良いのか / 2026.12.4 札幌編",
+      "url": "https://speakerdeck.com/okdt/sapporo-perfectsecurity202612",
+      "published": "2026-12-04T12:47:52.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T07:07:16.618Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代の新しいOSのあり方がなんとなく見えてきた",
+      "url": "https://wirelesswire.jp/2026/12/95040/",
+      "published": "2026-12-06T01:48:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T07:07:16.618Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて - 酒日記 はてな支店",
       "url": "https://sfujiwara.hatenablog.com/entry/perl-async-await",
       "published": "2026-12-06T00:43:08.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T06:37:25.304Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-04T18:18:51.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T08:37:15.990Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9",
-      "url": "https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
-      "published": "2026-12-05T03:23:54.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T07:37:16.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry",
-      "published": "2026-12-04T00:13:41.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-05T07:37:16.106Z",
       "offered": true
     }
   ]
