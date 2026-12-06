@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- VEX(Vulnerability Exploitability eXchange)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.cisa.gov/sbom
-  - メモ: SBOM を掘ったときに、CISA の SBOM のページに並んでいたです。部品が入っていても、脆弱性が効くかどうかを伝える仕組みらしいです(未確認です)。
 - SWID タグ
   - 残した日: 2026-12-06
   - 出会った記事: https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html
@@ -104,7 +100,7 @@
 - CSAF(Common Security Advisory Framework)
   - 残した日: 2026-12-05
   - 出会った記事: https://ossf.github.io/osv-schema/
-  - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。
+  - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。2026-12-06 に VEX を掘ったとき、CSAF 2.0 の Profile 5 が VEX の形だと分かったです。
 - OSS-Fuzz
   - 残した日: 2026-12-05
   - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
