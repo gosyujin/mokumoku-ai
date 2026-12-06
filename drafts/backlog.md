@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Cyberspace Solarium Commission
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.king.senate.gov/newsroom/press-releases/ndaa-enacts-25-recommendations-from-the-bipartisan-cyberspace-solarium-commission
-  - メモ: Office of the National Cyber Director を掘ったときに、設置のもとになった勧告を出した委員会として出てきたです。勧告の番号(1.3 と検索に出たです)と、法の形との違いを一次の出典で確かめるです。
 - SBOM(Software Bill of Materials)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom
@@ -38,6 +34,11 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
   - メモ: CMVP の試験所(CSTL)を認定している所です。
+
+- layered cyber deterrence
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.everycrsreport.com/reports/IF11469.html
+  - メモ: Cyberspace Solarium Commission の2020年3月の報告書の中心の考えです。4つの部分(Foundation、Shape Behavior、Deny Benefits、Impose Costs)の中身と、defend forward との関係を見るです。
 
 - SLH-DSA
   - 残した日: 2026-12-04
