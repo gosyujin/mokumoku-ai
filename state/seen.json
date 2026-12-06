@@ -42,6 +42,7 @@
     },
     "piyolog": {
       "seen": [
+        "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
         "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
         "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
         "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
@@ -92,8 +93,8 @@
     },
     "hatebu": {
       "seen": [
-        "https://note.com/guiltyjake/n/n44ef90bc0d8b",
         "https://tech.speee.jp/entry/solve-once-never-again",
+        "https://note.com/guiltyjake/n/n44ef90bc0d8b",
         "https://note.com/kiyo_shin/n/n65182286adea",
         "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
         "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
@@ -103,15 +104,17 @@
         "https://gigazine.net/news/20261206-dearrow/",
         "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
         "https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721",
+        "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+        "https://www.watch.impress.co.jp/docs/review/minireview/2160558.html",
         "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
-        "https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html",
         "https://speakerdeck.com/okdt/sapporo-perfectsecurity202612",
-        "https://dev.henry.jp/entry/2026/12/04/232918",
+        "https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html",
         "https://wirelesswire.jp/2026/12/95040/",
-        "https://109cinemas.net/acrp-maintenance/files/info-leak-2.html",
+        "https://dev.henry.jp/entry/2026/12/04/232918",
         "https://tech.timee.co.jp/entry/Introduction-react-aria",
-        "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
         "https://sfujiwara.hatenablog.com/entry/perl-async-await",
+        "https://109cinemas.net/acrp-maintenance/files/info-leak-2.html",
+        "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
         "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
         "https://github.com/eslint/eslint/discussions/21626",
         "https://www.techno-edge.net/article/2026/12/04/5894.html",
@@ -589,9 +592,7 @@
         "https://speakerdeck.com/gishi_yama/jjugccc26f",
         "https://ascii.jp/elem/000/004/455/4455991/",
         "https://pc.watch.impress.co.jp/docs/news/2160554.html",
-        "https://www.watch.impress.co.jp/docs/news/2160456.html",
-        "https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/",
-        "https://japan.cnet.com/article/35255575/"
+        "https://www.watch.impress.co.jp/docs/news/2160456.html"
       ]
     }
   }
