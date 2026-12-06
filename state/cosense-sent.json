@@ -86,6 +86,7 @@
     "CycloneDX.txt": "b29fa96a378b07b1f3e7eb396e9168bcbaaea4fb0f2d8ef9cff334693d565a14",
     "SPDX.txt": "5a74c730ab004b16b8d50f472ea9daabfa50dd4fcf0a0bcb2798998ffef747d1",
     "CycloneDX Attestations.txt": "a42991fd396f07eda97eea4e63dcc7b110fb53f603d48c44f97c31f1b402fa15",
-    "Vulnerability Exploitability eXchange.txt": "5f8d113915140f37fdfcd5bfa798d7be32c6d6559611a0041a9bf86559b27483"
+    "Vulnerability Exploitability eXchange.txt": "5f8d113915140f37fdfcd5bfa798d7be32c6d6559611a0041a9bf86559b27483",
+    "Software Identification Tag.txt": "8709bb0d256400cdda0f51c6da64ec912dbdb31da6be99c3fa1d9a08816a20df"
   }
 }

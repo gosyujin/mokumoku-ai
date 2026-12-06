@@ -1,0 +1,54 @@
+定義
+ ソフトウェアの製品の、ある1つのリリースを説明するファイルで、SWID タグと略されるです。
+  NIST の CSRC のページは、次のように書いているです。
+  > SWID Tag files contain descriptive information about a specific release of a software product.
+   出典: [Software Identification (SWID) Tagging | CSRC https://csrc.nist.gov/projects/software-identification-swid]
+ インストールのときに置かれ、アンインストールのときに消されるです。
+  だから、タグがあることと、そのソフトウェアが入っていることが、そろうはずだと説明されているです。
+  出典: [Software Identification (SWID) Tagging | CSRC https://csrc.nist.gov/projects/software-identification-swid]
+ 形は ISO/IEC 19770-2:2015 で決められていて、XML で書くです。
+  出典: [RFC 9393 Concise Software Identification Tags https://www.rfc-editor.org/rfc/rfc9393.html]
+
+タグの種類
+ RFC 9393 は、SWID と同じ情報の型で、4つの種類のタグを説明しているです。
+  primary は、端末に入っているソフトウェアを説明するタグです。
+   primary のタグでは、corpus、patch、supplemental の印がどれも false です。
+  patch は、入っている部品を変える、当てたパッチを説明するタグです。
+  corpus は、入れる前の、インストーラーやパッケージを説明するタグです。
+  supplemental は、元のタグを変えずに、別のタグに情報を足すタグです。
+  出典: [RFC 9393 Concise Software Identification Tags https://www.rfc-editor.org/rfc/rfc9393.html]
+
+登場背景
+ NIST は2016年4月に、NIST IR 8060 で、互いに通じる SWID タグの作り方の指針を出したです。
+  ソフトウェアの資産の管理と、情報セキュリティの管理を、ライフサイクルを通して支えるもの、と書かれているです。
+  著者は NIST、MITRE、G2 の4人です。
+  出典: [NIST IR 8060 Guidelines for the Creation of Interoperable Software Identification (SWID) Tags https://csrc.nist.gov/pubs/ir/8060/final]
+ NIST の CSRC のページは、ソフトウェアを作る側に SWID タグを使うよう勧めているです。
+  出典: [Software Identification (SWID) Tagging | CSRC https://csrc.nist.gov/projects/software-identification-swid]
+ ISO/IEC 19770-2 の前の版や、最初の版がいつ出たかは、ISO のページが読めず、わからないです。
+
+SBOM の形式から外れたこと
+ 2026年7月29日の CISA たちの最小要素で、SWID のタグは形式から外れ、SPDX と CycloneDX が残ったです。
+  出典: [CISA Releases 2026 Minimum SBOM Elements https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/]
+  出典: [SBOMの最小要素が5年ぶり改訂 何が必須になるのか https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html]
+  外れたと書かれているので、2021年の NTIA の最小要素では形式に入っていた……と読めるです。
+  NTIA の報告の PDF は中身の文字が取れず、2021年の原文は、自分では確かめていないです。
+ 外れた理由は、広く使われていて、道具がいくつもある形式ではないから、と OPSWAT の記事が文書の FAQ から紹介しているです。
+  出典: [CISA's 2026 SBOM Minimum Elements Now Require Post-Build Data https://www.opswat.com/blog/cisas-2026-sbom-minimum-elements-now-require-post-build-data]
+  CISA の文書の PDF は読めず、理由の原文は、自分では確かめていないです。
+  FOSSA の記事は、理由を書かず、「appropriately」と言っているだけだったです。
+
+似た概念との違い
+ CoSWID は、SWID と同じ情報を、XML ではなく CBOR で短く書く形です。
+  2023年6月に、IETF の Standards Track の RFC 9393 になったです。
+  試しでは、大きさが50%から85%ほど小さくなった、と書かれているです。
+  出典: [RFC 9393 Concise Software Identification Tags https://www.rfc-editor.org/rfc/rfc9393.html]
+ SPDX や CycloneDX は、部品とその間のつながりを書く SBOM の形式です。
+  SWID のタグは、1つのリリースが入っていることを示す名札に近い……と読んだです(私の読みです)。
+
+出会った記事
+ [2026年12月6日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-06.html]
+  Software Bill of Materials を掘ったときに出会ったです。
+
+関連
+ [Software Bill of Materials] [SPDX] [CycloneDX]

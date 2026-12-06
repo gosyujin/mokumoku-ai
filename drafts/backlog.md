@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SWID タグ
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.itmedia.co.jp/enterprise/spv/2608/03/news018.html
-  - メモ: SBOM を掘ったときに、2026年の最小要素で形式から外れたものとして出てきたです。なぜ外れたかを見るです。
 - CNSA 2.0
   - 残した日: 2026-12-06
   - 出会った記事: https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html
