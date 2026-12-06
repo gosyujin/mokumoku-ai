@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:37:25.646Z",
+  "updatedAt": "2026-12-06T02:07:16.242Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog",
+      "url": "https://tech.timee.co.jp/entry/Introduction-react-aria",
+      "published": "2026-12-05T22:29:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T02:07:16.242Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Railsから盗んだもの盗まなかったもの",
+      "url": "https://speakerdeck.com/moznion/shounanka7",
+      "published": "2026-12-05T08:12:30.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T02:07:16.242Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
       "published": "2026-12-04T20:34:23.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-11-26T09:05:23.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +94,7 @@
       "published": "2026-12-05T20:29:06.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +104,7 @@
       "published": "2026-12-04T04:04:55.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -94,7 +114,7 @@
       "published": "2026-12-04T22:54:48.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-05T00:50:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-05T02:37:17.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "そろそろ Active Directory は終わりにしようか - Qiita",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
-      "published": "2026-12-04T23:29:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T01:37:29.792Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
-      "published": "2026-12-04T23:26:59.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-05T01:07:18.229Z",
       "offered": true
     }
   ]
