@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:07:13.891Z",
+  "updatedAt": "2026-12-06T06:37:25.304Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて - 酒日記 はてな支店",
+      "url": "https://sfujiwara.hatenablog.com/entry/perl-async-await",
+      "published": "2026-12-06T00:43:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T06:37:25.304Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-04T00:13:41.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-05T07:37:16.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "秋田の実家は売れなかった。最後は250万円払って引き取ってもらった - どかれふのExcel画廊",
-      "url": "https://www.dokarefu.com/entry/jikkajimai_shobun",
-      "published": "2026-12-03T07:45:02.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T07:07:19.683Z",
       "offered": true
     }
   ]
