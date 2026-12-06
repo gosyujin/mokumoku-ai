@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CDXA(CycloneDX Attestations)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://github.com/CycloneDX/specification
-  - メモ: CycloneDX を掘ったときに、1.6 で足された attestation として出てきたです。何を誰が「証明」するのかを見るです。
 - VEX(Vulnerability Exploitability eXchange)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.cisa.gov/sbom
@@ -38,6 +34,15 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
   - メモ: CMVP の試験所(CSTL)を認定している所です。
+
+- SCVS(Software Component Verification Standard)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://cyclonedx.org/use-cases/machine-readable-standards
+  - メモ: CycloneDX Attestations を掘ったときに、機械が読める形にされた標準の例として出てきた OWASP の標準です。「レベル」の中身を見るです。
+- OpenCRE
+  - 残した日: 2026-12-06
+  - 出会った記事: https://cyclonedx.org/use-cases/machine-readable-standards
+  - メモ: CycloneDX Attestations を掘ったときに、標準どうしの要求を対応づけるものとして出てきたです。
 
 - layered cyber deterrence
   - 残した日: 2026-12-06

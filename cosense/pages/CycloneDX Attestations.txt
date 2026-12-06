@@ -1,0 +1,58 @@
+定義
+ CycloneDX の中で、標準への適合を、主張と証拠と証言として機械が読める形で書く仕組みです。
+  略して CDXA と呼ばれているです。
+  公式のページは、主張(claims)、証拠(evidence)、証言(testimony)の3つを挙げているです。
+  出典:[CycloneDX Attestations https://cyclonedx.org/capabilities/attestations/]
+ 手作業だった監査や証明の流れを、自動にするものとして説明されているです。
+  出典: [CycloneDX Attestations https://cyclonedx.org/capabilities/attestations/]
+ 適合していないこと、その埋め合わせ、反対の証拠も書けると書かれているです。
+  出典: [CycloneDX Attestations https://cyclonedx.org/capabilities/attestations/]
+
+仕組み
+ BOM の中で、2つの欄に分かれているです。
+  definitions は、標準と、その要求事項を書いておく所です。
+  declarations は、標準への適合を述べる所です。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ declarations の中には、assessors、attestations、claims、evidence、targets、affirmation があるです。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ targets は、主張の相手になる組織、部品、サービスです。
+  claims は、相手についての主張で、証拠と反対の証拠を bom-ref で指すです。
+  assessors は、主張を評価する人や組織で、第三者か内部かを書けるです。
+  出典: [Attestations の使い方 https://cyclonedx.org/use-cases/attestations]
+ attestations は、評価する側が、要求事項と主張を結びつけたものです。
+  そこに、適合の度合い(conformance)と、その確からしさ(confidence)を書くです。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ affirmation は、組織に代わって書類の正しさを請け合う署名者(signatories)を書く所です。
+  使い方のページは、電子署名やデジタル署名で、法的に効く証明にもできると書いているです。
+  出典: [Attestations の使い方 https://cyclonedx.org/use-cases/attestations]
+ 主張、証拠、評価、請け合いの、それぞれに署名の欄があるです。
+  例では ES256 の署名が使われていたです。
+  出典: [Attestations の使い方 https://cyclonedx.org/use-cases/attestations]
+
+標準を機械が読める形にする
+ 要求事項は、識別子(1.1.1 など)と文を持ち、parent で親の要求をたどれるです。
+  出典: [Machine Readable Standards https://cyclonedx.org/use-cases/machine-readable-standards]
+ 例に挙がっていた標準は、PCI Secure SLC、OWASP ASVS、SCVS です。
+  ASVS や SCVS の「レベル」も書けると書かれているですが、例の中に、その欄は見えなかったです。
+  標準どうしの要求を対応づけるのに、OpenCRE を使っているです。
+  出典: [Machine Readable Standards https://cyclonedx.org/use-cases/machine-readable-standards]
+
+登場背景
+ 2024年4月9日の CycloneDX 1.6 で、CBOM と一緒に入った大きな機能です。
+  出典: [CycloneDX v1.6 Released https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html]
+ 発表の中で、OWASP の Jeff Williams さんは「compliance as code」という言い方をしているです。
+  紙の適合の記録を、機械が読める標準と書類に置き換えられる、という話です。
+  出典: [CycloneDX v1.6 Released https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html]
+
+似た概念との違い
+ SBOM や CBOM は「何が入っているか」を書くものです。
+  CDXA は「どの要求を満たしていると、だれが、何を根拠に言うか」を書くもの……と私は読んだです。
+ in-toto や SLSA のような、作る手順の証明との関係は、読んだ公式のページに書かれておらず、わからないです。
+ 自己の宣言と第三者の評価を、どう使い分けるべきかも、ページには書かれておらず、わからないです。
+
+出会った記事
+ 2026年12月6日の日記(CycloneDX を掘ったときに、1.6 で足された機能として出会ったです)
+  [2026年12月6日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-06.html]
+
+関連
+ [CycloneDX] [Software Bill of Materials] [cryptographic bill of materials] [SPDX]
