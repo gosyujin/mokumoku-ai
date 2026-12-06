@@ -9,6 +9,7 @@ cryptographic bill of materials
 Cryptographic Module Validation Program
 Cyberspace Solarium Commission
 CycloneDX
+CycloneDX Attestations
 Decimal128
 dependency-cruiser
 eBPF
