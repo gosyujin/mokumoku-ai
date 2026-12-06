@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:07:18.871Z",
+  "updatedAt": "2026-12-06T10:37:18.789Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Youtubeの「なぜ〇〇は〇〇なのか？」系動画の結論をネタバレするChrome拡張機能を作った - ドサンピン茶",
+      "url": "https://sangping.hatenablog.com/entry/2026/11/21/205851",
+      "published": "2026-11-21T12:00:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T10:37:18.789Z",
       "offered": true
     },
     {
@@ -582,16 +592,6 @@
       "url": "https://github.com/openai/mcpfs",
       "published": "2026-12-05T00:31:39.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-05T09:37:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
-      "published": "2026-12-05T03:09:38.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-05T09:37:15.726Z",
       "offered": true
     }
