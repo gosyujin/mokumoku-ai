@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:37:18.214Z",
+  "updatedAt": "2026-12-06T03:07:16.701Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "技術イベントを続けていくために - Magnolia Tech",
+      "url": "https://blog.magnolia.tech/entry/2026/12/05/122031",
+      "published": "2026-12-05T04:14:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T03:07:16.701Z",
       "offered": true
     },
     {
@@ -583,16 +593,6 @@
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
       "published": "2026-12-04T23:53:29.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-05T02:37:17.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-      "published": "2026-12-05T00:50:36.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-05T02:37:17.112Z",
       "offered": true
     }
