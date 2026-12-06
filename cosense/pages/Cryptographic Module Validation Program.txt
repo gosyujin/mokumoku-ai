@@ -1,0 +1,56 @@
+定義
+ 暗号モジュールが FIPS 140-3 の要件に合っているかを確かめて、認証する制度で、CMVP と略されるです。
+  NIST と、カナダの Canadian Centre for Cyber Security(CCCS)が一緒に動かしているです。
+  CCCS は、カナダの Communications Security Establishment の一部門だと書かれているです。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+ 制度の目的は、認証された暗号モジュールが使われるようにすること、と書かれているです。
+  > The goal of the CMVP is to promote the use of validated cryptographic modules
+   出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+
+登場背景
+ NIST は、1995年7月17日に、FIPS 140-1 に合っているかを確かめる制度として始めたです。
+  NIST とカナダの Communications Security Establishment が、一緒に作った制度だと書かれているです。
+  NIST は、試験をする独立の試験所を認定する、と書かれていたです。
+  出典: [CSL Bulletin, August 1995 https://csrc.nist.gov/files/pubs/shared/itlb/cslbul1995-08.txt]
+ 始まりから、米国だけでなくカナダとの2か国の制度だった……というのは知らなかったです。
+
+仕組み
+ モジュールを試験するのは、CSTL と呼ばれる独立の試験所です。
+  どの CSTL も、NVLAP の認定を受けているです。
+  CMVP は、CSTL が出した結果を見て、認証するです。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+ 審査中のモジュールは、Modules In Process の一覧に載るです。
+  2026年12月6日に見たとき、一覧は2026年12月5日の更新で、188件が載っていたです。
+  段階は、Pending Review、Review、Comment Resolution - Lab、Comment Resolution - CMVP、Finalization などです。
+  Apple corecrypto の OS 26 のモジュールは4件あり、どれも Comment Resolution の段階だったです。
+  出典: [Modules In Process List https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list]
+
+FIPS 140-2 から 140-3 へ
+ CMVP は、2020年9月22日に FIPS 140-3 の申請を受け付け始めたです。
+ 2024年1月1日より前に出されたモジュールには、2024年6月6日から、2年の暫定の認証が出されるようになったです。
+ FIPS 140-2 のモジュールを新しいシステムに使えるのは、2026年9月21日までだったです。
+  出典: [Cryptographic Module Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-module-validation-program]
+ 暫定の認証は、審査の待ちが長いことへの手当てだと思うですが、CSRC のページに理由は書かれていないです(私の推測です)。
+
+速くする話
+ Executive Order 14412 の第6節(b)は、NIST に、CMVP の手続きを見直して認証を速めるよう求めているです。
+  期限は、大統領令の日付から180日以内です。
+  大統領令は2026年6月22日なので、数えると2026年12月19日になるです(自分で数えた日付です)。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ NIST の NCCoE は、大統領令より前から、CMVP の自動化の取り組み(ACMVP)を進めているです。
+  FIPS 140-3 の試験をして、結果を NIST へ直接送れる道具を示すのがねらいだと書かれているです。
+  2026年3月16日に、2024年9月の状況の報告(CSWP 37A)が出ているです。
+  出典: [Automation of the NIST Cryptographic Module Validation Program: September 2024 Status Report https://csrc.nist.gov/pubs/cswp/37/a/automation-of-the-nist-cryptographic-module-valida/final]
+ 大統領令の求めた見直しが、もう出たのかは、わからないです。
+ 審査にどれだけ時間がかかっているかの、いまの公式の数字は、見つけられなかったです。
+
+似た概念との違い
+ FIPS 140 は要件の標準で、CMVP はそれに合っているかを確かめる制度です。
+ 同じ1995年7月に、アルゴリズムの実装を確かめる CAVP も始まった、と検索の結果に出たです。
+  CAVP の認証が CMVP の試験の前提になる、とも出たですが、一次の出典ではまだ確かめていないです。
+
+出会った記事
+ 2026年12月6日に、Executive Order 14412 を掘ったときに出会ったです。
+
+関連
+ [FIPS 140] [Executive Order 14412]

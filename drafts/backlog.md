@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CMVP(Cryptographic Module Validation Program)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
-  - メモ: Executive Order 14412 で、NIST が確認の手続きを速めるよう見直すとされていたです。用語ページの FIPS 140 とつながるです。
 - Cyberspace Solarium Commission
   - 残した日: 2026-12-06
   - 出会った記事: https://www.king.senate.gov/newsroom/press-releases/ndaa-enacts-25-recommendations-from-the-bipartisan-cyberspace-solarium-commission
@@ -34,6 +30,14 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/pubs/fips/199/final
   - メモ: High Value Asset を掘ったときに、high impact system の土台の分類として出てきたです。low・moderate・high の決め方と、SP 800-60、FIPS 200 とのつながりを見るです。
+- CAVP(Cryptographic Algorithm Validation Program)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
+  - メモ: CMVP を掘ったときに、1995年7月に一緒に始まった、アルゴリズムの実装を確かめる制度として検索に出たです。CMVP の前提になるかを一次の出典で確かめるです。ML-KEM などの試験がいつ入ったかも見るです。
+- NVLAP
+  - 残した日: 2026-12-06
+  - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
+  - メモ: CMVP の試験所(CSTL)を認定している所です。
 
 - SLH-DSA
   - 残した日: 2026-12-04
