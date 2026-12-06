@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- cryptographic bill of materials(CBOM)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
-  - メモ: Executive Order 14412 で、CISA が NIST と一緒に、最小限の要素の指針を270日以内に出すとされていたです。SBOM との違いを見るです。
 - HVA(High Value Asset)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
@@ -26,6 +22,18 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://www.king.senate.gov/newsroom/press-releases/ndaa-enacts-25-recommendations-from-the-bipartisan-cyberspace-solarium-commission
   - メモ: Office of the National Cyber Director を掘ったときに、設置のもとになった勧告を出した委員会として出てきたです。勧告の番号(1.3 と検索に出たです)と、法の形との違いを一次の出典で確かめるです。
+- SBOM(Software Bill of Materials)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom
+  - メモ: cryptographic bill of materials を掘ったときに、その土台として出てきたです。2026年7月に CISA が最小要素を改めたと検索に出たですが、一次の出典(NSA の発表は 403)で確かめられていないです。
+- CycloneDX
+  - 残した日: 2026-12-06
+  - 出会った記事: https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html
+  - メモ: CBOM が入った OWASP の BOM の標準です。ECMA-424 と Ecma TC54、SPDX との違いも見るです。
+- CNSA 2.0
+  - 残した日: 2026-12-06
+  - 出会った記事: https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html
+  - メモ: CBOM で合っているかを確かめる方針の例として出てきた、NSA の暗号の方針です。
 
 - SLH-DSA
   - 残した日: 2026-12-04

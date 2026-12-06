@@ -1,0 +1,50 @@
+定義
+ ソフトウェアやシステムが使っている暗号の資産を、目録として書き出すための形です。
+  略して CBOM と呼ばれ、Cryptography Bill of Materials と書かれることもあるです。
+ 暗号の資産と、それらの間の依存を書くためのオブジェクトモデルだ、と IBM の README は書いているです。
+  > Cryptography Bill of Materials (CBOM) is an object model to describe cryptographic assets
+   出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ SBOM の標準の CycloneDX を拡げたもので、SBOM の中に暗号の目録を持てるようにしたものです。
+  出典: [OWASP CycloneDX - The Missing Standard For Describing Cryptography in Software https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+
+書けるもの
+ アルゴリズム、証明書、鍵、トークンと、それらを使うプロトコル(TLS や IPsec)を書けるです。
+  安全性の強さ(古典と量子の両方)、有効期限、FIPS 140-3 や Common Criteria の認証も書ける、と書かれているです。
+  出典: [OWASP CycloneDX - The Missing Standard For Describing Cryptography in Software https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+ IBM のリポジトリの形では、assetType は Algorithm、Certificate、RelatedCryptoMaterial、Protocol の4つです。
+  このリポジトリのスキーマは CycloneDX 1.4 を元にしていて、今は上流の CycloneDX を見るよう勧めているです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ CycloneDX 1.6 の中での assetType の正確な値は、仕様のページの該当部分まで読めず、わからないです。
+
+登場背景
+ 量子計算機が今の暗号を破るかもしれないことが、いちばんの理由として書かれているです。
+  弱いと分かった暗号を、すぐに別の方式へ取り替えられること(暗号の機敏さ)には、まず目録が要る……という考えです。
+  2022年のホワイトハウスのメモが、影響の記録と代わりの暗号の用意を求めていたことも挙げられているです。
+  出典: [OWASP CycloneDX - The Missing Standard For Describing Cryptography in Software https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+ もとは IBM Research の仕事で、2023年10月3日の OWASP のブログで、CycloneDX 1.6 に入れる提案が書かれたです。
+  出典: [OWASP CycloneDX - The Missing Standard For Describing Cryptography in Software https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html]
+ 2024年4月9日の CycloneDX 1.6 で、CBOM が仕様に入ったです。
+  CNSA 2.0 のような方針に合っているかを確かめる用途も挙げられているです。
+  出典: [CycloneDX v1.6 Released https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html]
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+
+米国の大統領令での扱い
+ Executive Order 14412 の第5節(d)は、CISA が NIST と一緒に、CBOM の最小限の要素の指針を出すよう求めているです。
+  期限は、2026年6月22日の署名から270日以内です。
+  要素は、ハードウェアやソフトウェアが使う暗号の資産を、自動で評価できるものにする、と書かれているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ その指針が、もう出たのかは、わからないです。
+  2026年12月6日に検索したかぎりでは、CISA の CBOM の最小要素の文書は見つからなかったです。
+
+似た概念との違い
+ SBOM は、ソフトウェアを作る部品と、そのつながりを書く記録です。
+  NTIA の SBOM の最小要素は、Executive Order 14028 にもとづいて、2021年7月12日に出たです。
+  出典: [The Minimum Elements For a Software Bill of Materials (SBOM) https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom]
+ SBOM が「どの部品が入っているか」なら、CBOM は「その中で、どの暗号がどこで使われているか」を書くもの……と読んだです。
+  2021年の SBOM と、2026年の CBOM が、どちらも大統領令から「最小要素」を求められている形は、よく似ているです(私の読みです)。
+
+出会った記事
+ 2026年12月6日の日記(Executive Order 14412 を掘ったときに出会ったです)
+
+関連
+ [Executive Order 14412] [FIPS 140] [store now, decrypt later] [ML-KEM]
