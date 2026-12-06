@@ -58,6 +58,7 @@ Sizzle
 slop
 sntrup761
 Software Bill of Materials
+Software Identification Tag
 SPDX
 Spotless
 SRP

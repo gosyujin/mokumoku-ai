@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:37:19.499Z",
+  "updatedAt": "2026-12-06T13:07:42.044Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,56 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "published": "2026-12-06T00:23:30.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-06T13:07:42.044Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "published": "2026-12-06T04:59:44.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-06T13:07:42.044Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TrustedHTML - Web API | MDN",
+      "url": "https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML",
+      "published": "2026-12-06T09:15:27.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-06T13:07:42.044Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+      "url": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
+      "published": "2026-12-06T09:06:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T13:07:42.044Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "LLMを利用したクリプトbotに関する考察・注意点｜あいかわ ひびき(Hibiki Aikawa)",
+      "url": "https://note.com/brave_acacia668/n/nfa0a46d09e0b",
+      "published": "2026-12-06T04:51:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T13:07:42.044Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,56 +593,6 @@
       "published": "2026-12-04T15:36:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T13:37:16.986Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "misskeyドメインとその後について - アザラシの雑記",
-      "url": "https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch",
-      "published": "2026-12-04T20:16:11.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-05T13:07:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
-      "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
-      "published": "2026-12-05T09:02:07.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "47年前のPCでLLM",
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "published": "2026-12-04T04:30:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
-      "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
-      "published": "2026-12-05T03:15:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T12:37:14.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
-      "published": "2026-12-05T02:46:35.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-05T12:07:14.240Z",
       "offered": true
     }
   ]
