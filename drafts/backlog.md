@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CycloneDX
-  - 残した日: 2026-12-06
-  - 出会った記事: https://owasp.github.io/blog/2024/04/09/CycloneDX-v1.6-Released.html
-  - メモ: CBOM が入った OWASP の BOM の標準です。ECMA-424 と Ecma TC54、SPDX との違いも見るです。
 - SPDX
   - 残した日: 2026-12-06
   - 出会った記事: https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/
-  - メモ: SBOM を掘ったときに、2026年の最小要素でも残った形式として出てきたです。CycloneDX と並べて見るです。
+  - メモ: SBOM を掘ったときに、2026年の最小要素でも残った形式として出てきたです。CycloneDX と並べて見るです。ISO/IEC 5962(2021年8月)と SPDX 3.0.0 のプロファイルは、CycloneDX を掘ったときに概要のページで見たです。中身の違いを確かめるです。
+- CDXA(CycloneDX Attestations)
+  - 残した日: 2026-12-06
+  - 出会った記事: https://github.com/CycloneDX/specification
+  - メモ: CycloneDX を掘ったときに、1.6 で足された attestation として出てきたです。何を誰が「証明」するのかを見るです。
 - VEX(Vulnerability Exploitability eXchange)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.cisa.gov/sbom

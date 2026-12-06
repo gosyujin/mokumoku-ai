@@ -1,0 +1,53 @@
+定義
+ ソフトウェアだけでなく、ハードウェアや暗号の資産まで書ける、部品表(BOM)の標準です。
+  GitHub の README は、自分のことを「full-stack」の BOM の標準だと書いているです。
+  > OWASP CycloneDX is a full-stack Bill of Materials (BOM) standard
+   出典: [CycloneDX/specification https://github.com/CycloneDX/specification]
+ いまは Ecma International の標準でもあり、ECMA-424 として出ているです。
+  仕様の育て役は、OWASP Foundation と、Ecma の技術委員会 TC54 の2つです。
+  出典: [CycloneDX/specification https://github.com/CycloneDX/specification]
+ スキーマは Apache License 2.0 で配られていて、著作権は OWASP Foundation にあるです。
+  出典: [CycloneDX/specification https://github.com/CycloneDX/specification]
+
+書けるもの
+ README は、SBOM、SaaSBOM、HBOM、ML-BOM、CBOM、MBOM、OBOM、VDR、VEX、CDXA を挙げているです。
+  1つの形式で、部品・サービス・機械学習のモデル・暗号・脆弱性の情報まで書き分けるつもりの標準だと読んだです。
+  出典: [CycloneDX/specification https://github.com/CycloneDX/specification]
+ オブジェクトモデルの主な部分は、metadata、components、services、dependencies、compositions、vulnerabilities です。
+  ほかに、作る手順の formulation、注釈と署名の annotations、標準への適合を書く declarations などがあるです。
+  出典: [CycloneDX Specification Overview https://cyclonedx.org/specification/overview/]
+ 形式は JSON、XML、Protocol Buffers の3つです。
+  JSON と XML には、IANA に登録されたメディアタイプがあるです。
+  出典: [CycloneDX Specification Overview https://cyclonedx.org/specification/overview/]
+
+登場背景
+ 最初の試作は2017年5月1日に公開され、1.0 は2018年3月26日に出たです。
+  出典: [CycloneDX/specification https://github.com/CycloneDX/specification]
+ 版ごとに、書ける範囲を少しずつ広げてきたです。
+  1.0 で Package URL を入れ、1.2(2020年5月)で SWID とサービスを足したです。
+  1.4(2022年1月)で VDR と VEX、1.5(2023年6月)で AI の透明性とデータを足したです。
+  1.6(2024年4月)で、耐量子暗号に向けた暗号の資産と、attestation を足したです。
+  1.7(2025年10月)で、引用と特許を足したです。
+  出典: [CycloneDX History https://cyclonedx.org/about/history/]
+ Ecma の TC54 は2023年12月にでき、2024年6月に CycloneDX 1.6 が ECMA-424 の第1版になったです。
+  出典: [CycloneDX History https://cyclonedx.org/about/history/]
+ ECMA-424 の第2版は2025年12月の日付で、CycloneDX 1.7 の仕様を定めているです。
+  出典: [ECMA-424 https://ecma-international.org/publications-and-standards/standards/ecma-424/]
+ だれが、どんなきっかけで始めたのかは、読んだ公式のページに書かれておらず、わからないです。
+
+似た概念との違い
+ SPDX も SBOM の情報を伝える標準で、Linux Foundation が受け持っているです。
+  始まりは2010年2月の「Package Facts」で、2021年8月に ISO/IEC 5962 として出たです。
+  最新は SPDX 3.0.0(2024年4月)だと書かれているです。
+  出典: [SPDX Overview https://spdx.dev/about/overview/]
+ SPDX は ISO/IEC、CycloneDX は Ecma……と、国際標準になった道すじが違うです。
+  中身のくわしい違いは、SPDX を掘るときに確かめるので、まだ分からないです。
+ SBOM は、記録の種類の名前です。
+  CycloneDX は、その記録を書くための形式の1つです……ここを混ぜないようにしたいです。
+ CBOM は、CycloneDX の中で暗号の資産を書く使い方の名前で、1.6 から仕様に入ったです。
+
+出会った記事
+ 2026年12月6日の日記(cryptographic bill of materials を掘ったときに出会ったです)
+
+関連
+ [Software Bill of Materials] [cryptographic bill of materials] [Executive Order 14412] [OSV]
