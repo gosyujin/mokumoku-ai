@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:07:15.726Z",
+  "updatedAt": "2026-12-06T22:37:16.068Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,24 +17,6 @@
       "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
       "published": "2026-12-06T15:58:21.000Z",
       "foundAt": "2026-12-06T14:07:24.166Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
-      "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
-      "published": "2026-12-03T15:34:06.000Z",
-      "foundAt": "2026-12-03T22:07:16.856Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-      "published": "2026-12-03T15:29:28.000Z",
-      "foundAt": "2026-12-03T22:07:16.856Z",
       "offered": true
     },
     {
@@ -72,6 +54,16 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "世界中の古書店に殺到する「大量注文」 店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
+      "url": "https://courrier.jp/news/archives/467623/",
+      "published": "2026-12-05T10:55:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T22:37:16.068Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
