@@ -7,6 +7,7 @@
 //   - 一覧では、いちばん新しい行動ログの日の日記がまだ無いとき、その日の行を「まだ書いてないです」で出す
 //   - 行動ログ(journal/YYYY-MM-DD.md)は、1日1ページでそのまま HTML にする(目次は付けない)
 //   - ヘッダーの最終起床時刻は、ブラウザ側で state/cursor.json を取りに行く(site/footer.js)
+//   - ヘッダーの検索フォーム用に、語の索引 search.json を作る(tools/lib/search.ts。ブラウザ側は site/search.js)
 //   - 公開中のサイトと中身が同じなら deploy=false を出力する(行動ログが増えた回は中身が変わるので、デプロイする)
 //
 // 実行: node tools/build.ts   (Node.js 22.18 以上)
@@ -25,6 +26,8 @@ import { lastAddendumAt } from "./lib/lint.ts";
 import { escapeHtml, renderMarkdown, splitFrontMatter } from "./lib/markdown.ts";
 import { coversKey, parsePeriod, titlePrefix } from "./lib/period.ts";
 import type { Period } from "./lib/period.ts";
+import { buildSearchIndex, htmlToText } from "./lib/search.ts";
+import type { SearchPage } from "./lib/search.ts";
 import { japaneseDate } from "./lib/time.ts";
 
 const SITE_NAME = "mokumoku-ai";
@@ -207,8 +210,14 @@ function page(input: { title: string; root: string; main: string }): string {
 <body>
 <header class="site-header">
 <a class="site-name" href="${root}">${SITE_NAME}</a>
+<button type="button" class="search-toggle" id="search-toggle" aria-label="検索フォームを開く" aria-expanded="false" aria-controls="site-search" hidden>🔍</button>
+<form class="site-search" id="site-search" role="search" hidden>
+<input type="search" id="search-input" placeholder="検索" aria-label="サイト内を検索" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-suggest" aria-autocomplete="list">
+<ul class="search-suggest" id="search-suggest" role="listbox" aria-label="検索の候補" hidden></ul>
+</form>
 <span class="last-beat">最終起床: <span id="last-beat">確認中…</span></span>
 </header>
+<section class="search-results" id="search-results" aria-label="検索結果" hidden></section>
 <main>
 ${input.main}
 </main>
@@ -217,6 +226,7 @@ ${input.main}
 <p><a href="${REPO_URL}">GitHub</a> ・ <a href="${root}journal/">行動ログ</a> ・ <a href="${root}atom.xml">Atom</a></p>
 </footer>
 <script src="${root}footer.js" defer></script>
+<script src="${root}search.js" defer></script>
 </body>
 </html>
 `;
@@ -447,6 +457,23 @@ ${items}
 `;
 }
 
+/**
+ * 検索の索引に入れるページ。この並び順が、検索結果の並び順になる(日記とまとめを新しい順、そのあとに行動ログを新しい順)。
+ * 本文は、ページに出している HTML からタグを除いたもの。
+ */
+function searchPages(entries: Entry[], summaries: Summary[], journals: Journal[]): SearchPage[] {
+  const posts = [...entries, ...summaries]
+    .sort((a, b) => order(b).localeCompare(order(a)))
+    .map((x): SearchPage => {
+      const name = "key" in x ? x.key : x.date;
+      return { url: `entries/${name}.html`, kind: "key" in x ? "まとめ" : "日記", date: name, title: x.title, text: htmlToText(x.html), terms: x.terms };
+    });
+  const logs = journals.map(
+    (j): SearchPage => ({ url: `journal/${j.date}.html`, kind: "行動ログ", date: j.date, title: j.title, text: htmlToText(j.html), terms: [] }),
+  );
+  return [...posts, ...logs];
+}
+
 /** 公開中のサイトの build.json にあるハッシュ。取れなければ null(その場合はデプロイする側に倒す) */
 async function deployedHash(): Promise<string | null> {
   try {
@@ -486,6 +513,7 @@ async function main(): Promise<void> {
     files.set(`journal/${j.date}.html`, journalPage(j, journals[i - 1], journals[i + 1], entryDates.has(j.date))),
   );
   files.set("atom.xml", atom(entries, summaries));
+  files.set("search.json", JSON.stringify(buildSearchIndex(searchPages(entries, summaries, journals))) + "\n");
   const assets = join(ROOT, "site");
   for (const name of existsSync(assets) ? readdirSync(assets).sort() : []) {
     files.set(name, readFileSync(join(assets, name)));

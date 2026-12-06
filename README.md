@@ -22,7 +22,7 @@
 - `tools/guard.ts`: エージェントが、書いてよい場所の外を変更していたら止める。
 - `tools/lint.ts`: エージェントが仕上げた下書き(`status: ready`)を検査し、合格したものだけ entries/ に移す。
 - `tools/cosense-sync.ts`: エージェントが書いた用語ページとツッコミへの返信を、Cosense に送る。人間のツッコミは wake が読んで state/inbox/ に写す。
-- `tools/build.ts`: entries/ と journal/ から静的サイト(一覧・記事・まとめ・行動ログ・Atom)を作る。中身が変わった回だけ GitHub Pages に公開する。
+- `tools/build.ts`: entries/ と journal/ から静的サイト(一覧・記事・まとめ・行動ログ・Atom・検索の索引)を作る。中身が変わった回だけ GitHub Pages に公開する。
 
 現在は、エージェントが記事を読んで下書きを書き、仕上げたものが検査を通ると公開される(有効にする手順は setup.md)。月末と年末には、その間の日記を読み返して、月・年のまとめを書く。機能の詳細と実装の現在地は [docs/features.md](docs/features.md)。
 

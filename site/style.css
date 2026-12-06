@@ -55,10 +55,14 @@ a {
   margin-left: auto;
 }
 
-/* スマホ幅でも、サイト名と最終起床を1行に収める */
+/* スマホ幅でも、サイト名・🔍・最終起床を1行に収める(最終起床の年は隠す) */
 @media (max-width: 480px) {
   .site-header {
-    gap: 0.25rem 0.75rem;
+    gap: 0.25rem 0.5rem;
+  }
+
+  .beat-year {
+    display: none;
   }
 
   .site-header .site-name {
@@ -69,6 +73,160 @@ a {
     font-size: 0.78rem;
     white-space: nowrap;
   }
+}
+
+/* ヘッダーの検索フォーム(動きは search.js)。JavaScript が動かないときは hidden のまま出さない */
+[hidden] {
+  display: none !important;
+}
+
+.site-search {
+  position: relative;
+  flex: 0 1 13rem;
+  min-width: 0;
+}
+
+.site-search input {
+  width: 100%;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.site-search input:focus-visible,
+.search-toggle:focus-visible,
+.search-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* 🔍 のボタン。広い画面では出さず、フォームをそのまま置く。余白と負のマージンで、幅を変えずに押せる範囲を広げる */
+.search-toggle {
+  display: none;
+  margin: -0.5rem -0.35rem;
+  padding: 0.5rem 0.35rem;
+  border: 0;
+  background: none;
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* 候補(サジェスト)。入力欄の下に重ねて出す。タイトルが長いので、入力欄より広げる */
+.search-suggest {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 10;
+  width: max(100%, 20rem);
+  max-height: 60vh;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.14);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.search-suggest li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+}
+
+.search-suggest li:hover,
+.search-suggest li[aria-selected="true"] {
+  background: var(--note-bg);
+}
+
+.option-note {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+/* 狭い画面では 🔍 だけを出し、押したらフォームをヘッダーの2行目に広げる */
+@media (max-width: 640px) {
+  .search-toggle {
+    display: inline-block;
+  }
+
+  .site-search {
+    display: none;
+  }
+
+  .search-open .site-search {
+    display: block;
+    order: 1;
+    flex: 1 0 100%;
+  }
+
+  /* 16px より小さいと、iOS は入力欄に触れたときに画面を拡大する */
+  .site-search input {
+    padding: 0.4rem 0.7rem;
+    font-size: 1rem;
+  }
+
+  .search-suggest {
+    width: 100%;
+  }
+}
+
+/* 検索結果。入力がある間、本文(main)の代わりに出す */
+.search-results {
+  padding: 1.5rem 0 2.5rem;
+}
+
+.search-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.search-close {
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.search-status,
+.search-kind,
+.search-match {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.search-kind {
+  margin-left: 0.5rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.search-match {
+  display: block;
+  font-size: 0.8rem;
 }
 
 .site-name {
