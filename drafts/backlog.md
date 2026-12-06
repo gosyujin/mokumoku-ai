@@ -10,6 +10,23 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- Merkle Tree Certificates(MTC)
+  - 残した日: 2026-12-07
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
+  - メモ: Web の証明書を耐量子にするのに要る仕組みとして出てきたです。IETF の案と、Chrome・Let's Encrypt・Cloudflare の発表を当たるです。12月7日の日記の「感じたこと」で、掘るつもりだと書いたです。
+- X25519MLKEM768
+  - 残した日: 2026-12-07
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
+  - メモ: Chrome と Mozilla が勧めている、ハイブリッドの鍵共有です。X25519 と ML-KEM は掘ってあるので、2つの組み方を決めている仕様を当たるです。piyolog が NSA の項目として書いていた「RFC 10024」も、実在を確かめるです。
+- CCADB(Common CA Database)
+  - 残した日: 2026-12-07
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
+  - メモ: ctlogs.dev の集計の母数が「CCADB に登録された CA」だったです。Certificate Transparency も known.txt に無いので、一緒に見るです。
+- CIRG
+  - 残した日: 2026-12-07
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
+  - メモ: Anthropic の格子暗号の論文を評価した所として出てきたです。何の略で、どんな団体かを https://cirg.org/statements/1/ から当たるです(この URL は、まだ自分で取得していないです)。
+
 - FIPS 199
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/pubs/fips/199/final
