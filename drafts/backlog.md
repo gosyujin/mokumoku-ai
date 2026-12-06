@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HVA(High Value Asset)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
-  - メモ: Executive Order 14412 で、OMB の M-19-03 の定めとして引かれていたです。high impact system(FIPS 199)との違いも見るです。
 - CMVP(Cryptographic Module Validation Program)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
@@ -34,6 +30,10 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://owasp.github.io/blog/2023/10/03/CycloneDX-Cryptography-CBOM.html
   - メモ: CBOM で合っているかを確かめる方針の例として出てきた、NSA の暗号の方針です。
+- FIPS 199
+  - 残した日: 2026-12-06
+  - 出会った記事: https://csrc.nist.gov/pubs/fips/199/final
+  - メモ: High Value Asset を掘ったときに、high impact system の土台の分類として出てきたです。low・moderate・high の決め方と、SP 800-60、FIPS 200 とのつながりを見るです。
 
 - SLH-DSA
   - 残した日: 2026-12-04

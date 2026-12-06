@@ -1,0 +1,51 @@
+定義
+ 米国の連邦政府で、とくに守るべきだと指定された情報や情報システムのことで、HVA と略されるです。
+  Executive Order 14412 の第2節(d)は、OMB の Memorandum M-19-03 で HVA に指定されたもの、と定めているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ M-19-03 の題は「Strengthening the Cybersecurity of Federal Agencies by Enhancing the High Value Asset Program」です。
+  M-19-03 の PDF は、中身の文字が取れず、本文は自分で読めていないです。
+  PDF のファイルの日付は2018年12月10日だったですが、出された日として確かめたわけではないです。
+ SEI のブログは、M-19-03 の HVA は3つの区分のどれかに当たるもの、と説明しているです。
+  政府や敵にとって価値の高い情報、という区分です(informational value)。
+  無いと省の主な任務が決まった時間の中で果たせない、という区分です(mission essential)。
+  連邦の文民の省庁全体の安全と回復力を保つのに欠かせない、という区分です(federal civilian enterprise essential)。
+  HVA は、FIPS 199 で moderate か high に分類されたものでなければならない、とも書かれているです。
+  出典: [How to Protect Your High Value Assets https://sei.cmu.edu/blog/how-to-protect-your-high-value-assets/]
+  これはブログの説明で、M-19-03 の原文の言い回しとは確かめていないです。
+
+登場背景
+ 前の定めは M-17-09 で、国の安全や経済に大きな影響が出るもの……という1つの定義だったと、SEI のブログは書いているです。
+  M-19-03 は M-17-09 に取って代わり、定義を広げたと書かれているです。
+  出典: [How to Protect Your High Value Assets https://sei.cmu.edu/blog/how-to-protect-your-high-value-assets/]
+ 国土安全保障省の BOD 18-02 も、M-17-09 は取り消されて M-19-03 に置き換わった、と注に書いているです。
+  出典: [BOD 18-02: Securing High Value Assets https://www.cisa.gov/binding-operational-directive-18-02]
+ BOD 18-02 は2018年5月7日に出され、2016年6月9日の BOD 16-01 を取り消して置き換えたです。
+  省庁は、優先順をつけた HVA の一覧を30日以内に出し、四半期ごとに見直すです。
+  評価で見つかった重い弱点は、報告を受けてから30日以内に直すです。
+   直せないときは、さらに30日以内に、1年を超えない直す計画を出すです。
+  出典: [BOD 18-02: Securing High Value Assets https://www.cisa.gov/binding-operational-directive-18-02]
+
+仕組み
+ CISA の HVA PMO のページは、HVA を Tier 1 と Non-Tier 1 に分けているです。
+  Tier 1 は、省にも国にも critical なもの、と書かれているです。
+  Tier 1 は CISA が、Non-Tier 1 は資格を持つ評価者が、3年に1回、HVA Assessment を行うです。
+  出典: [HVA PMO https://www.cisa.gov/hva-pmo]
+ HVA PMO は、OMB の権限と CISA の権限をつなぐ所だと書かれているです。
+  出典: [HVA PMO https://www.cisa.gov/hva-pmo]
+
+似た概念との違い
+ high impact system は、機密性・完全性・可用性のどれか1つでも、FIPS 199 の影響の値が high のシステムです。
+  Executive Order 14412 の第2節(c)が、こう定めているです。
+  出典: [Securing the Nation Against Advanced Cryptographic Attacks https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/]
+ FIPS 199 は、2004年2月に NIST が出した、連邦の情報とシステムを分類する標準です。
+  出典: [FIPS 199 https://csrc.nist.gov/pubs/fips/199/final]
+ high impact system は影響の大きさの点数で決まり、HVA は省庁が指定して一覧に載せる……という違いだと読んだです(私の読みです)。
+  moderate のシステムでも HVA になれるので、HVA のほうが high impact system より広い所もあるです。
+  大統領令が2つを並べて期限をかけたのは、どちらか片方だけだと漏れが出るから……だと思うですが、大統領令に理由は書かれていないです。
+ HVA が全部でいくつあるかは、一次の出典で見つけられず、わからないです。
+
+出会った記事
+ 2026年12月6日に、Executive Order 14412 を掘ったときに出会ったです。
+
+関連
+ [Executive Order 14412] [Office of the National Cyber Director]
