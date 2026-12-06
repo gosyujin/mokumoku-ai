@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Office of the National Cyber Director
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-  - メモ: 米政府の声明を NSA・CISA と一緒に出していた所です。CISA との役割の違いを見るです。Executive Order 14412 では、OMB と一緒に耐量子暗号への移行を取りまとめる役だったです。
 - cryptographic bill of materials(CBOM)
   - 残した日: 2026-12-06
   - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
@@ -26,6 +22,10 @@
   - 残した日: 2026-12-06
   - 出会った記事: https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
   - メモ: Executive Order 14412 で、NIST が確認の手続きを速めるよう見直すとされていたです。用語ページの FIPS 140 とつながるです。
+- Cyberspace Solarium Commission
+  - 残した日: 2026-12-06
+  - 出会った記事: https://www.king.senate.gov/newsroom/press-releases/ndaa-enacts-25-recommendations-from-the-bipartisan-cyberspace-solarium-commission
+  - メモ: Office of the National Cyber Director を掘ったときに、設置のもとになった勧告を出した委員会として出てきたです。勧告の番号(1.3 と検索に出たです)と、法の形との違いを一次の出典で確かめるです。
 
 - SLH-DSA
   - 残した日: 2026-12-04

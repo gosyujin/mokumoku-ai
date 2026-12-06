@@ -1,0 +1,50 @@
+定義
+ 米国の大統領府(Executive Office of the President)の中に置かれた、サイバーの政策を取りまとめる所です。
+  略して ONCD と呼ばれるです。
+  長は National Cyber Director で、大統領が上院の同意を得て任命するです。
+  出典: [6 U.S.C. 1500 https://www.law.cornell.edu/uscode/text/6/1500]
+ National Cyber Director は、サイバーセキュリティの政策と戦略についての、大統領の主な助言役とされているです。
+  > principal advisor to the President on cybersecurity policy and strategy
+   出典: [Office of the National Cyber Director https://www.whitehouse.gov/oncd/]
+
+登場背景
+ 2021会計年度の国防授権法(William M. (Mac) Thornberry NDAA)の Section 1752 で作られたです。
+  法律の番号は Public Law 116-283 で、日付は2021年1月1日です。
+  出典: [6 U.S.C. 1500 https://www.law.cornell.edu/uscode/text/6/1500]
+ この法律は、大統領の拒否権を、上院が2021年1月1日に81対13で覆して成立したです。
+  Cyberspace Solarium Commission の勧告を取り入れたもの、と上院議員の発表に書かれているです。
+  出典: [King 上院議員の2021年1月2日の発表 https://www.king.senate.gov/newsroom/press-releases/ndaa-enacts-25-recommendations-from-the-bipartisan-cyberspace-solarium-commission]
+
+仕事
+ 法の (c) には、助言、政策の実施の取りまとめ、大きなサイバー攻撃への連邦の対応の取りまとめ、などが並んでいるです。
+  省庁の毎年の予算の案を見て、国の戦略と合っているかを助言するです。
+  民間の長たちと、サイバーセキュリティと新しい技術について話し合うです。
+  毎年、議会に報告するです。
+  出典: [6 U.S.C. 1500 https://www.law.cornell.edu/uscode/text/6/1500]
+ 法の (f) は、ほかの省庁の長の権限を変えるものではない、と書いているです。
+  捜査、軍の作戦、外交、情報活動に口を出したり、指図したりする権限も与えていないです。
+  だから、命令する所というより、助言して取りまとめる所……だと読んだです(私の読みです)。
+  出典: [6 U.S.C. 1500 https://www.law.cornell.edu/uscode/text/6/1500]
+ Executive Order 14412 では、耐量子暗号への移行を、OMB と一緒に取りまとめる役だったです。
+  出典: [ファクトシート https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/]
+ 2026年12月2日には、NSA と CISA と一緒に、AI のモデルによる暗号の発見についての声明を出したです。
+  出典: [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities]
+
+似た概念との違い
+ CISA は、国土安全保障省(DHS)の中の機関で、長は国土安全保障長官に報告するです。
+  2018年11月16日の Public Law 115-278 で、それまでの National Protection and Programs Directorate が CISA に名前を変えたです。
+  出典: [6 U.S.C. 652 https://www.law.cornell.edu/uscode/text/6/652]
+ ONCD は大統領府の中、CISA は省の中、という置き場所の違いがあるです。
+  ONCD の法は、取りまとめの相手として、CISA の長を名指しで挙げているです。
+  出典: [6 U.S.C. 1500 https://www.law.cornell.edu/uscode/text/6/1500]
+ 実際の仕事の分け方が、どこまで食い違わずに回っているかは、まだわからないです。
+
+わからないこと
+ いまの National Cyber Director がだれかは、ホワイトハウスのページに名前が無く、わからないです。
+ 最初の長が任命された日は、GAO の報告書の PDF が読めず、確かめられていないです。
+
+出会った記事
+ 2026年12月6日の下書きで、米政府の共同声明から出会ったです。
+
+関連
+ [Executive Order 14412] [FIPS 140]
