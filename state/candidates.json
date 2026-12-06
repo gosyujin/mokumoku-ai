@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:37:17.512Z",
+  "updatedAt": "2026-12-06T00:07:14.446Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
+      "url": "https://alfalfalfa.com/articles/11138062.html",
+      "published": "2026-12-05T15:15:59.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-06T00:07:14.446Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T17:58:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T00:07:14.446Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+      "url": "https://www.47news.jp/15335759.html",
+      "published": "2026-12-05T15:04:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T00:07:14.446Z",
       "offered": true
     },
     {
@@ -563,36 +593,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
       "published": "2026-12-04T11:19:26.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
-      "url": "https://gigazine.net/news/20261204-winhance/",
-      "published": "2026-12-04T14:07:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ 国交省が指針",
-      "url": "https://japan.cnet.com/article/35255842/",
-      "published": "2026-12-04T09:28:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している",
-      "url": "https://togetter.com/li/2778527",
-      "published": "2026-12-04T08:05:21.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     }

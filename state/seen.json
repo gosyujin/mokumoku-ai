@@ -94,18 +94,21 @@
       "seen": [
         "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
         "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-        "https://tech.speee.jp/entry/collaborative-requirements-definition",
         "https://speakerdeck.com/clockmaker/261205-ai-slop",
+        "https://tech.speee.jp/entry/collaborative-requirements-definition",
+        "https://alfalfalfa.com/articles/11138062.html",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
         "https://note.com/110416/n/n4bd75dd7586b",
         "https://voluntas.ghost.io/rapid-zstd-rs/",
+        "https://www.47news.jp/15335759.html",
         "https://zenn.dev/karamage/articles/9448158b5e898f",
         "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
-        "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
         "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-        "https://www.dokarefu.com/entry/jikkajimai_shobun",
+        "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
         "https://blog.lai.so/2026-12-05/",
-        "https://qiita.com/naunari/items/654b8456e41fae0727c7",
         "https://togetter.com/li/2778955",
+        "https://www.dokarefu.com/entry/jikkajimai_shobun",
+        "https://qiita.com/naunari/items/654b8456e41fae0727c7",
         "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
         "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
         "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
@@ -118,8 +121,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://pc.watch.impress.co.jp/docs/news/2162097.html",
         "https://japan.zdnet.com/article/35255699/",
-        "https://github.com/openai/mcpfs",
         "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/",
+        "https://github.com/openai/mcpfs",
         "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
         "https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch",
         "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
@@ -588,10 +591,7 @@
         "https://gigazine.net/news/20261130-gmail-send-as-end/",
         "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
         "https://note.com/kawanet/n/n593756d77c7e",
-        "https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html",
-        "https://note.com/leal_impala1812/n/nacc7c05362a2",
-        "https://piyolog.hatenadiary.jp/entry/2026/11/30/113306",
-        "https://hitode909.github.io/appspot/sokuseki-lt/"
+        "https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html"
       ]
     }
   }
