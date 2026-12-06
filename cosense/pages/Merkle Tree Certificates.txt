@@ -1,0 +1,74 @@
+定義
+ 公開のログへの記録を、発行そのものに組み込んだ、新しい形の X.509 証明書です。
+  略して MTC と呼ばれるです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ IETF の PLANTS(PKI, Logs, And Tree Signatures)作業部会の案で、まだ RFC ではないです。
+  2026年12月2日に -09 が出ていて、Standards Track を目指す WG Document です。
+  著者は、Google、Apple、Cloudflare、Geomys の5人です。
+  出典: [datatracker draft-ietf-plants-merkle-tree-certs https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/]
+ 最初の案は、2023年3月10日の draft-davidben-tls-merkle-tree-certs-00 です。
+  出典: [draft-davidben-tls-merkle-tree-certs-00 https://datatracker.ietf.org/doc/draft-davidben-tls-merkle-tree-certs/00/]
+
+仕組み
+ 認証局は、自分が足した項目だけが並ぶ、追記だけのログ(issuance log)を持つです。
+  証明書の中身を1件ずつログに足し、チェックポイントや、最近の項目をまとめた部分木に署名するです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ 認証局は、ログの状態を cosigner に渡し、cosigner は、ログが追記だけかを確かめて連署するです。
+  案は、この流れを「記録することで証明し、その記録を cosigner に確かめてもらう」形として説明しているです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ ログの項目には、公開鍵そのものではなく公開鍵のハッシュが入り、署名も入らないです。
+  だから、耐量子の大きな鍵や署名を使っても、項目は大きくならないです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ 証明書には、2つの形があるです。
+  standalone は、証明書の中身と、部分木に入っていることの証明と、部分木への連署を持つです。
+  landmark-relative は、ブラウザが前もって受け取っている部分木(landmark)に入っていることだけを示す、署名の無い形です。
+   landmark-relative は、発行から少し経ってから使え、新しい状態を持っているブラウザにだけ通じるです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ standalone は、新しいブラウザ、オフラインだったブラウザ、landmark をまだ持たないブラウザへの予備として残るです。
+  出典: [Building a post-quantum certificate authority with Merkle Tree Certificates https://blog.cloudflare.com/pq-ca-with-mtcs/]
+
+登場背景
+ 耐量子の署名は、公開鍵も署名も大きいです。
+  ML-DSA-44 は、公開鍵が 1,312 バイト、署名が 2,420 バイトです。
+  ML-DSA-65 は、公開鍵が 1,952 バイト、署名が 3,309 バイトです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ 今の形のまま耐量子にすると、SCT 2つと末端の証明書の署名だけで、ML-DSA-44 なら 7,260 バイト増えると見積もられているです。
+  ML-DSA-65 なら 9,927 バイトです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ Cloudflare は、今の TLS のハンドシェイクには「署名5つと鍵2つ」があると数えているです。
+  landmark-relative の証明書なら、鍵1つ、署名1つ、1kB 未満の包含証明1つで済む、と書いているです。
+  出典: [Building a post-quantum certificate authority with Merkle Tree Certificates https://blog.cloudflare.com/pq-ca-with-mtcs/]
+
+これまでの動き
+ Cloudflare と Chrome は、2026年に、Chrome Beta 146 の 50% に MTC を出す実験をしたです。
+  どの MTC にも、従来の証明書チェーンを裏づけに付けた、bootstrap CA を使ったです。
+  中央値で、MTC のほうが 9% 速かったと書かれているです。
+  実験は、2026年8月に畳み始めたです。
+  出典: [Building a post-quantum certificate authority with Merkle Tree Certificates https://blog.cloudflare.com/pq-ca-with-mtcs/]
+ Cloudflare は、MTC を発行する公開の認証局を作り、2027年の早い時期に、Chrome の Quantum-resistant Root Store に入ることを目指しているです。
+  Chrome の方針の案では、連署が2つ以上要るです。
+  出典: [Building a post-quantum certificate authority with Merkle Tree Certificates https://blog.cloudflare.com/pq-ca-with-mtcs/]
+ Chrome は2026年12月3日に、Web の耐量子への移行をしきるには MTC による認証が要る、と書いたです。
+  CA と組んで「very early next year」に使えるようにする、とあるです。
+  ほかの主なブラウザの多くも、MTC への対応を発表している、と書かれているです。
+  出典: [Keeping HTTPS connections safe in Chrome https://blog.google/security/keeping-https-connections-safe-in-chrome/]
+
+似た概念との違い
+ Certificate Transparency では、サイトが証明書と一緒に SCT を出し、SCT ごとに署名が1つ増えるです。
+  MTC では、認証局が署名したチェックポイントと部分木が、証明書ごとの SCT の代わりになるです。
+  ログを見張る monitor がいる所は、Certificate Transparency と同じです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ 案は、今の X.509 と Certificate Transparency に「comparable」な安全性を目指すと書いているです。
+  今の PKI を置き換えるのかどうかは、私が読めた範囲には書かれておらず、わからないです。
+
+わからないこと
+ cosigner をだれが務めるのか、どう選ばれるのかは、まだ読めていないです。
+ landmark をブラウザに配る仕組みの細かい所も、わからないです。
+ Let's Encrypt の MTC の発行の計画は、一次の発表をまだ読んでいないです。
+
+出会った記事
+ [AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/06/182337]
+  2026年12月7日の日記で、Chrome が MTC を要るものとして挙げていた、と読んだときに出会ったです。
+
+関連
+ [ML-DSA] [X25519] [Commercial National Security Algorithm Suite 2.0]

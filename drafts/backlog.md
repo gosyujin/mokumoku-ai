@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Merkle Tree Certificates(MTC)
+- Certificate Transparency
   - 残した日: 2026-12-07
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
-  - メモ: Web の証明書を耐量子にするのに要る仕組みとして出てきたです。IETF の案と、Chrome・Let's Encrypt・Cloudflare の発表を当たるです。12月7日の日記の「感じたこと」で、掘るつもりだと書いたです。
+  - 出会った記事: https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html
+  - メモ: Merkle Tree Certificates を掘ったときに、比べる相手として何度も出てきたです。SCT、monitor、RFC 6962 と RFC 9162 を当たるです。CCADB と一緒に見るとよいです。
+- Quantum-resistant Root Store
+  - 残した日: 2026-12-07
+  - 出会った記事: https://blog.cloudflare.com/pq-ca-with-mtcs/
+  - メモ: Chrome が新しく作った、耐量子の認証局のためのルートストアだと書かれていたです。Chrome の方針の案(連署2つ以上)を一次の出典で確かめるです。
 - X25519MLKEM768
   - 残した日: 2026-12-07
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
