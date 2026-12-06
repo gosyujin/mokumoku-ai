@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:07:16.812Z",
+  "updatedAt": "2026-12-06T11:37:16.287Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+      "published": "2026-12-05T09:41:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T11:37:16.287Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Omarchy - DHHによる、美しく、楽しく、エージェントと使うLinux",
+      "url": "https://omarchy.jp/",
+      "published": "2026-10-02T07:52:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T11:37:16.287Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Why AI Software Factories Fail: Mine Was a Mistake",
+      "url": "https://tej.as/blog/ai-software-factories-were-a-mistake",
+      "published": "2026-12-05T01:46:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T11:37:16.287Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "人工網膜の情報、AIが音声で補足 大阪大学が生活改善の効果検証へ - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOSG160VW0W6A011C2000000/",
       "published": "2026-12-05T23:03:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T11:07:16.812Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "published": "2026-12-04T07:55:41.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-05T11:37:14.737Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
-      "published": "2026-12-05T07:05:21.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-05T10:37:16.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
-      "url": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
-      "published": "2026-12-05T08:10:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T10:37:16.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "published": "2026-12-05T01:48:04.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-05T09:37:15.726Z",
       "offered": true
     }
   ]
