@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:04:03.836Z",
+  "updatedAt": "2026-12-06T12:37:19.499Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,56 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "伸びるやつはやってくる - そーだいなるらくがき帳",
+      "url": "https://soudai.hatenablog.com/entry/2026/12/04/124252",
+      "published": "2026-12-05T05:49:32.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-06T12:37:19.499Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita",
+      "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
+      "published": "2026-11-17T04:38:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T12:37:19.499Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI「P=BQP証明」説で量子株・ビットコイン急落、研究者は否定（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f707798eed00754dfbd44bf052ad224fb231179f",
+      "published": "2026-12-05T12:54:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T12:37:19.499Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぞの開発マシンをどうにか活用して散財を正当化したい！ Kernel/VM勉強会@北陸 Part9",
+      "url": "https://speakerdeck.com/orumin/main-d4e82b7e-c045-4e46-8900-5ff86c412145",
+      "published": "2026-12-05T17:38:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T12:37:19.499Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html",
+      "published": "2026-12-05T22:13:09.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T12:37:19.499Z",
       "offered": true
     },
     {
@@ -543,56 +593,6 @@
       "published": "2026-12-05T02:46:35.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-05T12:07:14.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "L・トーバルズ氏、締め切り間際のプルリクエストに激怒--最終的に承諾",
-      "url": "https://japan.zdnet.com/article/35255699/",
-      "published": "2026-12-04T01:16:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T12:07:14.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162041.html",
-      "published": "2026-12-04T12:55:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T12:07:14.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
-      "published": "2026-12-04T03:38:27.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T12:07:14.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
-      "url": "https://note.com/110416/n/n4bd75dd7586b",
-      "published": "2026-12-05T05:38:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-05T11:37:14.737Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
-      "published": "2026-12-04T07:55:41.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-05T11:37:14.737Z",
       "offered": true
     }
   ]
