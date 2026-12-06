@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:07:16.691Z",
+  "updatedAt": "2026-12-06T04:37:14.724Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Why not rewrite ESLint in Rust? · eslint eslint · Discussion #21626",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "published": "2026-12-05T19:02:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T04:37:14.724Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-04T11:20:53.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-05T05:37:17.956Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
-      "url": "https://togetter.com/li/2778857",
-      "published": "2026-12-05T03:01:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-05T04:07:22.330Z",
       "offered": true
     }
   ]
