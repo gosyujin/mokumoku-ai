@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T14:07:24.166Z",
+  "updatedAt": "2026-12-06T22:07:15.726Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+      "published": "2026-12-06T16:01:51.000Z",
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -62,6 +71,116 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
+      "published": "2026-12-06T12:55:01.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "さいきんの文章の書き方や開発方法について",
+      "url": "https://nyosegawa.com/posts/recent-writing-and-development/",
+      "published": "2026-12-06T13:07:19.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "暗号技術を知ろう",
+      "url": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
+      "published": "2026-12-06T08:59:27.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 - Qiita",
+      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9",
+      "published": "2026-12-06T09:13:02.000Z",
+      "bookmarks": 26,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
+      "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+      "published": "2026-12-06T04:59:58.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
+      "url": "https://togetter.com/li/2779472",
+      "published": "2026-12-06T11:55:36.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - sohzm/winedroid: run android apps on web, linux, macOS and windows",
+      "url": "https://github.com/sohzm/winedroid",
+      "published": "2026-12-06T13:34:48.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Duet からできることがややこしい",
+      "url": "https://levelset.space/posts/claude-duet-sessions/",
+      "published": "2026-12-06T14:33:59.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "published": "2026-12-06T00:07:18.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳",
+      "url": "https://gigazine.net/news/20261206-lyra-326m/",
+      "published": "2026-12-06T10:09:17.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-06T22:07:15.726Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and",
+      "url": "https://github.com/microsoft/FreeHand",
+      "published": "2026-12-04T00:36:03.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-06T22:07:15.726Z",
       "offered": true
     },
     {
@@ -472,126 +591,6 @@
       "published": "2026-12-05T22:03:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ",
-      "url": "https://dev.henry.jp/entry/2026/12/04/232918",
-      "published": "2026-12-04T14:40:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
-      "url": "https://alfalfalfa.com/articles/11138062.html",
-      "published": "2026-12-05T15:15:59.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T00:07:14.446Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published": "2026-12-05T17:58:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T00:07:14.446Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
-      "url": "https://www.47news.jp/15335759.html",
-      "published": "2026-12-05T15:04:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T00:07:14.446Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "zstd-rs に性能改善提案をいただいて約 2 倍早くなった",
-      "url": "https://voluntas.ghost.io/rapid-zstd-rs/",
-      "published": "2026-12-05T12:44:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-05T22:37:23.426Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "published": "2026-12-05T13:14:41.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで失敗しがちなHTMLコーディング",
-      "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
-      "published": "2026-12-05T13:17:34.000Z",
-      "bookmarks": 32,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PRレビューのダブルミートプロキシ問題",
-      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-      "published": "2026-12-05T09:21:32.000Z",
-      "bookmarks": 36,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？",
-      "url": "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
-      "published": "2026-12-05T14:11:36.000Z",
-      "bookmarks": 29,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "published": "2026-12-05T18:00:26.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "#28 Rex",
-      "url": "https://blog.lai.so/2026-12-05/",
-      "published": "2026-12-05T12:26:15.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-05T22:07:27.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性",
-      "url": "https://togetter.com/li/2778955",
-      "published": "2026-12-05T08:28:02.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-05T22:07:27.490Z",
       "offered": true
     }
   ]

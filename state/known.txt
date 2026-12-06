@@ -4,6 +4,7 @@ binlog
 Brainpool 曲線
 Calculus of Constructions
 claude -p
+Commercial National Security Algorithm Suite 2.0
 coverage-guided fuzzing
 cryptographic bill of materials
 Cryptographic Module Validation Program
