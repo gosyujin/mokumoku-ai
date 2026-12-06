@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:37:20.062Z",
+  "updatedAt": "2026-12-06T01:07:16.719Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）",
+      "url": "https://109cinemas.net/acrp-maintenance/files/info-leak-2.html",
+      "published": "2026-12-05T09:20:39.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T01:07:16.719Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
       "published": "2026-12-05T22:47:47.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +74,7 @@
       "published": "2026-12-05T22:03:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +84,7 @@
       "published": "2026-12-04T14:40:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T00:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
       "published": "2026-12-04T14:22:56.000Z",
       "bookmarks": 43,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "後藤真希、音声合成ソフト「OИE」の声担当だと公表 11年前の開発秘話が明らかに",
-      "url": "https://kai-you.net/article/97341",
-      "published": "2026-12-04T11:14:32.000Z",
-      "bookmarks": 18,
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     }
