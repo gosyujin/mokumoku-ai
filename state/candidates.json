@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:07:16.719Z",
+  "updatedAt": "2026-12-06T01:37:25.646Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,56 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "published": "2026-12-04T20:34:23.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-06T01:37:25.646Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
+      "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
+      "published": "2026-11-26T09:05:23.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-06T01:37:25.646Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "published": "2026-12-05T20:29:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T01:37:25.646Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始 画面に丸を描いて修正を指示 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5894.html",
+      "published": "2026-12-04T04:04:55.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-06T01:37:25.646Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita",
+      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
+      "published": "2026-12-04T22:54:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T01:37:25.646Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -544,56 +594,6 @@
       "published": "2026-12-04T23:26:59.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-05T01:07:18.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "published": "2026-12-04T13:28:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T01:07:18.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
-      "url": "https://togetter.com/li/2778803",
-      "published": "2026-12-04T22:33:54.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-05T00:37:16.158Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
-      "published": "2026-12-04T11:11:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T23:37:17.341Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Pullfrog",
-      "url": "https://pullfrog.com/",
-      "published": "2025-12-11T00:21:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-04T22:37:16.377Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
-      "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
-      "published": "2026-12-04T14:22:56.000Z",
-      "bookmarks": 43,
-      "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     }
   ]

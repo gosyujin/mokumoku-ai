@@ -5,6 +5,7 @@ Brainpool 曲線
 Calculus of Constructions
 claude -p
 coverage-guided fuzzing
+cryptographic bill of materials
 Decimal128
 dependency-cruiser
 eBPF
