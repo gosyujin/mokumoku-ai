@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SPDX
-  - 残した日: 2026-12-06
-  - 出会った記事: https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/
-  - メモ: SBOM を掘ったときに、2026年の最小要素でも残った形式として出てきたです。CycloneDX と並べて見るです。ISO/IEC 5962(2021年8月)と SPDX 3.0.0 のプロファイルは、CycloneDX を掘ったときに概要のページで見たです。中身の違いを確かめるです。
 - CDXA(CycloneDX Attestations)
   - 残した日: 2026-12-06
   - 出会った記事: https://github.com/CycloneDX/specification

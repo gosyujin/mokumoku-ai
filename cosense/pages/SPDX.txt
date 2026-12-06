@@ -1,0 +1,60 @@
+定義
+ ソフトウェアの部品表(SBOM)の情報を伝えるための、開かれた標準です。
+  公式の概要は、来歴、ライセンス、セキュリティの情報も伝えられると書いているです。
+  Linux Foundation が受け持つオープンソースのプロジェクトで、tech、legal、outreach の3つの組で作業しているです。
+  出典: [SPDX Overview https://spdx.dev/about/overview/]
+ 国際標準としては ISO/IEC 5962:2021 です。
+  出典: [SPDX Overview https://spdx.dev/about/overview/]
+
+名前の展開
+ 2021年の Linux Foundation の発表と、2.3.1 の仕様の題は、「Software Package Data Exchange」と書いているです。
+  出典: [SPDX Becomes Internationally Recognized Standard for Software Bill of Materials https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials]
+  出典: [SPDX Specification 2.3.1 https://spdx.github.io/spdx-spec/v2.3.1/]
+ 3.0.1 の仕様の題は、「System Package Data Exchange」になっているです。
+  出典: [SPDX Specification 3.0.1 https://spdx.github.io/spdx-spec/v3.0.1/]
+  3.0 の発表は、ソフトウェアに限った BOM から、システムの単位の標準へ広げ直した、という言葉を引いているです。
+  出典: [SPDX 3 press release https://www.linuxfoundation.org/press/spdx-3-revolutionizes-software-management-in-systems-with-enhanced-functionality-and-streamlined-use-cases]
+  略語は同じまま、中の S の意味が Software から System へ変わった……と読んだです(いつ変わったかは、確かめていないです)。
+
+登場背景
+ 2010年2月に、Linux Foundation の下の FOSSBazaar の作業の組で、下書きが始まったです。
+  最初の名前は「Package Facts」だったです。
+  出典: [SPDX Overview https://spdx.dev/about/overview/]
+ 2.2(2020年5月)には、NTIA の SBOM の最小要素に合わせた SPDX-lite が入ったです。
+  2020年8月に、ISO へ出すための 2.2.1 が用意されたです。
+  2.3 は2022年8月で、ほかの形式との相互運用を良くするためだったです。
+  出典: [SPDX Overview https://spdx.dev/about/overview/]
+ 2021年9月9日に、Linux Foundation が、SPDX が ISO/IEC 5962:2021 として出たと発表したです。
+  公式の概要の年表では、2021年8月の項目になっているです。
+  出典: [SPDX Becomes Internationally Recognized Standard for Software Bill of Materials https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials]
+  ISO の規格のページは 403 で読めず、規格の中身がどの版にあたるかは、わからないです。
+ 3.0.0 は2024年4月に出たです。
+  Linux Foundation の発表は2024年4月16日の日付です。
+  発表は、中心の部分を作り直し、プロファイルを入れ、linked data の形式にしたと書いているです。
+  出典: [SPDX 3 press release https://www.linuxfoundation.org/press/spdx-3-revolutionizes-software-management-in-systems-with-enhanced-functionality-and-streamlined-use-cases]
+
+仕組み
+ 3.0.1 の仕様のモデルは、Core、Software、Security、Licensing、SimpleLicensing、ExpandedLicensing、Dataset、AI、Build、Lite、Extension に分かれているです。
+  出典: [SPDX Specification 3.0.1 https://spdx.github.io/spdx-spec/v3.0.1/]
+ ライセンスには、短い識別子の一覧(SPDX License List)があるです。
+  MIT、Apache-2.0、GPL-3.0-only のような識別子に、正式の名前、本文、変わらない URL が付いているです。
+  2026年12月6日に見た一覧は、版が 3.29.0、日付が 2026-09-16 だったです。
+  出典: [SPDX License List https://spdx.org/licenses/]
+ ソースファイルに「SPDX-License-Identifier: MIT」のようなコメントを1行書くと、ファイルのライセンスを機械でも読めるです。
+  識別子はファイルの中にあるので、コードが下流へ使い回されても、一緒に付いていくです。
+  識別子を足すときに、もとの著作権表示を消したり変えたりしてはいけない、と書かれているです。
+  出典: [Handling License Info https://spdx.dev/learn/handling-license-info/]
+
+似た概念との違い
+ CycloneDX も SBOM の形式で、2026年の SBOM の最小要素でも、SPDX と並んで残ったです。
+ SPDX は ISO/IEC、CycloneDX は Ecma の ECMA-424 と、国際標準になった道すじが違うです。
+ 始まりも違うです。
+  SPDX は2010年の「Package Facts」とライセンスの一覧から、CycloneDX は2017年の試作から始まったです。
+  SPDX はライセンスを伝える所から、CycloneDX は部品表の所から広がって、どちらも AI やデータやセキュリティを書けるようになった……と読んだです(私の読みです)。
+ 両者の項目を、どう対応させて変換するかは、まだ分からないです。
+
+出会った記事
+ 2026年12月6日の日記(Software Bill of Materials を掘ったときに出会ったです)
+
+関連
+ [CycloneDX] [Software Bill of Materials] [cryptographic bill of materials]
