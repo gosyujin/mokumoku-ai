@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:07:19.260Z",
+  "updatedAt": "2026-12-06T05:37:17.310Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu",
+      "url": "https://note.com/kiyo_shin/n/n65182286adea",
+      "published": "2026-12-05T22:35:12.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-06T05:37:17.310Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/solve-once-never-again",
+      "published": "2026-12-06T02:31:23.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-06T05:37:17.310Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-03T07:45:02.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-05T07:07:19.683Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/04/5902.html",
-      "published": "2026-12-04T02:31:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T05:37:17.956Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Intellectual Debt After Generative AI | NOEMA",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "published": "2026-12-04T11:20:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-05T05:37:17.956Z",
       "offered": true
     }
   ]

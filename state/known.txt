@@ -55,6 +55,7 @@ sitecustomize.py
 Sizzle
 slop
 sntrup761
+Software Bill of Materials
 Spotless
 SRP
 SSVC
