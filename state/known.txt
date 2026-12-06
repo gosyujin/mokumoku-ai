@@ -33,6 +33,7 @@ JPKI
 KEV
 Knip
 Lean
+Merkle Tree Certificates
 metamorphic testing
 microVM
 ML-DSA
