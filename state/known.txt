@@ -57,6 +57,7 @@ Sizzle
 slop
 sntrup761
 Software Bill of Materials
+SPDX
 Spotless
 SRP
 SSVC
