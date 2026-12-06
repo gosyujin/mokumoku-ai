@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:37:16.520Z",
+  "updatedAt": "2026-12-06T04:07:16.691Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
+      "url": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
+      "published": "2026-12-06T02:01:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T04:07:16.691Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年版 PDE（Personal Development Environment）のすすめ:私こそが工場長だぞ - じゃあ、おうちで学べる",
+      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721",
+      "published": "2026-12-04T14:52:02.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-06T04:07:16.691Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
       "published": "2026-12-06T02:19:20.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T03:37:16.520Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-06T03:11:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T03:37:16.520Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-05T03:01:22.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-05T04:07:22.330Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - murasamelabo/how-ad-works: How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
-      "url": "https://github.com/murasamelabo/how-ad-works",
-      "published": "2026-12-04T22:07:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-05T03:37:20.333Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "英閣僚、予備の銀行口座開設を国民に推奨 金融機関へのサイバー攻撃に備え - BBCニュース",
-      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo",
-      "published": "2026-12-04T10:13:30.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-05T03:07:16.524Z",
       "offered": true
     }
   ]
