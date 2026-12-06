@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:07:14.446Z",
+  "updatedAt": "2026-12-06T00:37:20.062Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-05T22:47:47.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-06T00:37:20.062Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Larry WallをYAPCに招いてきた | Makoto Nozaki [blogs.perl.org]",
+      "url": "https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html",
+      "published": "2026-12-05T22:03:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T00:37:20.062Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ",
+      "url": "https://dev.henry.jp/entry/2026/12/04/232918",
+      "published": "2026-12-04T14:40:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-06T00:37:20.062Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "url": "https://kai-you.net/article/97341",
       "published": "2026-12-04T11:14:32.000Z",
       "bookmarks": 18,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog",
-      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
-      "published": "2026-12-04T12:31:36.000Z",
-      "bookmarks": 41,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い",
-      "url": "https://togetter.com/li/2778673",
-      "published": "2026-12-04T17:13:48.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-04T22:07:14.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
-      "published": "2026-12-04T11:19:26.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
     }
