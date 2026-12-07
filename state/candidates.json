@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:37:18.848Z",
+  "updatedAt": "2026-12-07T23:07:28.298Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GoogleとMozillaが楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針を表明",
+      "url": "https://gigazine.net/news/20261207-google-mozilla-p-256/",
+      "published": "2026-12-07T14:02:50.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T23:07:28.298Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162361.html",
+      "published": "2026-12-07T02:22:52.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T23:07:28.298Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88069",
+      "published": "2026-12-07T19:11:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T23:07:28.298Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/security/2160979.html",
+      "published": "2026-12-07T21:05:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T23:07:28.298Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "楽天、ダークウェブへの情報漏えい報道に「現時点で関連性は確認されていない」",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2162648.html",
       "published": "2026-12-07T14:01:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T22:37:18.848Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +104,7 @@
       "published": "2026-12-07T14:02:26.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T22:37:18.848Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-07T05:42:30.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T10:07:16.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
-      "published": "2026-12-07T06:59:21.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-07T09:07:18.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Omarchy Tokyo Nightとリアルタイム翻訳字幕の裏側 - OPTiM TECH BLOG",
-      "url": "https://tech-blog.optim.co.jp/entry/2026/11/10/100000",
-      "published": "2026-11-16T16:32:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T09:07:18.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った - Qiita",
-      "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
-      "published": "2026-12-06T23:14:56.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-07T08:37:16.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "skills/skills/frontend-design/SKILL.md at main · anthropics/skills",
-      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
-      "published": "2026-06-16T14:46:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T08:37:16.449Z",
       "offered": true
     }
   ]
