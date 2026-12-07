@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:07:17.163Z",
+  "updatedAt": "2026-12-07T11:37:23.607Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,36 @@
       "published": "2026-12-04T18:29:43.000Z",
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい",
+      "url": "https://togetter.com/li/2779909",
+      "published": "2026-12-07T11:14:33.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T11:37:23.607Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ルート検索APIを比較したら意外な結果になった - Sweet Escape",
+      "url": "https://www.keisuke69.net/entry/2026/12/06/162108",
+      "published": "2026-12-07T02:27:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-07T11:37:23.607Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "published": "2026-12-07T06:33:00.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T11:37:23.607Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "published": "2026-12-06T22:03:03.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-07T00:37:14.878Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-      "published": "2026-12-04T15:20:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T00:37:14.878Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと | ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/android-malware-pre-installed/",
-      "published": "2026-12-06T13:18:55.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T00:07:14.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Raspberry Pi の上でマルチベンダーな検証ネットワークを作る（アドベントカレンダー2026/12/5） - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-advent-day5-clab-on-raspi/entry",
-      "published": "2026-12-04T23:04:11.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T00:07:14.939Z",
       "offered": true
     }
   ]
