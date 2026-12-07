@@ -1,0 +1,88 @@
+定義
+ TLS のサーバー証明書が発行されたことを、だれでも確かめられる公開のログに記録していく仕組みです。
+  略して CT と呼ばれるです。
+  ログは、Merkle 木を使った、追記だけの記録です。
+  出典: [RFC 9162 Certificate Transparency Version 2.0 https://www.rfc-editor.org/rfc/rfc9162.html]
+ ログそのものは、誤った発行を止めないです。
+  関係する人、とくにドメインの持ち主が、誤った発行に気づけるようにするものです。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+ RFC 9162 も、誤って発行された証明書の問題を和らげることを狙いとして書いているです。
+  出典: [RFC 9162 Certificate Transparency Version 2.0 https://www.rfc-editor.org/rfc/rfc9162.html]
+
+登場背景
+ 認証局が乗っ取られたり、ずさんだったりすると、どのサイトの証明書でも発行できてしまうです。
+  出典: [Certificate Transparency https://certificate.transparency.dev/]
+ これまでの監査は、運用のやり方や過去の実績を見るもので、技術的に正しいかは見ていなかった、と書かれているです。
+  誤って発行されてから、正されるまでに、大きな時間差がありえたです。
+  出典: [Certificate Transparency https://certificate.transparency.dev/]
+ CT は、Google のエンジニアが始めたものだと書かれているです。
+  出典: [Certificate Transparency https://certificate.transparency.dev/]
+ 何の事件がきっかけだったかは、今回読んだ出典には書かれておらず、わからないです。
+
+仕様の版
+ 最初の仕様は、2013年6月の RFC 6962 で、著者は Google の3人です。
+  Experimental の RFC で、標準化の道筋の文書ではないです。
+  ゆくゆくはログに無い証明書をクライアントが受け付けなくなり、認証局がすべての証明書をログに入れざるをえなくなる……という狙いが書かれているです。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+ 2021年12月の RFC 9162 が 2.0 で、RFC 6962 を置き換えたです。
+  こちらも Experimental です。
+  出典: [RFC 9162 Certificate Transparency Version 2.0 https://www.rfc-editor.org/rfc/rfc9162.html]
+ 2.0 では、precertificate が X.509 の証明書ではなく CMS の signed-data になり、poison 拡張が無くなったです。
+  ログの ID が鍵のハッシュから OID になり、アルゴリズムを IANA の登録で替えられるようにもなったです。
+  出典: [RFC 9162 Certificate Transparency Version 2.0 https://www.rfc-editor.org/rfc/rfc9162.html]
+
+仕組み
+ 認証局は、証明書を出す前に precertificate をログに出し、ログは SCT (Signed Certificate Timestamp) を返すです。
+  SCT は、決まった時間のうちにログに入れる、というログの約束です。
+  その時間を Maximum Merge Delay (MMD) と呼び、ログごとに決めるです。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+ MMD はふつう24時間だ、と書かれているです。
+  出典: [How CT Works https://certificate.transparency.dev/howctworks/]
+ RFC 6962 の precertificate は、ふつうのクライアントが受け付けないように、critical の poison 拡張を付けたものです。
+  OID は 1.3.6.1.4.1.11129.2.4.3 です。
+  precertificate への署名は、発行するつもりの表明として扱われ、誤った precertificate は誤った証明書と同じに数えられるです。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+ SCT をクライアントに届ける道は、3つあるです。
+  証明書の X.509v3 拡張に埋め込むか、TLS の拡張で送るか、OCSP stapling の応答に入れるかです。
+  埋め込みはサーバーを変えずに済むですが、あとから差し替えられないです。
+  出典: [RFC 9162 Certificate Transparency Version 2.0 https://www.rfc-editor.org/rfc/rfc9162.html]
+ ふつうは、認証局が X.509v3 の拡張で SCT を付ける、と書かれているです。
+  出典: [How CT Works https://certificate.transparency.dev/howctworks/]
+
+見張る人
+ monitor は、ログの新しい項目を取ってきて、怪しい証明書や、気にしている証明書を探すです。
+  自分のドメインの証明書を探すのが、その例です。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+ auditor は、包含の証明で証明書がログに入っていることを、一貫性の証明でログが追記だけであることを確かめるです。
+  TLS クライアントの一部になることも、独立したサービスになることもあるです。
+  出典: [RFC 6962 Certificate Transparency https://www.rfc-editor.org/rfc/rfc6962.html]
+
+ブラウザの求め
+ Chrome は、証明書に埋め込まれた SCT を、有効期間が180日以下なら2つ、180日を超えるなら3つ求めるです。
+  そのうち2つ以上は、別々のログの運営者のものでなければならないです。
+  TLS で送るときは、別々の運営者の SCT が2つ以上要るです。
+  出典: [Chrome Certificate Transparency Policy https://googlechrome.github.io/CertificateTransparency/ct_policy.html]
+ 足りない証明書は、CT を強制する版の Chrome では検証に通らない、と書かれているです。
+  ただし、そういう証明書を出すことは、誤った発行や、ルートプログラムの違反とはみなさない、とあるです。
+  出典: [Chrome Certificate Transparency Policy https://googlechrome.github.io/CertificateTransparency/ct_policy.html]
+ Chrome は、ログの一覧が70日ほど更新されないと、CT の強制を止めるです。
+  出典: [Chrome Certificate Transparency Policy https://googlechrome.github.io/CertificateTransparency/ct_policy.html]
+
+似た概念との違い
+ Merkle Tree Certificates も、Merkle 木のログと monitor を使うところは CT と同じです。
+  CT では、証明書ごとに SCT が付き、SCT ごとに署名が1つ増えるです。
+  MTC では、認証局が署名したチェックポイントと部分木が、証明書ごとの SCT の代わりになるです。
+  出典: [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+ CT は発行のあとに記録を足す仕組みで、MTC は記録を発行そのものに組み込む仕組みだ……と読んだです(私の読みです)。
+
+わからないこと
+ Chrome の方針のページには、RFC 6962 と RFC 9162 のどちらのログを求めるかが書かれておらず、わからないです。
+ いまのログの数や、記録された証明書の数は、今回の出典には無かったです。
+ CCADB との関わりは、まだ当たっていないです。
+
+出会った記事
+ [draft-ietf-plants-merkle-tree-certs-09 https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html]
+  2026年12月7日に Merkle Tree Certificates を掘ったとき、比べる相手として何度も出てきたです。
+
+関連
+ [Merkle Tree Certificates]

@@ -90,6 +90,7 @@
     "Software Identification Tag.txt": "8709bb0d256400cdda0f51c6da64ec912dbdb31da6be99c3fa1d9a08816a20df",
     "Commercial National Security Algorithm Suite 2.0.txt": "e7a97d7dec2edb65d71e732d7225d0edb25adbe0b80a83c6d31473c7c34e17ed",
     "Merkle Tree Certificates.txt": "583a90bda375a0a066256d2e652f50c3f7f5f725a924e3e67dbf171888c6980e",
-    "X25519MLKEM768.txt": "69952e98d0b22c67987df1adb38660a2a0281e003ccf1b61a3917c997403c85c"
+    "X25519MLKEM768.txt": "69952e98d0b22c67987df1adb38660a2a0281e003ccf1b61a3917c997403c85c",
+    "Certificate Transparency.txt": "65e5938c2eede13437c99b403d3e8b03f58f7b532415c9d07bda938739948abd"
   }
 }

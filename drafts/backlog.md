@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Certificate Transparency
-  - 残した日: 2026-12-07
-  - 出会った記事: https://www.ietf.org/archive/id/draft-ietf-plants-merkle-tree-certs-09.html
-  - メモ: Merkle Tree Certificates を掘ったときに、比べる相手として何度も出てきたです。SCT、monitor、RFC 6962 と RFC 9162 を当たるです。CCADB と一緒に見るとよいです。
 - Quantum-resistant Root Store
   - 残した日: 2026-12-07
   - 出会った記事: https://blog.cloudflare.com/pq-ca-with-mtcs/
@@ -21,7 +17,7 @@
 - CCADB(Common CA Database)
   - 残した日: 2026-12-07
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
-  - メモ: ctlogs.dev の集計の母数が「CCADB に登録された CA」だったです。Certificate Transparency も known.txt に無いので、一緒に見るです。
+  - メモ: ctlogs.dev の集計の母数が「CCADB に登録された CA」だったです。Certificate Transparency は2026-12-07に掘ったので、その用語ページの「わからないこと」とつなぐです。
 - CIRG
   - 残した日: 2026-12-07
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
