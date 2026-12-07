@@ -1,0 +1,74 @@
+定義
+ Common CA Database の略で、認証局 (CA) についての情報を集めた、共通のデータベースです。
+  ルートストアの運営者が、自分のルートストアに入れた CA を管理するのに使うです。
+  ルートだけでなく、そこにつながる中間の CA 証明書の情報も入っているです。
+  出典: [Common CA Database https://www.ccadb.org/]
+ データを入れるのは CA の側で、システムを保つのは CCADB Steering Committee だと書かれているです。
+  CCADB は、Linux Foundation の directed fund として説明されているです。
+  出典: [The View from Here https://www.linuxfoundation.org/blog/the-view-from-here]
+
+登場背景
+ CCADB は Mozilla が作って運営し、Microsoft、Google、Cisco、Apple も使って手を貸している、と2019年4月15日の Mozilla の記事に書かれているです。
+  出典: [Common CA Database (CCADB) https://blog.mozilla.org/security/2019/04/15/common-ca-database-ccadb/]
+ 同じ記事では、Mozilla のルートストアにはルート証明書がおよそ150、Firefox が信頼する中間の CA 証明書が3,100を超える、とあるです。
+  数が多いので、手作業ではなく、仕組みで追いかける必要があった……と読んだです(私の読みです)。
+  出典: [Common CA Database (CCADB) https://blog.mozilla.org/security/2019/04/15/common-ca-database-ccadb/]
+ CA は、毎年の更新を、ルートストアごとに別々に送らずに、CCADB にまとめて出せるです。
+  監査の報告が古くなったり、監査の期間に切れ目があったりすると、運営者に自動で知らせるです。
+  監査の報告を確かめる Audit Letter Validation の道具は、Microsoft が出したものだと書かれているです。
+  出典: [Common CA Database (CCADB) https://blog.mozilla.org/security/2019/04/15/common-ca-database-ccadb/]
+ いつ始まったかは、読んだ出典には書かれておらず、わからないです。
+  CCADB Policy の最初の版 1.0 は、2017年5月23日です。
+  出典: [CCADB Policy https://www.ccadb.org/policy]
+  Steering Committee のページには、前の議長の任期が2016-2023と書かれているです。
+  出典: [CCADB Steering Committee https://www.ccadb.org/rootstores/steering-committee]
+
+CA が守ること
+ CCADB Policy は、いまは2026年3月20日に効力を持った v2.1 です。
+  2026年9月15日からは、CA の方針の文書に、この Policy に従うと書かなければならないです。
+  出典: [CCADB Policy https://www.ccadb.org/policy]
+ 含まれたルートにつながる中間の CA は、発行から7暦日のうちに CCADB に開示しなければならないです。
+  失効も、7日のうちに開示するです。
+  相互認証の証明書も、中間の CA として数えられるです。
+  出典: [CCADB Policy https://www.ccadb.org/policy]
+ 監査の報告は、ALV に合う PDF で、基準の日から92暦日のうちに、英語の版を CCADB に上げるです。
+  TLS のサーバー認証なら、Standard、NetSec、TLS BR の監査が要るです。
+  出典: [CCADB Policy https://www.ccadb.org/policy]
+ ほかに期限が無いときの更新の目安は、14暦日です。
+  出典: [CCADB Policy https://www.ccadb.org/policy]
+
+運営
+ Steering Committee は、メンバーごとに1人の代表で作られ、3人以上いなければならないです。
+  決めごとは、代表の5分の3の合意で決めるです。
+  出典: [CCADB Bylaws https://ccadb.org/rootstores/bylaws]
+ Bylaws は v1.0 で、効力を持ったのは2024年1月31日です。
+  Bylaws の本文には、メンバーの会社の名前は書かれていないです。
+  出典: [CCADB Bylaws https://ccadb.org/rootstores/bylaws]
+
+公開されているデータ
+ Apple、Chrome、Microsoft、Mozilla のルートストアごとに、用途別の CSV が公開されているです。
+  Cisco は、自分の PKI のページに束を置いているです。
+  出典: [Useful Resources https://ccadb.org/resources]
+ 本番の CT ログが受け付けるルートの一覧も、CCADB から出ているです。
+  CCADB のルートストアの少なくとも1つが信頼する CA が入る、と書かれているです。
+  出典: [Useful Resources https://ccadb.org/resources]
+
+似た概念との違い
+ Certificate Transparency は、個々の証明書の発行を記録するログです。
+  CCADB は、証明書を出す側の CA そのものの記録と、監査と方針の書類を集める所です。
+  CT が「何が出たか」なら、CCADB は「だれが出してよいか」の台帳だ……と読んだです(私の読みです)。
+ 2つは、CT ログが受け付けるルートを CCADB から取る所でつながっているです。
+  出典: [Useful Resources https://ccadb.org/resources]
+ piyolog のまとめで、ctlogs.dev の集計が CCADB に登録された CA を母数にしていたのも、同じつながりだと思うです(私の推測です)。
+
+わからないこと
+ いまのメンバーの正式な一覧は、ccadb.org の本文に無く、わからないです。
+  トップのページの下の画像の名前が Mozilla、Microsoft、Google を思わせるだけです。
+ 耐量子の CA や、Chrome の Quantum-resistant Root Store が CCADB にどう載るのかは、まだ当たっていないです。
+
+出会った記事
+ [AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/06/182337]
+  ctlogs.dev の集計の母数として出てきたです。
+
+関連
+ [Certificate Transparency] [Merkle Tree Certificates]
