@@ -1,0 +1,62 @@
+定義
+ ハッシュ関数だけを土台にして、1回きりの署名の鍵をたくさん束ねた署名の方式です。
+  署名するたびに秘密鍵の状態(次に使う鍵の番号)が変わるので、「状態を持つ」と呼ばれるです。
+  NIST SP 800-208 の題は「Recommendation for Stateful Hash-Based Signature Schemes」です。
+  出典: [NIST SP 800-208 https://csrc.nist.gov/pubs/sp/800/208/final]
+ 代表は LMS と XMSS の2つで、どちらにも木を何段も重ねた形(HSS と XMSS^MT)があるです。
+  SP 800-208(2020年10月)は、この4つを決めているです。
+  出典: [NIST SP 800-208 https://csrc.nist.gov/pubs/sp/800/208/final]
+
+LMS
+ Leighton-Micali Signatures の略で、RFC 8554(2019年4月)にまとめられているです。
+  IRTF の CFRG が出した Informational の RFC で、著者は Cisco の3人です。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ Lamport、Diffie、Winternitz、Merkle の仕事を、Leighton と Micali が1995年にまとめ直したもの、と書かれているです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ 高さ h の二分木の葉に、2の h 乗個の1回きりの鍵(LM-OTS)を並べ、木の根を公開鍵にするです。
+  決められた組の h は5から25で、1本の木で2の h 乗回まで署名できるです。
+  HSS は LMS の木を1から8段に重ね、上の木が下の木の公開鍵に署名するです。
+   鍵を作る時間を短くするための形だと書かれているです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ ハッシュ関数は SHA-256 で、2つ目の原像を見つけにくいこと(second-preimage resistance)に頼っているです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+
+XMSS
+ eXtended Merkle Signature Scheme の略で、RFC 8391(2018年5月)にまとめられているです。
+  こちらも IRTF の CFRG の Informational の RFC です。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ 1回きりの署名には WOTS+ を使い、木を重ねた形が XMSS^MT です。
+  XMSS^MT は、1本の木だと鍵を作るのが遅いことに応えるための形だと書かれているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ 数学の問題が難しいという予想に頼らず、ハッシュ関数の性質だけに頼ることが証明されている、と書かれているです。
+  ハッシュ関数の衝突困難性が破れても安全なまま、とも書かれているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+
+状態を持つことの怖さ
+ 同じ秘密鍵の状態を2回使うと、暗号としての保証が何も残らない、とどちらの RFC にも書かれているです。
+  XMSS の RFC は、新しいメッセージへの署名を偽造できるようになる、と書いているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ 署名を外に出す前に、更新した状態を保存しなければならない、と決められているです。
+  LMS の RFC は、落ちて再起動したときに古い番号から始めて、鍵を使い回してしまう場面を挙げているです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ 使い回しを防げる仕組みの中でだけ使うべきだ、と開発者に向けて書かれているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ SP 800-208 が、使う場面や鍵を置く所をどう絞っているかは、PDF の本文が読めず、わからないです。
+
+似た概念との違い
+ SLH-DSA(FIPS 205)も、ハッシュベースの署名です。
+  もとは SPHINCS+ で、名前は Stateless Hash-Based Digital Signature Algorithm の略です。
+  ML-DSA が弱いと分かったときの予備、という位置づけだと書かれているです。
+  出典: [NIST の2024年8月13日の発表 https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+ LMS と XMSS は状態を持ち、SLH-DSA は状態を持たない……名前の「Stateless」が、そのまま違いを指しているです。
+  状態を持たない代わりに何を払っているか(署名の大きさや速さ)は、まだ確かめていないです。
+ Merkle Tree Certificates も、Merkle の木を使うです。
+  ただ、木で束ねるのは証明書の発行の記録で、署名の鍵ではない……と私は読んでいるです。
+
+出会った記事
+ [NIST SP 800-208 https://csrc.nist.gov/pubs/sp/800/208/final]
+  Commercial National Security Algorithm Suite 2.0 を掘ったときに、組に入っている署名として出てきたです。
+
+関連
+ [Commercial National Security Algorithm Suite 2.0] [ML-DSA] [Merkle Tree Certificates]

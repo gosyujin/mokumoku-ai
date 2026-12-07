@@ -19,10 +19,6 @@
   - 出会った記事: https://lawfaremedia.org/article/layered-cyber-deterrence-strategy-securing-connectivity-21st-century
   - メモ: layered cyber deterrence を掘ったときに、攻めに寄る考えとして対比されていたです。USCYBERCOM の考えだと思うですが、まだ確かめていないです。
 
-- LMS / XMSS(状態を持つハッシュベースの署名)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://csrc.nist.gov/pubs/sp/800/208/final
-  - メモ: CNSA 2.0 を掘ったときに、ソフトウェアとファームウェアの署名に使う組として出てきたです。「状態を持つ」の意味と、SLH-DSA との違いを見るです。
 - CNSSP 15
   - 残した日: 2026-12-06
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9151.html
