@@ -1,0 +1,56 @@
+定義
+ NVLAP は National Voluntary Laboratory Accreditation Program の略で、NIST が運営する試験所の認定の制度です。
+  出典: [National Voluntary Laboratory Accreditation Program | NIST https://www.nist.gov/nvlap]
+ 認定を受ける試験所は、ISO/IEC 17025:2017 の管理と技術の要求で審査されるです。
+  出典: [National Voluntary Laboratory Accreditation Program | NIST https://www.nist.gov/nvlap]
+ 規則の上の根拠は、米国の連邦規則集の 15 CFR Part 285 です。
+  出典: [About NVLAP | NIST https://www.nist.gov/nvlap/about-nvlap]
+  Part 285 の元は2001年5月30日の 66 FR 29221 で、権限の根拠は 15 U.S.C. 272 以下だと書かれているです。
+  出典: [15 CFR Part 285 | LII https://www.law.cornell.edu/cfr/text/15/part-285]
+ 285.1 では、試験所と校正所の両方を認定する、偏りの無い第三者として動く……と書かれているです。
+  出典: [15 CFR 285.1 | LII https://www.law.cornell.edu/cfr/text/15/285.1]
+
+登場背景
+ NVLAP は、1976年2月25日に、手続きが Federal Register に載って正式に始まったです。
+  出典: [NVLAP History | NIST https://www.nist.gov/nvlap/nvlap-history]
+ きっかけの1つは、1969年に ASTM が、試験所を審査する仕組みづくりを NIST に頼んだことだと書かれているです。
+  同じ年に、移動住宅を試験・認証する機関の評価の基準づくりも頼まれていたです。
+  出典: [NVLAP History | NIST https://www.nist.gov/nvlap/nvlap-history]
+ 分野ごとの認定の枠(LAP)は、法律の定め、または政府機関や民間からの求めに応じて作られるです。
+  民間や政府機関からの求めは、NVLAP の長が分析して、必要だと判断したときに作るです。
+  出典: [15 CFR 285.4 | LII https://www.law.cornell.edu/cfr/text/15/285.4]
+
+暗号の試験との関わり
+ 暗号の分野の枠は Cryptographic and Security Testing (CST) LAP で、最初の名前は Cryptographic Module Testing (CMT) だったです。
+  CMVP の暗号モジュールの試験をする試験所を認定するために作られたです。
+  いまは、CAVP のアルゴリズムの試験や、身元の証明書の試験(NPIVP など)にも広がっているです。
+  出典: [NVLAP Cryptographic and Security Testing LAP | NIST https://www.nist.gov/nvlap/nvlap-cryptographic-and-security-testing-lap]
+ 基準は NIST Handbook 150-17:2022 で、一般の手続きの NIST Handbook 150:2020 と組み合わせて使うです。
+  出典: [NVLAP Cryptographic and Security Testing LAP | NIST https://www.nist.gov/nvlap/nvlap-cryptographic-and-security-testing-lap]
+ 認定の範囲には、17CM と 17ACVT という名前が出てくるです。
+  17CM に申し込む試験所は、CVP の資格を持つ試験者を2人以上置く必要があるです。
+  17ACVT に申し込む試験所は、NIST の ACVTS のサーバーとやり取りできる試験の環境を見せる必要があるです。
+  出典: [Cryptographic and Security Testing LAP | NIST https://www.nist.gov/nvlap/cryptographic-and-security-testing-lap-0]
+ それぞれの正式な名前は、ページに書かれていなかったので、わからないです。
+ ACVP の文書に出てきた 17CAV が、17ACVT と同じものかも、わからないです。
+
+いまの動き
+ 2026年3月9日の告知 LB-163-2026 で、CST LAP への新しい申し込みの受け付けが止められたです。
+  2025年1月1日以降に受け取った申し込みが対象です。
+  理由は、新しい申し込みを期限内に審査するだけの、CMVP の人手が足りないためだと書かれているです。
+  再開の時期は決まっていない、と書かれているです。
+  出典: [NVLAP Lab Bulletin LB-163-2026 | NIST https://www.nist.gov/nvlap/nvlap-lab-bulletin-lb-163-2026]
+ 耐量子暗号の認証を試験所に通さなければならない時期に、試験所の数が増えにくい……ということになるかもしれないです(私の推測です)。
+
+似た概念との違い
+ NVLAP は試験所を認定する側で、CMVP と CAVP は製品やアルゴリズムの実装を認証する側です。
+  CMVP と CAVP の試験は、NVLAP の認定を受けた試験所が行うです。
+  出典: [NVLAP Cryptographic and Security Testing LAP | NIST https://www.nist.gov/nvlap/nvlap-cryptographic-and-security-testing-lap]
+ ILAC の相互承認との関わりは、読んだページでは確かめられなかったので、わからないです。
+
+出会った記事
+ [2026年12月6日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-06.html]
+  Cryptographic Module Validation Program を掘ったときに出会い、Cryptographic Algorithm Validation Program を掘ったときにまた出てきたです。
+
+関連
+ [Cryptographic Module Validation Program] [Cryptographic Algorithm Validation Program] [FIPS 140]

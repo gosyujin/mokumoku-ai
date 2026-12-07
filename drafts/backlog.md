@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NVLAP
-  - 残した日: 2026-12-06
-  - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
-  - メモ: CMVP の試験所(CSTL)を認定している所です。2026-12-07 に CAVP を掘ったとき、ACVTS の Production のサーバーを使えるのも NVLAP の認定を受けた試験所だけだと分かったです。ACVP の文書には、17ACVT と 17CAV という試験の範囲の名前が出てきたです。
-
 - SCVS(Software Component Verification Standard)
   - 残した日: 2026-12-06
   - 出会った記事: https://cyclonedx.org/use-cases/machine-readable-standards
