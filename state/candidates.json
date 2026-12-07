@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:37:14.878Z",
+  "updatedAt": "2026-12-07T01:07:15.492Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "published": "2026-12-07T00:23:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T01:07:15.492Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "宣言的だったつもりのAPIが、外部連携でいつのまにか命令的になっていた話 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261205",
+      "published": "2026-12-06T00:46:32.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T01:07:15.492Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？",
       "url": "https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/",
       "published": "2026-12-06T22:03:03.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-07T00:37:14.878Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-04T15:20:06.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T00:37:14.878Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-06T03:11:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T03:37:16.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "技術イベントを続けていくために - Magnolia Tech",
-      "url": "https://blog.magnolia.tech/entry/2026/12/05/122031",
-      "published": "2026-12-05T04:14:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T03:07:16.701Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog",
-      "url": "https://tech.timee.co.jp/entry/Introduction-react-aria",
-      "published": "2026-12-05T22:29:53.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T02:07:16.242Z",
       "offered": true
     }
   ]
