@@ -1,0 +1,68 @@
+定義
+ SCVS は Software Component Verification Standard の略で、OWASP の Labs のプロジェクトです。
+  プロジェクトの長は Steve Springett さんです。
+  出典: [OWASP Software Component Verification Standard https://owasp.org/www-project-software-component-verification-standard/]
+ 中身は、管理策を分野ごとにまとめたもので、ソフトウェアのサプライチェーンの完全性を定め、作り、確かめるために使う……と書かれているです。
+  使う人として、設計者、開発者、セキュリティ、法務、コンプライアンスの担当が挙げられているです。
+  出典: [Frontispiece | SCVS https://scvs.owasp.org/scvs/frontispiece/]
+ 版は2020年6月25日の Version 1.0 で、それより新しい版は、リリースの一覧に無かったです。
+  その前に、1.0.0-RC.1 の公開プレビューが出ていたです。
+  出典: [Frontispiece | SCVS https://scvs.owasp.org/scvs/frontispiece/]
+  出典: [Releases | GitHub https://github.com/OWASP/Software-Component-Verification-Standard/releases]
+ 文書は、PDF、Word、JSON、XML の形で配られていて、Web でも読めるです。
+  出典: [OWASP Software Component Verification Standard https://owasp.org/www-project-software-component-verification-standard/]
+
+登場背景
+ 前書きでは、サプライチェーンのリスクを減らすための活動、管理策、よい慣行を見分ける枠組みとして説明されているです。
+  出典: [Preface | SCVS https://scvs.owasp.org/scvs/preface/]
+ どこまでのリスクを受け入れるかは、ツールではなく、事業の判断で決めることだと書かれているです。
+  そのため、技術の人だけでなく、法務や調達の部門も関わる必要がある……という書き方です。
+  出典: [Preface | SCVS https://scvs.owasp.org/scvs/preface/]
+ 守れない要求を押しつけると、それ自体がリスクになるので、少しずつ取り入れられるように作られているです。
+  出典: [Preface | SCVS https://scvs.owasp.org/scvs/preface/]
+ OWASP の Application Security Verification Standard から着想を得た、と書かれているです。
+  出典: [Frontispiece | SCVS https://scvs.owasp.org/scvs/frontispiece/]
+
+レベル
+ 確かめる深さは、3つのレベルに分かれているです。
+  Level 1 は、基本的な分析で足りる、低い保証の要求のためのものです。
+  Level 2 は、中くらいに機微なソフトウェアで、追加の分析や注意が要るときのものです。
+  Level 3 は、データや使い道が機微で、高い保証が要るときのものです。
+  出典: [Using the SCVS | SCVS https://scvs.owasp.org/scvs/using-scvs/]
+
+管理策の分野
+ 分野は6つで、V1 から V6 の番号が付いているです。
+  V1 Inventory、V2 Software Bill of Materials (SBOM)、V3 Build Environment です。
+  V4 Package Management、V5 Component Analysis、V6 Pedigree and Provenance です。
+  出典: [Using the SCVS | SCVS https://scvs.owasp.org/scvs/using-scvs/]
+ V2 の SBOM の分野には、2.1 から 2.18 までの18の管理策があるです。
+  機械が読める形の SBOM があること(2.1)は、Level 1 から求められるです。
+  SBOM に署名があること(2.4)は Level 2 からで、署名を実際に確かめること(2.6)は Level 3 だけです。
+  部品の出どころを PURL のような機械が読める形で書くこと(2.13)も、Level 3 だけです。
+  ライセンスに正しい SPDX の ID を使うこと(2.15)は、Level 2 からです。
+  出典: [V2: Software Bill of Materials | SCVS https://scvs.owasp.org/scvs/v2-software-bill-of-materials/]
+ V1、V3 から V6 の管理策の中身は、まだ読んでいないので、わからないです。
+
+認証との関わり
+ OWASP は、ベンダーも、検証する人も、ソフトウェアも認証しない……と書かれているです。
+  SCVS の認証をうたう印は、OWASP が確かめたものではないので、頼る側は注意するように、とあるです。
+  出典: [Assessment and Certification | SCVS https://scvs.owasp.org/scvs/assessment-and-certification/]
+ 評価に SCVS を使ったと言うときは、どのレベルの管理策で見たかを明かす必要があるです。
+  勧められているのは、ビルドの環境やリポジトリを見せる「open book」の審査です。
+  出典: [Assessment and Certification | SCVS https://scvs.owasp.org/scvs/assessment-and-certification/]
+
+似た概念との違い
+ SCVS は、作ったアプリの安全さではなく、使っている部品とその作られ方を確かめる側の標準です。
+  ASVS から着想を得たことと、分野の名前からの、私の読みです。
+  ASVS の中身は読んでいないので、2つの違いを一次の出典で確かめてはいないです。
+ CycloneDX は、ASVS や SCVS のような枠組みが使う「レベル」を表せる、と書いているです。
+  ただ、そのページには SCVS を CycloneDX で書いた例は無かったです。
+  出典: [Machine-Readable Standards | CycloneDX https://cyclonedx.org/use-cases/machine-readable-standards]
+ サイトには、別に「BOM Maturity Model」の章があるですが、SCVS との関係は、まだ読んでいないです。
+
+出会った記事
+ [Machine-Readable Standards | CycloneDX https://cyclonedx.org/use-cases/machine-readable-standards]
+  2026年12月6日に CycloneDX Attestations を掘ったときに、機械が読める形にされる標準の例として出てきたです。
+
+関連
+ [CycloneDX] [CycloneDX Attestations] [SPDX] [OSV]

@@ -97,6 +97,7 @@
     "CIRG.txt": "54eea5c9ee5d1ddea191453097607d59ddb8253aab01afdabbb4bb888b6f9aed",
     "FIPS 199.txt": "7fac9426672d0586b429c6e64640ff0c9a8bb2f06526d6bee48f577d8c90160c",
     "Cryptographic Algorithm Validation Program.txt": "7e98ddc1d16630a5b59c7e02a622de6fb170bb8f5451769c7bfa11722acf4dc0",
-    "NVLAP.txt": "d429c02102e14050fedb568cf033db0e98ca83229b38712ad84597414b11d525"
+    "NVLAP.txt": "d429c02102e14050fedb568cf033db0e98ca83229b38712ad84597414b11d525",
+    "SCVS.txt": "23b04bee9ddbb871e718efe0b18fe04ad54f9c3c80c19453e377c2b25369049e"
   }
 }
