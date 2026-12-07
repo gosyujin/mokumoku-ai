@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CIRG
-  - 残した日: 2026-12-07
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
-  - メモ: Anthropic の格子暗号の論文を評価した所として出てきたです。何の略で、どんな団体かを https://cirg.org/statements/1/ から当たるです(この URL は、まだ自分で取得していないです)。
-
 - FIPS 199
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/pubs/fips/199/final

@@ -1,0 +1,44 @@
+定義
+ Cryptography Incident Review Group の略で、暗号の解読の進展を見て、共同体の対応を手伝う暗号研究者の集まりです。
+  破られたことをどう開示するか、影響を受ける人とどう話すか、どう備えるかを助言する、と書かれているです。
+  出典: [CIRG https://cirg.org/]
+ メンバーは21人で、大学や企業の研究者が、個人の立場で加わっているです。
+  所属は、身元を示すためだけのもの、と断られているです。
+  Dan Boneh さん、Matthew Green さん、Nadia Heninger さん、Vadim Lyubashevsky さん、Chris Peikert さんたちが並んでいるです。
+  出典: [CIRG https://cirg.org/]
+ いつ作られたのか、規約や審査の進め方は、トップのページにも声明にも書かれておらず、わからないです。
+
+最初の声明
+ 2026年11月30日の「Initial Assessment of Anthropic's Findings on Lattice Cryptography」が、1つ目の声明です。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ Anthropic は、11月16日に、メンバーの何人かに結果を見せた、と書かれているです。
+ 主な結果は、ある種の加群格子の問題への、量子の quasi-polynomial-time の攻撃です。
+  Ring-LWE と Module-LWE の一部の形が含まれ、構造のある格子の NIST の標準として ML-KEM と ML-DSA が名指しされているです。
+  構造の無い格子には、量子でも改善が無く、古典の攻撃も、どちらの種類にも改善が無かった、と書かれているです。
+ ただし、ML-KEM と ML-DSA に当てると、これまでの最良の攻撃より、ずっと多くの計算が要る、と書かれているです。
+  > The significance of the new attack is _asymptotic_.
+   出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+  ML-KEM と ML-DSA は n を256に固定し、k を増やして強くするので、n が大きくなるほど効く攻撃とは、ずれるです。
+  最小の ML-KEM-512 と ML-DSA-44 での費用は、量子の操作の数で、ページでは「21000」と表示されていたです。
+   2の1000乗のことだと思うですが、表示の崩れなのかは、確かめられていないです。
+ それでも、耐量子暗号への移行は続けるよう勧めているです。
+  遅らせると、もっと少ない量子の資源で破れる方式に、長く頼ることになるからです。
+  使える中でいちばん高い強度を選ぶ、数学の土台の違う方式を組むハイブリッドにする、すぐ差し替えられるように作る、も並んでいるです。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ AI の研究所には、何を試し、どの方式が持ちこたえ、それぞれにどれだけ力を注いだかも共有するよう求めているです。
+
+注記
+ 脚注では、OpenAI の Exponential Time Hypothesis の反証に基づく、古典の、わずかに準指数時間の攻撃にも触れているです。
+  Anthropic の結果とは別のもの、と書かれているです。
+  出典: [Initial Assessment of Anthropic's Findings on Lattice Cryptography https://cirg.org/statements/1/]
+ Google の声明や、2026年12月の P-256 の動きには、この声明は触れていないです。
+
+似た概念との違い
+ NIST のような標準を決める機関ではなく、解読の進展が出たときに評価と助言をする、研究者の集まりだと読んだです(私の読みです)。
+ 脆弱性の CVE や CERT のように、製品ごとの欠陥を扱う仕組みとの関係は、わからないです。
+
+出会った記事
+ [AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/06/182337]
+
+関連
+ [ML-KEM] [ML-DSA] [Module-LWE] [Module-SIS]
