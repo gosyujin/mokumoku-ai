@@ -3,6 +3,7 @@ Betterer
 binlog
 Brainpool 曲線
 Calculus of Constructions
+Certificate Transparency
 claude -p
 Commercial National Security Algorithm Suite 2.0
 coverage-guided fuzzing

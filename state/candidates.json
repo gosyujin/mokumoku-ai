@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:07:15.492Z",
+  "updatedAt": "2026-12-07T01:37:18.971Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-12-04T08:22:41.000Z",
       "foundAt": "2026-12-04T08:37:13.034Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "published": "2026-12-07T01:09:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T01:37:18.971Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - diggerhq/opencomputer: An open-source, faster Devin alternative",
+      "url": "https://github.com/diggerhq/opencomputer",
+      "published": "2026-11-21T23:43:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T01:37:18.971Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-04T14:52:02.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T04:07:16.691Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
-      "published": "2026-12-06T02:19:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T03:37:16.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」",
-      "url": "https://gigazine.net/news/20261206-dearrow/",
-      "published": "2026-12-06T03:11:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T03:37:16.520Z",
       "offered": true
     }
   ]
