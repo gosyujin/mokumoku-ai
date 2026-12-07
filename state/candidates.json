@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:37:17.024Z",
+  "updatedAt": "2026-12-07T14:07:16.268Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
+      "published": "2026-12-07T09:22:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T14:07:16.268Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "30年以上前のWindows 3.1で最新のUSB機器やNVMe SSDを利用可能にするドライバー群「WINDRV」",
+      "url": "https://gigazine.net/news/20261207-windrv/",
+      "published": "2026-12-07T08:01:32.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T14:07:16.268Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹謗中傷に悲痛な叫び。作品を盗用されたうえ、なぜか“悪者”扱い - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261207-483206/",
+      "published": "2026-12-07T08:14:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T14:07:16.268Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Create 2D and 3D games with Google Labs' Pillowfort",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "published": "2026-12-04T03:06:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-07T14:07:16.268Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サイバー攻撃対策で「年末年始はサービス停止」 予防的措置に踏み切る企業相次ぐ | おたくま経済新聞",
+      "url": "https://otakuma.net/archives/2026120707.html",
+      "published": "2026-12-07T11:30:27.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T14:07:16.268Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
       "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
       "published": "2026-12-07T12:21:23.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-07T13:37:17.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +105,7 @@
       "published": "2026-12-07T07:48:06.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T13:37:17.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +115,7 @@
       "published": "2026-12-07T06:46:25.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-07T13:37:17.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -75,7 +125,7 @@
       "published": "2026-12-07T04:07:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T13:37:17.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -544,56 +594,6 @@
       "url": "https://tech.speee.jp/entry/change-business-premise-before-building",
       "published": "2026-12-07T02:31:33.000Z",
       "bookmarks": 16,
-      "foundAt": "2026-12-07T03:07:23.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Uber会計時に配達員がお釣りを持っておらず「あなたの1万円を私が両替してきます」と言われて怪しく思いキャンセル、商品を持ち帰られたのに配達済みで料金未払いの扱いに",
-      "url": "https://togetter.com/li/2779690",
-      "published": "2026-12-07T01:46:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T03:07:23.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Core i3-N300やWindows 11 Pro搭載",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162271.html",
-      "published": "2026-12-06T15:36:55.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T03:07:23.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Aurora MySQLで発生したER_NEED_REPREPAREの原因調査とその対処 - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/07/100000",
-      "published": "2026-12-07T01:14:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T03:07:23.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【笠原一輝のユビキタス情報局】 AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html",
-      "published": "2026-12-06T23:08:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T03:07:23.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
-      "published": "2026-12-06T23:06:50.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-07T03:07:23.096Z",
       "offered": true
     }
