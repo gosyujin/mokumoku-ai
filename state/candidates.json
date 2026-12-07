@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:37:24.291Z",
+  "updatedAt": "2026-12-07T00:07:14.939Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
       "published": "2026-12-03T23:59:06.000Z",
       "foundAt": "2026-12-04T00:07:16.061Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/android-malware-pre-installed/",
+      "published": "2026-12-06T13:18:55.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T00:07:14.939Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Raspberry Pi の上でマルチベンダーな検証ネットワークを作る（アドベントカレンダー2026/12/5） - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-advent-day5-clab-on-raspi/entry",
+      "published": "2026-12-04T23:04:11.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-07T00:07:14.939Z",
       "offered": true
     },
     {
@@ -573,26 +593,6 @@
       "published": "2026-12-05T08:12:30.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T02:07:16.242Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "published": "2026-12-04T20:34:23.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-06T01:37:25.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
-      "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
-      "published": "2026-11-26T09:05:23.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-06T01:37:25.646Z",
       "offered": true
     }
   ]
