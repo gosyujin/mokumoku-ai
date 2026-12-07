@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:37:22.337Z",
+  "updatedAt": "2026-12-07T08:07:17.133Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
       "published": "2026-12-04T08:22:41.000Z",
       "foundAt": "2026-12-04T08:37:13.034Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "顧客志向で先進的な取り組みをリード。「日本のメーカーとして、日本のユーザーを守り続ける」～バッファロー 「AOSS」から「JC-STAR」まで、高い品質を分かりやすく提供することに注力",
+      "url": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2159144.html",
+      "published": "2026-12-06T22:54:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T08:07:17.133Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル【西田宗千佳のイマトミライ】",
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2162317.html",
+      "published": "2026-12-07T00:14:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T08:07:17.133Z",
       "offered": true
     },
     {
@@ -573,26 +593,6 @@
       "url": "https://togetter.com/li/2779472",
       "published": "2026-12-06T11:55:36.000Z",
       "bookmarks": 14,
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - sohzm/winedroid: run android apps on web, linux, macOS and windows",
-      "url": "https://github.com/sohzm/winedroid",
-      "published": "2026-12-06T13:34:48.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Duet からできることがややこしい",
-      "url": "https://levelset.space/posts/claude-duet-sessions/",
-      "published": "2026-12-06T14:33:59.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-06T22:07:15.726Z",
       "offered": true
     }

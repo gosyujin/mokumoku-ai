@@ -9,6 +9,7 @@ CIRG
 claude -p
 Commercial National Security Algorithm Suite 2.0
 coverage-guided fuzzing
+Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
 Cyberspace Solarium Commission
