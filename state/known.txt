@@ -77,6 +77,7 @@ SPDX
 Spotless
 SRP
 SSVC
+stateful hash-based signatures
 store now, decrypt later
 test oracle
 TOCTOU
