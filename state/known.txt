@@ -3,6 +3,7 @@ Betterer
 binlog
 Brainpool 曲線
 Calculus of Constructions
+CCADB
 Certificate Transparency
 claude -p
 Commercial National Security Algorithm Suite 2.0

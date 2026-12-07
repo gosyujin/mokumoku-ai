@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:07:23.823Z",
+  "updatedAt": "2026-12-07T02:37:15.016Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,46 @@
       "published": "2026-12-04T08:22:41.000Z",
       "foundAt": "2026-12-04T08:37:13.034Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SREチームに新メンバー「kanisan」が入った — 自分を振り返り自分で育つBot - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/sre-team-member-bot-kanisan-self-improvement",
+      "published": "2026-12-06T00:46:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:37:15.016Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+      "published": "2026-12-06T20:17:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:37:15.016Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【山口真弘の電子書籍タッチアンドトライ】 「iPhone Duo」って電子書籍にどうよ？発売から約1カ月の状況をチェックしてみた",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ebook/2162120.html",
+      "published": "2026-12-06T21:48:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:37:15.016Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【Hothotレビュー】 約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html",
+      "published": "2026-12-06T22:17:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:37:15.016Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-05T23:03:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T11:07:16.812Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Youtubeの「なぜ〇〇は〇〇なのか？」系動画の結論をネタバレするChrome拡張機能を作った - ドサンピン茶",
-      "url": "https://sangping.hatenablog.com/entry/2026/11/21/205851",
-      "published": "2026-11-21T12:00:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T10:37:18.789Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
-      "published": "2026-12-06T06:57:52.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-06T09:37:14.575Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【ミニレビュー】新型「iPad mini」は\"悲願\"の極小PCなるか? フォルダブル使いが試した作業力",
-      "url": "https://www.watch.impress.co.jp/docs/review/minireview/2160558.html",
-      "published": "2026-12-06T02:00:59.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T09:37:14.575Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "完璧なセキュリティが無理なら いったいどうすれば良いのか / 2026.12.4 札幌編",
-      "url": "https://speakerdeck.com/okdt/sapporo-perfectsecurity202612",
-      "published": "2026-12-04T12:47:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T07:07:16.618Z",
       "offered": true
     }
   ]
