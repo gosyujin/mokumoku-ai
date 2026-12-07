@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:07:28.298Z",
+  "updatedAt": "2026-12-07T23:37:14.988Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+      "published": "2026-12-07T22:12:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T23:37:14.988Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://onishi.hatenablog.com/entry/2026/12/07/001855",
       "published": "2026-12-06T15:21:56.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-07T10:07:16.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "嫁の竜詩固定参加を許可したら結婚５か月目で離婚になった話｜オルガ",
-      "url": "https://note.com/matsubalu/n/n45ac475afc01",
-      "published": "2026-12-07T05:42:30.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-07T10:07:16.746Z",
       "offered": true
     }
