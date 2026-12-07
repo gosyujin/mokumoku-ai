@@ -1,0 +1,58 @@
+定義
+ TLS 1.3 で、X25519 と ML-KEM-768 を同時に使う、ハイブリッドの鍵共有の名前付きグループです。
+  RFC 10024 で決められていて、2026年8月に出た Standards Track の RFC です。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ RFC 10024 は、ハイブリッドを次のように説明しているです。
+  > the simultaneous use of multiple key exchange algorithms, with their outputs combined to provide security as long as at least one of the component algorithms remains secure
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ どちらか片方が破られていなければ守られる……という考えで、古典の攻撃と量子の攻撃の両方に備えるです。
+
+仕組み
+ 2つの方式の鍵の欄と、共有の秘密を、それぞれ連結するだけです。
+  連結のやり方は、RFC 9954 Hybrid Key Exchange in TLS 1.3 が決めているです(2026年7月、Informational です)。
+  出典: [RFC 9954 https://www.rfc-editor.org/rfc/rfc9954.html]
+ クライアントが送る鍵は 1216 バイトで、ML-KEM-768 の鍵 1184 バイトのあとに、X25519 の 32 バイトが続くです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ サーバーが返すのは 1120 バイトで、ML-KEM の暗号文 1088 バイトのあとに、X25519 の 32 バイトが続くです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ 共有の秘密は 64 バイトで、ML-KEM の 32 バイトが先、X25519 の 32 バイトがあとです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ 名前は X25519 が先なのに、中身は ML-KEM が先です。
+  鍵の欄の順が名前と逆なのは「historical reasons」だと書かれているです。
+  共有の秘密の順は、FIPS で認められた鍵導出の条件に合わせたもので、先に来る秘密が FIPS で認められた方式のものである必要があるです。
+  そのため、このグループでは ML-KEM の実装が認証を受けている必要がある、と書かれているです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+
+番号
+ IANA の TLS Supported Groups では、X25519MLKEM768 は 4588 (0x11EC) で、Recommended が Y です。
+  同じ RFC の SecP256r1MLKEM768 (4587) と SecP384r1MLKEM1024 (4589) は、Recommended が N です。
+  出典: [TLS Parameters - IANA https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml]
+ 標準になる前の X25519Kyber768Draft00 (25497) は、OBSOLETE になっているです。
+  出典: [TLS Parameters - IANA https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml]
+
+登場背景
+ Chrome は2026年12月3日の発表で、サイトの運営者に、ハイブリッドの ML-KEM の鍵共有を使うよう勧めているです。
+  > adopt hybrid ML-KEM key agreement (X25519MLKEM768)
+  出典: [Keeping HTTPS connections safe in Chrome https://blog.google/security/keeping-https-connections-safe-in-chrome/]
+ 同じ発表で、耐量子の認証のほうは Merkle Tree Certificates が要る、と別に書かれているです。
+  鍵共有はすでに使える段階で、署名はまだ準備の段階……という差があると読んだです(私の読みです)。
+  出典: [Keeping HTTPS connections safe in Chrome https://blog.google/security/keeping-https-connections-safe-in-chrome/]
+
+似た概念との違い
+ SecP256r1MLKEM768 は、X25519 の代わりに P-256 を組むもので、共有の秘密は ECDHE のほうが先です。
+  認証を受けた secp256r1 の実装が、この先しばらくは広く使われるため、と説明されているです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ ML-KEM だけを使う鍵共有との比べ方は、この RFC の読めた範囲には無く、まだ分からないです。
+
+ただし書き
+ RFC 10024 は、この組み方が安全だという分析は TLS 1.3 の中での話で、ほかのプロトコルに同じ組み方を持ち込んで安全とは限らない、と注意しているです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ 2つの方式が同じ弱い乱数源を使うと、片方の状態が漏れたときに、もう片方も弱まりうる、とも書かれているです。
+  出典: [RFC 10024 https://www.rfc-editor.org/rfc/rfc10024.html]
+ Chrome がいつ Kyber の番号から ML-KEM の番号に切り替えたかは、Google Security Blog が読めず、わからないです。
+
+出会った記事
+ [AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/06/182337]
+
+関連
+ [X25519] [ML-KEM]
