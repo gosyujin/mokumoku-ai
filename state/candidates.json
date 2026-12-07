@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:37:19.919Z",
+  "updatedAt": "2026-12-07T13:07:16.353Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Google検索で自分のYouTube・X・TikTokなどをアピールできる「検索プロフィール」が日本で利用可能に",
+      "url": "https://gigazine.net/news/20261207-google-search-profile-japan/",
+      "published": "2026-12-07T03:28:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Qualcomm「Arm PCのアプリ互換問題はほぼない。残るは心理的な壁」",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162596.html",
+      "published": "2026-12-07T10:02:10.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ビットコインのコア開発者9名が量子コンピューター対策を最優先に、2027年1月末までに新たな署名方式を提案へ",
+      "url": "https://gigazine.net/news/20261207-bitcoin-quantum-fix-proposals/",
+      "published": "2026-12-07T10:04:07.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場",
+      "url": "https://gigazine.net/news/20261207-micromorts/",
+      "published": "2026-12-07T01:33:14.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ビル・ゲイツが「AIは前例のないチャンスであり脅威」として議会が取るべき7つの施策を提案",
+      "url": "https://gigazine.net/news/20261207-bill-gates-open-letter-congress-ai/",
+      "published": "2026-12-07T03:27:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「中国参加ならAI開発停止を」 アンソロピックCEO",
+      "url": "https://www.afpbb.com/articles/-/3666123",
+      "published": "2026-12-07T09:18:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162542.html",
+      "published": "2026-12-07T07:44:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T13:07:16.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声",
       "url": "https://www.cnn.co.jp/world/35255940.html",
       "published": "2026-12-07T09:20:18.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-07T12:37:19.919Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +125,7 @@
       "published": "2026-12-07T12:01:35.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-07T12:37:19.919Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +135,7 @@
       "published": "2026-12-07T10:10:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-07T12:37:19.919Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -525,76 +595,6 @@
       "published": "2026-12-06T21:48:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【Hothotレビュー】 約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測",
-      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html",
-      "published": "2026-12-06T22:17:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_976/",
-      "published": "2026-12-07T01:35:28.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
-      "published": "2026-12-07T00:49:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "手動診断でしか見つからない脆弱性の話 - Qiita",
-      "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
-      "published": "2026-12-06T12:13:38.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/",
-      "published": "2026-12-05T08:52:11.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ついに登場！ 1万円を切る10GbEアダプター、バッファロー「LUA-U3-C10G」。ただし接続するUSBポートに注意【イニシャルB】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2156185.html",
-      "published": "2026-12-06T21:04:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "L2スイッチ中年会 - 香港電話機樓工務一課第二係 業務ジャーナル",
-      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/05/194136",
-      "published": "2026-12-05T13:35:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T02:07:23.823Z",
       "offered": true
     }
   ]
