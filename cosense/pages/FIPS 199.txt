@@ -1,0 +1,58 @@
+定義
+ 米国の連邦の情報と情報システムを、守るべき重さで分ける、NIST の標準です。
+  正式な名前は「Standards for Security Categorization of Federal Information and Information Systems」です。
+  2004年2月に出た Final で、置き換えた文書は書かれていないです。
+  出典: [FIPS 199 https://csrc.nist.gov/pubs/fips/199/final]
+ 機密性、完全性、可用性のどれかが損なわれたとき、どれくらいの害が出るかで分けるです。
+  出典: [FIPS 199 https://csrc.nist.gov/pubs/fips/199/final]
+
+3つの守るもの
+ 3つの言葉の意味は、法律の 44 U.S.C. 3552 で決められているです。
+  完全性は、情報が不適切に変えられたり壊されたりしないよう守ることです。
+  機密性は、見ることと明かすことへの、認められた制限を保つことです。
+  可用性は、情報に、時間どおりに、確かに触れて使えるようにすることです。
+  出典: [44 U.S.C. 3552 https://www.law.cornell.edu/uscode/text/44/3552]
+
+3つの重さ
+ LOW は、失われたときに「limited adverse effect」が見込まれる場合です。
+  出典: [low impact https://csrc.nist.gov/glossary/term/low_impact]
+ MODERATE は「serious adverse effect」で、命に関わらない、大きな害の場合です。
+  出典: [moderate impact https://csrc.nist.gov/glossary/term/moderate_impact]
+ HIGH は「severe or catastrophic adverse effect」の場合です。
+  出典: [high impact https://csrc.nist.gov/glossary/term/high_impact]
+ どの重さも、組織の業務、資産、個人への害で考えるです。
+  用語集の定義の出典は、SP 800-175A や NISTIR 7622、CNSSI 4009-2022 で、FIPS 199 からの写しや手直しだと書かれているです。
+
+security category
+ FIPS 199 の分け方の結果を、security category と呼ぶです。
+  FIPS 199 から来た定義は、損なわれたときの害の見積もりにもとづく特徴づけ、として書かれているです。
+  出典: [security category https://csrc.nist.gov/glossary/term/security_category]
+ 同じ用語集の同じ語に、まったく別の意味もあるです。
+  FIPS 203、FIPS 204、FIPS 205 では、耐量子暗号の強さを表す番号を security category と呼んでいるです。
+  出典: [security category https://csrc.nist.gov/glossary/term/security_category]
+ 3つの守るものごとに重さを並べる書き方や、いちばん重いものに合わせる考え(high water mark)は、本文の PDF が読めず、一次の出典で確かめていないです。
+
+つながる文書
+ FIPS 200 は2006年3月に出た、最低限のセキュリティの要求を決める標準です。
+  FISMA が求めた2つの標準の、2つ目だと書かれているです。
+  要求は、アクセス制御からシステムと情報の完全性まで、17の分野です。
+  出典: [FIPS 200 https://csrc.nist.gov/pubs/fips/200/final]
+ SP 800-60 Vol. 1 Rev. 1 は2008年8月の手引きで、情報の種類を security category に当てはめる助けです。
+  出典: [SP 800-60 Vol. 1 Rev. 1 https://csrc.nist.gov/pubs/sp/800/60/v1/r1/final]
+ NIST の Risk Management Framework では、FIPS 199 と SP 800-60 は、最初の Categorize の段の資料です。
+  出典: [Categorize Step https://csrc.nist.gov/projects/risk-management/about-rmf/categorize-step]
+ FIPS 200 から SP 800-53 の基準の組を選ぶ流れは、まだ一次の出典で確かめていないです。
+
+似た概念との違い
+ FIPS 140 は暗号のモジュールを確かめる標準で、FIPS 199 は情報とシステムの重さを分ける標準です。
+  同じ FIPS でも、片方は部品、片方は守る対象を見ている……と読んだです(私の読みです)。
+ 国家安全保障システムは、法律の 3552 で別に定義されているです。
+  FIPS 199 がそれを対象から外しているかは、本文が読めず、わからないです。
+  出典: [44 U.S.C. 3552 https://www.law.cornell.edu/uscode/text/44/3552]
+
+出会った記事
+ [FIPS 199 https://csrc.nist.gov/pubs/fips/199/final]
+  2026年12月6日に High Value Asset を掘ったとき、土台の分け方として出てきたです。
+
+関連
+ [High Value Asset] [FIPS 140]
