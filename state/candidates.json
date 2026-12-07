@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:37:18.971Z",
+  "updatedAt": "2026-12-07T02:07:23.823Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
+      "published": "2026-12-07T01:35:28.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
+      "published": "2026-12-07T00:49:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "手動診断でしか見つからない脆弱性の話 - Qiita",
+      "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
+      "published": "2026-12-06T12:13:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/",
+      "published": "2026-12-05T08:52:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ついに登場！ 1万円を切る10GbEアダプター、バッファロー「LUA-U3-C10G」。ただし接続するUSBポートに注意【イニシャルB】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2156185.html",
+      "published": "2026-12-06T21:04:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "L2スイッチ中年会 - 香港電話機樓工務一課第二係 業務ジャーナル",
+      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/05/194136",
+      "published": "2026-12-05T13:35:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TDD を指示すると設計は良くなる説は本当か？Claude Code で実験してみた - 若くない何かの悩み",
+      "url": "https://blog.kuniwak.com/entry/tdd-expt",
+      "published": "2026-12-06T23:51:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T02:07:23.823Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
       "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
       "published": "2026-12-07T01:09:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T01:37:18.971Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +134,7 @@
       "published": "2026-11-21T23:43:45.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T01:37:18.971Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -524,76 +594,6 @@
       "published": "2026-12-04T12:47:52.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T07:07:16.618Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代の新しいOSのあり方がなんとなく見えてきた",
-      "url": "https://wirelesswire.jp/2026/12/95040/",
-      "published": "2026-12-06T01:48:55.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T07:07:16.618Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて - 酒日記 はてな支店",
-      "url": "https://sfujiwara.hatenablog.com/entry/perl-async-await",
-      "published": "2026-12-06T00:43:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T06:37:25.304Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu",
-      "url": "https://note.com/kiyo_shin/n/n65182286adea",
-      "published": "2026-12-05T22:35:12.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-06T05:37:17.310Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/solve-once-never-again",
-      "published": "2026-12-06T02:31:23.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T05:37:17.310Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Why not rewrite ESLint in Rust? · eslint eslint · Discussion #21626",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "published": "2026-12-05T19:02:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T04:37:14.724Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
-      "url": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
-      "published": "2026-12-06T02:01:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T04:07:16.691Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年版 PDE（Personal Development Environment）のすすめ:私こそが工場長だぞ - じゃあ、おうちで学べる",
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721",
-      "published": "2026-12-04T14:52:02.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T04:07:16.691Z",
       "offered": true
     }
   ]
