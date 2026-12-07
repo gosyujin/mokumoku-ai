@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:37:23.607Z",
+  "updatedAt": "2026-12-07T12:07:17.527Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Copilot Code」がプレビュー開始。自然言語でアプリ作成",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162576.html",
+      "published": "2026-12-07T09:22:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T12:07:17.527Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AWS re:Invent 2026】確率論的なエージェントを決定論的に制御する - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/07/reinvent-deterministic-agent-control",
+      "published": "2026-12-06T23:20:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T12:07:17.527Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MacでNTFSドライブに書き込める「Magic NTFS for Mac」公開！ Basic版永久ライセンスが2月28日まで無料配布 | AppBank",
+      "url": "https://www.appbank.net/2026/12/05/iphone-news/3190034.php",
+      "published": "2026-12-05T10:54:01.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T12:07:17.527Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい",
       "url": "https://togetter.com/li/2779909",
       "published": "2026-12-07T11:14:33.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +85,7 @@
       "published": "2026-12-07T02:27:23.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +95,7 @@
       "published": "2026-12-07T06:33:00.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "published": "2026-11-21T23:43:45.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T01:37:18.971Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
-      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "published": "2026-12-07T00:23:35.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T01:07:15.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "宣言的だったつもりのAPIが、外部連携でいつのまにか命令的になっていた話 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261205",
-      "published": "2026-12-06T00:46:32.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T01:07:15.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？",
-      "url": "https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/",
-      "published": "2026-12-06T22:03:03.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-07T00:37:14.878Z",
       "offered": true
     }
   ]
