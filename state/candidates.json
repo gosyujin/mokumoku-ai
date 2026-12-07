@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:37:15.520Z",
+  "updatedAt": "2026-12-07T10:07:16.746Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,6 +35,56 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
       "published": "2026-12-04T18:29:43.000Z",
       "foundAt": "2026-12-04T22:07:14.466Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
+      "url": "https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html",
+      "published": "2026-12-07T08:32:06.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-07T10:07:16.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、言葉だけでゲームを作れるAI「Pillowfort」公開 日本でも無料",
+      "url": "https://japan.cnet.com/article/35255941/",
+      "published": "2026-12-07T06:42:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T10:07:16.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI企業の暗号技術、米政府が監督へ アルトマン氏が言及 写真1枚 国際ニュース：AFPBB News",
+      "url": "https://www.afpbb.com/articles/-/3666074",
+      "published": "2026-12-07T05:46:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T10:07:16.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIにより、探すより作る方が早くなってしまった - 大西ブログ",
+      "url": "https://onishi.hatenablog.com/entry/2026/12/07/001855",
+      "published": "2026-12-06T15:21:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T10:07:16.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "嫁の竜詩固定参加を許可したら結婚５か月目で離婚になった話｜オルガ",
+      "url": "https://note.com/matsubalu/n/n45ac475afc01",
+      "published": "2026-12-07T05:42:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T10:07:16.746Z",
       "offered": true
     },
     {
@@ -545,56 +595,6 @@
       "published": "2026-12-06T04:08:38.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
-      "published": "2026-12-06T02:17:46.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
-      "published": "2026-12-06T20:19:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86881",
-      "published": "2026-12-05T12:57:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "世界中の古書店に殺到する「大量注文」 店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
-      "url": "https://courrier.jp/news/archives/467623/",
-      "published": "2026-12-05T10:55:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T22:37:16.068Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
-      "published": "2026-12-06T12:55:01.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-06T22:07:15.726Z",
       "offered": true
     }
   ]
