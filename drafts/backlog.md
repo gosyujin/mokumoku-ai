@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- layered cyber deterrence
-  - 残した日: 2026-12-06
-  - 出会った記事: https://www.everycrsreport.com/reports/IF11469.html
-  - メモ: Cyberspace Solarium Commission の2020年3月の報告書の中心の考えです。4つの部分(Foundation、Shape Behavior、Deny Benefits、Impose Costs)の中身と、defend forward との関係を見るです。
+- defend forward
+  - 残した日: 2026-12-07
+  - 出会った記事: https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html
+  - メモ: layered cyber deterrence を掘ったときに、Impose Costs の層に置かれた考えとして出てきたです。国防総省の2018年の Cyber Strategy が一次の出典ですが、defense.gov の要約は 403 だったです。NSPM-13 との関係も見るです。
+- persistent engagement
+  - 残した日: 2026-12-07
+  - 出会った記事: https://lawfaremedia.org/article/layered-cyber-deterrence-strategy-securing-connectivity-21st-century
+  - メモ: layered cyber deterrence を掘ったときに、攻めに寄る考えとして対比されていたです。USCYBERCOM の考えだと思うですが、まだ確かめていないです。
 
 - LMS / XMSS(状態を持つハッシュベースの署名)
   - 残した日: 2026-12-06
