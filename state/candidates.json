@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:07:17.133Z",
+  "updatedAt": "2026-12-07T08:37:16.449Z",
   "items": [
     {
       "feed": "publickey",
@@ -38,13 +38,44 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
-      "published": "2026-12-04T08:22:41.000Z",
-      "foundAt": "2026-12-04T08:37:13.034Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った - Qiita",
+      "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
+      "published": "2026-12-06T23:14:56.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-07T08:37:16.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "skills/skills/frontend-design/SKILL.md at main · anthropics/skills",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+      "published": "2026-06-16T14:46:32.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T08:37:16.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フィッシング耐性のあるアカウントリカバリー手段の現状",
+      "url": "https://zenn.dev/kinmemodoki/articles/0dcd4ac8188ed9",
+      "published": "2026-12-06T18:01:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T08:37:16.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最近AIでも創作でもいいからそれをダシになんか言いたい、隙あらば自語りし..",
+      "url": "https://anond.hatelabo.jp/20261205133634",
+      "published": "2026-12-05T04:44:57.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T08:37:16.449Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,36 +594,6 @@
       "url": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
       "published": "2026-12-06T08:59:27.000Z",
       "bookmarks": 24,
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 - Qiita",
-      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9",
-      "published": "2026-12-06T09:13:02.000Z",
-      "bookmarks": 26,
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
-      "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
-      "published": "2026-12-06T04:59:58.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
-      "url": "https://togetter.com/li/2779472",
-      "published": "2026-12-06T11:55:36.000Z",
-      "bookmarks": 14,
       "foundAt": "2026-12-06T22:07:15.726Z",
       "offered": true
     }

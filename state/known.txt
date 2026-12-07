@@ -47,6 +47,7 @@ Module-LWE
 Module-SIS
 mutation testing
 NTRU
+NVLAP
 Office of the National Cyber Director
 OSINT
 OSV
