@@ -49,6 +49,7 @@ mutation testing
 NTRU
 NVLAP
 Office of the National Cyber Director
+OpenCRE
 OSINT
 OSV
 oxlint

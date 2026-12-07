@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:07:16.746Z",
+  "updatedAt": "2026-12-07T10:37:16.970Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-04T18:29:43.000Z",
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上",
+      "url": "https://gigazine.net/news/20261207-microsoft-sico-gui/",
+      "published": "2026-12-07T06:46:49.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T10:37:16.970Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenBridge | Industrial User Interface design system",
+      "url": "https://www.openbridge.no/",
+      "published": "2026-12-06T01:29:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T10:37:16.970Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://blog.a-know.me/entry/2026/11/23/175613",
       "published": "2026-11-23T09:55:06.000Z",
       "bookmarks": 15,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
-      "published": "2026-12-06T20:20:55.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オープンAIとアンソロピック、暗号の「弱点」発見 脅威は否定",
-      "url": "https://www.afpbb.com/articles/-/3665888",
-      "published": "2026-12-06T04:08:38.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-06T23:07:21.467Z",
       "offered": true
     }
