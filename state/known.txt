@@ -5,6 +5,7 @@ Brainpool 曲線
 Calculus of Constructions
 CCADB
 Certificate Transparency
+CIRG
 claude -p
 Commercial National Security Algorithm Suite 2.0
 coverage-guided fuzzing

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:07:15.128Z",
+  "updatedAt": "2026-12-07T04:37:21.095Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-04T08:22:41.000Z",
       "foundAt": "2026-12-04T08:37:13.034Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI動画「おっさんしかいないちいかわ」が思った以上にちいかわで、なんかかわいく見えてくる「登場人物をおっさんに入れ替えても魅力が変わらないな」",
+      "url": "https://togetter.com/li/2779718",
+      "published": "2026-12-07T04:08:15.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T04:37:21.095Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft、AIがアプリを作ってくれる「Copilot Code」（プレビュー）をWindows Insiderへ提供開始／プログラミング経験がなくても、「作りたいもの」を説明するだけでAIが代わりに開発",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2162295.html",
+      "published": "2026-12-06T23:47:21.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-07T04:37:21.095Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件 / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/88624/",
+      "published": "2026-12-06T22:02:42.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T04:37:21.095Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-05T23:57:00.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-06T13:28:51.713Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "published": "2026-12-06T00:23:30.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
-      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "published": "2026-12-06T04:59:44.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T13:07:42.044Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "TrustedHTML - Web API | MDN",
-      "url": "https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML",
-      "published": "2026-12-06T09:15:27.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-06T13:07:42.044Z",
       "offered": true
     }
   ]
