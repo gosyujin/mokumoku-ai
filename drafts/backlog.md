@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Quantum-resistant Root Store
-  - 残した日: 2026-12-07
-  - 出会った記事: https://blog.cloudflare.com/pq-ca-with-mtcs/
-  - メモ: Chrome が新しく作った、耐量子の認証局のためのルートストアだと書かれていたです。Chrome の方針の案(連署2つ以上)を一次の出典で確かめるです。
 - CIRG
   - 残した日: 2026-12-07
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/06/182337

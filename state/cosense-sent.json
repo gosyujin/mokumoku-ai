@@ -92,6 +92,7 @@
     "Merkle Tree Certificates.txt": "583a90bda375a0a066256d2e652f50c3f7f5f725a924e3e67dbf171888c6980e",
     "X25519MLKEM768.txt": "69952e98d0b22c67987df1adb38660a2a0281e003ccf1b61a3917c997403c85c",
     "Certificate Transparency.txt": "65e5938c2eede13437c99b403d3e8b03f58f7b532415c9d07bda938739948abd",
-    "CCADB.txt": "9a8b7f45f9ba25cb09c496ae70769223adf842f9c1bf84ab9599668517ec936e"
+    "CCADB.txt": "9a8b7f45f9ba25cb09c496ae70769223adf842f9c1bf84ab9599668517ec936e",
+    "Quantum-resistant Root Store.txt": "59a6e55894a27625533ec4407e5859c70da069a89aa73028f40e8a639a5f7610"
   }
 }

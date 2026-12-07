@@ -1,0 +1,67 @@
+定義
+ Chrome Quantum-resistant Root Store は、Chrome が既定で信頼する、耐量子の認証局のためのルートストアで、CQRS と略されるです。
+  入るのは、Merkle Tree Certificates を出す MTC CA と、Mirroring Cosigner の2種類です。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ これを運営する仕組みは Chrome Quantum-resistant Root Program と呼ばれ、CQRP と略されるです。
+  Chrome は、今の Chrome Root Program と CQRP の、2つのルートプログラムを持つと書かれているです。
+  出典: [Chrome Root Program https://googlechrome.github.io/chromerootprogram/index.html]
+ 今の Chrome Root Store とは別のもので、片方に入っていることは、もう片方に入る保証にも条件にもならないです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+
+登場背景
+ ML-DSA のような耐量子の署名は、鍵も署名も RSA や ECDSA よりずっと大きい、というのが理由として書かれているです。
+  そのため、ML-DSA を入れた従来の X.509 証明書は、このルートストアに入れないです。
+  出典: [CQRP Frequently Asked Questions https://googlechrome.github.io/chromerootprogram/cqrp/faq]
+ 代わりに、木の頭に1つ署名して、サーバーは短い包含証明を送る MTC を使うです。
+  出典: [CQRP Frequently Asked Questions https://googlechrome.github.io/chromerootprogram/cqrp/faq]
+ ML-DSA の X.509 証明書は、Chrome 150 から、企業などの private PKI でだけ使えるです。
+  出典: [CQRP Frequently Asked Questions https://googlechrome.github.io/chromerootprogram/cqrp/faq]
+ Cloudflare は2026年9月29日の記事で、2027年の早い時期にこのルートストアへ入ることを目指す、と書いていたです。
+  そのときは、方針がまだ draft policy と呼ばれていたです。
+  出典: [Cloudflare の MTC の記事 https://blog.cloudflare.com/pq-ca-with-mtcs/]
+
+方針の中身
+ 方針は Version 1.0.0 で、2026年12月4日の日付です。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ 最初に申し込めるのは、2026年2月1日より前に Chrome で usable な CT ログを運営していた所だけです。
+  ほかの所は、のちの改訂で、まず Mirroring Operator として申し込めるようになる見込みだと書かれているです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ Standalone の形の証明書には、2つ以上の subtree の署名が要るです。
+  1つは MTC CA 自身の CA Cosigner のもので、もう1つは、その CA と関係の無い Mirroring Cosigner のものです。
+  関係の無いとは、持ち主、親会社、管理の権限、鍵の管理のどれも共有しないことだと書かれているです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ CA Cosigner の鍵は ML-DSA-44 だけで、HashML-DSA は使えないです。
+  利用者の証明書の鍵は、ML-DSA-44、ML-DSA-65、ML-DSA-87 のどれかです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ MTC CA の運営者は、ほかの CA のために Mirroring Cosigner も動かさなければならないです。
+  Mirroring Cosigner は、Candidate で30日以上、Qualified で70日以上を経て、Usable になるです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ 鍵1番で出せるのは7日の証明書で、ほかの鍵でも47日までです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ 2029年1月1日からは、鍵を持つ HSM に、ML-DSA と ML-KEM を含む CMVP の認証が要るです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+
+時期
+ FAQ では、ルートストアの開始は Phase 3 で、目標は2027年の第3四半期と書かれているです。
+  Phase 2 は2027年の第1四半期が目標で、CT ログの運営者を招いて、最初の公開の発行ログとミラーを動かすです。
+  出典: [CQRP Frequently Asked Questions https://googlechrome.github.io/chromerootprogram/cqrp/faq]
+ 一方で、方針には、Chrome が MTC の展開を速めている、という注意が書かれているです。
+  出典: [Chrome Quantum-resistant Root Program Policy https://googlechrome.github.io/chromerootprogram/cqrp/policy]
+ FAQ の時期が、2026年12月3日の前倒しのあとに直されたものかどうかは、FAQ に日付が無く、わからないです。
+
+似た概念との違い
+ 今の Chrome Root Store は、X.509 の証明書の連鎖の、いちばん上のルートを集めたものです。
+ Quantum-resistant Root Store は、ルートの証明書ではなく、MTC CA と cosigner の鍵を集めたもののようです(私の読みです)。
+  Root Store のページの一覧は、私が取得したときは読み込みに失敗していて、中身を確かめられなかったです。
+ Certificate Transparency のログを運営していた所が最初に招かれるのは、MTC がログを発行に組み込む仕組みだからだと思うです(私の推測です)。
+
+わからないこと
+ いま、このルートストアに入っている CA や cosigner があるかは、わからないです。
+ CCADB にどう載るのかは、読んだ出典に書かれていなかったです。
+
+出会った記事
+ [Cloudflare の MTC の記事 https://blog.cloudflare.com/pq-ca-with-mtcs/]
+  2026年12月7日に Merkle Tree Certificates を掘ったとき、出てきたです。
+
+関連
+ [Merkle Tree Certificates] [Certificate Transparency] [CCADB] [ML-DSA] [Cryptographic Module Validation Program]
