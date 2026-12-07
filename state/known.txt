@@ -53,6 +53,7 @@ PITR
 Post-Compromise Security
 prompt injection
 property-based testing
+Quantum-resistant Root Store
 ReDoS
 RLO
 SEP
