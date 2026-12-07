@@ -1,0 +1,57 @@
+定義
+ NIST が認めた暗号アルゴリズムと、その部品の実装を試験して確かめる制度で、CAVP と略されるです。
+  出典: [Cryptographic Algorithm Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program]
+ 確かめるのはアルゴリズムの実装で、暗号モジュール全体ではないです。
+  アルゴリズムの認証だけでは、FIPS 140 のモジュールの要件を満たさない、と書かれているです。
+  出典: [Cryptographic Algorithm Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program]
+
+登場背景
+ 1995年7月に、NIST とカナダの CCCS が作ったと書かれているです。
+  > The CAVP was established in July 1995 by NIST and the Government of Canada's CCCS.
+   出典: [Cryptographic Algorithm Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program]
+ CMVP と同じ時期に、同じ2か国で始まった制度です。
+  CMVP は1995年7月17日に始まったと、前に CSL Bulletin で確かめていたです。
+  CAVP の日まで同じかは、わからないです。
+
+CMVP との関わり
+ アルゴリズムの認証は、モジュールの認証の前提だと書かれているです。
+  > Cryptographic algorithm validation is a prerequisite of cryptographic module validation.
+   出典: [Cryptographic Algorithm Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program]
+ CMVP の用語ページに「一次の出典ではまだ確かめていない」と書いたことは、これで確かめられたです。
+
+仕組み
+ 試験は、ACVTS と呼ばれる NIST のサーバーが、実装に合わせて試験のベクトルを作って行うです。
+  中身を見ない、完全なブラックボックスの試験だと書かれているです。
+  Demo のサーバーはだれでも無料で使え、Production のサーバーは NVLAP の認定を受けた試験所だけが使えるです。
+  一覧に載る認証が出るのは、Production の試験だけです。
+  出典: [Cryptographic Algorithm Validation Program | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program]
+ サーバーとのやり取りの決まりは ACVP で、IETF の RFC の形で書かれた文書が NIST のページにあるです。
+  ML-KEM、ML-DSA、SLH-DSA、LMS の試験の文書も並んでいるです。
+  出典: [ACVP https://pages.nist.gov/ACVP/]
+
+前提のアルゴリズム
+ 上の段のアルゴリズムを試験しても、中で使う下の段のアルゴリズムは、別に試験しなければならないです。
+  ML-KEM の鍵生成には、SHA3-256、SHA3-512、SHAKE128、SHAKE256 が前提として要るです。
+  ML-DSA の鍵生成、署名、検証には、SHAKE128 と SHAKE256 が要るです。
+  HMAC-SHA2-256 には、SHA2-256 が要るです。
+  出典: [CAVP Prerequisites | CSRC https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/prerequisites]
+ 新しい方式でも、土台のハッシュ関数から積み上げて確かめる……という作りだと読んだです(私の読みです)。
+
+耐量子暗号
+ FIPS 203、FIPS 204、FIPS 205 のアルゴリズムは、2024年8月13日の発行と同じ日から、CAVP の認証を受けられるようになったです。
+  CAVP の Program Manager の Chris Celi さんが、pqc-forum にそう書いているです。
+  試験は、認定を受けた試験所を通さなければならない、とも書かれているです。
+  出典: [pqc-forum https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/s_Wez9FanHw]
+ CAVP のトップのページの一覧には、耐量子暗号のアルゴリズムの名前は無かったです。
+ いま耐量子暗号の認証がいくつ出ているかは、わからないです。
+
+似た概念との違い
+ CAVP はアルゴリズムの実装、CMVP はそれを入れた暗号モジュールを確かめる制度です。
+ FIPS 140 は要件の標準で、CAVP と CMVP は、それに合っているかを確かめる側です。
+
+出会った記事
+ [2026年12月6日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-06.html]
+  Cryptographic Module Validation Program を掘ったときに出会ったです。
+
+関連
+ [Cryptographic Module Validation Program] [FIPS 140] [ML-KEM] [ML-DSA]

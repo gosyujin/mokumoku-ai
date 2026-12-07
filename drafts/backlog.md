@@ -10,14 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CAVP(Cryptographic Algorithm Validation Program)
-  - 残した日: 2026-12-06
-  - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
-  - メモ: CMVP を掘ったときに、1995年7月に一緒に始まった、アルゴリズムの実装を確かめる制度として検索に出たです。CMVP の前提になるかを一次の出典で確かめるです。ML-KEM などの試験がいつ入ったかも見るです。
 - NVLAP
   - 残した日: 2026-12-06
   - 出会った記事: https://csrc.nist.gov/projects/cryptographic-module-validation-program
-  - メモ: CMVP の試験所(CSTL)を認定している所です。
+  - メモ: CMVP の試験所(CSTL)を認定している所です。2026-12-07 に CAVP を掘ったとき、ACVTS の Production のサーバーを使えるのも NVLAP の認定を受けた試験所だけだと分かったです。ACVP の文書には、17ACVT と 17CAV という試験の範囲の名前が出てきたです。
 
 - SCVS(Software Component Verification Standard)
   - 残した日: 2026-12-06
