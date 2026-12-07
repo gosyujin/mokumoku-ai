@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:37:15.016Z",
+  "updatedAt": "2026-12-07T03:07:23.096Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/change-business-premise-before-building",
+      "published": "2026-12-07T02:31:33.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Uber会計時に配達員がお釣りを持っておらず「あなたの1万円を私が両替してきます」と言われて怪しく思いキャンセル、商品を持ち帰られたのに配達済みで料金未払いの扱いに",
+      "url": "https://togetter.com/li/2779690",
+      "published": "2026-12-07T01:46:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Core i3-N300やWindows 11 Pro搭載",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162271.html",
+      "published": "2026-12-06T15:36:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Aurora MySQLで発生したER_NEED_REPREPAREの原因調査とその対処 - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/07/100000",
+      "published": "2026-12-07T01:14:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【笠原一輝のユビキタス情報局】 AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html",
+      "published": "2026-12-06T23:08:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "published": "2026-12-06T23:06:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261207",
+      "published": "2026-12-07T00:45:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T03:07:23.096Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "SREチームに新メンバー「kanisan」が入った — 自分を振り返り自分で育つBot - Tabelog Tech Blog",
       "url": "https://tech-blog.tabelog.com/entry/sre-team-member-bot-kanisan-self-improvement",
       "published": "2026-12-06T00:46:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +134,7 @@
       "published": "2026-12-06T20:17:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +144,7 @@
       "published": "2026-12-06T21:48:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +154,7 @@
       "published": "2026-12-06T22:17:27.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T02:37:15.016Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -524,76 +594,6 @@
       "published": "2026-11-17T04:38:48.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T12:37:19.499Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI「P=BQP証明」説で量子株・ビットコイン急落、研究者は否定（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/f707798eed00754dfbd44bf052ad224fb231179f",
-      "published": "2026-12-05T12:54:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T12:37:19.499Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぞの開発マシンをどうにか活用して散財を正当化したい！ Kernel/VM勉強会@北陸 Part9",
-      "url": "https://speakerdeck.com/orumin/main-d4e82b7e-c045-4e46-8900-5ff86c412145",
-      "published": "2026-12-05T17:38:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T12:37:19.499Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html",
-      "published": "2026-12-05T22:13:09.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T12:37:19.499Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
-      "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
-      "published": "2026-12-05T09:41:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T11:37:16.287Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Omarchy - DHHによる、美しく、楽しく、エージェントと使うLinux",
-      "url": "https://omarchy.jp/",
-      "published": "2026-10-02T07:52:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T11:37:16.287Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Why AI Software Factories Fail: Mine Was a Mistake",
-      "url": "https://tej.as/blog/ai-software-factories-were-a-mistake",
-      "published": "2026-12-05T01:46:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-06T11:37:16.287Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人工網膜の情報、AIが音声で補足 大阪大学が生活改善の効果検証へ - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOSG160VW0W6A011C2000000/",
-      "published": "2026-12-05T23:03:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-06T11:07:16.812Z",
       "offered": true
     }
   ]
