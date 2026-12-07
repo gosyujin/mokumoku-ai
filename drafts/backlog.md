@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ASVS(Application Security Verification Standard)
-  - 残した日: 2026-12-07
-  - 出会った記事: https://scvs.owasp.org/scvs/frontispiece/
-  - メモ: SCVS が着想を得たと書いていた OWASP の標準です。レベルの分け方が SCVS と同じかと、何を確かめる標準なのかを見るです。
 - layered cyber deterrence
   - 残した日: 2026-12-06
   - 出会った記事: https://www.everycrsreport.com/reports/IF11469.html

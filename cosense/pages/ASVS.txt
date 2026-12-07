@@ -1,0 +1,79 @@
+定義
+ ASVS は Application Security Verification Standard の略で、OWASP の flagship のプロジェクトです。
+  Web アプリと Web サービスを設計し、作り、試すための、セキュリティの要求の枠組みだと書かれているです。
+  出典: [OWASP Application Security Verification Standard https://asvs.owasp.org/]
+ いまの安定版は 5.0.0 で、2025年5月30日に出たです。
+  ライセンスは CC BY-SA 4.0 です。
+  出典: [OWASP Application Security Verification Standard https://asvs.owasp.org/]
+ 5.0.0 のプロジェクトの長は、Elar Lang さん、Josh C Grossman さん、Jim Manico さん、Daniel Cuthbert さんの4人です。
+  2008年の 1.0 から2019年の 4.0 までの積み重ねの上にある、と書かれているです。
+  出典: [0x01-Frontispiece.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x01-Frontispiece.md]
+
+何を確かめるか
+ 対象は、作られたソフトウェアそのものです。
+  開発の進め方や、CI/CD でどう作るか、どこで動かすかは、決めないと書かれているです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ どの要求も、セキュリティへの影響があり、合格か不合格かで確かめられる「must」の文にする決まりです。
+  勧めるだけの事柄は、要求に入れないです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ 各章は、まず組織のセキュリティの決めごとを文書にする要求から始まり、そのあとに、決めごとが実装されたかを確かめる要求が続くです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ 5.0.0 の章は、V1 Encoding and Sanitization から V17 WebRTC までの17です。
+  V6 Authentication、V8 Authorization、V10 OAuth and OIDC、V11 Cryptography などが並んでいるです。
+  出典: [ASVS 5.0/en | GitHub https://github.com/OWASP/ASVS/tree/v5.0.0/5.0/en]
+ 要求は「章.節.要求」の番号で呼び、版をまたいで指すときは「v5.0.0-1.2.5」のように版を前に付けるです。
+  出典: [OWASP Application Security Verification Standard https://asvs.owasp.org/]
+
+レベル
+ レベルは3つで、上のレベルは下のレベルの要求をすべて含むです。
+  Level 1 は全体のおよそ20%で、最初の層の守りの最低線です。
+  Level 2 はおよそ50%で、ほとんどのアプリが目指すべきレベルだと書かれているです。
+  Level 3 は残りのおよそ30%で、多層の守りや、実装の難しい管理策です。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ Level 1 でも、外から試すだけ(ブラックボックス)で確かめられるとは限らない、と書かれているです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ どのレベルにするかは、決められた対応表ではなく、リスクの分析と組織の成熟度で選ぶように、とあるです。
+  出典: [0x05-For-Users-Of-4.0.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x05-For-Users-Of-4.0.md]
+
+4.0 からの変わり方
+ 要求の数は、4.0.3 の 278 から、5.0.0 では 345 になったです。
+  同じページの別の所では、4.0.3 を 286 と数えている所もあって、数え方の違いは、わからないです。
+  出典: [0x05-For-Users-Of-4.0.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x05-For-Users-Of-4.0.md]
+ Level 1 は、4.0.3 では 278 のうち 128(46%)だったのが、5.0.0 では 345 のうち 70(20%)に絞られたです。
+  レベルの決め方が、試しやすさではなく、リスクを減らす効果と実装の手間に変わったためだと書かれているです。
+  出典: [0x05-For-Users-Of-4.0.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x05-For-Users-Of-4.0.md]
+ 4.x の要求のうち 109(38%)は、削られたり、重なりとして外されたり、ほかの要求にまとめられたりしたです。
+  番号は並べ替えで変わり、まったく変わらずに残ったのは 11 だけです。
+  出典: [0x05-For-Users-Of-4.0.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x05-For-Users-Of-4.0.md]
+ CWE と NIST への直接の対応づけはやめて、CRE への対応づけを予定している……と書かれているです。
+  出典: [0x05-For-Users-Of-4.0.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x05-For-Users-Of-4.0.md]
+
+認証と確かめ方
+ OWASP は、ベンダーも、検証する人も、ソフトウェアも認証しない、と書かれているです。
+  第三者の ASVS の認証の印は、OWASP が認めたものではないです。
+  出典: [0x04-Assessment_and_Certification.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x04-Assessment_and_Certification.md]
+ 報告では、範囲、目指したレベル、確かめた要求、当てはまらない要求とその理由を明かすように、とあるです。
+  出典: [0x04-Assessment_and_Certification.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x04-Assessment_and_Certification.md]
+ 既製のツールを走らせるだけでは、認証には足りないと書かれているです。
+  ブラックボックスの侵入試験は、勧めないどころか、やめるように促すべきだとまで書かれているです。
+  文書やソースコードを見ながら試す形が勧められているです。
+  出典: [0x04-Assessment_and_Certification.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x04-Assessment_and_Certification.md]
+
+似た概念との違い
+ SCVS は、ASVS から着想を得た、と書いている標準です。
+  ASVS は作ったアプリそのものを、SCVS は使っている部品とその作られ方を、確かめる側だと読めたです。
+  ASVS が CI/CD や開発の進め方を範囲の外にしているので、そこを SCVS が受け持つ形だと思うです……ここは私の推測です。
+ どちらもレベルは3つで、OWASP はどちらも認証しない、という書き方が同じです。
+  ただ、ASVS の 5.0.0 の本文には、SCVS の名前は出てこなかったです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+ ASVS の本文は、OWASP の Top 10 の一覧を、要求を前向きに教える形との対比で挙げているです。
+  Top 10 そのものの中身は、まだ読んでいないです。
+  出典: [0x03-What-is-the-ASVS.md | GitHub https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md]
+
+出会った記事
+ [Frontispiece | SCVS https://scvs.owasp.org/scvs/frontispiece/]
+  2026年12月7日に SCVS を掘ったときに、SCVS が着想を得た標準として出てきたです。
+ OpenCRE を掘ったときにも、065-782 の共通の要求に、ASVS の節がつながっていたです。
+
+関連
+ [SCVS] [OpenCRE] [CycloneDX]
