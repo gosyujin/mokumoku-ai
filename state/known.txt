@@ -38,6 +38,7 @@ IND-CCA2
 JPKI
 KEV
 Knip
+layered cyber deterrence
 Lean
 Merkle Tree Certificates
 metamorphic testing

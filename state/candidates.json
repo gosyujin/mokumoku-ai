@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:07:17.527Z",
+  "updatedAt": "2026-12-07T12:37:19.919Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,36 @@
       "published": "2026-12-04T18:29:43.000Z",
       "foundAt": "2026-12-04T22:07:14.466Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声",
+      "url": "https://www.cnn.co.jp/world/35255940.html",
+      "published": "2026-12-07T09:20:18.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-07T12:37:19.919Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "弊社サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+      "published": "2026-12-07T12:01:35.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-07T12:37:19.919Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SaaS管理「applog」に不正アクセス 連携サービスのID・パスやAPIキーなど漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "published": "2026-12-07T10:10:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-07T12:37:19.919Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "published": "2026-12-05T13:35:19.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "TDD を指示すると設計は良くなる説は本当か？Claude Code で実験してみた - 若くない何かの悩み",
-      "url": "https://blog.kuniwak.com/entry/tdd-expt",
-      "published": "2026-12-06T23:51:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T02:07:23.823Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
-      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
-      "published": "2026-12-07T01:09:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T01:37:18.971Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - diggerhq/opencomputer: An open-source, faster Devin alternative",
-      "url": "https://github.com/diggerhq/opencomputer",
-      "published": "2026-11-21T23:43:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T01:37:18.971Z",
       "offered": true
     }
   ]
