@@ -10,6 +10,23 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- 依存関係のロックファイル(Terraform の dependency lock file)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
+  - メモ: HashiCorp の侵害への対応指針で、provider を固定する手段として出てきたです。何を記録して何と比べるのか、`init -lockfile=readonly` が何をするのかを、Terraform の公式ドキュメントで見るです。
+- environment(GitHub Actions)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
+  - メモ: 重要なシークレットを置く場所として挙げられていたです。承認待ち(`action_required`)がどの仕組みなのかも、GitHub の公式ドキュメントで一緒に見るです。
+- GitHub Actions の OIDC
+  - 残した日: 2026-12-08
+  - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
+  - メモ: 対策に「OIDC をブランチ単位で制限する」とあったです。トークンの中のどの項目で絞るのかを見るです。
+- IoC(Indicator of Compromise)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+  - メモ: HCSEC-2026-64 に5件(IP アドレス3、ドメイン2)が並んでいたです。定義は RFC 9424 にありそうですが、まだ確かめていないです。
+
 - defend forward
   - 残した日: 2026-12-07
   - 出会った記事: https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html
