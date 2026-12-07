@@ -94,6 +94,7 @@
     "Certificate Transparency.txt": "65e5938c2eede13437c99b403d3e8b03f58f7b532415c9d07bda938739948abd",
     "CCADB.txt": "9a8b7f45f9ba25cb09c496ae70769223adf842f9c1bf84ab9599668517ec936e",
     "Quantum-resistant Root Store.txt": "59a6e55894a27625533ec4407e5859c70da069a89aa73028f40e8a639a5f7610",
-    "CIRG.txt": "54eea5c9ee5d1ddea191453097607d59ddb8253aab01afdabbb4bb888b6f9aed"
+    "CIRG.txt": "54eea5c9ee5d1ddea191453097607d59ddb8253aab01afdabbb4bb888b6f9aed",
+    "FIPS 199.txt": "7fac9426672d0586b429c6e64640ff0c9a8bb2f06526d6bee48f577d8c90160c"
   }
 }
