@@ -68,6 +68,7 @@ SEP
 shadow traffic
 sitecustomize.py
 Sizzle
+SLH-DSA
 slop
 sntrup761
 Software Bill of Materials
