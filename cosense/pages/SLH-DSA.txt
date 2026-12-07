@@ -1,0 +1,68 @@
+定義
+ SLH-DSA は、Stateless Hash-Based Digital Signature Algorithm の略で、FIPS 205 で決められた署名の方式です。
+  NIST は、2024年8月13日に、FIPS 203、FIPS 204 と一緒に FIPS 205 を発表したです。
+  出典: [NIST Releases First 3 Finalized Post-Quantum Encryption Standards https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+ 標準になる前は、SPHINCS+ と呼ばれていたです。
+  ただし、SLH-DSA と SPHINCS+ は互換ではない、と書かれているです。
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+ 安全性は、中で使うハッシュ関数と XOF の性質に頼るです。
+  原像を求めにくいことには頼るですが、衝突しにくいことには頼らない、と書かれているです。
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+
+仕組み
+ いちばん下に、数回まで使える署名の FORS があるです。
+  FORS の根を、WOTS+ という1回きりの署名で署名し、それを Merkle 木を重ねた hypertree に並べるです。
+  検証する側が信じるのは、いちばん上の木の根だけです。
+  出典: [RFC 9814 https://www.rfc-editor.org/rfc/rfc9814.html]
+ 1つの秘密鍵で安全に出せる署名は、2の64乗回までです。
+  RFC 9909 では、これを超えて署名してはならない、と書かれているです。
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+
+大きさと速さ
+ 強さは3段で、128、192、256 ビットの鍵のブロック暗号と同じくらいになるように選ばれているです。
+  ハッシュは SHA2 と SHAKE の2系統があり、それぞれに small (s) と fast (f) があるので、組は12です。
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+ 公開鍵は 32、48、64 バイトで、とても小さいです。
+ 署名は大きく、いちばん小さい 128s でも 7856 バイト、128f は 17088 バイト、256f は 49856 バイトです。
+  出典: [RFC 9909 Appendix B https://www.rfc-editor.org/rfc/rfc9909.html]
+ small は署名の大きさを、fast は鍵の生成と署名の速さを優先した組です。
+  fast の組のほうが、検証は small より遅い、と書かれているです。
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+ RFC 9814 も、SLH-DSA の署名は、もともと遅いと考えられている、と書いているです。
+  出典: [RFC 9814 https://www.rfc-editor.org/rfc/rfc9814.html]
+
+登場背景
+ NIST は、2022年7月5日に、署名の方式の3つの1つとして SPHINCS+ を選んだです。
+  ほかの2つより、いくらか大きく遅いですが、ほかの選ばれた方式と違う数学に頼ることが、予備として価値がある理由だと書かれているです。
+  ほかの選ばれた方式は構造のある格子に頼り、SPHINCS+ はハッシュ関数を使う、と書かれているです。
+  出典: [NIST Announces First Four Quantum-Resistant Cryptographic Algorithms https://www.nist.gov/news-events/news/2022/07/nist-announces-first-four-quantum-resistant-cryptographic-algorithms]
+ FIPS 205 の発表でも、ML-DSA に弱点が見つかったときの予備の方法として書かれているです。
+  出典: [NIST Releases First 3 Finalized Post-Quantum Encryption Standards https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+
+似た概念との違い
+ LMS と XMSS は、署名するたびに鍵の番号を進める、状態を持つハッシュベースの署名です。
+  出典: [RFC 9814 https://www.rfc-editor.org/rfc/rfc9814.html]
+ 状態を持つ方式では、1回きりの鍵を2回使うと、安全性が失われるです。
+ SLH-DSA では、同じ鍵で別のメッセージに署名すると安全性は下がるですが、崩れはしない、と書かれているです。
+  そのため、状態を持つ方式より、ずっと壊れにくいと書かれているです。
+  出典: [RFC 9814 https://www.rfc-editor.org/rfc/rfc9814.html]
+ 状態を持たない代わりに、署名が大きく、署名が遅いことを引き受けた方式なのだと思うです……ここは私の読みです。
+ ML-DSA とは、頼る数学が違うです。
+  ML-DSA の署名の大きさとの比べは、今回は出典で確かめていないので、書かないです。
+
+使われ方
+ CMS で使う決まりは RFC 9814(2025年7月)、X.509 で使う決まりは RFC 9909(2025年12月)です。
+  RFC 9814 は、事前にハッシュする形を使わず、pure の形だけを決めているです。
+  出典: [RFC 9814 https://www.rfc-editor.org/rfc/rfc9814.html]
+  出典: [RFC 9909 https://www.rfc-editor.org/rfc/rfc9909.html]
+
+わからないこと
+ FIPS 205 の本文は、CSRC のページが 503 で、PDF も読めず、まだ自分で読めていないです。
+ hypertree の高さや段の数など、組ごとの中の値は、わからないです。
+ 2026年12月に話題になった格子の方式への量子の攻撃の結果のあとで、SLH-DSA の扱いが変わったかは、まだ調べていないです。
+
+出会った記事
+ [NIST Releases First 3 Finalized Post-Quantum Encryption Standards https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards]
+
+関連
+ [ML-DSA] [ML-KEM] [CIRG]

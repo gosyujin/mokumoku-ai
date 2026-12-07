@@ -24,10 +24,6 @@
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9151.html
   - メモ: CNSA の組を決めている CNSS の方針です。RFC 9151 は2016年10月の版を引いているです。CNSA 2.0 の期限が、ここに書かれているかを見るです。
 
-- SLH-DSA
-  - 残した日: 2026-12-04
-  - 出会った記事: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
-  - メモ: FIPS 205 の署名の標準で、もとは SPHINCS+ です。ML-DSA と違う数学に頼る、予備の位置づけだと書かれていたです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
