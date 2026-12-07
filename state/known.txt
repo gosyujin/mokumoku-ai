@@ -22,6 +22,7 @@ eKYC
 Elicitation
 Executive Order 14412
 FIPS 140
+FIPS 199
 forward secrecy
 gh-aw
 gh-ost
