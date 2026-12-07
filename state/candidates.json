@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:07:14.939Z",
+  "updatedAt": "2026-12-07T00:37:14.878Z",
   "items": [
     {
       "feed": "publickey",
@@ -47,13 +47,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
-      "published": "2026-12-03T23:59:06.000Z",
-      "foundAt": "2026-12-04T00:07:16.061Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？",
+      "url": "https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/",
+      "published": "2026-12-06T22:03:03.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-07T00:37:14.878Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+      "published": "2026-12-04T15:20:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-07T00:37:14.878Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +592,6 @@
       "title": "バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog",
       "url": "https://tech.timee.co.jp/entry/Introduction-react-aria",
       "published": "2026-12-05T22:29:53.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-06T02:07:16.242Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Railsから盗んだもの盗まなかったもの",
-      "url": "https://speakerdeck.com/moznion/shounanka7",
-      "published": "2026-12-05T08:12:30.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-06T02:07:16.242Z",
       "offered": true
