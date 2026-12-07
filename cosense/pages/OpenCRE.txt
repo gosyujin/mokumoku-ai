@@ -1,0 +1,54 @@
+定義
+ OpenCRE は、いろいろなセキュリティの標準や指針を、共通の要求でつなぐ OWASP のプロジェクトです。
+  名前は Open Common Requirement enumeration の略だと書かれているです。
+  出典: [OWASP OpenCRE https://owasp.org/www-project-opencre/]
+  プロジェクトのページでは、セキュリティの標準と指針の「interactive knowledge graph」と説明されているです。
+  出典: [OWASP OpenCRE https://owasp.org/www-project-opencre/]
+ 中身は、アプリと、共通の要求(CRE)の目録と、CRE から各標準の節へのリンクのデータに分かれているです。
+  出典: [OWASP/OpenCRE README https://raw.githubusercontent.com/OWASP/OpenCRE/main/README.md]
+ FAQ では、CRE は、正規化されたセキュリティの要求だと書かれているです。
+  標準や指針の側が、自分の節を CRE に結びつける形です。
+  出典: [OpenCRE FAQ https://raw.githubusercontent.com/OWASP/OpenCRE/main/docs/faq.md]
+
+仕組み
+ CRE には 065-782 のような番号が付いていて、REST API で引けるです。
+  出典: [OpenCRE FAQ https://raw.githubusercontent.com/OWASP/OpenCRE/main/docs/faq.md]
+ たとえば 065-782 は「Ensure session timeout (soft/hard)」という CRE です。
+  ASVS の V3.3.2、CWE の 613、NIST 800-63 の 7.2、WSTG-SESS-07 などへ「Linked To」でつながっていたです。
+  PCI DSS の 8.2.8 だけは「Automatically linked to」で、自動でつないだものが区別されているです。
+  出典: [OpenCRE API 065-782 https://opencre.org/rest/v1/id/065-782]
+  自動のリンクが、何を手がかりに作られるのかは、わからないです。
+ CRE どうしにも親子があり、065-782 は「Minimize session life」(470-731)の一部になっているです。
+  出典: [OpenCRE API 065-782 https://opencre.org/rest/v1/id/065-782]
+ いちばん上の CRE は5つで、横断の関心、開発、ガバナンス、運用の各プロセスと、技術的な管理策に分かれているです。
+  出典: [OpenCRE API root_cres https://opencre.org/rest/v1/root_cres]
+ 2026年12月7日に API で引いたとき、標準の一覧には25の名前が並んでいたです。
+  ASVS、CWE、CAPEC、NIST 800-53 v5、ISO 27001、PCI DSS、SAMM、Cloud Controls Matrix などです。
+  AI の分野の OWASP Top10 for LLM、MITRE ATLAS、NIST AI 100-2 も入っていたです。
+  出典: [OpenCRE API standards https://opencre.org/rest/v1/standards]
+ FAQ には、2つの標準の重なりを CRE を通して比べる Map Analysis と、対応づけた中身をもとに答える Chat もあると書かれているです。
+  出典: [OpenCRE FAQ https://raw.githubusercontent.com/OWASP/OpenCRE/main/docs/faq.md]
+ 自分の標準を足して、自前で動かすこともでき、README では myOpenCRE と呼ばれているです。
+  出典: [OWASP/OpenCRE README https://raw.githubusercontent.com/OWASP/OpenCRE/main/README.md]
+
+登場背景
+ プロジェクトの長は Rob van der Veer さんと Spyros Gasteratos さんです。
+  出典: [OWASP OpenCRE https://owasp.org/www-project-opencre/]
+ 共通の要求の骨組みには、SIG が自社のソフトウェアセキュリティのモデルを寄付したと、SIG のページに書かれているです。
+  オランダの NCSC-NL のウェブアプリの指針が、OpenCRE を通して既存の標準を参照するようになった、とも書かれているです。
+  出典: [Software Improvement Group https://softwareimprovementgroup.com/?p=19452]
+  どちらも SIG 自身の説明で、OWASP の側の出典では、まだ確かめていないです。
+ いつ始まったかは、読んだ出典に書かれていなかったので、わからないです。
+
+似た概念との違い
+ CycloneDX のページでは、OpenCRE は CycloneDX Attestations に組み込まれた、標準をまたいで要求を対応づける枠組みとして紹介されているです。
+  出典: [CycloneDX Machine Readable Standards https://cyclonedx.org/use-cases/machine-readable-standards]
+ SCVS や ASVS は、確かめる要求そのものを決める標準です。
+  OpenCRE は、そういう標準どうしの「同じことを言っている節」をつなぐ側だと理解しているです……ここは私のまとめ方です。
+ CWE のような弱点の一覧とも、つなぐ先の1つとして並んでいて、役割が違うです。
+
+出会った記事
+ [CycloneDX Machine Readable Standards https://cyclonedx.org/use-cases/machine-readable-standards]
+
+関連
+ [CycloneDX Attestations] [CycloneDX] [SCVS]
