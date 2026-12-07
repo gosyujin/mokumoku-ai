@@ -60,6 +60,7 @@ property-based testing
 Quantum-resistant Root Store
 ReDoS
 RLO
+SCVS
 SEP
 shadow traffic
 sitecustomize.py
