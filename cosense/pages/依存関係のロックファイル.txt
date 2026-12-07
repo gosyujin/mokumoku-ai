@@ -1,0 +1,51 @@
+定義
+ Terraform の依存関係のロックファイルは、provider の版と、パッケージを確かめるハッシュを記録するファイルです。
+  ファイル名は .terraform.lock.hcl で、ルートの設定の作業ディレクトリに置かれるです。
+  バージョン管理に入れるよう勧められているです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+ Terraform 0.14 からの機能で、それより前の版は、依存の選択をまったく記録していなかったと書かれているです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+
+記録するもの
+ provider ごとに、選ばれた version、そのとき見た constraints、hashes の3つが並ぶです。
+  constraints は情報として残すだけで、インストールの判断には使われないです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+ 記録するのは provider だけで、リモートのモジュールの版は覚えないと書かれているです。
+  モジュールを固定したいときは、版の制約を1つの版にぴったり書くよう勧められているです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+ ハッシュの書き方は2つあるです。
+  zh: は、registry が配る公式の .zip ファイルそのものの SHA256 です。
+  h1: は、展開したあとの中身から計算する SHA256 で、いま推されている方式です。
+  h1: は、展開して置き直したパッケージやミラーでも比べられるです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+
+確かめ方
+ ハッシュは「trust on first use」で確かめる、と書かれているです。
+  最初に入れたときの値を記録し、次からは、その値と合うかを比べるです。
+  どの値とも合わないパッケージは、エラーになってインストールされないです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+ terraform init は、記録された版があれば、その版を入れ直すです。
+  記録が無い provider には、制約に合ういちばん新しい版を選ぶです。
+  -upgrade を付けると、記録を無視して、制約に合う新しい版を選び直すです。
+  出典: [Dependency Lock File https://developer.hashicorp.com/terraform/language/files/dependency-lock]
+ terraform init -lockfile=readonly は、ロックファイルを書き換えずに、記録済みのハッシュとの照合だけをするです。
+  -upgrade とは一緒に使えないと書かれているです。
+  出典: [Command: init https://developer.hashicorp.com/terraform/cli/commands/init]
+ terraform providers lock は、provider を初期化せずに、ロックファイルに版とハッシュを書き込むです。
+  -platform で、いま使っていない OS や CPU の分のハッシュも、先に記録できるです。
+  ミラーから取った値は、registry が署名した公式の値ではないので、署名つきの値が欲しいならミラーの指定を外すよう書かれているです。
+  出典: [Command: providers lock https://developer.hashicorp.com/terraform/cli/commands/providers/lock]
+
+似た概念との違い
+ 署名は「だれが出したか」を確かめ、ロックファイルのハッシュは「前に入れたものと同じか」を確かめる……と私は読んだです。
+  2026年12月の HashiCorp の件では、リリースの署名鍵が持ち出された可能性があり、対応指針の1つにロックファイルでの固定が挙がっていたです。
+  出典: [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+ ただし、最初に記録した値が正しいことは、ロックファイルだけでは保証されないです。
+  trust on first use という言い方が、その前提をそのまま表していると思うです。
+ npm などのほかのロックファイルとの違いは、まだ調べていないです。
+
+出会った記事
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [SCVS]

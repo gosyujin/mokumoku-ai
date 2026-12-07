@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 依存関係のロックファイル(Terraform の dependency lock file)
-  - 残した日: 2026-12-08
-  - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
-  - メモ: HashiCorp の侵害への対応指針で、provider を固定する手段として出てきたです。何を記録して何と比べるのか、`init -lockfile=readonly` が何をするのかを、Terraform の公式ドキュメントで見るです。
 - environment(GitHub Actions)
   - 残した日: 2026-12-08
   - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
