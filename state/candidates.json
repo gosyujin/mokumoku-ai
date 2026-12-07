@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:37:16.970Z",
+  "updatedAt": "2026-12-07T11:07:17.163Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "イオンの商業施設、AI×IoTで遠隔監視 管理業務を5割減 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC02BSH0S6A201C2000000/",
+      "published": "2026-12-06T22:54:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T11:07:17.163Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "結局、日本語TeXってなに？",
+      "url": "https://blog.wtsnjp.com/2026/12/06/jptex-overview/",
+      "published": "2026-12-07T03:56:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-07T11:07:17.163Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上",
       "url": "https://gigazine.net/news/20261207-microsoft-sico-gui/",
       "published": "2026-12-07T06:46:49.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-07T10:37:16.970Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +75,7 @@
       "published": "2026-12-06T01:29:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T10:37:16.970Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "published": "2026-12-04T23:04:11.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-07T00:07:14.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
-      "published": "2026-12-06T20:52:27.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-06T23:07:21.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1kg以上のPCを持ち運ぶのがツラくなった結果、今年が僕のLinuxデスクトップ元年になりました - えいのうにっき",
-      "url": "https://blog.a-know.me/entry/2026/11/23/175613",
-      "published": "2026-11-23T09:55:06.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-06T23:07:21.467Z",
       "offered": true
     }
   ]
