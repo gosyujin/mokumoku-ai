@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:37:26.899Z",
+  "updatedAt": "2026-12-08T10:07:22.901Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Claude Code で動画編集、何を言えばいいかわかるまでの10か月 - ブログ - 株式会社JADE",
+      "url": "https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing",
+      "published": "2026-12-08T04:16:59.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-08T10:07:22.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "published": "2026-12-08T02:33:17.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-08T10:07:22.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "徳丸本第3版発刊のお知らせ - Qiita",
       "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
       "published": "2026-12-08T07:28:21.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-08T02:26:01.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +94,7 @@
       "published": "2026-12-08T08:02:46.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-07T23:10:19.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T00:07:21.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
-      "published": "2026-12-07T22:12:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T23:37:14.988Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GoogleとMozillaが楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針を表明",
-      "url": "https://gigazine.net/news/20261207-google-mozilla-p-256/",
-      "published": "2026-12-07T14:02:50.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-07T23:07:28.298Z",
       "offered": true
     }
   ]
