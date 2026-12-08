@@ -1,0 +1,51 @@
+定義
+ persistent engagement は、米国のサイバー軍 (USCYBERCOM) が、相手と途切れずに競い合い続ける構えを呼ぶ言葉です。
+  2018年3月23日の Command Vision が、その土台になった文書です。
+  Command Vision は、相手が武力紛争の手前で、絶え間なく活動していると書いているです。
+  > Adversaries continuously operate against us below the threshold of armed conflict.
+   出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+  そのうえで、途切れない関与が、相手に戦術の摩擦と戦略の費用を課す……と書いているです。
+   出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+ 取得した OCR の文の中には、persistent engagement という2語の並びは見つからなかったです。
+  Command Vision の言い方は、persistent action、persistent integrated operations、superiority through persistence です。
+  出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+  persistent engagement の名前が、いつ、どの文書で最初に使われたのかは、わからないです。
+
+登場背景
+ Command Vision は、2015年6月の Beyond the Build を引き継ぐ文書だと書いているです。
+  出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+ 文書は12ページ、公開は2018年3月23日です。
+  出典: [National Security Archive の文書ページ https://nsarchive.gwu.edu/document/16477-united-states-cyber-command-achieve-and-maintain]
+ 2020年の論評は、サイバー軍が、抑止の言葉を使わずに、より攻めに寄った構えへ移ったと読んでいるです。
+  Nakasone さんと Sulmeyer さんの2020年の文章には、抑止 (deterrence) の語が1度も出てこない……と書かれているです。
+  出典: [More Aggressive and Less Ambitious: Cyber Command's Evolving Approach (War on the Rocks, 2020年9月14日) https://warontherocks.com/more-aggressive-and-less-ambitious-cyber-commands-evolving-approach/]
+
+似た概念との違い
+ defend forward は国防総省の戦略の言葉で、persistent engagement は、それをサイバー軍が実行するやり方として語られているです。
+  論評は、サイバー軍が defend forward の戦略を persistent engagement の教義で実行する、という Nakasone さんたちの文を引いているです。
+  出典: [More Aggressive and Less Ambitious: Cyber Command's Evolving Approach (War on the Rocks, 2020年9月14日) https://warontherocks.com/more-aggressive-and-less-ambitious-cyber-commands-evolving-approach/]
+  同じ論評は、2つが別の考えなのか、同じものの別の名前なのか……という問いも立てているです。
+  元の文章 (Foreign Affairs、2020年8月) は、私は取得していないです。
+ Command Vision の中にも、defend forward の語は出てくるです。
+  相手の活動の出どころに、できるだけ近い所で守る、という使い方です。
+  出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+  国防総省の2018年9月の Cyber Strategy の要約より、半年ほど前の文書です。
+
+懸念
+ 論評は、サイバー軍が、エスカレーションの危険は抑えることの費用より小さいと見ている、と書いているです。
+  論評の書き手は、深い危機や紛争のときには、persistent engagement に歯止めが要るかもしれないと書いているです。
+  出典: [More Aggressive and Less Ambitious: Cyber Command's Evolving Approach (War on the Rocks, 2020年9月14日) https://warontherocks.com/more-aggressive-and-less-ambitious-cyber-commands-evolving-approach/]
+ 取得した OCR の中では、Command Vision はエスカレーションの語を使っていなかったです。
+  出典: [Achieve and Maintain Cyberspace Superiority: Command Vision for US Cyber Command (OCR) https://nsarchive.gwu.edu/media/16477/ocr]
+
+わからないこと
+ NSPM-13 との関係は、まだわからないです。
+  取得した論評にも Command Vision にも、NSPM-13 は出てこなかったです。
+ Nakasone さんの2019年の Joint Force Quarterly の文章と、サイバー軍の公式のページは、403 で読めなかったです。
+
+出会った記事
+ [Layered Cyber Deterrence (Lawfare) https://lawfaremedia.org/article/layered-cyber-deterrence-strategy-securing-connectivity-21st-century]
+ layered cyber deterrence を掘ったときに、攻めに寄る考えとして対比されていたです。
+
+関連
+ [defend forward] [layered cyber deterrence] [Cyberspace Solarium Commission]
