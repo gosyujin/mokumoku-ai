@@ -1,0 +1,61 @@
+定義
+ GitHub Actions の environment は、ワークフローのジョブが名前で指定する、デプロイ先ごとの設定のまとまりです。
+  1つの environment に、保護のルールと、シークレットと、変数を持たせられるです。
+  公式のページは、environment そのものをきちんと定義する文を置いていなかったです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+
+シークレットの置き場所として
+ シークレットは、organization、repository、environment の3つの段で置けるです。
+  同じ名前が何段にもあるときは、いちばん下の段が勝つので、environment のものが使われるです。
+  置ける数は、organization が 1,000、repository が 100、environment が 100 で、1つの大きさは 48 KB までです。
+  出典: [Secrets reference https://docs.github.com/en/actions/reference/security/secrets]
+ environment のシークレットは、その environment を指定したジョブからしか読めないです。
+  レビューが必要な environment では、レビューする人が承認するまで、ジョブはシークレットを読めないです。
+  セルフホストのランナーでは、ジョブが隔離されないので、ほかの段のシークレットと同じ注意がいると書かれているです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+
+保護のルール
+ レビューする人は、ユーザーかチームを6つまで指定でき、そのうち1人が承認すればジョブが進むです。
+  bot や GitHub App は、レビューする人にはなれないです。
+  デプロイを始めた本人が承認できないようにする設定もあるです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+ 待ち時間は、1 から 43,200 分 (30日) の間で決められるです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+ その environment を使えるブランチとタグを絞れるです。
+  選べるのは、制限なし、保護されたブランチだけ、名前のパターンで選んだブランチとタグ、の3つです。
+  保護されたブランチだけ、を選んでも、保護されたブランチが1つも無ければ、どのブランチからでも使えてしまうです。
+  パターンは GITHUB_REF と比べられ、ワイルドカードは / をまたがないです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+ 管理者は、ふだんは保護のルールを飛ばせるです。
+  environment ごとに、それを禁止できるです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+ 承認されたジョブは進み、拒否されたワークフローは失敗するです。
+  出典: [Reviewing deployments https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/review-deployments]
+ GitHub Free、Pro、Team では、レビューと待ち時間は公開リポジトリでしか使えないです。
+  無料の版で非公開のリポジトリに environment のシークレットを置くことは、できないです。
+  出典: [Deployments and environments https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments]
+
+似た概念との違い
+ ワークフローの実行を止める承認は、environment のほかに、fork からのプルリクエストへの承認もあるです。
+  fork からの実行は、書き込みの権限を持つメンテナーの承認が要ることがあるです。
+  承認を30日より長く待った実行は、期限切れで失敗になるです。
+  出典: [Approving workflow runs from forks https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks]
+ REST API では、2つの承認が別の操作に分かれているです。
+  environment の側は、保護のルールが通るのを待つデプロイを取ってきて、承認か拒否をする操作です。
+  fork の側は、初めての貢献者の公開の fork からのプルリクエストの実行を承認する操作です。
+  出典: [REST API endpoints for workflow runs https://docs.github.com/en/rest/actions/workflow-runs]
+ 実行の状態の一覧には waiting と action_required の両方があるですが、どちらがどの承認に当たるのかは、書かれていなかったです。
+  2026年12月の HashiCorp の件で止まった action_required が、どちらの承認だったのかは、わからないです。
+  出典: [REST API endpoints for workflow runs https://docs.github.com/en/rest/actions/workflow-runs]
+  出典: [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+考えたこと
+ environment は、シークレットを「だれが、どのブランチから読めるか」を絞る仕組みなのだと読んだです。
+  攻撃用のブランチを push されても、使えるブランチを絞った environment のシークレットには、届きにくくなるはずです……ここは私の推測です。
+  ただ、push した本人の権限や、保護されたブランチの設定しだいで、どこまで効くのかは、まだわからないです。
+
+出会った記事
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [SCVS] [依存関係のロックファイル]

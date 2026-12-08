@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- environment(GitHub Actions)
-  - 残した日: 2026-12-08
-  - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
-  - メモ: 重要なシークレットを置く場所として挙げられていたです。承認待ち(`action_required`)がどの仕組みなのかも、GitHub の公式ドキュメントで一緒に見るです。
 - GitHub Actions の OIDC
   - 残した日: 2026-12-08
   - 出会った記事: https://blog.flatt.tech/entry/hashicorp_repo_compromise
