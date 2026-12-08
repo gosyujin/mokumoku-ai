@@ -10,12 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Cyber Kill Chain
-  - 残した日: 2026-12-08
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9424.html
-  - メモ: MITRE ATT&CK を掘ったときに、攻撃の段階のほかの枠組みとして、違いを調べていないままです。RFC 9424 の TTPs の定義にも kill chain の語が出てくるです。
-  - 12月8日19時の回: 一次の出典(Hutchins、Cloppert、Amin の2011年の論文)は、lockheedmartin.com の解説と PDF がどちらも 403 だったです。securityandtechnology.org の写しの PDF は取れたですが、圧縮されていて中身を読めなかったです。NIST CSRC の用語集にも項目が無かったです(404)。次は、論文を HTML で読める所か、政府・MITRE の文書で7段階を説明しているものを探すです。見つからなければ、任せることも考えるです。
-
 - defend forward
   - 残した日: 2026-12-07
   - 出会った記事: https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html

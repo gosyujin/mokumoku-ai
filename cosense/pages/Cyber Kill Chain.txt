@@ -1,0 +1,43 @@
+定義
+ 侵入を、偵察から攻撃者の目的の実行までの段階に分けて考えるモデルです。
+  RFC 9424 の2節は、kill chain をこの形で定義しているです。
+  守る側が、攻撃者のふるまいの段階ごとに、考え、話し、備え、対策を置けるようにするモデルだと書かれているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ RFC 9424 は、この語の参照先として、Lockheed Martin の「The Cyber Kill Chain」のページを挙げているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+  そのページは、2026年12月8日に2回試して、どちらも 403 で読めなかったです。
+
+登場背景
+ 2009年10月14日の SANS のブログに、Lockheed Martin の CIRT の Michael さんが、この考えを書いているです。
+  security intelligence の連載の2回目で、題は「Security Intelligence: Attacking the Cyber Kill Chain」です。
+  出典: [SANS Blog https://www.sans.org/blog/security-intelligence-attacking-the-cyber-kill-chain/]
+ その投稿では、段階は Reconnaissance、Weaponization、Delivery、Compromise / Exploit、C2、Exfiltration の6つです。
+  段階は、厳密にこの順で起こるとは限らない、と書かれているです。
+  Delivery は、ペイロードが標的に届く大事な段階とされているです。
+  出典: [SANS Blog https://www.sans.org/blog/security-intelligence-attacking-the-cyber-kill-chain/]
+ 2011年の Hutchins さん、Cloppert さん、Amin さんの論文が、よく引かれる元の論文です。
+  論文の PDF は、Lockheed Martin の所が 403、写しの所は圧縮されたままで、本文を読めなかったです。
+  論文が並べる段階の数と名前は、本文で確かめられていないので、わからないです。
+  よく7段階として紹介されているですが、一次の出典ではまだ確かめていないです。
+
+守る側にとっての意味
+ 2009年の投稿は、攻撃者が繰り返すふるまいに注目すると、守る側が先回りできる……と書いているです。
+  途中で止まった攻撃でも、使われたバックドアや C2 の基盤は、次の攻撃でも使われがちだからです。
+  出典: [SANS Blog https://www.sans.org/blog/security-intelligence-attacking-the-cyber-kill-chain/]
+ 同じ投稿は、指標を atomic、computed、behavioral の3つに分けているです。
+  IP アドレスのような atomic は変えやすく、TTPs のような behavioral は変えにくい、と書かれているです。
+  出典: [SANS Blog https://www.sans.org/blog/security-intelligence-attacking-the-cyber-kill-chain/]
+ RFC 9424 は、ある段階の IoC で防げなかったときに、ほかの IoC で後の段階で止められることがある、と書いているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+似た概念との違い
+ MITRE ATT&CK は、tactic と technique の表で、ふるまいを細かく並べるものです。
+  kill chain は、侵入を一本の流れとして段階に分ける見方です。
+  2つをどう対応させるかの公式の説明は、まだ見つけていないので、わからないです。
+
+出会った記事
+ [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ [2026年12月8日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-08.html]
+
+関連
+ [IoC] [TTPs] [MITRE ATT&CK]
