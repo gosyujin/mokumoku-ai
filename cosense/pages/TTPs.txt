@@ -1,0 +1,47 @@
+定義
+ Tactics, Techniques, and Procedures の略で、攻撃する側のふるまいのことです。
+  NIST の用語集は、CNSSI 4009-2022 や SP 800-150 などを出典に、ふるまいを3つの細かさに分けて説明しているです。
+  出典: [NIST CSRC Glossary tactics, techniques, and procedures https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures]
+ tactic は、ふるまいをいちばん上の高さで書いたものです。
+ technique は、ある tactic の中で、もっと細かく書いたものです。
+ procedure は、ある technique の中で、さらに細かく、具体的に書いたものです。
+  出典: [NIST CSRC Glossary tactics, techniques, and procedures https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures]
+ RFC 9424 は、TTPs を、kill chain の中で攻撃者が活動を進めるやり方、として定義しているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+MITRE ATT&CK での分け方
+ MITRE ATT&CK は、tactic を「なぜ」、technique を「どうやって」として説明しているです。
+  technique の下に、もっと細かい sub-technique も置かれているです。
+  procedure は、攻撃者が technique を実際に使った具体的なやり方だと書かれているです。
+  出典: [MITRE ATT&CK Resources https://attack.mitre.org/resources/]
+ 私が見た時点の ATT&CK の中身は v20.1 で、Enterprise の tactic は15個並んでいたです。
+  Reconnaissance (TA0043) から Impact (TA0040) までです。
+  出典: [MITRE ATT&CK Enterprise tactics https://attack.mitre.org/tactics/enterprise/]
+ TA0005 は、いまは Stealth という名前で、ふだんのふるまいに見せかけて隠れる tactic として書かれているです。
+  セキュリティの仕組みそのものを変えない、と書き分けられていて、隣に Defense Impairment (TA0112) が並んでいたです。
+  出典: [MITRE ATT&CK TA0005 https://attack.mitre.org/tactics/TA0005/]
+  私は TA0005 を Defense Evasion という名前で覚えていたですが、ページに改名や分割の記録は無く……いつ変わったのかは、わからないです。
+
+IoC の中での位置
+ RFC 9424 の Pyramid of Pain では、TTPs はいちばん上の段で、その下に Tools が来るです。
+  攻撃者にとって変えるのがとても痛く、守る側から見ると壊れにくい、と書かれているです。
+  その代わり、いちばん精密さが低く、上の段ほど誤検知が増えやすいです。
+  見つけるのにも、手間のかかる調べものが要る、と書かれているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ RFC 9424 は、ドメインを次々に作る DGA や、Kerberos の Golden Ticket を、TTP の例として挙げているです。
+  RFC 9424 の本文は、ATT&CK を枠組みとしては取り上げていないです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+似た概念との違い
+ IoC は、観測できる痕跡そのもので、TTPs は、その痕跡を生むふるまいの側です。
+  ハッシュ値や IP アドレスは、攻撃者がすぐ取り替えられるですが、やり方は簡単には取り替えられない……という違いだと読んだです。
+ IoA (Indicator of Attack) との違いは、まだ分からないです。
+
+出会った記事
+ [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+  IoC を掘ったときに、Pyramid of Pain のいちばん上の段として出てきたです。
+  もとは、HashiCorp のリポジトリ群への攻撃の記事を読んだ日です。
+  [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [IoC]
