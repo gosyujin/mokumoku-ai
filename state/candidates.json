@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:07:14.405Z",
+  "updatedAt": "2026-12-08T01:37:16.487Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,56 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【PHP】PEAR/PECL終了のお知らせ - Qiita",
+      "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
+      "published": "2026-12-07T14:38:13.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T01:37:16.487Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "published": "2026-12-08T00:43:47.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T01:37:16.487Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "月間7万人利用の人気アプリなのに、毎月赤字――SNSバズで請求額100倍超、家系ラーメンアプリ開発者が直面した現実",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/",
+      "published": "2026-12-07T23:49:42.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T01:37:16.487Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "published": "2026-12-07T23:31:27.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T01:37:16.487Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【re:Invent 2026】Laptop Requiredなワークショップは本当に「Laptop」が必要なのか - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/08/reinvent-why-laptop-required",
+      "published": "2026-12-07T23:20:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T01:37:16.487Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -544,56 +594,6 @@
       "published": "2026-12-06T23:20:45.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T12:07:17.527Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MacでNTFSドライブに書き込める「Magic NTFS for Mac」公開！ Basic版永久ライセンスが2月28日まで無料配布 | AppBank",
-      "url": "https://www.appbank.net/2026/12/05/iphone-news/3190034.php",
-      "published": "2026-12-05T10:54:01.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T12:07:17.527Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい",
-      "url": "https://togetter.com/li/2779909",
-      "published": "2026-12-07T11:14:33.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ルート検索APIを比較したら意外な結果になった - Sweet Escape",
-      "url": "https://www.keisuke69.net/entry/2026/12/06/162108",
-      "published": "2026-12-07T02:27:23.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "published": "2026-12-07T06:33:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T11:37:23.607Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "イオンの商業施設、AI×IoTで遠隔監視 管理業務を5割減 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC02BSH0S6A201C2000000/",
-      "published": "2026-12-06T22:54:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T11:07:17.163Z",
       "offered": true
     }
   ]
