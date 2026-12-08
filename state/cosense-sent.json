@@ -111,6 +111,7 @@
     "JWT.txt": "baf8ae2325387d52f71c5228c2f4000f2c1616ea0d74ebaed79eabc5a865c200",
     "TTPs.txt": "4cb7fc69b11d1bb71a3ae6eaacfb0f445e6312e8ca2b59812b58af9c0c7db5c2",
     "JWS と JWE.txt": "c40e3425c8aff27e18e383cd43ed67bb2b9bfc23ed1b07c83abbe06abab2fbd1",
-    "MITRE ATT&CK.txt": "2a85931cd439d7e2bc1ebb9a226d2910be3d3457cf21a724c35bad1fcd78d76c"
+    "MITRE ATT&CK.txt": "2a85931cd439d7e2bc1ebb9a226d2910be3d3457cf21a724c35bad1fcd78d76c",
+    "JWA.txt": "3eb46c82c7ea42648cd1347cfefff2ba32b9a5bfc8665ca67e99485156b76f8e"
   }
 }

@@ -1,0 +1,62 @@
+定義
+ JSON Web Algorithms の略で、JWS と JWE と JWK で使う暗号のアルゴリズムと、その名前を決めた仕様です。
+  RFC 7518 で、2015年5月の Standards Track です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ alg や enc の欄に書く HS256 や A128GCM のような名前は、この仕様が決めているです。
+  名前を足すための IANA の登録簿も、この仕様が作ったです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+実装の求めの強さ
+ 名前ごとに、Required、Recommended、Optional の強さが付いているです。
+  Recommended+ はこれから強くなるかもしれない、Recommended- は弱くなるかもしれない、という印です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ JWS の alg で Required なのは HS256 だけで、RS256 は Recommended、ES256 は Recommended+ です。
+  none は Optional です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ JWE の enc で Required なのは A128CBC-HS256 と A256CBC-HS512 で、A128GCM と A256GCM は Recommended です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ JWE の alg では、RSA1_5 が Recommended- で、RSA-OAEP と ECDH-ES が Recommended+ です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+鍵の大きさ
+ HMAC の鍵は、ハッシュの出力と同じ大きさ以上でなければならないです。
+  HS256 なら256ビット以上です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ RSA を使う方式の鍵は、2048ビット以上でなければならないです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+none の扱い
+ alg が none の JWS は Unsecured JWS と呼ばれ、署名の部分は空でなければならないです。
+  実装は、決まりとして none を受け付けてはいけないです。
+  受け付けるのは、オブジェクトごとに決めるべきで、全体で受け付けてはいけない、と書かれているです。
+  格下げの攻撃を防ぐため、と説明されているです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ RFC 8725 は、alg を none に書き換えて署名を確かめさせない攻撃を、知られた攻撃として挙げているです。
+  ほかの手段で守られているときだけ none を使うべきだ、と書かれているです。
+  出典: [RFC 8725 https://www.rfc-editor.org/rfc/rfc8725.html]
+
+アルゴリズムの取り違え
+ RS256 を HS256 に書き換えて、RSA の公開鍵を HMAC の共通鍵として確かめさせる攻撃が、RFC 8725 に挙げられているです。
+  そのため、呼ぶ側が使ってよいアルゴリズムを決められること、1つの鍵は1つのアルゴリズムだけに使うことを求めているです。
+  出典: [RFC 8725 https://www.rfc-editor.org/rfc/rfc8725.html]
+ RFC 8725 は、RSA-PKCS1 v1.5 の暗号化を、すべて避けるように書いているです。
+  RFC 7518 の側は RSA1_5 に Recommended- を付けているだけで、8.3 節にも Bleichenbacher の攻撃の名前は見当たらなかったです。
+  出典: [RFC 8725 https://www.rfc-editor.org/rfc/rfc8725.html]
+
+AES GCM の注意
+ AES GCM は、同じ鍵で2の32乗回を超えて使ってはいけない、と NIST SP 800-38D を引いて書かれているです。
+  同じ鍵で IV を使い回してもいけないです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+似た概念との違い
+ JWS と JWE は入れ物の形を決め、JWA はその中で使う計算の名前と中身を決める……という分け方だと読んだです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ 2015年の求めの強さが、いまの推奨と同じかどうかは、まだ確かめていないです。
+  後の RFC で登録簿にどの名前が足されたかも、わからないです。
+
+出会った記事
+ [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [JWS と JWE] [JWT] [GitHub Actions の OIDC] [IND-CCA2]

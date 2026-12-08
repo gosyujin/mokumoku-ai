@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- JWA(JSON Web Algorithms)
-  - 残した日: 2026-12-08
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7515.html
-  - メモ: JWS と JWE を掘ったときに、alg と enc の値を決めている別の仕様として出てきたです。RFC 7518 を当たり、none の扱いと、使ってよい組み合わせを見るです。
 - Cyber Kill Chain
   - 残した日: 2026-12-08
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9424.html
   - メモ: MITRE ATT&CK を掘ったときに、攻撃の段階のほかの枠組みとして、違いを調べていないままです。RFC 9424 の TTPs の定義にも kill chain の語が出てくるです。
+- JWK(JSON Web Key)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7518.html
+  - メモ: JWA を掘ったときに、JWS、JWE と並ぶ3つ目の仕様として出てきたです。RFC 7517 を当たり、鍵の表し方と、RSA の秘密鍵の表し方の注意(RFC 7518 の8.14節が指していた所)を見るです。
 
 - defend forward
   - 残した日: 2026-12-07
