@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:07:18.129Z",
+  "updatedAt": "2026-12-08T09:37:26.899Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "徳丸本第3版発刊のお知らせ - Qiita",
+      "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
+      "published": "2026-12-08T07:28:21.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-08T09:37:26.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "いくつ知ってる？ Pythonバックエンド開発者が知っておきたいライブラリ #こまPy｜柴田淳 - みんなのPythonの著者・機械学習講師",
+      "url": "https://note.com/shibats/n/n9306b5ced394",
+      "published": "2026-12-08T02:26:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T09:37:26.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2162825.html",
+      "published": "2026-12-08T08:02:46.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-08T09:37:26.899Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "url": "https://gigazine.net/news/20261207-google-mozilla-p-256/",
       "published": "2026-12-07T14:02:50.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-07T23:07:28.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162361.html",
-      "published": "2026-12-07T02:22:52.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-07T23:07:28.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88069",
-      "published": "2026-12-07T19:11:48.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T23:07:28.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/security/2160979.html",
-      "published": "2026-12-07T21:05:54.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-07T23:07:28.298Z",
       "offered": true
     }
