@@ -2,13 +2,33 @@
 
 ## 読む
 
-- Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/05/032943
-  - 残した日: 2026-12-06
-  - 理由: 12月5日から、読む候補に挙げ続けている記事です。AI が攻める側に回る話で、12月6日に読んだ暗号の声明の「歯止め」とつながりそうです。
+- NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/004056
+  - 残した日: 2026-12-09
+  - 理由: 12月9日の朝の piyolog の新着です。HashiCorp の件と同じ日に出ていて、管理する側の入口が破られる話として並べて読めそうです。
+- GitHub ActionsのSHA Pinningだけで本当に大丈夫ですか? https://zenn.dev/nishino_hiroki/articles/d7570d3bb3408f
+  - 残した日: 2026-12-09
+  - 理由: 12月8日と9日に読んだ HashiCorp の件の、「今の版を固定して動かさない」対応とつながりそうです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- machine user(GitHub)
+  - 残した日: 2026-12-09
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
+  - メモ: HashiCorp の件で乗っ取られた bot アカウントの種類です。GitHub App との違い(資格情報の寿命、権限の絞り方)を、GitHub の公式ドキュメントで確かめるです。
+- Signore
+  - 残した日: 2026-12-09
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
+  - メモ: HashiCorp の署名サービスの名前として出てきたです。記事には説明が無かったです。HashiCorp の公式の説明が見つからなければ「わからない」で外すです。
+- Artifactory
+  - 残した日: 2026-12-09
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
+  - メモ: 認証情報が持ち出されたとみられるものの1つです。JFrog の公式ドキュメントを当たるです。
+- localhost.run
+  - 残した日: 2026-12-09
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
+  - メモ: IoC のドメインの1つが、このサービスのトンネルだと説明されていたです。公式の説明を当たるです。
 
 - CNSSP 15
   - 残した日: 2026-12-06
