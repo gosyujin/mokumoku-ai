@@ -58,6 +58,7 @@ ML-KEM
 Module-LWE
 Module-SIS
 mutation testing
+NSPM-13
 NTRU
 NVLAP
 Office of the National Cyber Director

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:07:19.691Z",
+  "updatedAt": "2026-12-08T22:07:21.186Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,10 +49,188 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+      "published": "2026-12-08T17:27:37.000Z",
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+      "published": "2026-12-08T15:40:56.000Z",
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
+      "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+      "published": "2026-12-08T14:12:40.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+      "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+      "published": "2026-12-08T14:22:25.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Unhobbling agent harnesses / claude.dev Blog",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "published": "2026-12-08T19:20:05.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた",
+      "url": "https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
+      "published": "2026-12-08T11:12:42.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SRE Meetup",
+      "url": "https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601",
+      "published": "2026-12-08T13:49:13.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スマホをポケットに入れたままでOK、JCBが「UWB決済」の2028年度実用化を目指す",
+      "url": "https://japan.cnet.com/article/35255974/",
+      "published": "2026-12-07T23:01:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AlpögeとClaudeが見つけたものは、整数の上の微分とフロベニウスを与える定義か？｜破乱波",
+      "url": "https://note.com/harapper/n/n715635a5fc73",
+      "published": "2026-12-08T13:07:55.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
+      "url": "https://blog.serverworks.co.jp/2026/12/08/115412",
+      "published": "2026-12-08T07:53:53.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
+      "url": "https://github.com/tnayuki/dockless",
+      "published": "2026-12-08T10:32:36.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "私は“AIエージェント”自律の先にあるものは | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88281",
+      "published": "2026-12-08T10:48:43.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避 BBC調査報道で明らかに - BBCニュース",
+      "url": "https://www.bbc.com/japanese/articles/ckn80d845l31o",
+      "published": "2026-12-08T08:57:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "published": "2026-12-08T07:45:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題 折りたたみスマホの価値を発揮か",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/08/news078.html",
+      "published": "2026-12-08T07:31:25.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "本当に使い続けている無料Windowsソフト10選 - 予防保守ラボ",
+      "url": "https://mk01.hatenadiary.com/entry/2026/12/08/053603",
+      "published": "2026-12-07T21:17:29.000Z",
+      "bookmarks": 43,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カゴヤ・ジャパン株式会社さまデータセンターにおける電源設備障害に関するお詫びとお知らせ｜お知らせ一覧｜株式会社関電エネルギーソリューション",
+      "url": "https://www.kenes.jp/information/20261207-01.html",
+      "published": "2026-12-07T11:55:41.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け",
+      "url": "https://www.afpbb.com/articles/-/3666367",
+      "published": "2026-12-08T11:15:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     },
     {
@@ -413,186 +591,6 @@
       "published": "2026-12-08T04:52:17.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T07:07:16.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "皆どうやってはてなブックマークに来たか覚えてる？",
-      "url": "https://anond.hatelabo.jp/20261208122651",
-      "published": "2026-12-08T03:48:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T07:07:16.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-      "published": "2026-12-08T01:02:08.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T07:07:16.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "近畿圏の若手テック人材が集結！42の挑戦が交わった、AKATSUKI 関西 中間発表会 2026 午後の部レポート / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/events/89120/",
-      "published": "2026-12-07T22:03:49.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T06:37:15.729Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話／「文句があるなら私に言ってください。このダイアログを書いたのは私です」【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
-      "published": "2026-12-08T04:20:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T06:07:14.890Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「妻が浮気してるかも」と言う先輩にその根拠を聞いたら「あー…(察し)」ってなった話「まぁ浮気といえば浮気か」",
-      "url": "https://togetter.com/li/2780186",
-      "published": "2026-12-08T04:30:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T06:07:14.890Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
-      "published": "2026-12-08T02:07:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T05:37:15.775Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
-      "published": "2026-12-08T04:14:55.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-08T05:07:17.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIの成果物に責任を持つ」。それって具体的に何をすること？ - MonotaRO Tech Blog",
-      "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
-      "published": "2026-12-08T03:21:30.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T05:07:17.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162740.html",
-      "published": "2026-12-08T03:12:26.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T05:07:17.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Codeのクラウド環境でモバイルアプリ（React Native製）を開発する。MacのXcodeを使わずに。 - Sweet Escape",
-      "url": "https://www.keisuke69.net/entry/2026/12/07/160336",
-      "published": "2026-12-08T00:12:59.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T05:07:17.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "published": "2026-12-02T21:41:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T04:37:14.137Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SREが営業施策に越境してアプリを作ったら、投稿数が10倍以上になった話 - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/08/120817",
-      "published": "2026-12-08T03:11:05.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T03:34:51.743Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "確認の電話のかけ直しを、Amazon Connect と Lex のボイスボットに任せるまで - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/follow-up-calls-voicebot",
-      "published": "2026-12-08T02:35:25.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-08T03:07:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "トランプ・メディア、約720億円借入直後に担保のビットコインが急落。追加担保求められる事態に | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/08/5925.html",
-      "published": "2026-12-08T00:41:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T03:07:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "40分くらい視聴したときにだけ起こる謎のバグとSwiftの時間/浮動小数点数の話 - TVer Tech Blog",
-      "url": "https://techblog.tver.co.jp/entry/ukitaka/adc2026-swift",
-      "published": "2026-12-08T00:15:44.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T03:07:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "若者の身体はオートモード、中年以降の身体はマニュアルモード",
-      "url": "https://blog.tinect.jp/?p=91661",
-      "published": "2026-12-07T23:33:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T03:07:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国「砂漠に太陽光パネルの海を作れば、緑化もできて一石二鳥じゃん」 | ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-china-desert-solar-panels-greening/",
-      "published": "2026-12-07T15:00:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T03:07:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "｢深夜の山手線｣にドローン､JR東の線路保守最前線 西武は｢変電所にフィジカルAI｣の実証実験",
-      "url": "https://toyokeizai.net/articles/-/966727",
-      "published": "2026-12-07T15:17:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T03:07:16.987Z",
       "offered": true
     }
   ]
