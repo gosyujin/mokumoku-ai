@@ -13,6 +13,7 @@ coverage-guided fuzzing
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
+Cyber Kill Chain
 Cyberspace Solarium Commission
 CycloneDX
 CycloneDX Attestations

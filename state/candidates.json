@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:07:16.224Z",
+  "updatedAt": "2026-12-08T11:37:21.966Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,46 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天グループ、「ダークウェブで会員情報販売」報道に見解 情報の真偽、見極め重要に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html",
+      "published": "2026-12-08T04:51:23.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T11:37:21.966Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
+      "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
+      "published": "2026-12-07T17:22:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T11:37:21.966Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162685.html",
+      "published": "2026-12-08T02:37:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T11:37:21.966Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
+      "published": "2026-12-08T04:17:54.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-08T11:37:21.966Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-08T00:43:47.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-08T01:37:16.487Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "月間7万人利用の人気アプリなのに、毎月赤字――SNSバズで請求額100倍超、家系ラーメンアプリ開発者が直面した現実",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/",
-      "published": "2026-12-07T23:49:42.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T01:37:16.487Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "published": "2026-12-07T23:31:27.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T01:37:16.487Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【re:Invent 2026】Laptop Requiredなワークショップは本当に「Laptop」が必要なのか - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/08/reinvent-why-laptop-required",
-      "published": "2026-12-07T23:20:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T01:37:16.487Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "それと貴様はひとつC#/.NET に対して大きな誤解をしている - Qiita",
-      "url": "https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0",
-      "published": "2026-12-07T01:14:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T01:07:14.405Z",
       "offered": true
     }
   ]
