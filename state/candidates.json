@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:07:15.287Z",
+  "updatedAt": "2026-12-08T08:37:13.997Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,46 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「カルテ」情報流出の影響拡大、２億件超す可能性…委託先に情報集中するリスク浮き彫り（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
+      "published": "2026-12-08T07:34:20.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T08:37:13.997Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「カルテ」情報流出の影響拡大、２億件超す可能性…委託先に情報集中するリスク浮き彫り",
+      "url": "https://www.yomiuri.co.jp/economy/20261208-GYT1T00006/",
+      "published": "2026-12-07T22:37:55.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T08:37:13.997Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162908.html",
+      "published": "2026-12-08T08:04:08.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T08:37:13.997Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "この一年マネジメントについて考えたこと｜だみ〜",
+      "url": "https://note.com/genuinedammy/n/nff5728facbdd",
+      "published": "2021-12-30T13:09:59.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-08T08:37:13.997Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-07T14:02:26.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T22:37:18.848Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "本日の一部報道について | 楽天グループ株式会社",
-      "url": "https://corp.rakuten.co.jp/news/press/2026/1207_01.html",
-      "published": "2026-12-07T12:07:04.000Z",
-      "bookmarks": 83,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
-      "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
-      "published": "2026-12-07T18:06:42.000Z",
-      "bookmarks": 25,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JNSA標準化部会セミナー「PQC移行 ～「まだ様子見」が許されない理由と今やるべきこと～」",
-      "url": "https://www.jnsa.org/seminar/std/2026/index.html",
-      "published": "2026-12-07T09:27:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsの余計な機能を選んで削除できる「WinUtil」、削除だけでなく別PCにも簡単に繰り返し適用可能で手間を減らせる",
-      "url": "https://gigazine.net/news/20261207-winutil/",
-      "published": "2026-12-07T14:03:27.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     }
   ]
