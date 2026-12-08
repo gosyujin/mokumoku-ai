@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:37:13.997Z",
+  "updatedAt": "2026-12-08T09:07:18.129Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "撤退します｜kokoperi",
+      "url": "https://note.com/komoriya/n/n3e3994ca9cc6",
+      "published": "2026-12-07T11:27:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T09:07:18.129Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "かなり真剣に iPhone Duo の返品を考えている - terfnoのScrapbox",
+      "url": "https://scrapbox.io/terfno/%E3%81%8B%E3%81%AA%E3%82%8A%E7%9C%9F%E5%89%A3%E3%81%AB_iPhone_Duo_%E3%81%AE%E8%BF%94%E5%93%81%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B",
+      "published": "2026-12-08T07:18:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T09:07:18.129Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「カルテ」情報流出の影響拡大、２億件超す可能性…委託先に情報集中するリスク浮き彫り（読売新聞オンライン） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
       "published": "2026-12-08T07:34:20.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-07T22:37:55.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +94,7 @@
       "published": "2026-12-08T08:04:08.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +104,7 @@
       "published": "2021-12-30T13:09:59.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-07T21:05:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-07T23:07:28.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天、ダークウェブへの情報漏えい報道に「現時点で関連性は確認されていない」",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162648.html",
-      "published": "2026-12-07T14:01:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T22:37:18.848Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた",
-      "url": "https://gigazine.net/news/20261207-browseros-neo/",
-      "published": "2026-12-07T14:02:26.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T22:37:18.848Z",
       "offered": true
     }
   ]
