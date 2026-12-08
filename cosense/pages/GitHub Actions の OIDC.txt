@@ -1,0 +1,57 @@
+定義
+ GitHub Actions のジョブが、クラウドのアクセストークンを、その場で短い期限つきで受け取るための仕組みです。
+  長く使える資格情報を、GitHub のシークレットに置かなくてよくなるです。
+  出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]
+ クラウドの側が受け取るトークンは、そのジョブの間だけ使えるです。
+  出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]
+
+仕組み
+ 先に、クラウドの側に、どのワークフローを信じるかという信頼の設定を作っておくです。
+ GitHub の OIDC プロバイダが、ジョブごとに JWT を作るです。
+  発行元 iss は https://token.actions.githubusercontent.com です。
+  出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]
+ ジョブは、その JWT をクラウドに見せて、中身が条件に合えば、短い期限のトークンと引き換えてもらえるです。
+  出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]
+ JWT を頼むには、ジョブに id-token: write の権限が要るです。
+  この権限は、トークンを取るためだけのもので、ほかのものへの書き込みは許さないと書かれているです。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+ クラウドの側の条件は、少なくとも1つ決めなければならないです。
+  決めないと、信じていないリポジトリからもトークンを頼めてしまうためです。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+
+sub で絞る
+ 条件の中心は sub の値で、どのリポジトリの、どの場面のジョブかが入るです。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+ ブランチなら repo:ORG-NAME/REPO-NAME:ref:refs/heads/BRANCH-NAME の形です。
+  タグは ref:refs/tags/、プルリクエストは :pull_request で終わる形です。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+ ジョブが environment を指定すると、sub は :environment:ENVIRONMENT-NAME の形になり、ブランチの名前は入らないです。
+  ブランチで絞るつもりの条件が、environment を使うジョブには当たらない……ということだと読んだです。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+ sub の形は、REST API で、含める項目を選んで作り変えられるです。
+  先にクラウドの側に合う条件を作らないと、トークンが断られる、と書かれているです。
+  出典: [OpenID Connect reference https://docs.github.com/en/actions/reference/security/oidc]
+
+名前の使い回しへの手当て
+ 2026年7月15日より後に作られたリポジトリでは、sub に、持ち主とリポジトリの変わらない ID が入る形が既定になったです。
+  例は repo:octocat@123456/my-repo@456789:ref:refs/heads/main です。
+  それより前のリポジトリは、自分で切り替えない限り、名前だけの形のままです。
+  GitHub Enterprise Server には当てはまらないです。
+  出典: [Immutable subject claims for GitHub Actions OIDC tokens https://blog.github.com/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens/]
+ 理由は、リポジトリや組織の名前が、あとで別の人に使い回されうるためです。
+  名前だけの形では、使い回した人が同じ sub のトークンを作れて、元の持ち主を信じたままのクラウドに入れるおそれがあったです。
+  出典: [Immutable subject claims for GitHub Actions OIDC tokens https://blog.github.com/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens/]
+ 告知は2026年4月23日に出て、6月10日に書き直されているです。
+  名前と ID の区切りは、書き直しで - から @ に変わったです。
+  出典: [Immutable subject claims for GitHub Actions OIDC tokens https://blog.github.com/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens/]
+
+似た概念との違い
+ シークレットに置いた長い期限の鍵は、漏れると、取り消すまで使えてしまうです。
+ OIDC で受け取るトークンは、ジョブが終わると切れるので、盗まれても使える時間が短いです……ここは私の読みです。
+ ただ、ジョブそのものが乗っ取られたときに、その間のトークンまで守れるのかは、まだわからないです。
+
+出会った記事
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [environment (GitHub Actions)] [依存関係のロックファイル] [SCVS]
