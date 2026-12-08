@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:07:14.890Z",
+  "updatedAt": "2026-12-08T06:37:15.729Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "近畿圏の若手テック人材が集結！42の挑戦が交わった、AKATSUKI 関西 中間発表会 2026 午後の部レポート / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/events/89120/",
+      "published": "2026-12-07T22:03:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T06:37:15.729Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen",
       "published": "2026-12-06T02:12:29.000Z",
       "bookmarks": 18,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI動画は「ガチャ」から演出へ 2人のクリエイターに学ぶ最新制作術 (1/4)",
-      "url": "https://ascii.jp/elem/000/004/458/4458325/",
-      "published": "2026-12-07T01:52:08.000Z",
-      "bookmarks": 20,
       "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     }
