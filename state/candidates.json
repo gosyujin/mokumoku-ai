@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:07:25.282Z",
+  "updatedAt": "2026-12-08T13:37:22.038Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub ActionsのSHA Pinningだけで本当に大丈夫ですか？",
+      "url": "https://zenn.dev/nishino_hiroki/articles/d7570d3bb3408f",
+      "published": "2026-11-10T04:12:07.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T13:37:22.038Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162716.html",
+      "published": "2026-12-08T04:20:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T13:37:22.038Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント「相互運用可能に」呼びかけ OpenAIやMicrosoft - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN0802Y0Y6A201C2000000/",
+      "published": "2026-12-08T01:33:16.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T13:37:22.038Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "title": "エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ アクセス制御に不備 約3年半にわたり",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
       "published": "2026-12-08T01:03:38.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T02:37:16.773Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
-      "published": "2026-12-08T00:46:35.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-08T02:37:16.773Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【実録! 重役飯】 台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔",
-      "url": "https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html",
-      "published": "2026-12-07T22:27:04.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T02:37:16.773Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社データセンターの電源設備障害に伴うサービス障害について | KAGOYA",
-      "url": "https://www.kagoya.jp/news/2026120737699/",
-      "published": "2026-12-07T12:59:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-08T02:37:16.773Z",
       "offered": true

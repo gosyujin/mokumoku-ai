@@ -66,6 +66,7 @@ OSINT
 OSV
 oxlint
 P-256
+persistent engagement
 PITR
 Post-Compromise Security
 prompt injection
