@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:37:16.634Z",
+  "updatedAt": "2026-12-08T23:07:14.459Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "壊れる2 Phase Commitと壊れない2 Phase Commit / SpannerやTiDBの2PCとの違い - 理念と共に、最も困難で狂気の選択を考え続けて諦めない",
+      "url": "https://bootjp.me/2026/12/09/broken-and-safe-2pc",
+      "published": "2026-12-08T16:38:21.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T23:07:14.459Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI 駆動開発における継続的品質保証と QA 民主化 - Qiita",
+      "url": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+      "published": "2026-12-08T11:17:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T23:07:14.459Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インターネットが通じない山小屋から約3km離れた実家にデータを送信するためにエンジニアが採用した方法とは？",
+      "url": "https://gigazine.net/news/20261208-off-grid-lora-in-the-alps/",
+      "published": "2026-12-08T10:05:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T23:07:14.459Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "モンベル 個人情報のべ439万件漏えい クレカ番号の一部も | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+      "published": "2026-12-08T13:42:46.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T23:07:14.459Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立",
       "url": "https://www.sbbit.jp/article/cont1/189093",
       "published": "2026-12-08T12:05:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T22:37:16.634Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +131,7 @@
       "published": "2026-12-08T10:23:05.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T22:37:16.634Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -551,46 +591,6 @@
       "published": "2026-12-08T08:04:08.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "この一年マネジメントについて考えたこと｜だみ〜",
-      "url": "https://note.com/genuinedammy/n/nff5728facbdd",
-      "published": "2021-12-30T13:09:59.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-08T08:37:13.997Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Pages で性的な Web サイトを公開する手順まとめ",
-      "url": "https://newnet.jp/blog/github-pages-adult-site/",
-      "published": "2026-12-08T07:18:46.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-08T08:07:15.287Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ファーウェイ、血圧を測れるスマートウォッチ「WATCH D3」 運動前後の測定が可能に",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162603.html",
-      "published": "2026-12-07T09:55:45.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-08T07:37:13.469Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "久々の新エンジン。ゼロから開発したブラウザ「Ladybird」が誕生 | ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-ladybird-browser-new-engine/",
-      "published": "2026-12-07T19:16:51.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T07:37:13.469Z",
       "offered": true
     }
   ]
