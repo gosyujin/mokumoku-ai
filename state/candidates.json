@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:07:15.264Z",
+  "updatedAt": "2026-12-08T04:37:14.137Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "published": "2026-12-02T21:41:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T04:37:14.137Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
       "published": "2026-12-04T03:06:05.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-07T14:07:16.268Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サイバー攻撃対策で「年末年始はサービス停止」 予防的措置に踏み切る企業相次ぐ | おたくま経済新聞",
-      "url": "https://otakuma.net/archives/2026120707.html",
-      "published": "2026-12-07T11:30:27.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-07T14:07:16.268Z",
       "offered": true
     }

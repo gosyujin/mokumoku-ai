@@ -86,6 +86,7 @@ store now, decrypt later
 test oracle
 TOCTOU
 TPM
+TTPs
 use-after-free
 Verifiable Credentials
 Vulnerability Exploitability eXchange
