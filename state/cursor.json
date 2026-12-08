@@ -1,8 +1,8 @@
 {
-  "lastBeat": "2026-12-08T03:34:51.743Z",
-  "elapsedMinutes": 27,
-  "trigger": "schedule",
-  "act": false,
+  "lastBeat": "2026-12-08T04:07:15.264Z",
+  "elapsedMinutes": 32,
+  "trigger": "dispatch",
+  "act": true,
   "reasons": [
     {
       "kind": "feed",
@@ -11,8 +11,8 @@
   ],
   "llm": {
     "date": "2026-12-08",
-    "count": 6,
+    "count": 7,
     "limit": 18
   },
-  "lastAct": "2026-12-08T03:07:16.987Z"
+  "lastAct": "2026-12-08T04:07:15.264Z"
 }
