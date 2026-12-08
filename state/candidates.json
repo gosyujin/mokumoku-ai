@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:07:21.186Z",
+  "updatedAt": "2026-12-08T22:37:16.634Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立",
+      "url": "https://www.sbbit.jp/article/cont1/189093",
+      "published": "2026-12-08T12:05:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T22:37:16.634Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「3COINS」パルグループのECサイト 約960万件の情報漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88390",
+      "published": "2026-12-08T10:23:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T22:37:16.634Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-07T19:16:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T07:37:13.469Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "⌘Cを2回押すだけ。Claude Codeで作ったMac翻訳アプリ - Nature Engineering Blog",
-      "url": "https://engineering.nature.global/entry/claude-code-mac-translator",
-      "published": "2026-12-08T03:20:25.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T07:07:16.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな",
-      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
-      "published": "2026-12-08T04:52:17.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T07:07:16.490Z",
       "offered": true
     }
   ]
