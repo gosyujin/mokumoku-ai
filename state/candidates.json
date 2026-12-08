@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:37:14.988Z",
+  "updatedAt": "2026-12-08T00:07:21.566Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
+      "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+      "published": "2026-12-07T14:57:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T00:07:21.566Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが作るUIの「AI臭さ」を回避する方法",
+      "url": "https://gigazine.net/news/20261208-llm-ui-smells/",
+      "published": "2026-12-07T21:08:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T00:07:21.566Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "published": "2026-12-07T05:45:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T00:07:21.566Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Adobe Express Photos」が勝手にインストールされて困るという報告が多数／その理由と消し方、ブロック方法【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162524.html",
+      "published": "2026-12-07T23:10:19.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T00:07:21.566Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
       "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
       "published": "2026-12-07T22:12:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T23:37:14.988Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-06T01:29:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T10:37:16.970Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
-      "url": "https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html",
-      "published": "2026-12-07T08:32:06.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-07T10:07:16.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、言葉だけでゲームを作れるAI「Pillowfort」公開 日本でも無料",
-      "url": "https://japan.cnet.com/article/35255941/",
-      "published": "2026-12-07T06:42:49.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T10:07:16.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI企業の暗号技術、米政府が監督へ アルトマン氏が言及 写真1枚 国際ニュース：AFPBB News",
-      "url": "https://www.afpbb.com/articles/-/3666074",
-      "published": "2026-12-07T05:46:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T10:07:16.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIにより、探すより作る方が早くなってしまった - 大西ブログ",
-      "url": "https://onishi.hatenablog.com/entry/2026/12/07/001855",
-      "published": "2026-12-06T15:21:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T10:07:16.746Z",
       "offered": true
     }
   ]
