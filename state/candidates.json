@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:07:16.987Z",
+  "updatedAt": "2026-12-08T03:34:51.743Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SREが営業施策に越境してアプリを作ったら、投稿数が10倍以上になった話 - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/08/120817",
+      "published": "2026-12-08T03:11:05.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T03:34:51.743Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-07T11:30:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T14:07:16.268Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-      "published": "2026-12-07T12:21:23.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-07T13:37:17.024Z",
       "offered": true
     }
   ]

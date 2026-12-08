@@ -39,6 +39,7 @@ IDOR
 IND-CCA2
 IoC
 JPKI
+JWT
 KEV
 Knip
 layered cyber deterrence
