@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:37:15.775Z",
+  "updatedAt": "2026-12-08T06:07:14.890Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話／「文句があるなら私に言ってください。このダイアログを書いたのは私です」【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
+      "published": "2026-12-08T04:20:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T06:07:14.890Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「妻が浮気してるかも」と言う先輩にその根拠を聞いたら「あー…(察し)」ってなった話「まぁ浮気といえば浮気か」",
+      "url": "https://togetter.com/li/2780186",
+      "published": "2026-12-08T04:30:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T06:07:14.890Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
       "published": "2026-12-08T02:07:18.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T05:37:15.775Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "url": "https://ascii.jp/elem/000/004/458/4458325/",
       "published": "2026-12-07T01:52:08.000Z",
       "bookmarks": 20,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能",
-      "url": "https://gigazine.net/news/20261207-adguard-vpn/",
-      "published": "2026-12-07T00:01:43.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Intel、露光限界の9倍の巨大パッケージを生産開始",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162539.html",
-      "published": "2026-12-07T11:21:07.000Z",
-      "bookmarks": 14,
       "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     }
