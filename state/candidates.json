@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:07:17.901Z",
+  "updatedAt": "2026-12-08T05:37:15.775Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+      "published": "2026-12-08T02:07:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T05:37:15.775Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://pc.watch.impress.co.jp/docs/news/2162539.html",
       "published": "2026-12-07T11:21:07.000Z",
       "bookmarks": 14,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」 変わる自作PCのトレンドと100万円切りGB10スパコン登場",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
-      "published": "2026-12-07T07:38:29.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     }
