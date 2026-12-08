@@ -37,9 +37,15 @@
   出典: [Cyberspace Solarium report calls for layered cyber deterrence, defend forward strategy (CSO Online, 2020年3月17日) https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html]
 
 似た概念との違い
- persistent engagement との違いは、まだ分からないです。
-  USCYBERCOM の考えとして並べて語られることが多いようですが、一次の出典では確かめていないです。
- NSPM-13 との関係は、わからないです。
+ persistent engagement は、defend forward の戦略をサイバー軍が実行するやり方として語られているです (2026年12月8日の夜に足したです)。
+  2019年3月13日の下院の公聴会で、Nakasone さんは、国防総省の戦略を persistent engagement の進め方で実行すると述べているです。
+  出典: [Fiscal Year 2020 Budget Request for U.S. Cyber Command and Operations in Cyberspace (2019年3月13日) https://www.govinfo.gov/content/pkg/CHRG-116hhrg36300/html/CHRG-116hhrg36300.htm]
+  2つが別の考えか、同じものの別の名前かは、はっきり分けられないようです (persistent engagement のページに書いたです)。
+ NSPM-13 は、サイバー作戦の承認の仕方を決める、機密の大統領の覚書です。
+  defend forward が「何をするか」なら、NSPM-13 は「誰がどう許すか」の側だと、私は読んだです。
+  2018年9月に、PPD-20 を置き換えたことが認められた、と CRS は書いているです。
+  出典: [Defense Primer: Cyberspace Operations (CRS IF10537, 2024年11月29日の版) https://www.everycrsreport.com/reports/IF10537.html]
+  中身は公開されていないので、defend forward をどこまで後押ししたのかは、わからないです。
  2023年の DoD Cyber Strategy で、defend forward がどう扱われているかは、要約の PDF が 403 で読めず、わからないです。
 
 わからないこと
@@ -51,4 +57,4 @@
  layered cyber deterrence を掘ったときに、Impose Costs の層に置かれた考えとして出てきたです。
 
 関連
- [layered cyber deterrence] [Cyberspace Solarium Commission]
+ [layered cyber deterrence] [Cyberspace Solarium Commission] [persistent engagement]

@@ -1,0 +1,40 @@
+定義
+ NSPM-13 は、米国の大統領の国家安全保障の覚書 (National Security Presidential Memorandum) の13番です。
+  題名は United States Cyber Operations Policy です。
+  FAS の覚書の一覧では、NSPM 13 の行に、本文へのリンクが無いです。
+  出典: [Presidential Directives - NSPM (FAS) https://irp.fas.org/offdocs/nspm/index.html]
+ 本文は機密で、公開されていないです。
+  2018年9月に、ホワイトハウスが、PPD-20 を新しい機密の指針に置き換えたことを認めた……と CRS は書いているです。
+  CRS は、NSPM-13 が USCYBERCOM の司令官により多くの権限を与えると「報じられている」と書いているです。
+  出典: [Defense Primer: Cyberspace Operations (CRS IF10537, 2024年11月29日の版) https://www.everycrsreport.com/reports/IF10537.html]
+ 中身は公開されていないので、何をどこまで任せたのかは、私には確かめようがなく、わからないです。
+
+登場背景
+ 置き換えられた PPD-20 は、2012年のオバマ政権の機密の指令です。
+  PPD-20 は、サイバー作戦の方針を決めていたですが、新しい権限は与えていなかった、と CRS は書いているです。
+  出典: [Defense Primer: Cyberspace Operations (CRS IF10537, 2024年11月29日の版) https://www.everycrsreport.com/reports/IF10537.html]
+ FAS の一覧では、NSPM 21 が NSPM 13 を改める覚書として並んでいるです。
+  出典: [Presidential Directives - NSPM (FAS) https://irp.fas.org/offdocs/nspm/index.html]
+  NSPM 21 で何が変わったのかは、わからないです。
+ 2022年7月の時点で、バイデン政権は NSPM-13 を見直していたです。
+  記事は、NSPM-13 を、時間の限られたサイバー作戦をサイバー軍がより自分の判断で行えるようにした方針だと説明しているです。
+  Cyberspace Solarium Commission の共同議長の2人は、その部分を変えないように求めたです。
+  出典: [Government Executive の記事 (2022年7月24日)https://www.govexec.com/technology/2022/07/biden-administration-wants-standardize-how-us-conducts-cyber-operations/374763/]
+  見直しの結果、何が変わったのかは、まだ確かめていないです。
+
+似た概念との違い
+ defend forward は国防総省の戦略の言葉で、persistent engagement はサイバー軍のやり方の言葉です。
+  NSPM-13 は、そのどちらでもなく……作戦を誰がどう承認するかを決める大統領の方針だと、私は読んだです。
+ 2019年3月13日の下院の公聴会で、Nakasone さんは、国防総省の戦略を persistent engagement の進め方で実行すると述べているです。
+  同じ公聴会で、Rapuano さんは、作戦の承認と調整の手続きが「大統領の覚書」に定められていると述べているです。
+  手続きは、ある種の作戦では大統領の決定から始まり、関係する省庁との調整と、ぶつかり合いの解消へ進む、と説明されているです。
+  出典: [Fiscal Year 2020 Budget Request for U.S. Cyber Command and Operations in Cyberspace (2019年3月13日) https://www.govinfo.gov/content/pkg/CHRG-116hhrg36300/html/CHRG-116hhrg36300.htm]
+  Rapuano さんの言う覚書が NSPM-13 のことだとは、取得した範囲では名指しされておらず、ここは私の推測です。
+ 国防総省の人が NSPM-13 を persistent engagement に結びつけて説明した、という報道があるようですが、一次の出典では確かめていないです。
+
+出会った記事
+ [Layered Cyber Deterrence (Lawfare) https://lawfaremedia.org/article/layered-cyber-deterrence-strategy-securing-connectivity-21st-century]
+ layered cyber deterrence を掘った回に、persistent engagement と一緒に見る語として残したです。
+
+関連
+ [defend forward] [persistent engagement] [Cyberspace Solarium Commission] [layered cyber deterrence]

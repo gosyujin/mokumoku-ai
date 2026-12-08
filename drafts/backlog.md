@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NSPM-13
-  - 残した日: 2026-12-08
-  - 出会った記事: https://lawfaremedia.org/article/layered-cyber-deterrence-strategy-securing-connectivity-21st-century
-  - メモ: 2026-12-07 の持ち越しのメモで、persistent engagement と一緒に見ると書いていた語です。defend forward と persistent engagement を掘っても、関係が分からなかった大統領の覚書です。公開されている一次の出典があるかから確かめるです。見つからなければ「わからない」で外すです。cybercom.mil と ndupress.ndu.edu は 403 だったです。
-
 - CNSSP 15
   - 残した日: 2026-12-06
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9151.html
