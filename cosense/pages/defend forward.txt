@@ -1,0 +1,54 @@
+定義
+ defend forward は、米国の国防総省が2018年の Cyber Strategy で打ち出した考え方です。
+  悪意のあるサイバー活動を、届く前に、その出どころで止めにいくという方針です。
+  武力紛争に至らない活動も、止める対象に入れているです。
+  > We will defend forward to disrupt or halt malicious cyber activity at its source, including activity that falls below the level of armed conflict.
+   出典: [Summary: Department of Defense Cyber Strategy 2018 https://nsarchive.gwu.edu/sites/default/files/documents/4936880/Department-of-Defense-Summary-Department-of.pdf]
+ 要約の中で、defend forward は5か所に出てくるです(defending forward の形も含めた数です)。
+  国防総省のネットワークを狙う活動を「止める、弱める」ために使うと書かれているです。
+  重要インフラを守る役目では、外に目を向けて、標的に届く前に脅威を止めることだと書かれているです。
+  日々の競争の中で、脅威を「途中で捕まえて止める」ことにも使うと書かれているです。
+  結びでは、defend forward、日々の競争を形づくること、戦争への備え、の3つを指示する戦略だとまとめているです。
+   出典: [Summary: Department of Defense Cyber Strategy 2018 https://nsarchive.gwu.edu/sites/default/files/documents/4936880/Department-of-Defense-Summary-Department-of.pdf]
+
+登場背景
+ 2018年の要約は、中国とロシアとの長い戦略的な競争を、背景として最初に書いているです。
+  武力紛争を避けた相手が、技術を盗む、選挙の手続きに挑む、重要インフラを脅かす……といった活動をサイバー空間で続けている、と書かれているです。
+  北朝鮮とイランの名前も、同じような活動をする者として挙がっているです。
+   出典: [Summary: Department of Defense Cyber Strategy 2018 https://nsarchive.gwu.edu/sites/default/files/documents/4936880/Department-of-Defense-Summary-Department-of.pdf]
+ 2018年の戦略は、2015年の DoD Cyber Strategy に置き換わるものです。
+  出典: [Summary: Department of Defense Cyber Strategy 2018 https://nsarchive.gwu.edu/sites/default/files/documents/4936880/Department-of-Defense-Summary-Department-of.pdf]
+ 要約が公開されたのは、2018年9月19日です。
+  出典: [National Security Archive の文書ページ https://nsarchive.gwu.edu/document/16818-department-defense-summary-department]
+ 2015年は「守る備えをしておく」書き方だったのが、2018年は先に動くことを命じる書き方に変わった……と論評されているです。
+  国境と .mil のネットワークの外まで、動く範囲が広がったという読み方です。
+  出典: [Defending Forward: The 2018 Cyber Strategy Is Here (War on the Rocks, 2018年9月20日) https://warontherocks.com/defending-forward-the-2018-cyber-strategy-is-here/]
+
+広がり
+ 2020年3月の Cyberspace Solarium Commission の報告書は、defend forward を軍の外まで広げたです。
+  2018年の考えは軍の力に絞られていたのを、法執行、経済制裁、攻撃者の名指しまで含めた、国の力全体に広げたと説明されているです。
+  広げた先は、戦略的な発信、国際的な関与、官民の協力と回復力、の3つだと書かれているです。
+  出典: [Defend Forward as a Whole-of-Nation Effort (Lawfare, 2020年3月11日) https://www.lawfaremedia.org/article/defend-forward-whole-nation-effort]
+  ただし、この記事の書き手は委員会の側の人なので、作った側の説明として読んでいるです。
+ 報告書は、敵の作戦を先回りして見張り、追い、打ち消し、武力紛争の手前で費用を課すことを、defend forward の中身としているです。
+  出典: [Cyberspace Solarium report calls for layered cyber deterrence, defend forward strategy (CSO Online, 2020年3月17日) https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html]
+  報告書の本文の PDF は、圧縮されたままで読めず、言い回しを一次の出典では確かめていないです。
+ 同じ記事は、defend forward を「議論のある考え方」と書いているです。
+  出典: [Cyberspace Solarium report calls for layered cyber deterrence, defend forward strategy (CSO Online, 2020年3月17日) https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html]
+
+似た概念との違い
+ persistent engagement との違いは、まだ分からないです。
+  USCYBERCOM の考えとして並べて語られることが多いようですが、一次の出典では確かめていないです。
+ NSPM-13 との関係は、わからないです。
+ 2023年の DoD Cyber Strategy で、defend forward がどう扱われているかは、要約の PDF が 403 で読めず、わからないです。
+
+わからないこと
+ 何をもって「出どころ」とするのか……他国のネットワークの中で動くことを含むのかは、要約には書かれていないです。
+ 要約は「止める」とだけ書いていて、どんな手段を使うのかは書いていないです。
+
+出会った記事
+ [Cyberspace Solarium report calls for layered cyber deterrence, defend forward strategy https://www.csoonline.com/article/3532813/cyberspace-solarium-report-calls-for-layered-cyber-deterrence-defend-forward-strategy.html]
+ layered cyber deterrence を掘ったときに、Impose Costs の層に置かれた考えとして出てきたです。
+
+関連
+ [layered cyber deterrence] [Cyberspace Solarium Commission]
