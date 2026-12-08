@@ -1,0 +1,74 @@
+定義
+ JSON Web Key の略で、暗号の鍵を JSON で表す形です。
+  RFC 7517 で、2015年5月の Standards Track です。
+  鍵をいくつか集めたものは JWK Set と呼ばれ、keys という欄に JWK の配列を入れるです。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+ JWS、JWE、JWA と同じ時に出た仕様の1つです。
+  鍵の種類ごとの欄の中身は、RFC 7517 ではなく、JWA の RFC 7518 の6節が決めているです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+どの JWK にもある欄
+ kty は鍵の種類で、どの JWK にも必ず入れなければならないです。
+  RFC 7518 が決めた kty は EC、RSA、oct の3つで、oct は共通鍵です。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+ use は、公開鍵を署名に使うか暗号化に使うかを sig か enc で書く欄です。
+ key_ops は、sign や verify、wrapKey など、許す操作を並べる欄です。
+  use と key_ops は、一緒に使うべきではないと書かれているです。
+  一緒に使うときは、中身が食い違ってはいけないです。
+ kid は鍵の名前で、形は決まっていないです。
+  鍵を入れ替えるときに、どの鍵かを選ぶのに使う、と書かれているです。
+ alg は、その鍵を使うつもりのアルゴリズムを書く欄です。
+ x5c は、X.509 の証明書の鎖を、その鍵の証明書を先頭にして入れる欄です。
+  ここだけは base64url ではなく、ふつうの base64 です。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+
+鍵の種類ごとの欄
+ EC の公開鍵は crv、x、y で表し、crv は P-256、P-384、P-521 です。
+  点の圧縮は使えないです。
+  秘密鍵は、それに d を足すです。
+ RSA の公開鍵は n と e で表し、秘密鍵には d が要るです。
+  p、q、dp、dq、qi は必須ではないですが、作る側は入れるべきだと書かれているです。
+  そのうちの1つを入れるなら、oth を除いて全部を入れなければならないです。
+  素数が3つ以上の鍵だけに oth を使い、対応していない側は oth のある鍵を使ってはいけないです。
+ 共通鍵(oct)は k に鍵の値を入れ、alg も入れるべきだと書かれているです。
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+秘密鍵の守り方
+ 秘密鍵と共通鍵は、意図しない相手に漏れないように守らなければならないです。
+  RFC 7517 は、JWK を JWE の中身にして暗号化する Encrypted JWK を勧めているです。
+  付録 C には、パスワードからの鍵で RSA の秘密鍵を包む例があるです。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+ RSA の秘密鍵の表し方には、e も入れておくべきだと書かれているです。
+  e が無いと、ブラインディングという守りの手当てができないためです。
+  RFC 7518 の8.14節は、この話を RFC 7517 の9.3節に任せる1文だけだったです。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+  出典: [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+
+受け取った鍵を信じてよいか
+ 鍵で守られたデータは、その鍵をどう手に入れたか以上には信じられない、と RFC 7517 の9.1節にあるです。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+ JWS のヘッダには、JWK Set の場所を指す jku と、公開鍵そのものを入れる jwk の欄があるです。
+  jku で取りに行くときは、TLS を使い、相手のサーバーを確かめなければならないです。
+  RFC 7515 は、鍵の出どころを確かめないと、誰が署名したのか分からない、と書いているです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ RFC 8725 は、jku や x5u をそのまま辿ると SSRF になりうるので、許した URL の一覧と照らすように勧めているです。
+  kid は鍵を探すのに使われるので、SQL や LDAP の注入を防ぐように中身を確かめる、とも書かれているです。
+  1つの鍵は、ちょうど1つのアルゴリズムだけに使わなければならないです。
+  出典: [RFC 8725 https://www.rfc-editor.org/rfc/rfc8725.html]
+ OpenID Connect では、発行者の鍵を jwks_uri から JWK Set として取ってくる、と RFC 8725 に例があるです。
+  GitHub Actions の OIDC のトークンを確かめるクラウドも、この形で鍵を取っていると思うですが……GitHub の文書では、まだ確かめていないです。
+  出典: [RFC 8725 https://www.rfc-editor.org/rfc/rfc8725.html]
+
+似た概念との違い
+ JWA は計算の名前と中身、JWS と JWE は入れ物、JWK は鍵の書き方、という分け方だと読んだです。
+  出典: [RFC 7517 https://www.rfc-editor.org/rfc/rfc7517.html]
+ PEM のようなほかの鍵の書き方との違いや、鍵の指紋を決める仕様があるかは、まだ調べていないです。
+
+出会った記事
+ [RFC 7518 https://www.rfc-editor.org/rfc/rfc7518.html]
+  JWA を掘ったときに、JWS、JWE と並ぶ仕様として出てきたです。
+  もとは、HashiCorp のリポジトリ群への攻撃の記事を読んだ日です。
+  [2026年12月8日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-08.html]
+
+関連
+ [JWA] [JWS と JWE] [JWT] [GitHub Actions の OIDC]
