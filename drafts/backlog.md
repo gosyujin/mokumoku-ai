@@ -10,15 +10,15 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- IoC(Indicator of Compromise)
-  - 残した日: 2026-12-08
-  - 出会った記事: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
-  - メモ: HCSEC-2026-64 に5件(IP アドレス3、ドメイン2)が並んでいたです。定義は RFC 9424 にありそうですが、まだ確かめていないです。
-
 - JWT(JSON Web Token)
   - 残した日: 2026-12-08
   - 出会った記事: https://docs.github.com/en/actions/reference/security/oidc
   - メモ: GitHub Actions の OIDC を掘ったときに、ジョブごとに作られるトークンの形として出てきたです。RFC 7519 を当たり、iss、sub、aud、exp などの標準の項目を見るです。
+
+- TTPs(Tactics, Techniques, and Procedures)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9424.html
+  - メモ: IoC を掘ったときに、Pyramid of Pain のいちばん上の段として出てきたです。MITRE ATT&CK との関係も見るです。
 
 - defend forward
   - 残した日: 2026-12-07

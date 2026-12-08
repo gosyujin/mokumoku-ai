@@ -8,7 +8,7 @@
 仕組み
  先に、クラウドの側に、どのワークフローを信じるかという信頼の設定を作っておくです。
  GitHub の OIDC プロバイダが、ジョブごとに JWT を作るです。
-  発行元 iss は https://token.actions.githubusercontent.com です。
+  発行元 iss は、https で始まる token.actions.githubusercontent.com の値です。
   出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]
  ジョブは、その JWT をクラウドに見せて、中身が条件に合えば、短い期限のトークンと引き換えてもらえるです。
   出典: [About security hardening with OpenID Connect https://docs.github.com/en/actions/concepts/security/openid-connect]

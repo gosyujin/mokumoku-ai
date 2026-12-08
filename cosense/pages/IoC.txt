@@ -1,0 +1,58 @@
+定義
+ IoC は Indicator of Compromise の略で、攻撃者や、その活動に結びつく、観測できる痕跡のことです。
+  RFC 9424 には独立した定義の節は無く、3.1 節の書き出しが定義の代わりになっているです。
+  例として、戦術や手口、使った道具、攻撃の基盤が挙げられているです。
+  出典: [RFC 9424 Indicators of Compromise (IoCs) and Their Role in Attack Defence https://www.rfc-editor.org/rfc/rfc9424.html]
+ RFC 9424 は2023年8月の Informational の RFC で、標準の仕様ではないです。
+  著者には、英国の NCSC の人が含まれているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+Pyramid of Pain
+ RFC 9424 は、IoC の種類を、攻撃者が変えるときの「痛さ」の順に6段で並べているです。
+  下から、ハッシュ値、IP アドレス、ドメイン名、ネットワークやホストの痕跡、ツール、TTPs の順です。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ ハッシュ値は集めやすく精密ですが、ファイルを少し変えるだけで変わる、壊れやすい IoC です。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ ドメイン名は変えるのに費用がかかることが多いですが、新しいドメインを取るのは今では比較的安い、と書かれているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ 上の段ほど、攻撃者には変えにくく、守る側には壊れにくいです。
+  そのかわり、上の段ほど精密さが下がり、見つけるのも難しいです。
+  特定の度合いが高い IoC ほど壊れやすい……という言い方で、5.2.1 節にまとめられているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ 精密さの低い IoC でも、いくつか組み合わせると、検知の確かさを上げられると書かれているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+一生
+ RFC 9424 の 3.2 節は、IoC の一生を7つの段階に分けているです。
+  見つける、評価する、共有する、配置する、検知する、反応する、役目を終える、の順です。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ 評価では、出どころ、新しさ、確からしさ、文脈を見るです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ 共有の形式として、STIX、MISP、TAXII が挙げられているです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ 反応は、記録する、知らせる、止める、のどれかです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ もう関係のない IoC は、誤検知を減らすために外すです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+守りの中での役割
+ RFC 9424 は、IoC が、多層の防御のいくつもの層を支えると書いているです。
+  端末の製品だけでは足りず、端末に入れられない所は、ネットワークの側の IoC で埋めるという説明です。
+  英国 NCSC の Protective DNS が、ネットワークの側の層の例として出てくるです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+
+出会った記事の中で
+ HashiCorp の告知 HCSEC-2026-64 には、IP アドレス3件とドメイン2件の IoC が並んでいたです。
+  出典: [HCSEC-2026-64 https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844]
+ ピラミッドで言えば、下から2段目と3段目で、攻撃者が比較的たやすく変えられる段です……ここは私の当てはめです。
+  それでも、すぐ配れて、過去の記録と照らし合わせるのに使える、という意味はあると思うです。
+
+似た概念との違い
+ TTPs は、ピラミッドのいちばん上に置かれる、攻撃者のやり方そのものです。
+  RFC 9424 は、TTPs まで含めて IoC と呼んでいるです。
+  告知に並ぶような具体的な値だけを IoC と呼ぶ使い方とどう違うのかは、ほかの出典を当たっていないので、まだわからないです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ IoA(Indicator of Attack)という言い方もあるようですが、まだ調べていないので、違いはわからないです。
+
+出会った記事
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]

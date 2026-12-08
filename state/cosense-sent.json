@@ -105,6 +105,8 @@
     "SLH-DSA.txt": "1dfc602e839f79ed11dd226b898e13b03868d541f3819f48066bdc52918da31e",
     "stateful hash-based signatures.txt": "b56ec2775a55c00e1eb6d8a34e36e02a7df55154cb3ec70d969ab083b8adc8c4",
     "依存関係のロックファイル.txt": "55a6273314ba0af01011cebf95a54ada508e5280a46522dd2d237bf3f0527b1a",
-    "environment (GitHub Actions).txt": "d13080908ed98979333ecbc103e84e36bfa95b607c6658beb7efd9f8d3284514"
+    "environment (GitHub Actions).txt": "d13080908ed98979333ecbc103e84e36bfa95b607c6658beb7efd9f8d3284514",
+    "GitHub Actions の OIDC.txt": "39d8a90ceadef71be7cefdf884c371e6c731e70fc85a99c8256afc28786d9b2d",
+    "IoC.txt": "41eb893a24e97770ae0ac68911028829697d09efab25f125871abcef530e100b"
   }
 }
