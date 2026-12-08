@@ -18,6 +18,7 @@ Cyberspace Solarium Commission
 CycloneDX
 CycloneDX Attestations
 Decimal128
+defend forward
 dependency-cruiser
 eBPF
 Ed25519
