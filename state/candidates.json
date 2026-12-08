@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:07:22.901Z",
+  "updatedAt": "2026-12-08T10:37:15.312Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
+      "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+      "published": "2026-12-08T09:20:24.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-08T10:37:15.312Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88330",
+      "published": "2026-12-08T07:50:09.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T10:37:15.312Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "published": "2026-12-08T02:54:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T10:37:15.312Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
       "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
       "published": "2026-12-07T14:57:56.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T00:07:21.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが作るUIの「AI臭さ」を回避する方法",
-      "url": "https://gigazine.net/news/20261208-llm-ui-smells/",
-      "published": "2026-12-07T21:08:38.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T00:07:21.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "published": "2026-12-07T05:45:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T00:07:21.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Adobe Express Photos」が勝手にインストールされて困るという報告が多数／その理由と消し方、ブロック方法【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162524.html",
-      "published": "2026-12-07T23:10:19.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T00:07:21.566Z",
       "offered": true
