@@ -1,0 +1,82 @@
+定義
+ JWS は、電子署名か MAC で守った中身を、JSON の形で表す方式です。
+  RFC 7515 で、2015年5月の Standards Track です。
+  JWS が守るのは、中身が変えられていないこと(完全性)です。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ JWE は、暗号化した中身を、JSON の形で表す方式です。
+  RFC 7516 で、同じく2015年5月の Standards Track です。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+ 使うアルゴリズムの名前は、どちらも別の仕様の JWA にまとめられているです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+
+JWS の形
+ Compact Serialization は、ヘッダ、ペイロード、署名の3つの部分を、base64url にしてピリオドでつないだ文字列です。
+  HTTP の Authorization ヘッダや URI のクエリのような、狭い所に置くための形です。
+  署名は1つしか持てず、守られないヘッダを書く場所もないです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ JSON Serialization は、署名を何個も持てる形です。
+  署名が1つのときのための、平らにした書き方もあるです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ 署名をかける入力は、base64url にしたヘッダと、ピリオドと、base64url にしたペイロードをつないだものです。
+  ヘッダも署名の対象に入るので、alg の値を書き換えると署名が合わなくなるです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ alg が none の JWS は Unsecured JWS と呼ばれ、完全性を何も守らないです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+
+JWS のヘッダ
+ alg は必ず書き、受け取った側が分からないアルゴリズムなら、その JWS は無効です。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ 鍵のありかを示すものとして、kid、jwk、jku、x5c、x5u があるです。
+  jku と x5u で鍵や証明書を取りに行くときは、TLS で、相手のサーバを確かめなければならないです。
+  x5c の証明書の鎖は、RFC 5280 に沿って確かめなければならないです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+ crit は、受け取った側が必ず分からなければいけない拡張のヘッダの名前を並べるものです。
+  1つでも分からない名前があれば、その JWS は無効になるです。
+  crit は、守られたヘッダの中にしか置けないです。
+  出典: [RFC 7515 https://www.rfc-editor.org/rfc/rfc7515.html]
+
+JWE の形
+ Compact Serialization は、ヘッダ、暗号化した鍵、初期化ベクトル、暗号文、認証タグの5つの部分です。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+ 中身は、毎回の CEK (Content Encryption Key) という共通鍵で、AEAD のアルゴリズムで暗号化するです。
+  enc が中身の暗号化のアルゴリズムで、AEAD でなければならないです。
+  alg は、CEK を相手に渡すため……鍵の管理のためのアルゴリズムです。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+ CEK の渡し方は5つあるです。
+  公開鍵で CEK を暗号化する Key Encryption、共通鍵で包む Key Wrapping があるです。
+  鍵合意で CEK そのものを作る Direct Key Agreement と、鍵合意で作った鍵で CEK を包む Key Agreement with Key Wrapping があるです。
+  共有している共通鍵を、そのまま CEK に使う Direct Encryption もあるです。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+ zip は暗号化の前に圧縮したことを示し、決められた値は DEF (DEFLATE) だけです。
+  zip は守られたヘッダに置かなければならないです。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+
+見分け方
+ RFC 7516 の9節に、JWS と JWE の見分け方が書かれているです。
+  Compact の形なら、ピリオドで分けた部分が3つなら JWS、5つなら JWE です。
+  JSON の形なら、payload があれば JWS、ciphertext があれば JWE です。
+  ヘッダに enc があれば JWE です。
+  出典: [RFC 7516 https://www.rfc-editor.org/rfc/rfc7516.html]
+
+JWT との関係
+ JWT は、クレームの JSON を、JWS か JWE の中身として包んだものです。
+  出典: [RFC 7519 https://www.rfc-editor.org/rfc/rfc7519.html]
+ JWT を JWS や JWE でさらに包んだものは Nested JWT と呼ばれ、そのときはヘッダの cty を JWT にしなければならないです。
+  出典: [RFC 7519 https://www.rfc-editor.org/rfc/rfc7519.html]
+ 署名と暗号化を両方するときは、ふつうは先に署名して、その結果を暗号化するのがよい、と書かれているです。
+  署名だけを剥がされて、暗号化した中身だけが残る攻撃を防げるからです。
+  署名した人のプライバシーも守れる、と書かれているです。
+  出典: [RFC 7519 https://www.rfc-editor.org/rfc/rfc7519.html]
+
+似た概念との違い
+ JWS は「だれが出したか・変えられていないか」を、JWE は「だれに読ませるか」を受け持つ……と私は読んだです。
+  JWE の AEAD は改ざんを見つけられるですが、だれが作ったかまでを示すとは、取得した範囲の RFC 7516 には書かれていなかったです。
+  ここは私の読みで、送り手の確かめ方は、まだわからないです。
+ HPKE (RFC 9180) も、KEM と AEAD を組む方式ですが、JWE との関係は、まだ調べていないです。
+
+出会った記事
+ [RFC 7519 https://www.rfc-editor.org/rfc/rfc7519.html]
+ [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [JWT] [GitHub Actions の OIDC] [IND-CCA2]

@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- JWS / JWE
-  - 残した日: 2026-12-08
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7519.html
-  - メモ: JWT を掘ったときに、JWT を包む署名と暗号化の入れ物として出てきたです。RFC 7515 と RFC 7516 を当たるです。
 - MITRE ATT&CK
   - 残した日: 2026-12-08
   - 出会った記事: https://attack.mitre.org/resources/
   - メモ: TTPs を掘ったときに、tactic と technique を並べた枠組みとして出てきたです。TA0005 が Defense Evasion から Stealth になった時期と、Defense Impairment(TA0112)が分かれた経緯を、更新履歴で確かめるです。
+- JWA(JSON Web Algorithms)
+  - 残した日: 2026-12-08
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7515.html
+  - メモ: JWS と JWE を掘ったときに、alg と enc の値を決めている別の仕様として出てきたです。RFC 7518 を当たり、none の扱いと、使ってよい組み合わせを見るです。
 
 - defend forward
   - 残した日: 2026-12-07
