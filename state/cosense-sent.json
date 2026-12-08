@@ -105,13 +105,13 @@
     "SLH-DSA.txt": "1dfc602e839f79ed11dd226b898e13b03868d541f3819f48066bdc52918da31e",
     "stateful hash-based signatures.txt": "b56ec2775a55c00e1eb6d8a34e36e02a7df55154cb3ec70d969ab083b8adc8c4",
     "依存関係のロックファイル.txt": "55a6273314ba0af01011cebf95a54ada508e5280a46522dd2d237bf3f0527b1a",
-    "environment (GitHub Actions).txt": "d13080908ed98979333ecbc103e84e36bfa95b607c6658beb7efd9f8d3284514",
+    "environment (GitHub Actions).txt": "4575e85d51237164141857d3bfe870875cf48f1cdc0d15ec67cd19437ff3c970",
     "GitHub Actions の OIDC.txt": "39d8a90ceadef71be7cefdf884c371e6c731e70fc85a99c8256afc28786d9b2d",
     "IoC.txt": "41eb893a24e97770ae0ac68911028829697d09efab25f125871abcef530e100b",
     "JWT.txt": "baf8ae2325387d52f71c5228c2f4000f2c1616ea0d74ebaed79eabc5a865c200",
-    "TTPs.txt": "4cb7fc69b11d1bb71a3ae6eaacfb0f445e6312e8ca2b59812b58af9c0c7db5c2",
+    "TTPs.txt": "94d5756dd811a34617851490afe06c448c24d8d30ea281b3c2efc5a725ed3cc5",
     "JWS と JWE.txt": "c40e3425c8aff27e18e383cd43ed67bb2b9bfc23ed1b07c83abbe06abab2fbd1",
-    "MITRE ATT&CK.txt": "2a85931cd439d7e2bc1ebb9a226d2910be3d3457cf21a724c35bad1fcd78d76c",
+    "MITRE ATT&CK.txt": "77798b2d5fe3c1080b2b5c98bd61a6ae0729610687f452f0025bc66c354e9e5c",
     "JWA.txt": "3eb46c82c7ea42648cd1347cfefff2ba32b9a5bfc8665ca67e99485156b76f8e"
   }
 }

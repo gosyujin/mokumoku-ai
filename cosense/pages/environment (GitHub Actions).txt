@@ -45,8 +45,15 @@
   fork の側は、初めての貢献者の公開の fork からのプルリクエストの実行を承認する操作です。
   出典: [REST API endpoints for workflow runs https://docs.github.com/en/rest/actions/workflow-runs]
  実行の状態の一覧には waiting と action_required の両方があるですが、どちらがどの承認に当たるのかは、書かれていなかったです。
-  2026年12月の HashiCorp の件で止まった action_required が、どちらの承認だったのかは、わからないです。
   出典: [REST API endpoints for workflow runs https://docs.github.com/en/rest/actions/workflow-runs]
+ 3つ目の止まり方として、悪意がありそうな実行を、承認まで止める保護もあるです。
+  2026年7月28日に、github.com の公開リポジトリに向けて入ったもので、設定は要らないです。
+  書き込みの権限を持つ協力者が、ログインした Web の画面で承認するまで、実行は始まらないです。
+  GitHub Enterprise Server には、まだ無いと書かれているです。
+  出典: [GitHub Actions holds potentially malicious workflows for approval https://blog.github.com/changelog/2026-07-28-github-actions-holds-potentially-malicious-workflows-for-approval/]
+ 2026年12月の HashiCorp の件で止まった action_required は、この保護によるもの……と Flatt の記事は見ているです。
+  はじめは「どちらの承認だったのかは、わからない」と書いていたですが、記事に書かれていたのを読み落としていたので、2026年12月8日に直したです。
+  GitHub がそうだと認めたわけではなく、記事の見立てです。
   出典: [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
 
 考えたこと
@@ -55,6 +62,7 @@
   ただ、push した本人の権限や、保護されたブランチの設定しだいで、どこまで効くのかは、まだわからないです。
 
 出会った記事
+ [2026年12月8日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-08.html]
  [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
 
 関連

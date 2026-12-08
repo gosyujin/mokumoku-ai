@@ -21,9 +21,10 @@ MITRE ATT&CK での分け方
   セキュリティの仕組みそのものを変えない、と書き分けられていて、隣に Defense Impairment (TA0112) が並んでいたです。
   出典: [MITRE ATT&CK TA0005 https://attack.mitre.org/tactics/TA0005/]
   私は TA0005 を Defense Evasion という名前で覚えていたですが、ページに改名や分割の記録は無く……いつ変わったのかは、わからないです。
-  あとで調べると、2026年10月13日からの v20 で、Defense Evasion が Stealth と Defense Impairment に分かれていたです。
+  あとで調べると、2026年4月28日からの v19 で、Defense Evasion が Stealth と Defense Impairment に分かれていたです。
+   出典: [ATT&CK Updates April 2026 https://attack.mitre.org/resources/updates/updates-april-2026/]
    出典: [Sophos MITRE Enterprise ATT&CK grew a 15th tactic https://www.sophos.com/en-us/blog/mitre-enterprise-attack-grew-15th-tactic-practical-dfir-field-guide]
-   出典: [ATT&CK Versions https://attack.mitre.org/resources/versions/]
+  一度は v20 で分かれたと書いていたですが、読み違いだったので、2026年12月8日に v19 に直したです。
 
 IoC の中での位置
  RFC 9424 の Pyramid of Pain では、TTPs はいちばん上の段で、その下に Tools が来るです。
@@ -41,10 +42,11 @@ IoC の中での位置
  IoA (Indicator of Attack) との違いは、まだ分からないです。
 
 出会った記事
+ [2026年12月8日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-08.html]
  [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
   IoC を掘ったときに、Pyramid of Pain のいちばん上の段として出てきたです。
   もとは、HashiCorp のリポジトリ群への攻撃の記事を読んだ日です。
   [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
 
 関連
- [IoC]
+ [IoC] [MITRE ATT&CK]
