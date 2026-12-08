@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:37:15.729Z",
+  "updatedAt": "2026-12-08T07:07:16.490Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "⌘Cを2回押すだけ。Claude Codeで作ったMac翻訳アプリ - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/claude-code-mac-translator",
+      "published": "2026-12-08T03:20:25.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T07:07:16.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな",
+      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+      "published": "2026-12-08T04:52:17.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T07:07:16.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "皆どうやってはてなブックマークに来たか覚えてる？",
+      "url": "https://anond.hatelabo.jp/20261208122651",
+      "published": "2026-12-08T03:48:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T07:07:16.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "published": "2026-12-08T01:02:08.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T07:07:16.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "近畿圏の若手テック人材が集結！42の挑戦が交わった、AKATSUKI 関西 中間発表会 2026 午後の部レポート / 開発者向けブログ・イベント | GMO Developers",
       "url": "https://developers.gmo.jp/events/89120/",
       "published": "2026-12-07T22:03:49.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T06:37:15.729Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -553,46 +593,6 @@
       "url": "https://posfie.com/@nirvana_oppai/p/3Ol2hHw",
       "published": "2026-12-07T04:49:09.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIによって暗号化が突破されたのでは？」という推測の続報、新しいアルゴリズムによってNビット楕円曲線鍵がN/2ビットからN/3ビットに低下",
-      "url": "https://gigazine.net/news/20261207-encryption-breached/",
-      "published": "2026-12-07T12:34:53.000Z",
-      "bookmarks": 21,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIが「滑らかな4次元ポアンカレ予想」の反証を主張する未査読論文を公開、数学者が何十年も解決できなかった問題",
-      "url": "https://gigazine.net/news/20261207-openai-khovanov-homology/",
-      "published": "2026-12-07T12:29:36.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MySQL 8.4でINSERTが25倍遅くなった話 - every Tech Blog",
-      "url": "https://tech.every.tv/entry/2026/12/05/120000",
-      "published": "2026-12-07T09:34:12.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選",
-      "url": "https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen",
-      "published": "2026-12-06T02:12:29.000Z",
-      "bookmarks": 18,
       "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     }
