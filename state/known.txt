@@ -30,12 +30,14 @@ forward secrecy
 gh-aw
 gh-ost
 GHSA
+GitHub Actions の OIDC
 Groq
 GSI
 High Value Asset
 HOTL
 IDOR
 IND-CCA2
+IoC
 JPKI
 KEV
 Knip

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:07:15.871Z",
+  "updatedAt": "2026-12-08T02:37:16.773Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,56 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ アクセス制御に不備 約3年半にわたり",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
+      "published": "2026-12-08T01:03:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T02:37:16.773Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
+      "published": "2026-12-08T00:46:35.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-08T02:37:16.773Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【実録! 重役飯】 台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔",
+      "url": "https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html",
+      "published": "2026-12-07T22:27:04.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-08T02:37:16.773Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社データセンターの電源設備障害に伴うサービス障害について | KAGOYA",
+      "url": "https://www.kagoya.jp/news/2026120737699/",
+      "published": "2026-12-07T12:59:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-08T02:37:16.773Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【レビュー】Museと暮らすためのデバイス「Muse Charm」を試した かわいさと通信の価値",
+      "url": "https://www.watch.impress.co.jp/docs/review/review/2162522.html",
+      "published": "2026-12-07T23:31:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T02:37:16.773Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -544,56 +594,6 @@
       "published": "2026-12-07T03:27:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T13:07:16.353Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「中国参加ならAI開発停止を」 アンソロピックCEO",
-      "url": "https://www.afpbb.com/articles/-/3666123",
-      "published": "2026-12-07T09:18:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-07T13:07:16.353Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162542.html",
-      "published": "2026-12-07T07:44:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T13:07:16.353Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声",
-      "url": "https://www.cnn.co.jp/world/35255940.html",
-      "published": "2026-12-07T09:20:18.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-07T12:37:19.919Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "弊社サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
-      "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
-      "published": "2026-12-07T12:01:35.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-07T12:37:19.919Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SaaS管理「applog」に不正アクセス 連携サービスのID・パスやAPIキーなど漏えい",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-      "published": "2026-12-07T10:10:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-07T12:37:19.919Z",
       "offered": true
     }
   ]
