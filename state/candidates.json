@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:37:21.966Z",
+  "updatedAt": "2026-12-08T12:07:16.403Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された",
+      "url": "https://zenn.dev/daimo0120/articles/ea7292045ddd0b",
+      "published": "2026-12-08T11:33:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T12:07:16.403Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから - エルミタージュ秋葉原",
+      "url": "https://www.gdm.or.jp/pressrelease/2026/1208/663787",
+      "published": "2026-12-08T05:02:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T12:07:16.403Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "山手線と上越新幹線、35年頃に運転士なしの自動運転へ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162917.html",
+      "published": "2026-12-08T08:10:22.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-08T12:07:16.403Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "楽天グループ、「ダークウェブで会員情報販売」報道に見解 情報の真偽、見極め重要に",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html",
       "published": "2026-12-08T04:51:23.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +94,7 @@
       "published": "2026-12-07T17:22:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +104,7 @@
       "published": "2026-12-08T02:37:30.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +114,7 @@
       "published": "2026-12-08T04:17:54.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-07T14:06:56.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T02:07:15.871Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO、不正アクセスに揺れる「財閥型統治」 外部の圧力遮り株主不満 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC2414C0U6A121C2000000/",
-      "published": "2026-12-07T21:32:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T02:07:15.871Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【PHP】PEAR/PECL終了のお知らせ - Qiita",
-      "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
-      "published": "2026-12-07T14:38:13.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T01:37:16.487Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
-      "published": "2026-12-08T00:43:47.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T01:37:16.487Z",
       "offered": true
     }
   ]
