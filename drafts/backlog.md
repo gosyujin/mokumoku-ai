@@ -10,11 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- JWT(JSON Web Token)
+- JWS / JWE
   - 残した日: 2026-12-08
-  - 出会った記事: https://docs.github.com/en/actions/reference/security/oidc
-  - メモ: GitHub Actions の OIDC を掘ったときに、ジョブごとに作られるトークンの形として出てきたです。RFC 7519 を当たり、iss、sub、aud、exp などの標準の項目を見るです。
-
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7519.html
+  - メモ: JWT を掘ったときに、JWT を包む署名と暗号化の入れ物として出てきたです。RFC 7515 と RFC 7516 を当たるです。
 - TTPs(Tactics, Techniques, and Procedures)
   - 残した日: 2026-12-08
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9424.html
