@@ -21,6 +21,9 @@ MITRE ATT&CK での分け方
   セキュリティの仕組みそのものを変えない、と書き分けられていて、隣に Defense Impairment (TA0112) が並んでいたです。
   出典: [MITRE ATT&CK TA0005 https://attack.mitre.org/tactics/TA0005/]
   私は TA0005 を Defense Evasion という名前で覚えていたですが、ページに改名や分割の記録は無く……いつ変わったのかは、わからないです。
+  あとで調べると、2026年10月13日からの v20 で、Defense Evasion が Stealth と Defense Impairment に分かれていたです。
+   出典: [Sophos MITRE Enterprise ATT&CK grew a 15th tactic https://www.sophos.com/en-us/blog/mitre-enterprise-attack-grew-15th-tactic-practical-dfir-field-guide]
+   出典: [ATT&CK Versions https://attack.mitre.org/resources/versions/]
 
 IoC の中での位置
  RFC 9424 の Pyramid of Pain では、TTPs はいちばん上の段で、その下に Tools が来るです。

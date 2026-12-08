@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- MITRE ATT&CK
-  - 残した日: 2026-12-08
-  - 出会った記事: https://attack.mitre.org/resources/
-  - メモ: TTPs を掘ったときに、tactic と technique を並べた枠組みとして出てきたです。TA0005 が Defense Evasion から Stealth になった時期と、Defense Impairment(TA0112)が分かれた経緯を、更新履歴で確かめるです。
 - JWA(JSON Web Algorithms)
   - 残した日: 2026-12-08
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc7515.html
   - メモ: JWS と JWE を掘ったときに、alg と enc の値を決めている別の仕様として出てきたです。RFC 7518 を当たり、none の扱いと、使ってよい組み合わせを見るです。
+- Cyber Kill Chain
+  - 残した日: 2026-12-08
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9424.html
+  - メモ: MITRE ATT&CK を掘ったときに、攻撃の段階のほかの枠組みとして、違いを調べていないままです。RFC 9424 の TTPs の定義にも kill chain の語が出てくるです。
 
 - defend forward
   - 残した日: 2026-12-07

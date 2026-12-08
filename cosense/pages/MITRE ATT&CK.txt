@@ -1,0 +1,57 @@
+定義
+ MITRE ATT&CK は、実際に観測された攻撃者の tactic と technique を集めた、だれでも使える知識のまとまりです。
+  脅威のモデルや手法の土台として、企業、政府、セキュリティの製品を作る側で使われている、と書かれているです。
+  使うのに費用はかからないです。
+  出典: [MITRE ATT&CK https://attack.mitre.org/]
+ tactic を「なぜ」、technique を「どうやって」として並べているです。
+  出典: [MITRE ATT&CK Resources https://attack.mitre.org/resources/]
+
+ドメインと大きさ
+ Enterprise、Mobile、ICS の3つのドメインに分かれているです。
+  出典: [MITRE ATT&CK https://attack.mitre.org/]
+ 2026年10月の v20 の時点で、Enterprise は 15 の tactic、227 の technique、479 の sub-technique です。
+  Mobile と ICS は、どちらも 12 の tactic と 78 の technique です。
+  出典: [ATT&CK Updates October 2026 https://attack.mitre.org/resources/updates/updates-october-2026/]
+
+版の出し方
+ 版の一覧では、v1.0 が2018年1月16日に始まり、いまは v20.1 です。
+  v20 は2026年10月13日からの版です。
+  出典: [ATT&CK Versions https://attack.mitre.org/resources/versions/]
+ 近年は、4月ごろと10月ごろの年2回、大きな版が出ているです。
+  v14 が2023年10月31日、v15 が2024年4月23日、v19 が2026年4月28日です。
+  年2回というのは、一覧の日付から私が読み取ったことで、決まりとして書かれたものは見ていないです。
+  出典: [ATT&CK Versions https://attack.mitre.org/resources/versions/]
+
+Defense Evasion が2つに分かれたこと
+ v20 の Enterprise では、Defense Evasion の列が無くなり、Stealth (TA0005) と Defense Impairment (TA0112) の2つが並んでいるです。
+  そのため、Enterprise の tactic は 14 から 15 になった、と Sophos の記事は書いているです。
+  出典: [Sophos MITRE Enterprise ATT&CK grew a 15th tactic https://www.sophos.com/en-us/blog/mitre-enterprise-attack-grew-15th-tactic-practical-dfir-field-guide]
+ Stealth (TA0005) は、ふだんのふるまいに見せかけて、行動を隠す tactic として書かれているです。
+  TA0005 のページの作成日は2018年10月17日、最終更新は2026年5月12日です。
+  ID はそのままで、名前と中身が変わった……と私は読んだですが、改名の記録そのものは見つけていないです。
+  出典: [MITRE ATT&CK TA0005 https://attack.mitre.org/tactics/TA0005/]
+ Defense Impairment (TA0112) は、守る側の仕組みや監視を、壊したり止めたりする tactic として書かれているです。
+  守りの仕組みに直接手を出すことが特徴で、守る側が見る、読み取る、対応する力を下げるのが目的だと書かれているです。
+  TA0112 のページの作成日は2026年4月14日、最終更新は2026年5月12日です。
+  出典: [MITRE ATT&CK TA0112 https://attack.mitre.org/tactics/TA0112/]
+ Sophos の記事は、Defense Evasion が「隠れること」と「守りを壊すこと」という、違う2つの目的を1つに束ねていた、と説明しているです。
+  守りを壊すほうは、イベントログの消去のように、痕跡が大きく残りやすいとも書いているです。
+  出典: [Sophos MITRE Enterprise ATT&CK grew a 15th tactic https://www.sophos.com/en-us/blog/mitre-enterprise-attack-grew-15th-tactic-practical-dfir-field-guide]
+ MITRE の更新のページと版の一覧には、分けた理由の説明は見当たらなかったです。
+  MITRE 自身がどう説明しているかは、わからないです。
+  v19.2 から v20.0 の changelog は、私が試した URL では 404 だったです。
+
+似た概念との違い
+ RFC 9424 の Pyramid of Pain は、IoC を「変えるときの痛さ」で6段に並べたもので、いちばん上の段が TTPs です。
+  ATT&CK は、そのいちばん上の段の中身を、tactic と technique に細かく書き分けたもの……と私は位置づけたです。
+  RFC 9424 の本文は、ATT&CK を枠組みとして取り上げていないです。
+  出典: [RFC 9424 https://www.rfc-editor.org/rfc/rfc9424.html]
+ Cyber Kill Chain など、ほかの攻撃の段階の枠組みとの違いは、まだ調べていないです。
+
+出会った記事
+ TTPs を掘ったときに、tactic と technique を並べた枠組みとして出てきたです。
+ もとは、HashiCorp のリポジトリ群への攻撃の記事を読んだ日です。
+  [HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 https://blog.flatt.tech/entry/hashicorp_repo_compromise]
+
+関連
+ [TTPs] [IoC]
