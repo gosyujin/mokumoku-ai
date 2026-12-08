@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:37:14.137Z",
+  "updatedAt": "2026-12-08T05:07:17.901Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
+      "published": "2026-12-08T04:14:55.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-08T05:07:17.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIの成果物に責任を持つ」。それって具体的に何をすること？ - MonotaRO Tech Blog",
+      "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
+      "published": "2026-12-08T03:21:30.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T05:07:17.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162740.html",
+      "published": "2026-12-08T03:12:26.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-08T05:07:17.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Codeのクラウド環境でモバイルアプリ（React Native製）を開発する。MacのXcodeを使わずに。 - Sweet Escape",
+      "url": "https://www.keisuke69.net/entry/2026/12/07/160336",
+      "published": "2026-12-08T00:12:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T05:07:17.901Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://microsoft.github.io/FreeHand/",
       "published": "2026-12-02T21:41:33.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-08T04:37:14.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-07T07:38:29.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
-      "published": "2026-12-07T09:22:44.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T14:07:16.268Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "30年以上前のWindows 3.1で最新のUSB機器やNVMe SSDを利用可能にするドライバー群「WINDRV」",
-      "url": "https://gigazine.net/news/20261207-windrv/",
-      "published": "2026-12-07T08:01:32.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T14:07:16.268Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹謗中傷に悲痛な叫び。作品を盗用されたうえ、なぜか“悪者”扱い - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261207-483206/",
-      "published": "2026-12-07T08:14:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-07T14:07:16.268Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Create 2D and 3D games with Google Labs' Pillowfort",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "published": "2026-12-04T03:06:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-07T14:07:16.268Z",
       "offered": true
     }
   ]
