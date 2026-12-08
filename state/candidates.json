@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:37:15.719Z",
+  "updatedAt": "2026-12-08T13:07:25.282Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI作曲のSuno、「人の創作」示すバッジ導入へ YouTubeに賛同",
+      "url": "https://japan.cnet.com/article/35256015/",
+      "published": "2026-12-08T08:45:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-08T13:07:25.282Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
       "published": "2026-12-08T07:26:17.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T12:37:15.719Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://www.kagoya.jp/news/2026120737699/",
       "published": "2026-12-07T12:59:29.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-08T02:37:16.773Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【レビュー】Museと暮らすためのデバイス「Muse Charm」を試した かわいさと通信の価値",
-      "url": "https://www.watch.impress.co.jp/docs/review/review/2162522.html",
-      "published": "2026-12-07T23:31:41.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-08T02:37:16.773Z",
       "offered": true
     }
