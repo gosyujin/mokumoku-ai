@@ -1,0 +1,64 @@
+定義
+ CNSSP 15 は、米国の Committee on National Security Systems (CNSS) が出している方針 Policy 15 です。
+  題名は Use of Public Standards for Secure Information Sharing です。
+  国家安全保障システム (NSS) を守るために、公開の標準にもとづく暗号のプロトコルとアルゴリズムを使うことを定めているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ NSS を守るのは NSA が認めた暗号でなければならない、と方針の5項に書かれているです。
+  省庁は、NSA が認めた公開標準のプロトコルを使い、付録 B の暗号を使う製品を調達する、とされているです。
+  任務に固有の事情で公開標準が使えないときは、NSA が認めた専用のプロトコルを使ってよい、とされているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ 取得した PDF は、CNSS のサイトではなく、報道サイト FedScoop に置かれた写しです。
+  CNSS のサイトは、証明書のエラーで取得できなかったです。
+
+版の移り変わり
+ 2016年10月20日版は、2012年10月1日の CNSS Policy 15 と、2015年7月の CNSS Advisory Memorandum IA 02-15 を置き換えたです。
+  前の版の題名は National Information Assurance Policy on the Use of Public Standards for the Secure Sharing of Information among National Security Systems です。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ 2016年10月20日版の付録 B の表の名前が、NSA-approved Commercial National Security Algorithm (CNSA) Suite です。
+  AES は256ビットの鍵、ECDH と ECDSA は P-384、SHA は SHA-384 です。
+  DH と RSA は、最小で3072ビットの法です。
+  どれも、TOP SECRET まで守るのに使う、と書かれているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ 2022年4月の RFC 9151 は、この2016年10月の版を CNSA の出典として引いているです。
+  出典: [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+ 2025年に CNSSP 15 が更新され、CNSA 1.0 を非推奨にして、CNSA 2.0 へ移る時刻表を示した、と NSA の講演の資料に書かれているです。
+  資料は、NSA Cybersecurity の Morgan Stern さんの、2026年3月17日の講演のものです。
+  出典: [CNSA 2.0 and New Security Requirements https://cryptologicfoundation.org/wp-content/uploads/2026/03/Dr.-Morgan-Stern-QRC_NCF_Conf_20260317.published.pdf]
+ 2025年の版の本文は、自分では読めていないです。
+  NSA のページと FAQ の PDF は、どちらも 403 で取得できなかったです。
+  更新の月日も、出典によって食い違っていて、わからないです。
+
+移る期限
+ NSA の講演の資料には、CNSA 2.0 の量子耐性の時刻表が載っているです。
+  2027年には、新しく調達する NSS が量子耐性を持たなければならない、とされているです。
+  2030年には、NSS のすべての機器が量子耐性に対応できるべき、とされているです。
+  2031年には、すべての NSS が量子耐性を持つべき、とされているです。
+  製品の系統や用途ごとに別の時刻表があり得て、それが無いときの既定の時刻表だ、と注に書かれているです。
+  出典: [CNSA 2.0 and New Security Requirements https://cryptologicfoundation.org/wp-content/uploads/2026/03/Dr.-Morgan-Stern-QRC_NCF_Conf_20260317.published.pdf]
+ この時刻表が、2025年の CNSSP 15 の本文と同じ日付かどうかは、本文を読めていないので、わからないです。
+
+量子計算機との関わり
+ 2016年10月20日版は、量子計算機の影響を分析したうえで、当面の選択肢を広げるために認める暗号の組を更新した、と前書きに書いているです。
+  長く使う暗号の組は、この方針の後の更新で決める、とされているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ 付録 B の追記は、楕円曲線の暗号に乗り換えても、量子計算機のために、期待していた長い寿命が得られないかもしれない、としているです。
+  そのため、UNCLASSIFIED の NSS のデータだけなら、当面は2048ビットの RSA と DH、SHA-256 を使い続けてよい、とされているです。
+  P-256 を入れると、量子耐性の暗号が出回る前に、もう一度 P-384 などへ移ることになりそう、と書かれているです。
+  乗り換えの回数を減らしたい……というのが、この版のねらいだと読んだです(私の読みです)。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ NSA は、National Manager の決定と CNSS への通知で、方針を出し直さずに付録 B の表を更新できる、と11項に書かれているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+
+似た概念との違い
+ CNSA 2.0 は、NSA が選んだアルゴリズムの組です。
+  CNSSP 15 は、その組を NSS で使うように省庁に求める方針の文書……と読んだです(私の読みです)。
+ 2016年10月20日版は、製品の評価や検証を、別の方針 CNSS Policy No. 11 に従って行う、としているです。
+  CNSS Policy No. 11 の中身は、まだ読んでいないです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+
+出会った記事
+ [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+  CNSA 2.0 を掘ったときに、前の組の出典として引かれていたです。
+
+関連
+ [Commercial National Security Algorithm Suite 2.0] [ML-KEM] [ML-DSA]
