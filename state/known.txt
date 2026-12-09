@@ -12,6 +12,7 @@ claude -p
 CNSSP 11
 CNSSP 15
 Commercial National Security Algorithm Suite 2.0
+Common Criteria
 coverage-guided fuzzing
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials

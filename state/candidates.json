@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:07:18.756Z",
+  "updatedAt": "2026-12-09T09:37:26.667Z",
   "items": [
     {
       "feed": "publickey",
@@ -65,13 +65,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "AI企業が開示した暗号解析の進展と耐量子暗号への移行の前倒しについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
-      "published": "2026-12-06T09:23:37.000Z",
-      "foundAt": "2026-12-06T09:37:14.575Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/109541",
+      "published": "2026-12-09T04:54:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T09:37:26.667Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "eslint-plugin-honoというHonoのためのESLint Pluginを育てている - プププなテクブ",
+      "url": "https://blog.inorinrinrin.com/entry/efb9e920-7300-e667-35cf-5cc147e7d6ab",
+      "published": "2026-12-08T17:03:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T09:37:26.667Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -580,16 +591,6 @@
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
       "published": "2026-12-08T20:25:16.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-09T00:07:19.858Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JR山手線で自動運転導入へ 2035年頃までに運転士なし目指す | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
-      "published": "2026-12-08T22:48:42.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-09T00:07:19.858Z",
       "offered": true
     }
