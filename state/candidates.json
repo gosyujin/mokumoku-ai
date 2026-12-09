@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:07:20.903Z",
+  "updatedAt": "2026-12-09T22:07:18.863Z",
   "items": [
     {
       "feed": "publickey",
@@ -38,24 +38,6 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
-      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
-      "published": "2026-12-06T16:01:51.000Z",
-      "foundAt": "2026-12-06T22:07:15.726Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-      "published": "2026-12-06T15:58:21.000Z",
-      "foundAt": "2026-12-06T14:07:24.166Z",
-      "offered": true
-    },
-    {
       "feed": "piyolog",
       "priority": 2,
       "title": "LGエネルギーソリューションへのサイバー攻撃についてまとめてみた",
@@ -89,6 +71,146 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
+      "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
+      "published": "2026-12-09T09:24:31.000Z",
+      "bookmarks": 116,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える",
+      "url": "https://note.com/bingo10/n/n6ae59c33be8b",
+      "published": "2026-08-14T02:26:36.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スマホ用ガラスコーティング剤の「防キズ」表示に根拠なし、消費者庁がソフトバンク子会社に課徴金1億6166万円 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/09/5941.html",
+      "published": "2026-12-09T10:22:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エンジニアの書類選考で職務経歴書をどう読むか - タケハタのブログ",
+      "url": "https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes",
+      "published": "2026-12-09T13:30:30.000Z",
+      "bookmarks": 43,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Lean 4で仮定法なし可解を証明し、TypeScriptへ変換して動かすロジックパズル「ぺこらを探せ」を作った",
+      "url": "https://s.conao3.com/blog/2026/2ce74f",
+      "published": "2026-12-09T08:52:26.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
+      "url": "https://gigazine.net/news/20261209-claude-math-statements/",
+      "published": "2026-12-09T11:03:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続けていたら最終的に怒鳴られた話",
+      "url": "https://togetter.com/li/2780695",
+      "published": "2026-12-09T13:02:51.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Donald Knuth, Near The End — LessWrong",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "published": "2026-12-08T22:23:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "UIアニメーションを心地よくするための匙加減 | click and magic",
+      "url": "https://clickandmagic.com/notes/the_art_of_ui_animation",
+      "published": "2026-12-08T11:50:10.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
+      "url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack/",
+      "published": "2026-12-09T08:23:43.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策 - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/09/113000",
+      "published": "2026-12-09T02:39:35.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式",
+      "url": "https://gigazine.net/news/20261209-bitcoin-cryptography/",
+      "published": "2026-12-09T07:35:54.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163210.html",
+      "published": "2026-12-09T10:02:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T22:07:18.863Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "published": "2026-12-09T03:21:17.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     },
     {
@@ -469,126 +591,6 @@
       "published": "2026-12-09T01:10:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T07:07:25.375Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！ - Qiita",
-      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
-      "published": "2026-11-28T23:59:17.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T07:07:25.375Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
-      "published": "2026-12-09T01:41:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T07:07:25.375Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した",
-      "url": "https://zenn.dev/exwzd/articles/20261208_web_search_comparison",
-      "published": "2026-12-08T17:05:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-09T06:07:17.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「次の人に水の場所を教える」という、そーだいさんの恩送りを受け継いでいる - 941::blog",
-      "url": "https://blog.kushii.net/archives/2026/12/09/124741",
-      "published": "2026-12-09T03:50:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T05:37:16.036Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-      "published": "2026-12-09T03:21:07.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-09T05:37:16.036Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
-      "published": "2026-12-09T03:37:47.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-09T05:07:15.284Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LINEヤフー、新サービス「Maproom」を本日提供開始｜LINEヤフー株式会社",
-      "url": "https://www.lycorp.co.jp/ja/news/release/021048/",
-      "published": "2026-12-09T03:26:40.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T05:07:15.284Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "図書館の返却ポスト、どの向きで投入すれば本へのダメージを減らせる？ 検証動画が話題【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163133.html",
-      "published": "2026-12-09T03:35:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T05:07:15.284Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアの信頼性は「お金」で買えるようになるのか",
-      "url": "https://blog.yasaichi.com/ja-can-money-buy-software-reliability",
-      "published": "2026-12-08T23:31:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T05:07:15.284Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
-      "published": "2026-12-09T01:17:10.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T04:37:18.884Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル／「Gemini」アプリや検索、APIで順次提供",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163037.html",
-      "published": "2026-12-08T20:58:34.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-09T04:37:18.884Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "北朝鮮系攻撃グループが日本の組織を狙い、PDFを装ったファイルを送りつける手口、JPCERT/CCが公表 見破りにくい「PDFのアイコンで表示される.lnkファイル」に注意！",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162927.html",
-      "published": "2026-12-08T22:07:51.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-09T04:07:17.849Z",
       "offered": true
     }
   ]
