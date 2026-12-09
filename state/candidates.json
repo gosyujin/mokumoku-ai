@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:37:18.770Z",
+  "updatedAt": "2026-12-09T11:07:25.352Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,7 +72,7 @@
       "published": "2026-12-09T09:48:00.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-09T10:37:18.770Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +82,7 @@
       "published": "2026-12-09T06:57:37.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-09T10:37:18.770Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +92,7 @@
       "published": "2026-12-09T01:47:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-09T10:37:18.770Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -102,7 +102,7 @@
       "published": "2026-12-09T07:07:59.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T10:37:18.770Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
