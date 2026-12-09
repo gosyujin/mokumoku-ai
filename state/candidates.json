@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:37:16.036Z",
+  "updatedAt": "2026-12-09T06:07:17.405Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した",
+      "url": "https://zenn.dev/exwzd/articles/20261208_web_search_comparison",
+      "published": "2026-12-08T17:05:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-09T06:07:17.405Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「次の人に水の場所を教える」という、そーだいさんの恩送りを受け継いでいる - 941::blog",
       "url": "https://blog.kushii.net/archives/2026/12/09/124741",
       "published": "2026-12-09T03:50:36.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T05:37:16.036Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +101,7 @@
       "published": "2026-12-09T03:21:07.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-09T05:37:16.036Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -580,16 +590,6 @@
       "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
       "published": "2026-12-08T19:20:05.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた",
-      "url": "https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
-      "published": "2026-12-08T11:12:42.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }
