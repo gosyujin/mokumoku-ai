@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:37:18.884Z",
+  "updatedAt": "2026-12-09T05:07:15.284Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
+      "published": "2026-12-09T03:37:47.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-09T05:07:15.284Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "LINEヤフー、新サービス「Maproom」を本日提供開始｜LINEヤフー株式会社",
+      "url": "https://www.lycorp.co.jp/ja/news/release/021048/",
+      "published": "2026-12-09T03:26:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T05:07:15.284Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "図書館の返却ポスト、どの向きで投入すれば本へのダメージを減らせる？ 検証動画が話題【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163133.html",
+      "published": "2026-12-09T03:35:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T05:07:15.284Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアの信頼性は「お金」で買えるようになるのか",
+      "url": "https://blog.yasaichi.com/ja-can-money-buy-software-reliability",
+      "published": "2026-12-08T23:31:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T05:07:15.284Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
       "published": "2026-12-09T01:17:10.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-09T04:37:18.884Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +131,7 @@
       "published": "2026-12-08T20:58:34.000Z",
       "bookmarks": 15,
       "foundAt": "2026-12-09T04:37:18.884Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -550,46 +590,6 @@
       "url": "https://japan.cnet.com/article/35255974/",
       "published": "2026-12-07T23:01:44.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AlpögeとClaudeが見つけたものは、整数の上の微分とフロベニウスを与える定義か？｜破乱波",
-      "url": "https://note.com/harapper/n/n715635a5fc73",
-      "published": "2026-12-08T13:07:55.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
-      "url": "https://blog.serverworks.co.jp/2026/12/08/115412",
-      "published": "2026-12-08T07:53:53.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
-      "url": "https://github.com/tnayuki/dockless",
-      "published": "2026-12-08T10:32:36.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私は“AIエージェント”自律の先にあるものは | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88281",
-      "published": "2026-12-08T10:48:43.000Z",
-      "bookmarks": 19,
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }
