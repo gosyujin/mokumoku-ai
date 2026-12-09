@@ -1,0 +1,68 @@
+定義
+ Common Criteria (CC) は、IT 製品のセキュリティを評価するための、国をまたいで使う基準です。
+  正式な題は Common Criteria for Information Technology Security Evaluation です。
+  評価の進め方は、別の文書 CEM (Common Methodology for Information Technology Security Evaluation) に書かれているです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ 2000年5月の取り決めの用語集は、CC の version 2.01 は ISO/IEC 15408 と同じものだ、と書いているです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2000年5月) https://www.commoncriteriaportal.org/files/operatingprocedures/cc-recarrange.pdf]
+
+始まり
+ 1998年11月25日の NIST の ITL Bulletin は、CC を、北米と欧州で使われていた前の基準に代わるものとしているです。
+  作ったのは、NIST、NSA、カナダ、フランス、ドイツ、オランダ、英国と、ISO の専門家の集まりだと書かれているです。
+  その時点で、ISO 15408 として出版される最後の段階にある、とされていたです。
+  出典: [Common Criteria: Launching the International Standards https://www.nist.gov/node/558971]
+ 前の基準がどれだったのか、名前は、この Bulletin には書かれていないです。
+  TCSEC や ITSEC の名前を検索の結果で見たですが、一次の出典では確かめていないので、わからないです。
+
+いまの版
+ いまの版は CC:2022 Release 1 で、評価の方法 CEM:2022 と組で使うです。
+  CC:2022 は5つの部に分かれているです。
+  1部が全体の考え方、2部がセキュリティの機能の要件、3部が保証の要件です。
+  4部が評価の方法を書くための枠組み、5部があらかじめ決めた要件のまとまり (package) です。
+  出典: [Common Criteria - Publications https://www.commoncriteriaportal.org/cc/index.cfm]
+ 1つ前の CC v3.1 Release 5 は、3つの部に分かれていたです。
+  v3.1 R5 は、2024年6月30日までに始まった評価なら、選んで使える、と読めるです。
+  CC3.1 で認証された Protection Profile をもとにした CC:2022 の Security Target は、2027年12月31日まで受け付けられるです。
+  出典: [Common Criteria - Publications https://www.commoncriteriaportal.org/cc/index.cfm]
+ ISO/IEC 15408 のいまの版の題や出版の日は、ISO のページが 403 で読めず、わからないです。
+
+認証を国どうしで認め合う仕組み
+ CC の認証書を国どうしで認め合う取り決めが、CCRA (Common Criteria Recognition Arrangement) です。
+  目的は、認証を受けた製品を、評価をやり直さずに調達したり使ったりできるようにすることです。
+  加わるのは政府の機関で、認証書を出す側 (Authorising) と、認めるだけの側 (Consuming) があるです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ 2000年5月の取り決めは、2000年5月23日に始まり、認め合う範囲は EAL 1 から 4 までだったです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2000年5月) https://www.commoncriteriaportal.org/files/operatingprocedures/cc-recarrange.pdf]
+ 2014年7月2日の取り決めでは、範囲が2つに絞られたです。
+  1つは、cPP (collaborative Protection Profile) に沿った認証で、EAL 4 までの中から選んだ評価の作業と ALC_FLR を含められるです。
+  もう1つは、EAL 1 から 2 までと ALC_FLR です。
+  EAL 2 を超える保証を含む認証書には「CCRA recognition for components up to EAL 2 and ALC_FLR only」と添える、と付録 J にあるです。
+  前の取り決めのもとでの再認証などは、全員が署名した日から36か月の間は認め続ける、とされているです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ ポータルのファイル名には「Ratified September 8 2014」とあるですが、本文の中で批准の日は確かめていないです。
+ 2026年12月9日に見た会員の一覧では、Authorising が18か国、Consuming が18か国の、合わせて36か国です。
+  日本は Authorising で、制度の名前は JISEC です。
+  出典: [CCRA Members https://www.commoncriteriaportal.org/ccra/members/index.cfm]
+
+国の秘密と、認め合いの外側
+ どちらの取り決めにも、機密の区分が付く情報を守る用途では、その用途に限って認証を認めなくてよい、という例外 (Article 3) があるです。
+  2014年の取り決めの前書きは、政府の機微な IT システムは、別の取り決めで調達・認証されることがある、とも書いているです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ 米国の CNSSP 11 が、NSS では NIAP の評価を求めているのは、この例外の側の話かもしれないです……ここは私の推測です。
+
+似た概念との違い
+ Common Criteria は基準と評価の方法で、NIAP は米国でそれを運用する制度です。
+  NIAP の CCEVS は、2014年の取り決めの付録 L に、米国の認証機関として載っているです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ FIPS 140 は暗号モジュールに絞った基準で、CC は製品全体を Protection Profile や Security Target に照らして見るです。
+  2つが同じ製品でどう組み合わさるかは、まだ分からないです。
+ Protection Profile は、ある種類の製品に向けた、実装によらないセキュリティ要件の文書です。
+  Security Target は、評価する特定の製品 (TOE) についての、実装に沿ったセキュリティ要件の文書です。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+
+出会った記事
+ [Common Criteria: Launching the International Standards https://www.nist.gov/node/558971]
+  NIAP を掘ったときに、NIAP の土台の国際基準として出てきたです。
+
+関連
+ [NIAP] [CNSSP 11] [CNSSP 15] [FIPS 140]

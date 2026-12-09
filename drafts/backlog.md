@@ -13,10 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Common Criteria
+- collaborative Protection Profile(cPP)
   - 残した日: 2026-12-09
-  - 出会った記事: https://www.nist.gov/node/558971
-  - メモ: NIAP を掘ったときに、NIAP の土台の国際基準として出てきたです。ISO/IEC 15408、Protection Profile、相互承認(CCRA)も一緒に見るです。
+  - 出会った記事: https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf
+  - メモ: Common Criteria を掘ったときに、2014年の CCRA で認め合いの範囲の柱になったものとして出てきたです。International Technical Community(iTC)、Supporting Document、ALC_FLR も一緒に見るです。EAL 4 から EAL 2 に下げた理由も探すです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
