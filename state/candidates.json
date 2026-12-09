@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:07:15.284Z",
+  "updatedAt": "2026-12-09T05:37:16.036Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「次の人に水の場所を教える」という、そーだいさんの恩送りを受け継いでいる - 941::blog",
+      "url": "https://blog.kushii.net/archives/2026/12/09/124741",
+      "published": "2026-12-09T03:50:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T05:37:16.036Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "published": "2026-12-09T03:21:07.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-09T05:37:16.036Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -570,26 +590,6 @@
       "url": "https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
       "published": "2026-12-08T11:12:42.000Z",
       "bookmarks": 13,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SRE Meetup",
-      "url": "https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601",
-      "published": "2026-12-08T13:49:13.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スマホをポケットに入れたままでOK、JCBが「UWB決済」の2028年度実用化を目指す",
-      "url": "https://japan.cnet.com/article/35255974/",
-      "published": "2026-12-07T23:01:44.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }
