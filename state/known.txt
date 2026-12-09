@@ -79,6 +79,7 @@ RLO
 SCVS
 SEP
 shadow traffic
+Signore
 sitecustomize.py
 Sizzle
 SLH-DSA
