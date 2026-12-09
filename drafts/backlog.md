@@ -13,10 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NIAP(National Information Assurance Partnership)
+- Common Criteria
   - 残した日: 2026-12-09
-  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
-  - メモ: CNSSP 11 を掘ったときに、市販の製品の評価を運用するプログラムとして出てきたです。Common Criteria、Protection Profile、Product Compliant List も一緒に見るです。niap-ccevs.org は、取得の道具では本文が取れなかったです(2026-12-09)。
+  - 出会った記事: https://www.nist.gov/node/558971
+  - メモ: NIAP を掘ったときに、NIAP の土台の国際基準として出てきたです。ISO/IEC 15408、Protection Profile、相互承認(CCRA)も一緒に見るです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf

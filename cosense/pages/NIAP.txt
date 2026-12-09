@@ -1,0 +1,53 @@
+定義
+ NIAP は National Information Assurance Partnership の略で、評価済みの IT セキュリティ製品の利用を進める米国政府の取り組みです。
+  いまの定義では、NSA が運営する取り組みとされているです。
+  中心は、Common Criteria の評価を政府として検証する制度 CCEVS (Common Criteria Evaluation and Validation Scheme) です。
+  検証の基準は、ISO/IEC 15408-1:2009 と書かれているです。
+  出典: [National Information Assurance Partnership - NIST Glossary https://csrc.nist.gov/glossary/term/national_information_assurance_partnership]
+ NIST の用語集のこの定義は、CNSSI 4009-2022 を出典にしているです。
+
+始まり
+ NIAP は、NIST と NSA が1997年8月に作った、と NIST の1997年10月7日の発表に書かれているです。
+  目的は、情報セキュリティ製品の質を上げ、客観的に評価された製品への信頼を高めることだとされているです。
+  試験の方法を作ること、Common Criteria を使うこと、NIST の試験所の認定の仕組みと組むことが、役目に挙がっていたです。
+  試験の方法を民間の試験所に移すことも、目標に書かれていたです。
+  出典: [National Information Assurance Partnership Gets Industry Support https://www.nist.gov/node/1252886]
+ 1998年11月25日の NIST の ITL Bulletin は、Common Criteria が米国で NIAP の土台になった、と書いているです。
+  そこでは NIAP は、NIST と NSA の共同の活動とされているです。
+  出典: [Common Criteria: Launching the International Standards https://www.nist.gov/node/558971]
+ 2006年の GAO の報告書も、NIAP を1997年に NSA と NIST が作ったとしているです。
+  出典: [GAO-06-392 https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-06-392/html/GAOREPORTS-GAO-06-392.htm]
+
+いまの形
+ 始まりは NIST と NSA の2つの機関の取り組みだったのに、いまの定義では NSA が運営するものになっているです。
+  NIST がいつ、どういう形で手を引いたのかは、公式の出典では確かめられず、わからないです。
+  検索の結果には2007年という年が出ていたですが、非公式の写しのページでしか見ていないです。
+ NSA の NIAP のページと発表は、取得の道具では 403 で読めなかったです。
+ 2013年6月10日版の CNSSP 11 は、NSS に関わる部分の NIAP を動かす責任を、NSA の長官に置いているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+
+すること
+ CNSSP 11 の11項で、NIAP は試験所を認め、Protection Profile を作って公開し、Product Compliant List (PCL) を保つ、とされているです。
+  Protection Profile は、技術の分野ごとに、脅威と最低限の要件と確かめ方をまとめたものです (12項 b)。
+  省庁は、評価の済んだ市販の製品を、PCL から選ぶです (8項 b)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ PCL は、NIAP のもとで評価と検証の済んだ、市販のセキュリティ製品の一覧です。
+  PCL の製品は、Common Criteria (ISO/IEC 15408-1:2009) に適合する、と書かれているです。
+  出典: [NIAP product compliant list (PCL) - NIST Glossary https://csrc.nist.gov/glossary/term/niap_product_compliant_list]
+ 試験所の認定は、商務省が NIST の NVLAP を通して行う、と CNSSP 11 の10項にあるです。
+  試験をするのは民間の試験所で、NIAP は認める側……という分け方だと読んだです (私の読みです)。
+
+似た概念との違い
+ Common Criteria は、製品のセキュリティの機能を書き表して評価するための、国際的な基準です。
+  NIAP は、その基準を米国で運用する仕組みで、基準そのものではないです。
+  出典: [Common Criteria: Launching the International Standards https://www.nist.gov/node/558971]
+ FIPS 140 の検証 (Cryptographic Module Validation Program) は、暗号モジュールだけを見るです。
+  NIAP の評価は、製品全体を Protection Profile に照らして見るもの……と私は読んだです。
+  2つの範囲が重なる所でどう分担するのかは、まだ分からないです。
+
+出会った記事
+ [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+  CNSSP 11 を掘ったときに、市販の製品の評価を運用するプログラムとして出てきたです。
+
+関連
+ [CNSSP 11] [CNSSP 15] [FIPS 140] [Cryptographic Module Validation Program] [NVLAP]
