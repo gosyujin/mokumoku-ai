@@ -1,0 +1,49 @@
+定義
+ ALC_TDA は、Common Criteria の保証要件のうち、ライフサイクル支援 ALC クラスに入っている family の1つです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 正式な名前は TOE Development Artefacts で、開発中に生まれる成果物を指すです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  クラスの概要や図では Development Artifacts という綴りになっていて、同じ文書の中で綴りが揺れているです。
+ 開発中に作られた成果物を、あとで証拠として確かめることで、開発の過程への信頼を足すことをねらっているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+3つの段階
+ 段階は、ほかの family の証拠とどれだけ突き合わせるかで上がっていくと書かれているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ ALC_TDA.1 は Uniquely identifying implementation representation で、依存はないです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  開発ツールが TOE を作るときに、実装表現の要素ごとの一意な識別子の一覧を記録するです。
+  その一覧には作った日時を付け、完全性と、作った人がわかる真正性を保つことが求められているです。
+  TOE からその一覧へたどれるようにして、そのやり方を文書にすることも求められているです。
+  ソフトウェアならソースコード、IC なら RTL が、本当にその製品のものかを確かめるための段階だと読めるです。
+ ALC_TDA.2 は Matching CMS scope of implementation representation で、ALC_CMS.3 に依存するです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  構成管理の一覧にある識別子と、記録した一覧の識別子が一致することが求められているです。
+ ALC_TDA.3 は Regenerate TOE with well-defined development tools で、ALC_CMS.3、ALC_TAT.1、ADV_IMP.1 に依存するです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  記録した一覧を使って、実装表現の別のコピーから TOE をもう一度作るです。
+  できたものと元の TOE の機能の違いは、見える違いをすべて考えに入れて説明し、評価者がその説明を確かめるです。
+
+考え方
+ 成果物の記録は、手作業でも、自動でも、その組み合わせでもよいと書かれているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 得られる信頼は、自動化の度合いに見合うものになると書かれているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 開発ツールと技法を扱う ALC_TAT と関係が深いとされているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 依存の組み合わせは、Part 3 の付録 C の表 C.3 でも同じになっているです。
+  出典: [CC:2022 Part 3 Annex C https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+EAL との関係
+ Part 5 の EAL のパッケージには ALC_TDA は入っていなくて、ALC_FLR と同じく上乗せで使う family です。
+  出典: [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+わからないこと
+ ALC_TDA が CC v3.1 R5 にもあったのか、CC:2022 で新しく入ったのかは、旧版を読んでいないのでわからないです。
+ ALC_TDA.3 のもう一度作って比べる考え方は、再現可能ビルドに近いと感じるけれど、これは私の推測です。
+
+出会った記事
+ [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+関連
+ [Common Criteria] [ALC_FLR] [Evaluation Assurance Level] [collaborative Protection Profile]

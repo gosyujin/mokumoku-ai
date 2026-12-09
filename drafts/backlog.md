@@ -21,10 +21,10 @@
   - 残した日: 2026-12-09
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
   - メモ: Evaluation Assurance Level を掘ったときに、PP への exact conformance を主張する ST では EAL を上乗せできない、として出てきたです。CC:2022 の前書きでは、評価が主張の範囲を越えることを禁じる考え方と書かれていたです。cPP とのつながりも見るです。定義は CC:2022 Part 1 にあるはずです。
-- ALC_TDA
+- ALC_TAT
   - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
-  - メモ: Evaluation Assurance Level を掘ったときに、ALC_FLR と並んで、EAL への上乗せによく使われる family として出てきたです。中身は CC:2022 Part 3 にあるはずです。
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
+  - メモ: ALC_TDA を掘ったときに、関係が深い family(開発ツールと技法)として出てきたです。ALC_TDA.3 はこれの .1 に依存するです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
