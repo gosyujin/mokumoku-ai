@@ -34,7 +34,9 @@
   出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
 
 考えたこと
- 2026年12月の HashiCorp の件では、乗っ取られた bot は GitHub App ではなく、長く使われる machine user だったと書かれていたです。
+ 2026年12月の HashiCorp の件では、乗っ取られた bot のうち最初の2つが、GitHub App ではなく、長く使われる machine user だったと書かれていたです。
+  2つは hc-github-team-secure-vault-core と hashibot-web で、この点は StepSecurity の解析によるもの、とされているです。
+  3つ目の hc-github-team-secure-quality は Flatt Security の解析で示された bot で、machine user かどうかは、記事に書かれていないです。
   出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
  machine user は人のアカウントと同じ形なので、鍵やトークンが漏れると、切れるまで、または取り消すまで使えてしまう……と私は読んだです。
   1時間で切れるトークンなら、使える時間はずっと短いです。
@@ -42,7 +44,7 @@
 
 出会った記事
  [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
- 2026年12月9日の日記(まだ公開前です)
+ [2026年12月9日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-09.html]
 
 関連
  [GitHub Actions の OIDC] [environment (GitHub Actions)]

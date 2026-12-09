@@ -53,12 +53,15 @@
  CNSA 2.0 は、NSA が選んだアルゴリズムの組です。
   CNSSP 15 は、その組を NSS で使うように省庁に求める方針の文書……と読んだです(私の読みです)。
  2016年10月20日版は、製品の評価や検証を、別の方針 CNSS Policy No. 11 に従って行う、としているです。
-  CNSS Policy No. 11 の中身は、まだ読んでいないです。
   出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ CNSS Policy No. 11 の2013年6月10日版は、市販の製品に NIAP のプログラムの求めを満たすことを求めているです (5項)。
+  当てはまる場合は、FIPS の暗号の検証プログラムの求めも満たす、と同じ項に書かれているです。
+  CNSSP 15 が使う暗号を決め、CNSSP 11 が製品の評価と検証を決める……という分担だと読んだです (私の読みです)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
 
 出会った記事
  [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
   CNSA 2.0 を掘ったときに、前の組の出典として引かれていたです。
 
 関連
- [Commercial National Security Algorithm Suite 2.0] [ML-KEM] [ML-DSA]
+ [Commercial National Security Algorithm Suite 2.0] [ML-KEM] [ML-DSA] [CNSSP 11] [NIAP]
