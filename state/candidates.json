@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:07:17.849Z",
+  "updatedAt": "2026-12-09T04:37:18.884Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
+      "published": "2026-12-09T01:17:10.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-09T04:37:18.884Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル／「Gemini」アプリや検索、APIで順次提供",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163037.html",
+      "published": "2026-12-08T20:58:34.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-09T04:37:18.884Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -570,26 +590,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261208de88281",
       "published": "2026-12-08T10:48:43.000Z",
       "bookmarks": 19,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避 BBC調査報道で明らかに - BBCニュース",
-      "url": "https://www.bbc.com/japanese/articles/ckn80d845l31o",
-      "published": "2026-12-08T08:57:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
-      "published": "2026-12-08T07:45:53.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }

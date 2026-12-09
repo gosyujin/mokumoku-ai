@@ -50,6 +50,7 @@ KEV
 Knip
 layered cyber deterrence
 Lean
+localhost.run
 machine user
 Merkle Tree Certificates
 metamorphic testing
