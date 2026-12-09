@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:07:18.863Z",
+  "updatedAt": "2026-12-09T22:37:17.124Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "pstack 完全ガイド — 「速く進みたければ、まず深く」。AIエージェントに自分の仕事を証明させるスキル集の中身と使い方",
+      "url": "https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/",
+      "published": "2026-12-09T16:09:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T22:37:17.124Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-09T03:22:56.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-09T07:37:17.267Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CSS Wrapped 2026",
-      "url": "https://chrome.dev/css-wrapped-2026/",
-      "published": "2026-12-09T01:10:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T07:07:25.375Z",
       "offered": true
     }
   ]
