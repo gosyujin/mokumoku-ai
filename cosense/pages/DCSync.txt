@@ -1,0 +1,46 @@
+定義
+ ドメインコントローラーのふりをして複製を頼み、Active Directory からパスワードのデータを取り出す攻撃の手法です。
+  MITRE ATT&CK では、OS Credential Dumping の下の T1003.006 として載っているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ ほかのドメインコントローラーの複製の動きをまねて、ドメインコントローラーの API を使う、と説明されているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ 取れたハッシュには、KRBTGT や Administrator のアカウントのものも入りうる、と書かれているです。
+  その先で、Golden Ticket や Pass the Ticket につながる、とされているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+
+仕組み
+ 使われるのは、Directory Replication Service (DRS) Remote Protocol の DRSUAPI のインターフェースです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ その中の IDL_DRSGetNCChanges は、サーバーの NC replica から更新を複製するメソッドです。
+  DCSync がこのメソッドを呼ぶ、とは MS-DRSR のページには書かれていないです。つなげたのは私の理解です。
+  出典: [MS-DRSR IDL_DRSGetNCChanges (Opnum 3) https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-drsr/b63730ac-614c-431c-9501-28d6aca91894]
+ 複製には、Active Directory の拡張権限が関わるです。
+  Replicating Directory Changes (DS-Replication-Get-Changes) は、NC から変更を複製するのに要る権限です。
+  出典: [DS-Replication-Get-Changes extended right https://learn.microsoft.com/en-us/windows/win32/adschema/r-ds-replication-get-changes]
+  Replicating Directory Changes All (DS-Replication-Get-Changes-All) は、秘密のドメインのデータの複製を許す権限です。
+  出典: [DS-Replication-Get-Changes-All extended right https://learn.microsoft.com/en-us/windows/win32/adschema/r-ds-replication-get-changes-all]
+ 実行できるのは、Administrators、Domain Admins、Enterprise Admins のメンバーや、ドメインコントローラーのコンピューターアカウントだと書かれているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ 道具としては、Mimikatz の lsadump のモジュールが挙げられているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+
+守る側
+ MITRE ATT&CK の対策は、複製の権限へのアクセスを管理すること (M1015) などです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ Microsoft Defender for Identity には、Suspected DCSync attack (replication of directory services) というアラートがあるです。
+  ドメインコントローラーではないコンピューターから複製の要求が出たときに上がる、と書かれているです。
+  重大度は High、External ID は 2006 です。
+  出典: [Microsoft Defender for Identity classic security alerts https://learn.microsoft.com/en-us/defender-for-identity/alerts-mdi-classic]
+  センサーが入っていないドメインコントローラーは見張られない、という注もあったです。
+
+似た概念との違い
+ ドメインコントローラーに入りこんでファイルを抜くのではなく、正規の複製の仕組みを外から頼む点が、DCSync の特徴だと理解しているです。
+  ここは私のまとめで、出典の文をそのまま言い換えたものではないです。
+ NetSync という Mimikatz の似た機能は、古い複製の Netlogon Remote Protocol を使う、とも書かれているです。
+  出典: [OS Credential Dumping: DCSync https://attack.mitre.org/techniques/T1003/006/]
+ 「DCSync」という名前を誰がいつ付けたのかは、まだわからないです。
+
+出会った記事
+ [「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/213656]
+  検証の AI エージェントが、最初の要求から1時間1分後に DCSync を試して、拒否されたと書かれていたです。
+  拒否されたのは、そのとき持っていたアカウントに複製の権限が無かったからかもしれないです……ここは私の推測です。

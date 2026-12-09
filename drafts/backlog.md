@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DCSync
-  - 残した日: 2026-12-10
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/213656
-  - メモ: ARTEX が試して拒否された操作です。Microsoft の公式ドキュメントと MITRE ATT&CK を当たるです。
 - ESC1
   - 残した日: 2026-12-10
   - 出会った記事: https://agenticir.si/research/artex-vs-mizan-chain
