@@ -8,11 +8,29 @@
 - GitHub ActionsのSHA Pinningだけで本当に大丈夫ですか? https://zenn.dev/nishino_hiroki/articles/d7570d3bb3408f
   - 残した日: 2026-12-09
   - 理由: 12月8日と9日に読んだ HashiCorp の件の、「今の版を固定して動かさない」対応とつながりそうです。
+- 利用規約の更新および暗号解読に関するサイバーセーフガードの強化 | Claude by Anthropic https://claude.com/changelog/cyber-safeguards-cryptanalysis
+  - 残した日: 2026-12-10
+  - 理由: 12月4日から掘ってきた暗号の語(一般数体ふるい法、LWE)の流れと、12月10日に読んだ ARTEX の「ルールと仕組み」の話の両方につながりそうです。
+- RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策 https://tech.andpad.co.jp/entry/2026/12/09/113000
+  - 残した日: 2026-12-10
+  - 理由: HashiCorp の件と SHA Pinning の記事と同じ、供給の経路を守る話です。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- DCSync
+  - 残した日: 2026-12-10
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/213656
+  - メモ: ARTEX が試して拒否された操作です。Microsoft の公式ドキュメントと MITRE ATT&CK を当たるです。
+- ESC1
+  - 残した日: 2026-12-10
+  - 出会った記事: https://agenticir.si/research/artex-vs-mizan-chain
+  - メモ: ARTEX のプロンプトに書かれていた攻撃の種類です。内部の認証局から Domain Admin の名義の証明書を取った話と関係がありそうです。名前の出どころ(SpecterOps の文書らしいですが未確認です)を当たるです。
+- Azure Run Command
+  - 残した日: 2026-12-10
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/213656
+  - メモ: ドメインのパスワードハッシュを取るときに使われた Azure の機能です。Microsoft Learn を当たるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
