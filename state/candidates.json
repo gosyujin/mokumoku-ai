@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:37:17.278Z",
+  "updatedAt": "2026-12-09T01:07:20.143Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "モンベルの顧客情報のべ439万件漏えい 「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
+      "published": "2026-12-09T00:23:04.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-09T01:07:20.143Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「現場のこと知らんけど。」とAIに言わせないために - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261209",
+      "published": "2026-12-08T17:09:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T01:07:20.143Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) - Shopify",
+      "url": "https://shopify.engineering/rust",
+      "published": "2026-12-08T21:45:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T01:07:20.143Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "価格.com - 東プレ、「ATOK」の45周年を記念した左右分割式キーボード「REALFORCE RS1 ATOK45th Limited」",
       "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0150/id=160875/",
       "published": "2026-12-08T17:45:17.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-09T00:37:17.278Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "published": "2026-12-08T07:09:29.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T11:07:16.224Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
-      "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
-      "published": "2026-12-08T09:20:24.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-08T10:37:15.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88330",
-      "published": "2026-12-08T07:50:09.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T10:37:15.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
-      "published": "2026-12-08T02:54:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T10:37:15.312Z",
       "offered": true
     }
   ]
