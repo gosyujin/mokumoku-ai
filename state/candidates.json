@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:07:16.776Z",
+  "updatedAt": "2026-12-09T10:37:18.770Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,46 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+      "published": "2026-12-09T09:48:00.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-09T10:37:18.770Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "目立つために大げさな言葉で攻撃しておいて反論されたら「そこまでは言ってない」と責任回避しようとする卑劣な行為を「モット・アンド・ベイリー」話法といいます - 漫画の感想とAIに投げた質問を保管しておくためのスペース",
+      "url": "https://yoshikimanga.hatenablog.com/entry/2026/12/09/010855",
+      "published": "2026-12-09T06:57:37.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-09T10:37:18.770Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub Security Lab",
+      "url": "https://github.com/GitHubSecurityLab",
+      "published": "2026-12-09T01:47:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T10:37:18.770Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「premini」から「iPhone mini」まで 小型端末好きが振り返るモバイルの25年と“次世代の相棒”",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html",
+      "published": "2026-12-09T07:07:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T10:37:18.770Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-09T00:45:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、Claudeを使った「暗号解読手法の開発」を禁止",
-      "url": "https://japan.cnet.com/article/35256042/",
-      "published": "2026-12-09T00:40:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新型MacBook Proを使い続けると眼精疲労やめまいが発生？ Appleも調査に乗り出したとの報道【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2162711.html",
-      "published": "2026-12-08T03:05:25.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "モンベルの顧客情報のべ439万件漏えい 「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
-      "published": "2026-12-09T00:23:04.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-09T01:07:20.143Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「現場のこと知らんけど。」とAIに言わせないために - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261209",
-      "published": "2026-12-08T17:09:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T01:07:20.143Z",
       "offered": true
     }
   ]
