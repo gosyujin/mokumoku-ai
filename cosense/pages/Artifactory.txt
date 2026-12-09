@@ -1,0 +1,58 @@
+定義
+ JFrog の製品で、バイナリや成果物の置き場をまとめて管理し、自動化する仕組みです。
+  公式の説明では、universal DevOps solution と呼ばれているです。
+  出典: [JFrog Artifactory https://docs.jfrog.com/artifactory/docs/jfrog-artifactory]
+ 扱えるパッケージの形は40を超え、コンテナイメージ、Docker、Helm chart も含まれるです。
+  出典: [JFrog Artifactory https://docs.jfrog.com/artifactory/docs/jfrog-artifactory]
+ 自分で運用する形、SaaS、ハイブリッドやマルチクラウドの形で動かせるです。
+  出典: [JFrog Artifactory https://docs.jfrog.com/artifactory/docs/jfrog-artifactory]
+
+リポジトリの種類
+ local は、組織がアップロードしたり、中で作ったりした成果物を置いて管理するリポジトリです。
+  出典: [Repository Management https://docs.jfrog.com/artifactory/docs/repository-management]
+ remote は、公開のレジストリのような外の URL のリポジトリに対して、キャッシュする代理として働くです。
+  出典: [Repository Management https://docs.jfrog.com/artifactory/docs/repository-management]
+ virtual は、local と remote を、数の制限なくまとめるリポジトリです。
+  まとめられるのは、同じパッケージの形のリポジトリだけです。
+  利用者は1つの URL で、まとめた全部に届くです。
+  出典: [Virtual Repositories https://docs.jfrog.com/artifactory/docs/virtual-repositories]
+ federated は、ほかの拠点にある federated リポジトリと、中身を同期するリポジトリです。
+  出典: [Repository Management https://docs.jfrog.com/artifactory/docs/repository-management]
+
+virtual で探す順
+ virtual は、まず local を探し、次に remote のキャッシュ、最後に remote を探すです。
+  それぞれの中の順は、選んだリポジトリの並びに従うです。
+  一番新しい版を求められたときは、手元に写しがあっても remote まで探す、と書かれているです。
+  出典: [Virtual Repositories https://docs.jfrog.com/artifactory/docs/virtual-repositories]
+
+アクセストークン
+ JFrog のアクセストークンは、人だけでなく、CI のジョブのような人でないものの認証にも使えるです。
+  出典: [Access Tokens https://docs.jfrog.com/administration/docs/access-tokens]
+ 既定の有効期限は3600秒(1時間)です。
+  期限を0にすると期限なしのトークンになり、取り消すまで有効です。
+  管理者が最長の期限を決めていれば、管理者でない人は期限なしのトークンを作れないです。
+  出典: [Access Tokens https://docs.jfrog.com/administration/docs/access-tokens]
+ 期限が、取り消せる境目より短いトークンは、取り消せず、期限が来るのを待つことになるです。
+  境目の既定は21600秒(6時間)です。
+  出典: [Access Tokens https://docs.jfrog.com/administration/docs/access-tokens]
+ reference token は、長いトークンの代わりに使う128文字の別名です。
+  Basic 認証のパスワードとして使えるです。
+  出典: [Access Tokens https://docs.jfrog.com/administration/docs/access-tokens]
+
+似た概念との違い
+ ほかのリポジトリ管理の製品との違いは、まだ調べていないので、わからないです。
+
+考えたこと
+ 2026年12月の HashiCorp の件で、Aikido は、持ち出されたとみられるものの1つに Artifactory の認証情報を挙げていたです。
+  これは Aikido の観測で、HashiCorp は、盗まれたかどうかを公表していないです。
+  出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ その認証情報が、どの種類のトークンで、どんな権限を持っていたかは、わからないです。
+ remote は外のレジストリの代理なので、ビルドが取ってくる依存も、ここを通ることがある……と私は読んだです。
+  HashiCorp が Artifactory をどう使っていたかは、公開の出典では確かめられていないです。
+
+出会った記事
+ [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ 2026年12月9日の日記(まだ公開前です)
+
+関連
+ [Signore] [machine user] [personal access token] [依存関係のロックファイル]

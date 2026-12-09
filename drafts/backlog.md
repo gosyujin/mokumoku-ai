@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Artifactory
-  - 残した日: 2026-12-09
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
-  - メモ: 認証情報が持ち出されたとみられるものの1つです。JFrog の公式ドキュメントを当たるです。
 - localhost.run
   - 残した日: 2026-12-09
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
