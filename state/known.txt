@@ -24,6 +24,7 @@ Cyber Kill Chain
 Cyberspace Solarium Commission
 CycloneDX
 CycloneDX Attestations
+DCSync
 Decimal128
 defend forward
 dependency-cruiser

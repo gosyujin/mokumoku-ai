@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:07:22.933Z",
+  "updatedAt": "2026-12-09T23:37:28.753Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,26 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163214.html",
+      "published": "2026-12-09T10:30:18.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-09T23:37:28.753Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "New Gemini agent integrated in Google Workspace apps | Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "published": "2026-12-09T16:06:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T23:37:28.753Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -568,26 +588,6 @@
       "title": "Secure your repository in two minutes with gh secure",
       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
       "published": "2026-12-09T01:59:00.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T08:07:19.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "pastak観察日記 ― ブリーラム遠征と、バンコク食べ歩きマラソンの3日間 - ぱすたけ日記",
-      "url": "https://blog.pastak.net/entry/2026/12/09/160512",
-      "published": "2026-12-09T07:27:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T08:07:19.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-      "published": "2026-12-09T07:07:33.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-09T08:07:19.894Z",
       "offered": true
