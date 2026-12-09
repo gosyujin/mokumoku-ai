@@ -13,10 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- machine user(GitHub)
+- personal access token(GitHub)
   - 残した日: 2026-12-09
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
-  - メモ: HashiCorp の件で乗っ取られた bot アカウントの種類です。GitHub App との違い(資格情報の寿命、権限の絞り方)を、GitHub の公式ドキュメントで確かめるです。
+  - 出会った記事: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps
+  - メモ: machine user を掘ったときに、machine user が使うトークンとして出てきたです。fine-grained と classic で、寿命と権限の絞り方がどう違うかを確かめるです。
 - Signore
   - 残した日: 2026-12-09
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/022737

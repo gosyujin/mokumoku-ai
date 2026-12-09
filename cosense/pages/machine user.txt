@@ -1,0 +1,48 @@
+定義
+ GitHub で、人ではなく自動の仕組みのために作る、ふつうの個人アカウントです。
+  GitHub の説明では、ユーザーの仕組みを使って、自動のシステムを人の操作と分けるためのアカウントだとされているです。
+  PAT や OAuth app のトークンを使って、GitHub とやり取りするです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ 利用規約では machine account と呼ばれていて、人が規約に同意して作るアカウントだと書かれているです。
+  機械のしたことの責任は、最後はアカウントの持ち主が負う、とされているです。
+  無料の個人アカウントのほかに、無料の machine account は1つまで持てるです。
+  出典: [GitHub Terms of Service https://docs.github.com/en/site-policy/github-terms/github-terms-of-service]
+
+使われ方
+ デプロイの例では、サーバーの SSH 鍵を machine user に付け、そのアカウントに必要なリポジトリの権限を与えるです。
+  権限は、コラボレーター、外部コラボレーター、organization のチームのメンバーとして与えるです。
+  人ごとに鍵を配らずに、サーバーごとに鍵1つで済むのが利点だと書かれているです。
+  出典: [Managing deploy keys https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys]
+ 弱いところも、同じページに2つ書かれているです。
+  読み取りだけに絞れるのは organization のリポジトリだけで、個人のリポジトリでは読み書きの権限になるです。
+  machine user の鍵は、ふつうパスフレーズで守られていないです。
+  出典: [Managing deploy keys https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys]
+
+似た概念との違い
+ GitHub App には、アプリごとに bot アカウントが組み込まれていて、アプリの名前の後ろに bot と付いた名前で動くです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ 資格情報の持ち方が違うです。
+  machine user にはユーザー名とパスワードがあり、利用者が管理して守るものとされているです。
+  GitHub App の bot にはパスワードが無く、直接サインインできないです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ トークンの寿命が違うです。
+  GitHub App のインストールのトークンは、決まった時間で切れ、いまは1時間だと書かれているです。
+  OAuth app のユーザーのトークンは、既定で8時間で切れ、リフレッシュトークンで更新できるです。
+  PAT の寿命は、このページには書かれていなかったので、ここではわからないです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ GitHub Enterprise では、machine user は席を1つ使い、GitHub App の bot は席を使わないです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+
+考えたこと
+ 2026年12月の HashiCorp の件では、乗っ取られた bot は GitHub App ではなく、長く使われる machine user だったと書かれていたです。
+  出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ machine user は人のアカウントと同じ形なので、鍵やトークンが漏れると、切れるまで、または取り消すまで使えてしまう……と私は読んだです。
+  1時間で切れるトークンなら、使える時間はずっと短いです。
+  ただ、今回の件で、どの資格情報がどれだけの期間使えたのかは、わからないです。
+
+出会った記事
+ [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ 2026年12月9日の日記(まだ公開前です)
+
+関連
+ [GitHub Actions の OIDC] [environment (GitHub Actions)]
