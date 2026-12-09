@@ -1,0 +1,46 @@
+定義
+ ALC_FLR は、Common Criteria の保証の要件のうち、見つかった欠陥 (flaw) を開発者が追いかけて直す手順を求める family です。
+  CC:2022 Part 3 では、ライフサイクルを扱う ALC class の中に置かれ、名前は Flaw remediation です。
+  出典: [CC:2022 Part 3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 評価の時点で、将来その手順が守られるかは決められないです。
+  それでも、開発者がいま持っている方針と手順なら評価できる……という考え方で書かれているです。
+ この family は、TOE の将来の保守について保証を与えるが、今回の評価を越えた要件は課さない、とも書かれているです。
+  出典: [CC:2022 Part 3 12.6 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+3つの段階
+ ALC_FLR.1 Basic flaw remediation は、開発者向けの手順を文書にして出す段階です。
+  報告された欠陥をリリースごとに追うこと、欠陥ごとに性質と影響と直す見込みを書くこと、直し方を決めること、利用者に情報と修正を届ける方法を書くこと、が求められるです。
+ ALC_FLR.2 Flaw reporting procedures は、利用者からの報告を受け付ける段階です。
+  利用者向けの手引きを出し、利用者が欠陥を開発者に報告する手段を書くです。
+  報告された欠陥を直して利用者に届けること、直したことで新しい欠陥を入れない歯止めを持つことも求められるです。
+ ALC_FLR.3 Systematic flaw remediation は、登録した利用者へ自動で届ける段階です。
+  影響を受けうる登録利用者に、報告と修正を、時を置かずに自動で配ることを手順に含めるです。
+  利用者が登録する方法と、問い合わせ先を示すことも求められるです。
+ 3つとも、ほかの保証の部品への依存 (Dependencies) は無い、とされているです。
+  出典: [CC:2022 Part 3 12.6 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+ことばの扱い
+ TOE user は、一人の利用者とは限らず、修正を受け取って当てる組織の窓口を指すことがある、と書かれているです。
+ すぐには直せない欠陥もあり、そのときは手順の上での対策 (procedural) を取ることもある、とされているです。
+ リリースのあとに変更を加えた TOE は、評価されていない (unevaluated) 状態になる、とも断っているです。
+  出典: [CC:2022 Part 3 12.6 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ CM scope の ALC_CMS.4 は、欠陥の報告と解決の状況を構成リストに入れることを求めていて、ALC_FLR と組んで働くように読めるです……組んで働く、は私の読みです。
+  出典: [CC:2022 Part 3 ALC_CMS https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+国どうしの認め合いとの関係
+ 2014年7月2日の CCRA は、国どうしで認め合う範囲に、EAL 2 までの部品と並べて ALC_FLR を入れたです。
+  出典: [CCRA 2014年7月2日版 https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ なぜ ALC_FLR を名指しで足したのかは、読んだ範囲には理由が書かれていなかったので、わからないです。
+  認証のあとの手当てを、認め合いの中に残したかったのかもしれないです……私の推測です。
+ どの EAL に ALC_FLR が含まれるかは、EAL を定める Part 5 を読んでいないので、まだわからないです。
+
+似た概念との違い
+ ALC_FLR は、製品を評価する時点で、開発者の直す仕組みを見る要件です。
+ 個々の脆弱性の深刻さを点数にする仕組み (CVSS など) とは、見ている所が違うです。
+  こちらは、直す手順があるかを問い、どの欠陥がどれだけ危ないかは問わないです……私の整理です。
+
+出会った記事
+ [Common Criteria の 2014年の CCRA https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+
+関連
+ [Common Criteria] [collaborative Protection Profile] [NIAP] [CNSSP 11]

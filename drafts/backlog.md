@@ -16,11 +16,11 @@
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
-  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。
-- ALC_FLR
+  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。2026-12-09 21時に試したとき、nsa.gov の FAQ・ハンドブック・資料の PDF はどれも 403 で、UNT の web archive の写しも本文が空だったです。
+- CC の EAL のパッケージ(CC:2022 Part 5)
   - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf
-  - メモ: 2014年の CCRA で、EAL 2 までと並んで認め合いの範囲に入った保証の要件です。cPP を掘ったときは見ていないです。EAL 4 から EAL 2 に下げた理由も、続けて探すです。
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
+  - メモ: ALC_FLR を掘ったときに、どの EAL に ALC_FLR が入るかが Part 5 にあって、まだ読んでいないです。CCRA で EAL 4 から EAL 2 に下げた理由も、続けて探すです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
