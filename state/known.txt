@@ -63,6 +63,7 @@ ML-KEM
 Module-LWE
 Module-SIS
 mutation testing
+NIAP
 NSPM-13
 NTRU
 NVLAP

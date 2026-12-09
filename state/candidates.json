@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:07:25.375Z",
+  "updatedAt": "2026-12-09T07:37:17.267Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "利用規約の更新および暗号解読に関するサイバーセーフガードの強化 | Claude by Anthropic",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "published": "2026-12-08T21:56:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T07:37:17.267Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能",
+      "url": "https://gigazine.net/news/20261209-nano-banana-3/",
+      "published": "2026-12-09T03:22:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T07:37:17.267Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-08T13:42:46.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T23:07:14.459Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立",
-      "url": "https://www.sbbit.jp/article/cont1/189093",
-      "published": "2026-12-08T12:05:16.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-08T22:37:16.634Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「3COINS」パルグループのECサイト 約960万件の情報漏えい | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88390",
-      "published": "2026-12-08T10:23:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T22:37:16.634Z",
       "offered": true
     }
   ]
