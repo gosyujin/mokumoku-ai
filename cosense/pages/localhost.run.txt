@@ -1,0 +1,50 @@
+定義
+ 手元のマシンで動かしているアプリを、公開の HTTPS の URL に出すトンネルのサービスです。
+  公式サイトは、手元のマシンから公開の HTTPS の URL への、すぐに作れるトンネルだと説明しているです。
+  出典: [localhost.run https://localhost.run/]
+ 専用のクライアントを入れず、OS にもともとある SSH のクライアントだけで使うです。
+  ダウンロードも登録も要らない、と書かれているです。
+  出典: [localhost.run https://localhost.run/]
+
+仕組み
+ ssh -R 80:localhost:8080 localhost.run のように、SSH の -R でつなぐと、公開の URL が表示されるです。
+  出典: [localhost.run docs https://localhost.run/docs/]
+ トンネルは、そのコマンドが動いている間だけ開いているです。
+  出典: [localhost.run docs https://localhost.run/docs/]
+ SSH の -R は、リモートの側で待ち受けた接続を、暗号化された通り道でローカルの側へ送る転送です。
+  出典: [ssh(1) OpenBSD manual https://man.openbsd.org/ssh]
+ 証明書と復号は、サービスの側が受け持つです。
+  出典: [localhost.run https://localhost.run/]
+
+無料の枠と有料の枠
+ 無料の枠は、登録なしで、一時的なドメインと自動の HTTPS が使えるです。
+  出典: [localhost.run https://localhost.run/]
+ 無料のドメインは、数時間で変わるです。
+  SSH の鍵を使い、nokey のユーザーを使わなければ、つなぎ直しても名前を保てる、と FAQ に書かれているです。
+  出典: [localhost.run FAQ https://localhost.run/docs/faq]
+ 無料のトンネルは、1つの帯域をみんなで分け合うので、速さは混み具合で変わるです。
+  出典: [localhost.run Free Tier https://localhost.run/docs/free-tier]
+ ドメインが入れ替わることと、帯域を分け合うことは、フィッシングのサイトが居着くのを防ぐ役にも立つ、と書かれているです。
+  出典: [localhost.run Free Tier https://localhost.run/docs/free-tier]
+ 公式サイトの例の出力には、.lhr.life で終わるアドレスが出ているです。
+  ただ、無料の枠のドメインが lhr.life だと、はっきり書いた文は、取得したページには見つからなかったです。
+  出典: [localhost.run https://localhost.run/]
+ 有料の枠では、.lhr.rocks のサブドメインか、自分のドメインを、変わらない名前で使えるです。
+  出典: [localhost.run https://localhost.run/]
+
+HashiCorp の件で出てきたこと
+ HashiCorp が HCSEC-2026-64 で公表した IoC 5件のうち、1つが app.lhr[.]life です。
+  出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ StepSecurity は、これを localhost.run のトンネルで、攻撃側の送信先だと説明しているです。
+  出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ 登録の要らない、名前の変わるドメインは、送信先として追いにくいのかもしれないです……ここは私の推測です。
+  その送信先にどれだけのデータが届いたかは、わからないです。
+
+似た概念との違い
+ ほかのトンネルのサービスとの違いは、まだ調べていないので、わからないです。
+
+出会った記事
+ [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+
+関連
+ [IoC] [Artifactory] [Signore] [machine user]
