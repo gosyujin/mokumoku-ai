@@ -1,0 +1,79 @@
+定義
+ Evaluation Assurance Level (EAL) は、Common Criteria で、保証の要件の部品をあらかじめ組み合わせたパッケージの1つの family です。
+  EAL1 から EAL7 までの7段階で、上の段階ほど、下のすべての段階より多くの保証を表すです。
+  出典: [CC:2022 Part 5 4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ EAL は、得られる保証の高さと、それを得るための費用と実現のしやすさを、釣り合わせる目盛りとして説明されているです。
+  出典: [CC:2022 Part 5 4.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ どの EAL も、1つの family からは部品を1つまでしか入れず、部品どうしの依存はすべて満たすように組まれているです。
+  出典: [CC:2022 Part 5 4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+定めている文書
+ いまの EAL は、CC:2022 の Part 5 (Pre-defined packages of security requirements) に書かれているです。
+  文書の番号は CCMB-2022-11-005 で、2022年11月の Revision 1 です。
+  Part 5 は CC:2022 で新しく立った部で、CC v3.1 Revision 5 の Part 3 の関係する節をもとにしている、と前書きにあるです。
+  出典: [CC:2022 Part 5 前書き https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+7つの段階の名前
+ EAL1 は Functionally tested です。
+ EAL2 は Structurally tested です。
+ EAL3 は Methodically tested and checked です。
+ EAL4 は Methodically designed, tested and reviewed です。
+ EAL5 は、見出しでは Semi-formally verified designed and tested、本文の名前では semi-formally designed and tested と書かれていて、表記が揺れているです。
+ EAL6 は Semi-formally verified design and tested です。
+ EAL7 は Formally verified design and tested です。
+  出典: [CC:2022 Part 5 4.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+段階ごとの考え方
+ EAL1 は、脅威が深刻とは見られないが、正しく動くことにある程度の確かさが要る場面向けです。
+  開発者の手を借りずに、少ない費用で評価できることを狙っている、と書かれているです。
+ EAL2 は、開発者に設計の情報と試験の結果を出してもらうが、ふつうの商用の開発の範囲を越える手間は求めない段階です。
+  開発の記録がそろわない古いシステムや、開発者に近づきにくい場面が、例に挙げられているです。
+ EAL4 は、いまある製品の系列に後から当てはめて、経済的に見合いそうな、いちばん上の段階だと書かれているです。
+ EAL7 を実際に当てはめられるのは、いまは、広い形式的な解析に向いた、機能の絞られた TOE に限られる、とされているです。
+  出典: [CC:2022 Part 5 4.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ 脆弱性の評価 (AVA_VAN) の部品は、EAL1 から順に 1、2、2、3、4、5、5 です。
+  想定する攻撃者の力は、EAL2 と EAL3 が basic、EAL4 が Enhanced-Basic、EAL5 が moderate、EAL6 と EAL7 が high です。
+  出典: [CC:2022 Part 5 Table 1 と 4.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+augmentation (上乗せ)
+ EAL より高い保証は、ほかの family の部品を足すか、同じ family のより上の部品に入れ替えることで得られるです。
+ Part 3 の部品のすべてが EAL に入っているわけではなく、入っていない部品は、上乗せに使うことが見込まれているです。
+ ALC_FLR と ALC_TDA は、EAL の表には無いが、上乗せによく使われる、と注に書かれているです。
+  出典: [CC:2022 Part 5 4.2.1 と 4.2.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ 上乗せできるのは EAL だけで、EAL から部品を引いた主張は認められないです。
+ 上乗せする側は、足した部品の役立ちと価値を説明する義務を負うです。
+ PP への exact conformance を主張する ST の中の EAL は、上乗せできないです。
+  出典: [CC:2022 Part 5 4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+Part 5 にある、ほかのパッケージ
+ CAP (composed assurance packages) は、評価済みの部品を組み合わせた TOE のための、CAP-A、CAP-B、CAP-C の3段階です。
+  CAP が考える攻撃者の力は、Enhanced-Basic までに限られているです。
+  組み合わせた TOE について出せる設計の情報が限られるため、と理由が書かれているです。
+  出典: [CC:2022 Part 5 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ COMP は、評価済みの base component と dependent component を組んだ composite product のためのパッケージです。
+ PPA は Protection Profile の評価のため、STA は Security Target の評価のためのパッケージで、どちらも direct rationale と standard の2つがあるです。
+  出典: [CC:2022 Part 5 6、7、8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ CC:2022 で、低い保証の Protection Profile が無くなり、direct rationale の PP が入った、と前書きにあるです。
+  出典: [CC:2022 Part 5 前書き https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+国どうしの認め合いとの関係
+ 2014年7月2日の CCRA は、認め合う範囲を、cPP に沿った評価と、EAL 2 までの部品と ALC_FLR に絞ったです。
+  出典: [CCRA 2014年7月2日版 https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ Part 5 で ALC_FLR がどの EAL にも入っていないことと、CCRA が ALC_FLR を名指しで足したことは、筋が合うです。
+  EAL 2 に ALC_FLR を上乗せした形を、認め合いに含めたかったのかもしれないです……私の推測です。
+ EAL 2 の説明の「ふつうの商用の開発の範囲」と、EAL 4 の説明の「後から当てはめて見合う、いちばん上」は、2014年と2000年の CCRA の線引きと重なって見えるです。
+  2000年5月の CCRA は、EAL 1 から 4 までを範囲にしていたです。
+   出典: [CCRA 2000年5月版 https://www.commoncriteriaportal.org/files/operatingprocedures/cc-recarrange.pdf]
+  ただ、CCRA が線をそこに引いた理由は、取り決めの本文にも Part 5 にも書かれていないので、わからないです。
+
+似た概念との違い
+ EAL は、製品がどれだけ念入りに評価されたかの段階で、製品がどれだけ安全かの点数ではないです……ここは私の整理です。
+  何を守るかの機能の要件 (SFR) は、Protection Profile や Security Target のほうで決まるです。
+ CAP は、EAL と同じ形の目盛りを、組み合わせた TOE に当てたものだと読めるです。
+  出典: [CC:2022 Part 5 5.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+出会った記事
+ [CC:2022 Part 3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+関連
+ [Common Criteria] [ALC_FLR] [collaborative Protection Profile] [NIAP] [CNSSP 11]

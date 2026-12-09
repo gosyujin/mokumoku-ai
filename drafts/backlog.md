@@ -17,10 +17,14 @@
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
   - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。2026-12-09 21時に試したとき、nsa.gov の FAQ・ハンドブック・資料の PDF はどれも 403 で、UNT の web archive の写しも本文が空だったです。
-- CC の EAL のパッケージ(CC:2022 Part 5)
+- exact conformance
   - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
-  - メモ: ALC_FLR を掘ったときに、どの EAL に ALC_FLR が入るかが Part 5 にあって、まだ読んでいないです。CCRA で EAL 4 から EAL 2 に下げた理由も、続けて探すです。
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
+  - メモ: Evaluation Assurance Level を掘ったときに、PP への exact conformance を主張する ST では EAL を上乗せできない、として出てきたです。CC:2022 の前書きでは、評価が主張の範囲を越えることを禁じる考え方と書かれていたです。cPP とのつながりも見るです。定義は CC:2022 Part 1 にあるはずです。
+- ALC_TDA
+  - 残した日: 2026-12-09
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
+  - メモ: Evaluation Assurance Level を掘ったときに、ALC_FLR と並んで、EAL への上乗せによく使われる family として出てきたです。中身は CC:2022 Part 3 にあるはずです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
