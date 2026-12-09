@@ -1,0 +1,79 @@
+定義
+ CNSSP 11 は、米国の Committee on National Security Systems (CNSS) が出している方針 Policy No. 11 です。
+  読めた版は2013年6月10日付で、題名は National Policy Governing the Acquisition of Information Assurance (IA) and IA-Enabled Information Technology Products です。
+  国家安全保障システム (NSS) で使う、情報を守るための製品を、どう評価して調達するかを定めているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 対象は、省庁が NSS とその中の情報を守るために調達する、IA の製品と IA-enabled の IT 製品のすべてです (4項)。
+  IA の製品とは、可用性、完全性、機密性、認証、否認防止のどれかの仕組みを持つ製品だ、と脚注に書かれているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 取得した PDF は、CNSS のサイトではなく、文書の保管サイト Cryptome に置かれた写しです。
+  CNSS のサイトは、証明書のエラーで取得できなかったです。
+
+方針の中身
+ COTS (市販) の製品は、NSA が認めた手続きに沿って、NIAP のプログラムの求めを満たさなければならないです (5項)。
+  当てはまる場合は、FIPS の暗号の検証プログラムの求めも満たす、と同じ項に書かれているです。
+  製品全体は NIAP、暗号の部分は FIPS の検証……という2本立てだと読んだです (私の読みです)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ COTS の製品を2つ以上重ねる layered な組み方が、使えて要件を満たすなら、望ましいとされているです (6項)。
+  機密の情報を守るための重ね方は、NSA の Commercial Solutions for Classified の手引きに従う、と脚注にあるです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ GOTS (政府が作る) の製品は、COTS では足りないときにだけ調達または開発する、とされているです (7項)。
+  GOTS の製品は、NSA が、または NSA が認めた手続きで、評価して認証するです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 省庁の長は、評価と検証の済んだ COTS の製品を、NIAP の Product Compliant List (PCL) から選ぶです (8項 b)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+
+役割の分け方
+ NIAP は、NSA と NIST が作った、COTS の製品の試験と評価の手続きを運用するプログラムです。
+  NSS に関わる部分の NIAP を動かす責任は、NSA の長官にある、と前書きに書かれているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ NIAP は、試験所 (Common Criteria Test Laboratory) を認め、Protection Profile を作って公開し、PCL を保つです (11項)。
+  Protection Profile は、技術の分野ごとの、脅威と最低限の要件と確かめ方をまとめたものです (12項 b)。
+  例には、ネットワーク機器、VPN の Gateway と Client、無線 LAN、ディスクの暗号化が挙がっているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 商務省は、NIST の NVLAP を通して、試験所を認定するです (10項)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 12項 b は、Protection Profile という語が、Common Criteria を評価の手続きに使うことを意味しない、と断っているです。
+  一方、CNSSI 4009-2022 を出典とする NIST の用語集は、PCL の製品が Common Criteria (ISO/IEC 15408) に適合する、としているです。
+  2013年の断り書きが、いまも生きているのかは、わからないです。
+  出典: [NIAP product compliant list (PCL) - NIST Glossary https://csrc.nist.gov/glossary/term/niap_product_compliant_list]
+
+版の移り変わり
+ 2013年6月10日版は、NSTISSP No. 11 を置き換えた、と前書きに書かれているです。
+  NSTISSP No. 11 は2000年1月付で、2003年6月に改訂された方針で、題名は2013年の版とほぼ同じです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ NSTISSP No. 11 の本文は、取得できず、読めていないです。
+  中身は、2006年3月24日の GAO の報告書 GAO-06-392 が説明している範囲でだけ分かったです。
+ GAO の報告書によると、NSTISSP No. 11 は、2002年7月1日から、NSS 向けの COTS の IA 製品に評価と検証を求めたです。
+  評価の枠は3つで、Common Criteria の国際的な相互承認、NIAP の評価と検証の制度、NIST の FIPS の暗号モジュールの検証です。
+  2002年7月1日より前に調達した製品には当てはまらず、場合ごとに適合を先送りできる、とも書かれているです。
+  NIAP は、1997年に NSA と NIST が作った、と同じ報告書にあるです。
+  出典: [GAO-06-392 https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-06-392/html/GAOREPORTS-GAO-06-392.htm]
+ 2013年の版では、選ぶ先が NIAP の PCL の1つにまとまり、FIPS は「当てはまる場合」の追加になった……と読んだです。
+  GAO の説明と2013年の本文を見比べた、私の読みです。
+  2013年の版は、それまでの Validated Products List から PCL への移行を NIAP に求めているです (11項 j)。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ 2013年の版の日付は、表紙では10 June 2013 です。
+  2016年10月20日版の CNSSP 15 も、CNSS Policy No. 11 を2013年6月10日付として引いているです。
+  出典: [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+ 2025年に CNSSP 11 が出し直された、という話は、検索の結果の抜き出しでしか見ていないです。
+  2025年の版の本文も、CNSS の方針の一覧も、自分では取得できなかったです。
+  新しい題名、日付、2013年の版から何が変わったかは、わからないです。
+ 2012年の CNSSAM IA 01-12 という文書との関係も、読めた範囲には書かれておらず、わからないです。
+
+似た概念との違い
+ CNSSP 15 は、NSS でどの暗号のアルゴリズムを使うかを決める方針です。
+  CNSSP 11 は、その暗号を載せた製品を、誰がどう評価して、どこから選ぶかを決める方針……と読んだです (私の読みです)。
+  2013年の版は、参照の一覧に、2012年10月1日の CNSSP 15 を挙げているです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+ FIPS 140 の検証は、暗号モジュールだけを見るです。
+  CNSSP 11 の5項は、NIAP の求めに加えて、当てはまる場合に FIPS の検証を求める形で、2つを並べているです。
+  どんな場合が「当てはまる」のかは、5項には書かれていないです。
+  出典: [CNSS Policy No. 11 (2013年6月10日版) https://cryptome.org/2013/07/CNSSP-11.pdf]
+
+出会った記事
+ [CNSS Policy 15 (2016年10月20日版) https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf]
+  CNSSP 15 を掘ったときに、製品の評価と検証の方針として引かれていたです。
+
+関連
+ [CNSSP 15] [FIPS 140] [Cryptographic Module Validation Program] [NVLAP] [Commercial National Security Algorithm Suite 2.0]

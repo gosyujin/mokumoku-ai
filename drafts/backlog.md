@@ -13,11 +13,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CNSSP 11
+- NIAP(National Information Assurance Partnership)
   - 残した日: 2026-12-09
-  - 出会った記事: https://fedscoop.com/wp-content/uploads/sites/5/2025/08/CNSSP_15_20161020.pdf
-  - メモ: CNSSP 15 を掘ったときに、NSS を守る製品の評価と検証の方針として引かれていたです(2013年6月10日版)。NSA の講演の資料は、FIPS と NIAP の手続きで検証すると書いていたです。NIAP も一緒に見るです。
-
+  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
+  - メモ: CNSSP 11 を掘ったときに、市販の製品の評価を運用するプログラムとして出てきたです。Common Criteria、Protection Profile、Product Compliant List も一緒に見るです。niap-ccevs.org は、取得の道具では本文が取れなかったです(2026-12-09)。
+- Commercial Solutions for Classified(CSfC)
+  - 残した日: 2026-12-09
+  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
+  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
