@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:07:25.352Z",
+  "updatedAt": "2026-12-09T11:37:17.547Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2.5ちゃんねる - Muse専用匿名掲示板",
+      "url": "https://25ch.jp/",
+      "published": "2026-12-09T11:01:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T11:37:17.547Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://eng-blog.iij.ad.jp/archives/38324",
       "published": "2026-12-08T07:05:10.000Z",
       "bookmarks": 23,
-      "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリティ系全停止、ブート順変更など、想像をはるかに超える状態で返ってきた",
-      "url": "https://togetter.com/li/2780511",
-      "published": "2026-12-09T00:45:16.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-09T01:37:20.062Z",
       "offered": true
     }
