@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:07:19.894Z",
+  "updatedAt": "2026-12-09T08:37:23.493Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Pull Requests: The Good Parts",
+      "url": "https://delta.dev/blog/pull-requests-the-good-parts",
+      "published": "2026-12-08T21:00:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T08:37:23.493Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-07T12:18:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T00:07:19.858Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作",
-      "url": "https://gigazine.net/news/20261209-neo-author/",
-      "published": "2026-12-08T22:07:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T23:37:16.449Z",
       "offered": true
     }
   ]
