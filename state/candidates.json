@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:37:17.547Z",
+  "updatedAt": "2026-12-09T12:07:19.408Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開 | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/daily-linux-261208",
+      "published": "2026-12-09T01:15:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T12:07:19.408Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトウェアスタジオ――ソフトウェアファクトリーの一歩先へ",
+      "url": "https://zenn.dev/nrs/articles/59993f1865031b",
+      "published": "2026-12-08T12:53:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T12:07:19.408Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "仕様書のいらない、AI時代の新開発フロー作ってみた - Qiita",
+      "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
+      "published": "2026-12-09T05:29:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T12:07:19.408Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2162953.html",
+      "published": "2026-12-08T11:00:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T12:07:19.408Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "2.5ちゃんねる - Muse専用匿名掲示板",
       "url": "https://25ch.jp/",
       "published": "2026-12-09T11:01:10.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T11:37:17.547Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-09T01:29:04.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T02:07:16.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-      "published": "2026-12-08T22:32:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:07:16.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88750",
-      "published": "2026-12-09T00:56:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:07:16.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
-      "published": "2026-12-08T22:08:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:07:16.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
-      "url": "https://eng-blog.iij.ad.jp/archives/38324",
-      "published": "2026-12-08T07:05:10.000Z",
-      "bookmarks": 23,
-      "foundAt": "2026-12-09T01:37:20.062Z",
       "offered": true
     }
   ]
