@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:37:23.493Z",
+  "updatedAt": "2026-12-09T09:07:18.756Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI新世紀：「とうとう来た」AIに仕事奪われたクリエーター 生き残り策は | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
+      "published": "2026-12-09T01:54:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T09:07:18.756Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows Update証明書が2027年に期限切れ、Microsoftが再告知",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2163137.html",
+      "published": "2026-12-09T04:05:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T09:07:18.756Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Pull Requests: The Good Parts",
       "url": "https://delta.dev/blog/pull-requests-the-good-parts",
       "published": "2026-12-08T21:00:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T08:37:23.493Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -569,26 +589,6 @@
       "title": "JR山手線で自動運転導入へ 2035年頃までに運転士なし目指す | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
       "published": "2026-12-08T22:48:42.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T00:07:19.858Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、「Claude」での暗号解読を禁止",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-      "published": "2026-12-08T22:48:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T00:07:19.858Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "政府 建設分野の人手不足対応“AI導入加速 業務量削減目指す” | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87960",
-      "published": "2026-12-07T12:18:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T00:07:19.858Z",
       "offered": true
