@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:37:20.062Z",
+  "updatedAt": "2026-12-09T02:07:16.584Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/",
+      "published": "2026-12-08T23:36:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T02:07:16.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_980/",
+      "published": "2026-12-09T01:29:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T02:07:16.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+      "published": "2026-12-08T22:32:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T02:07:16.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88750",
+      "published": "2026-12-09T00:56:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T02:07:16.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+      "published": "2026-12-08T22:08:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T02:07:16.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
       "url": "https://eng-blog.iij.ad.jp/archives/38324",
       "published": "2026-12-08T07:05:10.000Z",
       "bookmarks": 23,
       "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +141,7 @@
       "published": "2026-12-09T00:45:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -101,7 +151,7 @@
       "published": "2026-12-09T00:40:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -111,7 +161,7 @@
       "published": "2026-12-08T03:05:25.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T01:37:20.062Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -541,56 +591,6 @@
       "published": "2026-12-08T11:33:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-08T12:07:16.403Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから - エルミタージュ秋葉原",
-      "url": "https://www.gdm.or.jp/pressrelease/2026/1208/663787",
-      "published": "2026-12-08T05:02:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T12:07:16.403Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "山手線と上越新幹線、35年頃に運転士なしの自動運転へ",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162917.html",
-      "published": "2026-12-08T08:10:22.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-08T12:07:16.403Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天グループ、「ダークウェブで会員情報販売」報道に見解 情報の真偽、見極め重要に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html",
-      "published": "2026-12-08T04:51:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
-      "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
-      "published": "2026-12-07T17:22:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T11:37:21.966Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2162685.html",
-      "published": "2026-12-08T02:37:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-08T11:37:21.966Z",
       "offered": true
     }
   ]
