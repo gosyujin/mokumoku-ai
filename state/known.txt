@@ -69,6 +69,7 @@ OSV
 oxlint
 P-256
 persistent engagement
+personal access token
 PITR
 Post-Compromise Security
 prompt injection
