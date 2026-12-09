@@ -1,0 +1,69 @@
+定義
+ GitHub の API やコマンドラインで、パスワードの代わりに使うトークンです。
+  コマンドラインで使えるのは、HTTPS での Git の操作だけです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ トークンができることは、作った人ができることを、スコープや権限でさらに絞ったものです。
+  持ち主が持っていない権限は、トークンにも与えられないです。
+  持ち主がその資源に触れなくなると、トークンも働かなくなるです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ 自分の代わりに動かすためのもので、organization の資源や長く動く連携には GitHub App を勧める、と書かれているです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+
+2つの種類
+ fine-grained と classic の2つがあり、GitHub は、できるだけ fine-grained を使うように勧めているです。
+  classic は安全性が低いが、一部の機能ではまだ要る、とされているです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ トークンの頭の文字で、種類が見分けられるです。
+  classic は ghp_ で、fine-grained は github_pat_ で始まるです。
+  GitHub App のインストールのトークンは ghs_ で始まるです。
+  出典: [About authentication to GitHub https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github]
+
+権限の絞り方
+ fine-grained は、持ち主(ユーザーか organization)を1つだけ選び、触れるリポジトリも選んで絞れるです。
+  権限は項目ごとに、read、write、admin のどれかを選ぶです。
+  1人が作れる数は50までです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ classic は、repo のような大まかなスコープで選ぶです。
+  触れるのは、持ち主が触れるすべてのリポジトリで、属している organization のものも含まれるです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ fine-grained では、まだできないことがあるです。
+  複数の organization にまたがる操作、Packages、Checks API、外部コラボレーターとしての操作などです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ organization は、classic での操作を止めたり、fine-grained に承認を求めたりできるです。
+  承認を待つ間の fine-grained は、公開されている資源しか読めないです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+
+寿命
+ fine-grained は、作るときに有効期限を決め、URL で前もって埋める場合の既定は30日です。
+  期限なしも選べるが、organization や enterprise の最長期間の方針で止められることがある、と書かれているです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ classic は、用意された期間か、日付を指定して期限を付けるです。
+  classic の既定と最長は、取得したページには書かれていなかったので、わからないです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+ GitHub は、どのトークンにも期限を付けるよう強く勧めているです。
+  期限が来ると、トークンは自動で取り消されるです。
+  1年使われなかったトークンも、自動で取り消されるです。
+  公開リポジトリや公開 gist に push された有効なトークンも、自動で取り消されるです。
+  出典: [Token expiration and revocation https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation]
+ 漏れた他人のトークンは、認証なしの API で取り消しを頼めるです。
+  対象は ghp_、github_pat_ などの頭の文字を持つトークンです。
+  出典: [Token expiration and revocation https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation]
+
+似た概念との違い
+ GitHub App のインストールのトークンは、いまは1時間で切れるです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ GitHub Actions の中では、PAT を作る前に、組み込みの GITHUB_TOKEN を考えるように書かれているです。
+  出典: [Managing your personal access tokens https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens]
+
+考えたこと
+ machine user は、PAT や OAuth app のトークンで GitHub とやり取りするです。
+  出典: [Differences between GitHub Apps and OAuth apps https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps]
+ 期限なしの PAT を使う machine user なら、漏れたトークンは、取り消すまで働き続ける……と私は読んだです。
+  2026年12月の HashiCorp の件で、乗っ取られた bot がどの種類のトークンを使っていたかは、わからないです。
+
+出会った記事
+ [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ 2026年12月9日の日記(まだ公開前です)
+
+関連
+ [machine user] [GitHub Actions の OIDC]
