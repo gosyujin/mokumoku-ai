@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:37:18.908Z",
+  "updatedAt": "2026-12-09T07:07:25.375Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,6 +71,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CSS Wrapped 2026",
+      "url": "https://chrome.dev/css-wrapped-2026/",
+      "published": "2026-12-09T01:10:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T07:07:25.375Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！ - Qiita",
+      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
+      "published": "2026-11-28T23:59:17.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-09T07:07:25.375Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+      "published": "2026-12-09T01:41:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T07:07:25.375Z",
       "offered": true
     },
     {
@@ -561,36 +591,6 @@
       "published": "2026-12-08T10:23:05.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T22:37:16.634Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
-      "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
-      "published": "2026-12-08T14:12:40.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
-      "url": "https://note.com/ochyai/n/n6dbd84e7de99",
-      "published": "2026-12-08T14:22:25.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Unhobbling agent harnesses / claude.dev Blog",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "published": "2026-12-08T19:20:05.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }
   ]
