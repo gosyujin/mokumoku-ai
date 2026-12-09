@@ -1,9 +1,10 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"6a83-6621fdb31f426\"",
-      "lastModified": "Tue, 08 Dec 2026 14:07:01 GMT",
+      "etag": "W/\"6b9e-66233c7200eff\"",
+      "lastModified": "Wed, 09 Dec 2026 13:53:03 GMT",
       "seen": [
+        "https://www.publickey1.jp/blog/26/aisdlc2026.html",
         "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
         "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
         "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
@@ -103,30 +104,34 @@
     "hatebu": {
       "seen": [
         "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+        "https://25ch.jp/",
         "https://forbesjapan.com/articles/detail/109541",
         "https://eng-blog.iij.ad.jp/archives/38324",
-        "https://25ch.jp/",
-        "https://note.com/youkoseki/n/n3de10ad20a99",
         "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+        "https://note.com/youkoseki/n/n3de10ad20a99",
         "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
         "https://yoshikimanga.hatenablog.com/entry/2026/12/09/010855",
-        "https://togetter.com/li/2780511",
         "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
         "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
+        "https://togetter.com/li/2780511",
         "https://gihyo.jp/article/2026/12/daily-linux-261208",
-        "https://note.com/ochyai/n/n6dbd84e7de99",
         "https://internet.watch.impress.co.jp/docs/news/2162927.html",
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+        "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/",
+        "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html",
+        "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
         "https://zenn.dev/pdfractal/articles/83b7716d0c4075",
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
         "https://www.nikkei.com/article/DGXZQOUC084YP0Y6A201C2000000/",
+        "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
         "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+        "https://zenn.dev/nrs/articles/59993f1865031b",
         "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
         "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
+        "https://gigazine.net/news/20261209-war-thunder-forum-shut-down/",
         "https://github.com/GitHubSecurityLab",
-        "https://zenn.dev/nrs/articles/59993f1865031b",
-        "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html",
-        "https://internet.watch.impress.co.jp/docs/yajiuma/2163133.html",
+        "https://note.com/ochyai/n/n6dbd84e7de99",
         "https://designsystem.porsche.com/v4/",
+        "https://internet.watch.impress.co.jp/docs/yajiuma/2163133.html",
         "https://tech.speee.jp/entry/think-before-you-automate%3A",
         "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/",
         "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
@@ -597,11 +602,7 @@
         "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
         "https://www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
         "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-        "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-        "https://www.nikkei.com/article/DGXZQOUF0355L0T01C26A2000000/",
-        "https://internet.watch.impress.co.jp/docs/news/2161408.html",
-        "https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/",
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
+        "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/"
       ]
     }
   }
