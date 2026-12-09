@@ -1,4 +1,5 @@
 -dSAFER
+Artifactory
 ASVS
 Betterer
 binlog
