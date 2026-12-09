@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:07:19.858Z",
+  "updatedAt": "2026-12-09T00:37:17.278Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-06T09:23:37.000Z",
       "foundAt": "2026-12-06T09:37:14.575Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "価格.com - 東プレ、「ATOK」の45周年を記念した左右分割式キーボード「REALFORCE RS1 ATOK45th Limited」",
+      "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0150/id=160875/",
+      "published": "2026-12-08T17:45:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T00:37:17.278Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-08T02:54:47.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-08T10:37:15.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code で動画編集、何を言えばいいかわかるまでの10か月 - ブログ - 株式会社JADE",
-      "url": "https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing",
-      "published": "2026-12-08T04:16:59.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-08T10:07:22.901Z",
       "offered": true
     }
   ]
