@@ -13,14 +13,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- collaborative Protection Profile(cPP)
-  - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf
-  - メモ: Common Criteria を掘ったときに、2014年の CCRA で認め合いの範囲の柱になったものとして出てきたです。International Technical Community(iTC)、Supporting Document、ALC_FLR も一緒に見るです。EAL 4 から EAL 2 に下げた理由も探すです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
   - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。
+- ALC_FLR
+  - 残した日: 2026-12-09
+  - 出会った記事: https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf
+  - メモ: 2014年の CCRA で、EAL 2 までと並んで認め合いの範囲に入った保証の要件です。cPP を掘ったときは見ていないです。EAL 4 から EAL 2 に下げた理由も、続けて探すです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703

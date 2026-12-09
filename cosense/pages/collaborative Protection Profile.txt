@@ -1,0 +1,66 @@
+定義
+ collaborative Protection Profile (cPP) は、iTC (international Technical Community) が共同で作る Protection Profile です。
+  iTC は、CCRA の管理委員会 (CCMC) に認められた集まりでなければならないです。
+  cPP と、それに付く Supporting Document (SD) が、共通の機能の要件の最低限と、達成できる共通の保証の水準を決めるです。
+  出典: [Establishing International Technical Communities and Developing collaborative Protection Profiles (CCMC 015, 2023年10月30日) https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+ SD は、ある技術の分野で、Common Criteria や評価の方法 (CEM) をどう当てはめるかを決める文書です。
+  cPP 1つに、ふつうは SD が1つ以上要る、とされているです。
+  SD には、評価する人が行う作業 (assurance activities) が書かれるです。
+  cPP は、対応する SD も仕上がって公開されるまで、評価には使えないです。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+
+登場背景
+ 2012年9月にパリで開かれた CCMC の会合で、CC のこれからの方向を示す vision statement が合意されたです。
+  これが、2014年7月2日の CCRA の改訂につながった、と書かれているです。
+  vision statement の要点は、市販の ICT 製品の安全の水準を、値段と出る早さを大きく損なわずに上げることです。
+  そのために、iTC が cPP と SD を作って標準化を進め、評価の結果を「妥当で、比べられて、再現できて、費用に見合う」ものにする、という筋道です。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+ 2014年の CCRA で、国どうしで認め合う範囲の柱の1つが、cPP に沿った認証になったです。
+  出典: [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+ 認め合う範囲を EAL 4 から下げた理由が、この流れと同じなのかは、取り決めにも CCMC 015 にも書かれていないので、わからないです。
+
+作られ方
+ まず、Initiator が CCDB に cPP を作ってほしいと申し出るです。
+  Initiator は、CCRA の加盟国でなくてもよく、既にある技術の集まりでもよいです。
+ CCDB が必要だと認めると、Initiator が ESR (Essential Security Requirements) を書くです。
+  ESR は、CC の略語を避けた自然な言葉で、使い方、守るもの、脅威、要件を書く文書です。
+  ESR には、方針 (policies) を入れないです……政府の機関どうしでそろえにくく、時間がかかりすぎるためです。
+ iTC は、CCDB が ToR (Terms of Reference) を認め、CCMC が承認 (endorse) して、はじめて正式になるです。
+  CCMC の承認は、cPP に沿った製品を CCRA で認め合うための条件です (CCRA の Article 2)。
+  iTC には、その分野の製品を作る会社が少なくとも2社入る必要があるです。
+  iTC の進め方は、WTO の6つの原則 (透明性、開かれていること、公平と合意など) に沿う必要があるです。
+ cPP の中身は iTC が決め、CCDB や CCRA の委員会の正式な承認は要らないです。
+  一方、SD は CCDB の審査と承認を受けるです (承認を待たずに使い始めることはできるです)。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+
+国の立場の表し方
+ 国などは、Position Statement (PS) と Endorsement Statement (ES) で、cPP への立場を公に示すです。
+  PS は、自由な形の意見で、正式な約束ではないです。
+  ES は、仕上がった cPP への正式な約束で、調達の条件にする、認めた製品の一覧に載せる、といった中身を書くです。
+  ES には、国ごとの暗号の要件を書いてもよい、とされているです。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+ cPP の中に、国の適合性評価の制度に頼る要件を入れると、認め合いにならない (CCRA の付録 K) とされているです。
+  国ごとの違いは、選べる要件や ES で受け止める作りに見えるです……ここは私の読みです。
+
+いまの cPP
+ 2026年12月9日にポータルの一覧を見ると、Network Devices、Full Drive Encryption、Stateful Traffic Filter Firewalls、Dedicated Security Component などが並んでいたです。
+  一覧は、SD の審査を終えたものと、まだのものに分かれていたです。
+  出典: [Collaborative Protection Profiles (cPP) and Supporting Documents (SD) https://www.commoncriteriaportal.org/pps/index.cfm?cpp=1]
+ iTC の一覧には、Application Software、Full Disk Encryption、Network Fundamentals and Firewalls、USB Portable Storage Devices、CC in the Cloud などがあったです。
+  出典: [International Technical Communities https://www.commoncriteriaportal.org/communities/index.cfm]
+ CCMC 015 は、USB Portable Storage Devices の作業部会がまとめた文書で、2013年1月の初稿から2023年10月30日の1.0まで、10年ほどかかっているです。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+
+似た概念との違い
+ ふつうの Protection Profile は、ある種類の製品に向けた、実装によらない要件の文書で、国の制度が作ることもあるです。
+  cPP は、それを iTC が共同で作り、CCRA で認め合う前提にしたものです。
+  CCDB が必要を認めなかったときの代わりの道として、国の制度の PP を作ることが挙げられているです。
+  出典: [CCMC 015 https://commoncriteriaportal.org/nfs/ccpfiles/files/supdocs/CCMC-015-v1.0-2023-Oct-30-Final-Establishing%20iTCs%20and%20Developing%20cPPs.pdf]
+ NIAP の Protection Profile と cPP がどう重なるのかは、まだ調べていないので、わからないです。
+
+出会った記事
+ [Arrangement on the Recognition of Common Criteria Certificates (2014年7月2日) https://www.commoncriteriaportal.org/files/CCRA%20-%20July%202,%202014%20-%20Ratified%20September%208%202014.pdf]
+  Common Criteria を掘ったときに、2014年の取り決めで認め合いの範囲の柱として出てきたです。
+
+関連
+ [Common Criteria] [NIAP] [CNSSP 11] [FIPS 140]
