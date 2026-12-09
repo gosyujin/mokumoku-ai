@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:07:19.408Z",
+  "updatedAt": "2026-12-09T12:37:16.560Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,6 +49,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
+      "published": "2026-12-09T12:36:56.000Z",
+      "foundAt": "2026-12-09T12:37:16.560Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
       "published": "2026-12-08T17:27:37.000Z",
@@ -63,6 +72,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "世界で空港システム障害 サイバー攻撃否定、JALは国内線100便超欠航 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/",
+      "published": "2026-12-09T07:12:23.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T12:37:16.560Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Software Factory で実装量は爆増した。で、顧客の何が良くなった？ - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
+      "published": "2026-12-08T23:03:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-09T12:37:16.560Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CIAが米AI企業に中国のAI関連情報を提供か、中国が「深刻な懸念」",
+      "url": "https://www.afpbb.com/articles/-/3666567",
+      "published": "2026-12-09T09:48:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T12:37:16.560Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,46 +591,6 @@
       "published": "2026-12-08T21:16:22.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T03:07:28.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
-      "published": "2026-12-08T03:03:05.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T02:37:18.117Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
-      "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
-      "published": "2026-12-08T18:51:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:37:18.117Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/",
-      "published": "2026-12-08T23:36:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:07:16.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_980/",
-      "published": "2026-12-09T01:29:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T02:07:16.584Z",
       "offered": true
     }
   ]
