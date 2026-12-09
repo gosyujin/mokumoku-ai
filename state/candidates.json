@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:37:16.449Z",
+  "updatedAt": "2026-12-09T00:07:19.858Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」",
+      "url": "https://gigazine.net/news/20261208-materia-ui/",
+      "published": "2026-12-08T07:29:53.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-09T00:07:19.858Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "published": "2026-12-08T20:25:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T00:07:19.858Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JR山手線で自動運転導入へ 2035年頃までに運転士なし目指す | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
+      "published": "2026-12-08T22:48:42.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T00:07:19.858Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "published": "2026-12-08T22:48:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T00:07:19.858Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "政府 建設分野の人手不足対応“AI導入加速 業務量削減目指す” | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87960",
+      "published": "2026-12-07T12:18:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-09T00:07:19.858Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作",
       "url": "https://gigazine.net/news/20261209-neo-author/",
       "published": "2026-12-08T22:07:36.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T23:37:16.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +141,7 @@
       "published": "2026-12-05T23:38:37.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T23:37:16.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -101,7 +151,7 @@
       "published": "2026-12-08T01:01:13.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-08T23:37:16.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -111,7 +161,7 @@
       "published": "2026-12-08T08:25:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-08T23:37:16.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -541,56 +591,6 @@
       "published": "2026-12-08T04:16:59.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-08T10:07:22.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "published": "2026-12-08T02:33:17.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-08T10:07:22.901Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "徳丸本第3版発刊のお知らせ - Qiita",
-      "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
-      "published": "2026-12-08T07:28:21.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いくつ知ってる？ Pythonバックエンド開発者が知っておきたいライブラリ #こまPy｜柴田淳 - みんなのPythonの著者・機械学習講師",
-      "url": "https://note.com/shibats/n/n9306b5ced394",
-      "published": "2026-12-08T02:26:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2162825.html",
-      "published": "2026-12-08T08:02:46.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-08T09:37:26.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "撤退します｜kokoperi",
-      "url": "https://note.com/komoriya/n/n3e3994ca9cc6",
-      "published": "2026-12-07T11:27:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-08T09:07:18.129Z",
       "offered": true
     }
   ]
