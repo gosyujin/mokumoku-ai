@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:37:17.983Z",
+  "updatedAt": "2026-12-09T04:07:17.849Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "北朝鮮系攻撃グループが日本の組織を狙い、PDFを装ったファイルを送りつける手口、JPCERT/CCが公表 見破りにくい「PDFのアイコンで表示される.lnkファイル」に注意！",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162927.html",
+      "published": "2026-12-08T22:07:51.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-09T04:07:17.849Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "まるで「たまごっち」？ MetaのAI端末「Muse Charm」を2日間使ってみた 愛着の湧く仕掛けと高い実用性",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/09/news034.html",
+      "published": "2026-12-08T21:30:00.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-09T04:07:17.849Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NEO - Hugh Howey",
+      "url": "https://hughhowey.com/neo/",
+      "published": "2026-12-09T01:53:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-09T04:07:17.849Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Workload Authorization Grant: an open standard for secure agent access",
       "url": "https://claude.com/resources/articles/workload-authorization-grant",
       "published": "2026-12-08T21:26:19.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T03:37:17.983Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
       "published": "2026-12-08T07:45:53.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題 折りたたみスマホの価値を発揮か",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/08/news078.html",
-      "published": "2026-12-08T07:31:25.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "本当に使い続けている無料Windowsソフト10選 - 予防保守ラボ",
-      "url": "https://mk01.hatenadiary.com/entry/2026/12/08/053603",
-      "published": "2026-12-07T21:17:29.000Z",
-      "bookmarks": 43,
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "カゴヤ・ジャパン株式会社さまデータセンターにおける電源設備障害に関するお詫びとお知らせ｜お知らせ一覧｜株式会社関電エネルギーソリューション",
-      "url": "https://www.kenes.jp/information/20261207-01.html",
-      "published": "2026-12-07T11:55:41.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
     }
