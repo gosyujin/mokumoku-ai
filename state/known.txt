@@ -9,6 +9,7 @@ CCADB
 Certificate Transparency
 CIRG
 claude -p
+CNSSP 11
 CNSSP 15
 Commercial National Security Algorithm Suite 2.0
 coverage-guided fuzzing
