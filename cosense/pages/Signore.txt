@@ -1,0 +1,37 @@
+定義
+ Signore は、HashiCorp が社内で使っている署名サービスの名前です。
+  公開されているリポジトリ setup-signore の README は、この Action を「signore signing service」を取ってきて設定するもの、と説明しているです。
+  出典: [hashicorp/setup-signore https://github.com/hashicorp/setup-signore]
+ Signore が何に署名するのか(リリースの成果物か、ほかのものか)は、公開されている説明では見つからなかったです……わからないです。
+
+公開されていること
+ setup-signore は、GitHub Actions の中で signore の CLI を入れて、設定する Action です。
+  入力は github-token、signer、version、archive-checksum の4つです。
+  version の既定は latest で、archive-checksum を渡すと、CLI の書庫を SHA256 で確かめるです。
+  出典: [setup-signore の action.yml https://raw.githubusercontent.com/hashicorp/setup-signore/main/action.yml]
+ signore 本体のリポジトリは private で、取ってくるには、そこを読めるトークンが要る、と README の FAQ に書かれているです。
+  そのトークンの手に入れ方は「TBD」のままです。
+  署名サービスを使えるようにする方法は、社内のチーム team-selfmanaged-releng に相談するように、と書かれているです。
+  出典: [hashicorp/setup-signore https://github.com/hashicorp/setup-signore]
+ 中の仕組み(鍵をどこに置くか、HSM を使うか、どう認証するか)は、公開されている所では、わからないです。
+
+2026年12月の HashiCorp の件
+ HashiCorp の CI への不正アクセスで、Signore の認証情報が持ち出されたとみられるものの1つに挙がったです。
+  これは Aikido の観測で、HashiCorp は盗まれたかどうかを公表していない、と piyolog のまとめに書かれているです。
+  出典: [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+ HashiCorp の告知は2026年12月8日付で更新され、「Signore1 signing key」は侵害された、または持ち出された証拠が見つからなかった、とされているです。
+  12月4日から12月8日の署名の記録に、許可のない署名の成功は見つからなかった、とも書かれているです。
+  出典: [HCSEC-2026-64 https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844]
+ 「Signore1」の「1」が、鍵の名前の一部か、脚注の印かは、確かめきれていないです。
+ Aikido の言う「Signore の認証情報」と、告知の「Signore1 signing key」が同じものかは、わからないです。
+  サービスに入るための資格情報と、署名の鍵そのものは、別のものかもしれないです……ここは私の推測です。
+
+似た概念との違い
+ 鍵を CI の中に直接置かず、署名だけを別のサービスに頼む形だと読めるです……ただ、公開の説明が無いので、私の推測です。
+ Sigstore のような、公開されている署名の仕組みとの違いは、まだ分からないです。
+
+出会った記事
+ [HashiCorpのCIシステムへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/022737]
+
+関連
+ [machine user] [GitHub Actions の OIDC] [依存関係のロックファイル] [JWK]
