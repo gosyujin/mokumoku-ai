@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:37:17.564Z",
+  "updatedAt": "2026-12-10T14:07:20.556Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "YAPC::Tokyo 2026で生み落としたコンテンツたちの狙いと今後 #yapcjapan_smarthr",
+      "url": "https://speakerdeck.com/pastak/yapcjapan-smarthr",
+      "published": "2026-12-10T12:02:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T14:07:20.556Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スマホ値引き「4万4000円上限」見直しへ 3キャリアが緩和要求も、楽天モバイルは「通信と端末の一体化」に反対",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html",
+      "published": "2026-12-10T11:00:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T14:07:20.556Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "アラビックヤマトがスタンプに 押すだけでのり付け、紙のシワ抑制",
       "url": "https://www.watch.impress.co.jp/docs/news/2163530.html",
       "published": "2026-12-10T03:50:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +120,7 @@
       "published": "2026-12-10T06:59:10.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +130,7 @@
       "published": "2026-12-10T10:02:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -570,26 +590,6 @@
       "published": "2026-12-09T22:11:39.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-10T03:37:21.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/ai-mock-better-product",
-      "published": "2026-12-10T02:35:12.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-10T03:07:22.741Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？",
-      "url": "https://togetter.com/li/2780973",
-      "published": "2026-12-10T01:52:15.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-10T02:37:23.003Z",
       "offered": true
     }
   ]
