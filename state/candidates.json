@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:37:16.629Z",
+  "updatedAt": "2026-12-10T12:07:26.272Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【速報】マイクロソフト製品に深刻な脆弱性",
+      "url": "https://www.47news.jp/15360739.html",
+      "published": "2026-12-10T11:14:44.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T12:07:26.272Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claudeで作られた便利なアプリを無料で使える公式機能「探索」が登場したので触ってみた",
+      "url": "https://gigazine.net/news/20261210-claude-explore/",
+      "published": "2026-12-10T09:18:26.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T12:07:26.272Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html",
+      "published": "2026-12-10T08:43:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T12:07:26.272Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新米エンジニアが「書籍学習の効率化」を追求してみた",
+      "url": "https://zenn.dev/appleworld/articles/how-to-study",
+      "published": "2026-12-09T04:50:51.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T12:07:26.272Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[石野純也の「スマホとお金」] 楽天モバイル海外ローミング10GB無料「ボーダレスプログラム」の仕組み、1078円維持の条件とiPhoneでの注意点",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/value/2162979.html",
+      "published": "2026-12-10T03:25:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T12:07:26.272Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "マツダがOpenAIと協力して自動車開発にAIを活用する取り組みを進行中、Astraが「CX-5の空力最適化」「衝突安全性の向上」などに役立つ",
       "url": "https://gigazine.net/news/20261210-mazda-openai-automotive-design/",
       "published": "2026-12-10T09:18:52.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +150,7 @@
       "published": "2026-12-10T03:01:02.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +160,7 @@
       "published": "2026-12-10T08:59:35.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -120,7 +170,7 @@
       "published": "2026-12-10T03:59:15.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -540,56 +590,6 @@
       "published": "2026-12-09T21:10:11.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "海外「日本人は神からのギフトだ」 1人の日本人が世界のネット民を守る国際的なヒーローになってしまう",
-      "url": "https://pandora11.com/blog-entry-5949.html",
-      "published": "2026-12-09T20:15:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MIXI/freee/東京海上HD登壇Security×Engineering Conference2027年2月2日(火)開催",
-      "url": "https://security-x-engineering-con.findy-tools.io/2027/",
-      "published": "2026-12-10T00:53:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T01:07:18.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "a2iファイナルシーズンに寄せて、アナリティクスの歴史に自分の轍を重ねてみる - ブログ - 株式会社JADE",
-      "url": "https://blog.ja.dev/entry/blog/2026/12/10/a2i-final-season-analytics-history",
-      "published": "2026-12-10T00:31:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T01:07:18.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "published": "2026-12-09T22:43:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T01:07:18.112Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS) - HashiCorp Services Status",
-      "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
-      "published": "2026-12-09T22:18:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T01:07:18.112Z",
       "offered": true
     }
   ]
