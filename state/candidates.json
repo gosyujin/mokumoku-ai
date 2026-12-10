@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:07:19.934Z",
+  "updatedAt": "2026-12-10T00:37:16.779Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「基本情報技術者試験 科目B 合格力養成コース」講座を公開しました！ #fe_b_bootcamp - log4ketancho",
+      "url": "https://www.ketancho.net/entry/fe-b-bootcamp",
+      "published": "2026-12-09T23:32:07.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T00:37:16.779Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -579,16 +589,6 @@
       "url": "https://forbesjapan.com/articles/detail/109541",
       "published": "2026-12-09T04:54:09.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-09T09:37:26.667Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "eslint-plugin-honoというHonoのためのESLint Pluginを育てている - プププなテクブ",
-      "url": "https://blog.inorinrinrin.com/entry/efb9e920-7300-e667-35cf-5cc147e7d6ab",
-      "published": "2026-12-08T17:03:19.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-09T09:37:26.667Z",
       "offered": true
     }

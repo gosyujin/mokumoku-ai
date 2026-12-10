@@ -33,6 +33,7 @@ Ed25519
 eKYC
 Elicitation
 environment (GitHub Actions)
+ESC1
 Evaluation Assurance Level
 Executive Order 14412
 FIPS 140
