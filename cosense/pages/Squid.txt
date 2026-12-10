@@ -1,0 +1,65 @@
+定義
+ Squid は、HTTP、HTTPS、FTP などを扱う、Web のキャッシュつきプロキシです。
+  よく頼まれる中身をためて使い回し、回線の帯域を節約して、応答を速くするです。
+  出典: [squid-cache.org https://www.squid-cache.org/]
+ ライセンスは GNU GPL で、Windows を含む多くの OS で動くと書かれているです。
+  出典: [squid-cache.org https://www.squid-cache.org/]
+ アクセス制御、認可、ログの記録の機能を持っているです。
+  出典: [Squid Intro https://www.squid-cache.org/Intro/]
+ いまの最新の版の番号は、トップページには書かれていなかったので、わからないです。
+
+登場背景
+ Squid は、1990年代の初めの Harvest Cache Daemon を元にしているです。
+  Harvest のプロジェクトが終わったあと、2つに分かれ、もう一方は NetApp の NetCache になったです。
+  出典: [Squid Intro https://www.squid-cache.org/Intro/]
+ キャッシュの研究には、NSF の助成(NCR-9796082)が使われたと書かれているです。
+  助成が終わったあとは、寄付と、ときどきの企業の投資で開発が続いているです。
+  開発しているのは、時間を出し合う少数の人たちだと書かれているです。
+  出典: [Squid Intro https://www.squid-cache.org/Intro/]
+ 使われ方は、ファイアウォールの機器や、大きなプロキシの設置で、接続を速くする用途が挙げられているです。
+  コンテンツ配信の仕組みでも、使われることが増えていると書かれているです。
+  出典: [Squid Intro https://www.squid-cache.org/Intro/]
+
+仕組み
+ 通すか止めるかは、acl で条件に名前を付け、http_access の行で allow か deny を決めるです。
+  どの access の行にも当たらないときは、最後の行の逆になるです。
+  そのため、最後に deny all を置くことが勧められているです。
+  access の行が1つも無いときは、拒否になるです。
+  出典: [http_access https://www.squid-cache.org/Doc/config/http_access/]
+ 宛先のドメインで絞るときは、dstdomain という acl の型を使うです。
+  URL から取った宛先のサーバーで判定し、IP の URL で当たらなければ、逆引きも試すです。
+  出典: [acl https://www.squid-cache.org/Doc/config/acl/]
+ HTTPS では、ssl::server_name という型で、CONNECT の URI、TLS の SNI、サーバーの証明書から名前を取れるです。
+  dstdomain と違って、DNS の問い合わせはしないです。
+  出典: [acl https://www.squid-cache.org/Doc/config/acl/]
+ TLS の扱いは、SslBump の peek、stare、splice、bump、terminate の組み合わせで決めるです。
+  splice は復号せず、TCP のトンネルとして暗号のままの中身を中継するです。
+  bump は、クライアントとサーバーのそれぞれと別の TLS をつなぎ、中身を見られるようにするです。
+  step1 は TCP か CONNECT、step2 は Client Hello と SNI、step3 はサーバーの証明書を見る段階です。
+  出典: [SslPeekAndSplice https://wiki.squid-cache.org/Features/SslPeekAndSplice]
+
+AWF での使われ方
+ AWF は、Squid のプロキシ、エージェント、API の鍵を持つプロキシの、3つのコンテナで動くです。
+  Squid が、許したドメインの一覧で外への通信を絞り、エージェントの HTTP と HTTPS は、すべて Squid を通るです。
+  出典: [gh-aw-firewall https://github.com/github/gh-aw-firewall]
+ エージェントのコンテナでは、iptables の DNAT で、80 番と 443 番の通信を Squid に向け直すです。
+  Squid は 172.30.0.10 の 3128 番で待ち受け、エージェントは Squid のヘルスチェックが通ってから起きるです。
+  許したドメインは、その名前ちょうどと、サブドメインの両方に当たるです。
+  止めたドメインは、Squid のログから読み出して報告するです。
+  出典: [AWF architecture https://github.com/github/gh-aw-firewall/blob/main/docs/architecture.md]
+ URL のパスで絞る --allow-urls は、--ssl-bump が要ると書かれているです。
+  ドメインだけなら中身を見ずに済み、パスまで見るには復号が要る……ということだと読んだですが、ここは私の推測です。
+  出典: [gh-aw-firewall https://github.com/github/gh-aw-firewall]
+ AWF が HTTPS のドメインを、SNI と CONNECT のどちらで見ているかは、読んだ文書には書かれていなかったので、わからないです。
+
+似た概念との違い
+ Squid は、汎用のキャッシュつきプロキシで、AWF はそれを部品にして、エージェントの外への通信を絞る道具です。
+ ルールに「外に出ない」と書くだけでなく、通信の経路そのものを絞る側の道具だと理解しているです。
+
+出会った記事
+ [gh-aw-firewall https://github.com/github/gh-aw-firewall]
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+ [2026年12月10日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-10.html]
+
+関連
+ [gh-aw]
