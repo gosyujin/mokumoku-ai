@@ -1,0 +1,49 @@
+定義
+ ALC_TAT は、Common Criteria の保証要件のうち、ライフサイクル支援 ALC クラスに入っている family の1つです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 正式な名前は Tools and techniques で、TOE を開発し、解析し、実装するのに使うツールの選び方を扱うです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 定義があいまいだったり、一貫しなかったり、正しくなかったりする開発ツールが使われるのを防ぐための要件です。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 対象には、プログラミング言語、文書、実装標準、実行時ライブラリのような TOE の部品も入ると書かれているです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+3つの段階
+ 段階は、実装標準の説明と範囲、実装依存のオプションの文書化への要求が強くなることで上がっていくです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ ALC_TAT.1 は Well-defined development tools で、ADV_IMP.1 に依存するです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  使う開発ツールをすべて挙げ、選んだ実装依存のオプションを文書にするです。
+  各ツールが well-defined で、すべての文や規約や指令の意味があいまいでなく定義されていることが求められているです。
+ ALC_TAT.2 は Compliance with implementation standards で、ADV_IMP.1 に依存するです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  開発者が使っている実装標準を説明し、評価者はその標準が実際に適用されたことを確かめるです。
+ ALC_TAT.3 は Compliance with implementation standards - all parts で、ADV_IMP.1 に依存するです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+  実装標準の範囲が、開発者だけでなく第三者が作った部分も含む TOE のすべての部分に広がるです。
+  誰がどの部分を作ったかは、ALC_CMS の構成リストでわかると書かれているです。
+
+考え方
+ well-defined なツールとは、はっきりと完全に記述されたツールのことだと説明されているです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 標準化団体が出した規格に沿うプログラミング言語や CAD は well-defined とみなされ、自作のツールはもっと調べる必要があるです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ 実装標準には、学術の専門家や標準化団体が認めたガイドラインを使ってよく、開発者独自のものも専門性があれば認められるです。
+  出典: [CC:2022 Part 3 12.9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+関係
+ ALC_TAT は ADV_IMP.1 に依存し、ADV_IMP.1 も ALC_TAT.1 に依存していて、互いに依存し合っているです。
+  出典: [CC:2022 Part 3 Annex C https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ ALC_TDA.3 は ALC_TAT.1 に依存していて、もう一度 TOE を作るときに well-defined なツールを使うことが前提になっているです。
+  出典: [CC:2022 Part 3 12.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+ ADV_INT の各段階も ALC_TAT.1 に依存し、付録 C では AVA_VAN.3 から .5 が間接的に依存すると示されているです。
+  出典: [CC:2022 Part 3 Annex C https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+わからないこと
+ ALC_TAT がどの EAL のパッケージに入るかは、今回 Part 5 を読み直していないのでわからないです。
+
+出会った記事
+ [CC:2022 Part 3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf]
+
+関連
+ [Common Criteria] [ALC_TDA] [ALC_FLR] [Evaluation Assurance Level]

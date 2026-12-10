@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ALC_TAT
-  - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
-  - メモ: ALC_TDA を掘ったときに、関係が深い family(開発ツールと技法)として出てきたです。ALC_TDA.3 はこれの .1 に依存するです。
 - PP-Configuration / PP-Module
   - 残した日: 2026-12-10
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
