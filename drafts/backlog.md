@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Commercial Solutions for Classified(CSfC)
-  - 残した日: 2026-12-09
-  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
-  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。2026-12-09 21時に試したとき、nsa.gov の FAQ・ハンドブック・資料の PDF はどれも 403 で、UNT の web archive の写しも本文が空だったです。
 - exact conformance
   - 残した日: 2026-12-09
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
@@ -31,6 +27,14 @@
   - 残した日: 2026-12-09
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
   - メモ: ALC_TDA を掘ったときに、関係が深い family(開発ツールと技法)として出てきたです。ALC_TDA.3 はこれの .1 に依存するです。
+- Commercial Solutions for Classified(CSfC)
+  - 残した日: 2026-12-09
+  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
+  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。2026-12-09 21時に試したとき、nsa.gov の FAQ・ハンドブック・資料の PDF はどれも 403 で、UNT の web archive の写しも本文が空だったです。
+  - 2026-12-10 12時にも試したです。nsa.gov(www あり・なし、/csfc/ の新しい道)はどれも 403、web.archive.org は取得できず、UNT の写し(2012年・2013年・2020年)は本文が空だったです。
+  - 取れたのは NIST CSRC の用語集 https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified だけです(CNSSI 4009-2022 の定義で、NSA/CSS Policy 3-14 を元にしたものです)。
+  - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
+  - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
 - GapSVP / SIVP
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2401.03703
