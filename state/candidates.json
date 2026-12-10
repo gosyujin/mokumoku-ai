@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:07:18.424Z",
+  "updatedAt": "2026-12-10T10:28:02.044Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜ、シゴデキは仕事が早いのか？",
+      "url": "https://zenn.dev/pdfractal/articles/4071656aa595eb",
+      "published": "2026-12-10T02:03:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T10:28:02.044Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -579,16 +589,6 @@
       "url": "https://forest.watch.impress.co.jp/docs/news/2163025.html",
       "published": "2026-12-09T23:03:58.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-10T00:07:19.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
-      "published": "2026-12-09T23:32:15.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-10T00:07:19.934Z",
       "offered": true
     }

@@ -18,6 +18,7 @@ CNSSP 15
 collaborative Protection Profile
 Commercial National Security Algorithm Suite 2.0
 Common Criteria
+composite evaluation
 coverage-guided fuzzing
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials
