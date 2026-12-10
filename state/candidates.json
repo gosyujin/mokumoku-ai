@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:07:15.480Z",
+  "updatedAt": "2026-12-10T05:37:12.033Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
+      "published": "2026-12-10T03:20:41.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-10T05:37:12.033Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes",
+      "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
+      "published": "2026-12-10T02:50:03.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-10T05:37:12.033Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国で8億件超の身分証番号が流出していたので、国家が運用する「身分証番号を渡さない認証」を調べてみた - フォトシンス エンジニアブログ",
+      "url": "https://akerun.hateblo.jp/entry/2026/12/10/080000",
+      "published": "2026-12-09T23:34:02.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T05:37:12.033Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -559,36 +589,6 @@
       "url": "https://tech.andpad.co.jp/entry/2026/12/09/113000",
       "published": "2026-12-09T02:39:35.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式",
-      "url": "https://gigazine.net/news/20261209-bitcoin-cryptography/",
-      "published": "2026-12-09T07:35:54.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163210.html",
-      "published": "2026-12-09T10:02:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-      "published": "2026-12-09T03:21:17.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     }

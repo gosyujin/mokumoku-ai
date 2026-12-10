@@ -1,5 +1,6 @@
 -dSAFER
 ALC_FLR
+ALC_TAT
 ALC_TDA
 Artifactory
 ASVS
