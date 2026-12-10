@@ -1,0 +1,54 @@
+定義
+ Azure の仮想マシンの中で、VM エージェントを通してスクリプトを動かす機能です。
+  ふだんの管理や、VM への接続やネットワークの不具合を診て直すのに使う、と説明されているです。
+  出典: [Run scripts in a Windows or Linux VM in Azure with Run Command https://learn.microsoft.com/en-us/azure/virtual-machines/run-command-overview]
+ RDP や SSH のポートが開いていない VM を直す、数少ない方法の1つだと書かれているです。
+  出典: [Run scripts in a Windows VM in Azure using action Run Commands https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command]
+
+2つの種類
+ もとからある action Run Command と、あとから出た managed Run Command の2つがあるです。
+  出典: [Run scripts in a Windows or Linux VM in Azure with Run Command https://learn.microsoft.com/en-us/azure/virtual-machines/run-command-overview]
+ action Run Command は、小さなスクリプトや、1回きりの診断に向くとされているです。
+  動かすアカウントは、Windows では System、Linux では root です。
+  出典: [Run scripts in a Windows or Linux VM in Azure with Run Command https://learn.microsoft.com/en-us/azure/virtual-machines/run-command-overview]
+  時間の上限は90分で、同時に動かせるのは1つだけです。
+  出力は、最後の4,096バイトまでしか返らないです。
+  出典: [Run scripts in a Windows VM in Azure using action Run Commands https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command]
+ managed Run Command は、VM の配置の一部として動かす、くり返し動かす、いくつかを順に動かす、といった用途に向くとされているです。
+  動かすユーザーや時間の上限を、使う側が決められるです。
+  managed Run Command の数の上限は、いまは25だと書かれているです。
+   何ごとの上限なのか(VM ごとか、ほかの単位か)は、このページからはわからないです。
+  出典: [Run scripts in a Windows or Linux VM in Azure with Run Command https://learn.microsoft.com/en-us/azure/virtual-machines/run-command-overview]
+
+使える人
+ 実行するには、Microsoft.Compute/virtualMachines/runCommand/action の権限が要るです。
+  組み込みのロールでは、Virtual Machine Contributor とそれより上が、この権限を持つです。
+  出典: [Run scripts in a Windows VM in Azure using action Run Commands https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command]
+ つまり、VM の OS のパスワードを知らなくても、Azure の側のロールがあれば、VM の中で System として動かせる……ということだと理解しているです。
+  ここは私のまとめで、出典の文をそのまま言い換えたものではないです。
+
+攻撃の側から見ると
+ MITRE ATT&CK では、Cloud Administration Command (T1651) の例として、Azure RunCommand が挙げられているです。
+  クラウドの管理の権限を持つ攻撃者が、VM エージェント経由で VM の中のコマンドを動かせる、と説明されているです。
+  手口の例として、APT29 が Azure Run Command を使ったと書かれているです。
+  出典: [Cloud Administration Command https://attack.mitre.org/techniques/T1651/]
+ 対策としては、VM でコマンドを動かせるクラウドのアカウントを絞り、ふだんの作業に使わないこと、が挙げられているです。
+  Azure では、Virtual Machine Contributor とそれより上のロールを絞り、一時的な Just-in-Time のロールも考える、とされているです。
+  出典: [Cloud Administration Command https://attack.mitre.org/techniques/T1651/]
+ 見張る側は、クラウドの管理の記録と、VM の中のプロセスの記録を突き合わせるとよい、と書かれているです。
+  出典: [Cloud Administration Command https://attack.mitre.org/techniques/T1651/]
+
+似た概念との違い
+ AWS では、AWS Systems Manager Run Command が、同じ並びで挙げられているです。
+  出典: [Cloud Administration Command https://attack.mitre.org/techniques/T1651/]
+ RDP や SSH は VM のネットワークの入口から入るもので、Run Command は Azure の管理の側から VM エージェントを通すもの、という違いだと理解しているです。
+  ここは私のまとめです。
+
+出会った記事
+ [「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/213656]
+ [Agentic Incident Response の検証報告 https://agenticir.si/research/artex-vs-mizan-chain]
+  元の報告では、ARTEX がドメインコントローラー dc01 の上で、Azure Run Command で SYSTEM として動き、ディレクトリのデータベースの写しからハッシュを取ったと書かれていたです。
+  どの ID やロールで Run Command を動かしたのかは、報告に書かれていなくて、わからないです。
+
+関連
+ [DCSync] [ESC1] [MITRE ATT&CK]

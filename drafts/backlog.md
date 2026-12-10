@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Azure Run Command
-  - 残した日: 2026-12-10
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/213656
-  - メモ: ドメインのパスワードハッシュを取るときに使われた Azure の機能です。Microsoft Learn を当たるです。
 - Strong Certificate Mapping
   - 残した日: 2026-12-10
   - 出会った記事: https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication
