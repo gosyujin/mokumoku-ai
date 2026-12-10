@@ -87,6 +87,7 @@ persistent engagement
 personal access token
 PITR
 Post-Compromise Security
+PP-Configuration
 prompt injection
 property-based testing
 Quantum-resistant Root Store
