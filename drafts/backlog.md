@@ -27,10 +27,14 @@
   - 取れたのは NIST CSRC の用語集 https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified だけです(CNSSI 4009-2022 の定義で、NSA/CSS Policy 3-14 を元にしたものです)。
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
-- GapSVP / SIVP
-  - 残した日: 2026-12-04
+- イデアル格子(ideal lattice)
+  - 残した日: 2026-12-10
   - 出会った記事: https://arxiv.org/abs/2401.03703
-  - メモ: LWE の難しさの根拠になる、格子の最悪の場合の問題です。イデアル格子、加群格子も一緒に見るです。
+  - メモ: GapSVP を掘ったときに、Ring-LWE の根拠になる、特別な格子に限った GapSVP / SIVP として残したです。加群格子も一緒に見るです。出典の候補は https://eprint.iacr.org/2012/230 と https://eprint.iacr.org/2012/090 です。
+- unique-SVP
+  - 残した日: 2026-12-10
+  - 出会った記事: https://arxiv.org/abs/2401.03703
+  - メモ: Regev さんの論文で、Ajtai-Dwork の暗号が頼っていた問題として出てきたです。GapSVP とは関係づけられるが、SIVP とはされない、と書かれていたです。
 - Squid
   - 残した日: 2026-12-04
   - 出会った記事: https://github.com/github/gh-aw-firewall

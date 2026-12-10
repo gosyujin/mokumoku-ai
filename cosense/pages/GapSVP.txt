@@ -1,0 +1,76 @@
+定義
+ GapSVP は、格子の一番短いベクトルの長さを、決まった倍率の幅で当てる、はいかいいえで答える問題です。
+  Regev さんの論文は、GapSVP を、最短ベクトル問題 (SVP) の判定版と書いているです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 入力は、n 次元の格子 L と、数 d です (Definition 2.6)。
+  一番短い 0 でないベクトルの長さ λ1(L) が d 以下なら「はい」です。
+  λ1(L) が γ(n) 倍の d より長ければ「いいえ」です。
+  そのあいだに来る入力は、どちらと答えてもよい……という形だと読んだです (私の読み方です)。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ γ(n) は近似の倍率で、1 以上の、次元 n で決まる数です。
+  格子は、どれか1つの基底の形で渡されるです。
+ このページには、一緒に出てくる SIVP も書いたです。
+
+SIVP
+ SIVP は、最短独立ベクトル問題 (shortest independent vectors problem) です。
+  入力は n 次元の格子 L だけで、一次独立な格子ベクトルを n 本、出力するです (Definition 2.7)。
+  どのベクトルも、γ(n) 倍の λn(L) 以下の長さでなければならないです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ λn(L) は、一次独立な n 本の組のうち、一番長いベクトルが一番短くなる組の、その長さです。
+ GapSVP は λ1 を、SIVP は λn を相手にする問題だ、と書かれているです。
+ GapSVP は答えが「はい」か「いいえ」で、SIVP は答えがベクトルの組です。
+
+格子の言葉
+ 格子は、一次独立な n 本のベクトルの、整数係数の和をすべて集めたものです。
+  その n 本を基底と呼び、同じ格子でも基底は1つに決まらないです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 「最悪の場合」は、どんな格子が入力に来ても解ける、という意味で使われていると理解しているです。
+
+どれくらい難しいか
+ 多項式時間で動く、知られている一番よいアルゴリズムでも、近似の倍率は「mildly subexponential」にしかならない、と書かれているです。
+  挙げられている文献は、LLL、Schnorr さんの1987年の論文、Ajtai さんたちの2001年のふるいの論文です。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 古典の多項式時間のアルゴリズムでは、どんな多項式の倍率でも近似できない、と予想されているです。
+  Ajtai さんの一方向関数のような、格子の暗号の構成は、この予想に頼っているです。
+ 量子のアルゴリズムでも近似できない、とする予想もあるです。
+  その根拠は、古典より速い量子のアルゴリズムが格子の問題に知られていないこと、だけだと書かれているです。
+  脚注には、作者は、当てるなら、この予想は正しいと言う、と書かれていたです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 正確に解くことや、小さい倍率での近似が NP 困難かどうかは、この回に読んだ出典には無かったので、わからないです。
+
+LWE とのつながり
+ Regev さんは、LWE を効率よく解けるなら、GapSVP と SIVP を、最悪の場合に Õ(n/α) の倍率で近似する量子のアルゴリズムが作れる、と示したです (Theorem 1.1)。
+  条件は、誤差の幅 α と法 p について、αp が 2√n より大きいことです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 論文の暗号は、GapSVP と SIVP を Õ(n^1.5) の倍率で近似することの、量子での難しさに安全性を置いているです。
+ 量子が要るのは、証明の中の1か所だけです。
+  格子に近い点から一番近い格子の点を求める道具を、古典では使い道が見つからず、量子では、計算した値を消して戻すのに使えたです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ 間には、離散ガウス分布から格子の点を取り出す問題 (DGS) がはさまっているです。
+  LWE から DGS を解き、DGS から GapSVP と SIVP を解く、という2段の作りです (3.3)。
+
+古典の帰着
+ あとで Peikert さんが、量子の部分を外して、GapSVP から LWE への古典の帰着を示したです (2009年の STOC)。
+  代わりに、SIVP には頼れなくなり、GapSVP でも、LWE の法 p を指数的に大きくしなければならないです。
+  ふつうでない GapSVP の変種の難しさを仮定すれば、法を大きくしなくて済む、と書かれているです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ Regev さんは、このため、量子を外す問題は、まだ大事な未解決の問題だと書いているです。
+
+似た概念との違い
+ それより前の Ajtai-Dwork の暗号や Regev さんの2004年の暗号は、unique-SVP という問題の最悪の場合の難しさに頼っていたです。
+  unique-SVP は、GapSVP とは関係づけられるが、SIVP とは関係づけられない、と書かれているです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+ GapCVP は、点と格子の距離を当てる判定の問題で、GapSVP はそれに帰着できると、論文の 3.3 で使われているです。
+ Ring-LWE や Module-LWE の根拠になる、イデアル格子や加群格子に限った GapSVP と SIVP は、まだ調べていないので、わからないです。
+
+ほかに分かったこと
+ arXiv の版の脚注 5 では、Journal of the ACM の2009年の版の証明に誤りがあり、2023年の夏に作者が直した、と書かれているです。
+  Yilei Chen さんたちも、2023年の終わりに別に見つけた、と書かれているです。
+  定理の主張は、元のままだと書かれているです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+
+出会った記事
+ [2026年12月4日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-04.html]
+
+関連
+ [Module-LWE] [Module-SIS]
