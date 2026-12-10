@@ -30,6 +30,7 @@ DCSync
 Decimal128
 defend forward
 dependency-cruiser
+direct rationale
 eBPF
 Ed25519
 eKYC

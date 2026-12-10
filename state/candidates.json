@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:07:18.065Z",
+  "updatedAt": "2026-12-10T09:37:17.052Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
+      "published": "2026-12-10T02:19:24.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T09:37:17.052Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される",
+      "url": "https://gigazine.net/news/20261210-anthropic-ceo-torrent/",
+      "published": "2026-12-10T04:59:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T09:37:17.052Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "published": "2026-12-10T08:12:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T09:37:17.052Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-09T16:09:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-09T22:37:17.124Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
-      "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
-      "published": "2026-12-09T09:24:31.000Z",
-      "bookmarks": 116,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える",
-      "url": "https://note.com/bingo10/n/n6ae59c33be8b",
-      "published": "2026-08-14T02:26:36.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スマホ用ガラスコーティング剤の「防キズ」表示に根拠なし、消費者庁がソフトバンク子会社に課徴金1億6166万円 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/09/5941.html",
-      "published": "2026-12-09T10:22:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     }
   ]
