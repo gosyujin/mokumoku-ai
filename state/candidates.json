@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:37:17.052Z",
+  "updatedAt": "2026-12-10T10:07:18.424Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,92 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Astraで自動車設計を見直すマツダとOpenAIの取り組み",
+      "url": "https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/",
+      "published": "2026-12-10T01:09:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Webの設定画面は3-wayマージで保存しよう - エムスリーテックブログ",
+      "url": "https://www.m3tech.blog/entry/3way-merge-on-save",
+      "published": "2026-12-09T23:21:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleマップとは違う世界へ LINEヤフー「Maproom」が探る“地図を使う新しい理由”",
+      "url": "https://www.watch.impress.co.jp/docs/watchplus/2163029.html",
+      "published": "2026-12-09T23:52:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Find Pekora | Guess-Free Logic Puzzle",
+      "url": "https://pekopuzzle.conao3.com/",
+      "published": "2026-12-09T09:44:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "現実の半導体設計データから『マインクラフト』のレッドストーン回路を自動生成するコンパイラで「12階建ての32ビットRISC-V CPU」を構築",
+      "url": "https://gigazine.net/news/20261210-risc-v-on-minecraft/",
+      "published": "2026-12-09T23:08:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "動画生成AI「FLUX 3.1 Video」が登場、複数参照からの動画生成で世界一の性能を達成",
+      "url": "https://gigazine.net/news/20261210-flux-3-1-video/",
+      "published": "2026-12-10T02:14:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場",
+      "url": "https://gigazine.net/news/20261210-gemini-agent-minis/",
+      "published": "2026-12-10T05:35:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカルで実行できる画像生成AI「Ideogram 4.6 Dev」が登場、高度な画像編集能力を備えNano Banana 3超えのテスト結果も",
+      "url": "https://gigazine.net/news/20261210-ideogram-4-6-dev/",
+      "published": "2026-12-10T03:16:03.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T10:07:18.424Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
       "published": "2026-12-10T02:19:24.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +180,7 @@
       "published": "2026-12-10T04:59:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +190,7 @@
       "published": "2026-12-10T08:12:35.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -510,86 +590,6 @@
       "published": "2026-12-09T23:32:15.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T00:07:19.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」 - techtekt（テックテクト） | パーソルキャリアのDevelopers Blog",
-      "url": "https://techtekt.persol-career.co.jp/entry/tech/261207_01",
-      "published": "2026-12-08T13:13:24.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T00:07:19.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163214.html",
-      "published": "2026-12-09T10:30:18.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T23:37:28.753Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "New Gemini agent integrated in Google Workspace apps | Google Workspace Blog",
-      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-      "published": "2026-12-09T16:06:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T23:37:28.753Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "にゃるら氏のDiscord鯖の件",
-      "url": "https://anond.hatelabo.jp/20261210013218",
-      "published": "2026-12-09T16:33:48.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-09T23:07:22.933Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
-      "published": "2026-12-09T13:14:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T23:07:22.933Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "published": "2026-12-09T00:02:27.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-09T23:07:22.933Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "事業会社のセキュリティ担当が考える、セキュリティフレームワークとの付き合い方 | ドクセル",
-      "url": "https://www.docswell.com/s/hokachef/ZJWJ7Q-2026-12-09-182621",
-      "published": "2026-12-09T13:50:16.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T23:07:22.933Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "pstack 完全ガイド — 「速く進みたければ、まず深く」。AIエージェントに自分の仕事を証明させるスキル集の中身と使い方",
-      "url": "https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/",
-      "published": "2026-12-09T16:09:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T22:37:17.124Z",
       "offered": true
     }
   ]
