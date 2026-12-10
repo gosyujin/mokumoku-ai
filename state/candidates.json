@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:07:16.001Z",
+  "updatedAt": "2026-12-10T08:37:21.735Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ウェブサイト閉鎖のお知らせ| 関西大学デジタルアーカイブ",
+      "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/news/20261207",
+      "published": "2026-12-10T00:29:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T08:37:21.735Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -579,16 +589,6 @@
       "url": "https://s.conao3.com/blog/2026/2ce74f",
       "published": "2026-12-09T08:52:26.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
-      "url": "https://gigazine.net/news/20261209-claude-math-statements/",
-      "published": "2026-12-09T11:03:23.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     }

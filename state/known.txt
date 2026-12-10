@@ -72,6 +72,7 @@ ML-DSA
 ML-KEM
 Module-LWE
 Module-SIS
+multi-assurance evaluation
 mutation testing
 NIAP
 NSPM-13
