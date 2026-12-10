@@ -112,6 +112,7 @@ Software Bill of Materials
 Software Identification Tag
 SPDX
 Spotless
+Squid
 SRP
 SSVC
 stateful hash-based signatures

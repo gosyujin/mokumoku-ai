@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:07:20.556Z",
+  "updatedAt": "2026-12-10T22:07:18.932Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,24 +17,6 @@
       "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
       "published": "2026-12-08T15:04:14.000Z",
       "foundAt": "2026-12-08T14:07:19.691Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "published": "2026-12-07T15:16:33.000Z",
-      "foundAt": "2026-12-07T22:07:15.566Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
-      "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
-      "published": "2026-12-07T15:14:26.000Z",
-      "foundAt": "2026-12-07T22:07:15.566Z",
       "offered": true
     },
     {
@@ -80,6 +62,156 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
+      "published": "2026-12-10T10:05:19.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMO系でまた情報漏洩、顧客712件のメアドなど サーバー管理に不備 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/",
+      "published": "2026-12-10T14:05:35.000Z",
+      "bookmarks": 33,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163769.html",
+      "published": "2026-12-10T10:35:15.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行 一部データの漏えいも確認",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
+      "published": "2026-12-10T09:25:11.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "published": "2026-12-10T13:35:57.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ヤマダデンキの個人情報流出、住所・自宅写真・間取り図などとクリティカルな内容…情報流出が相次いだ中でも「ワースト漏洩オブ・ザ・イヤー」に挙がりそう",
+      "url": "https://togetter.com/li/2781265",
+      "published": "2026-12-10T14:21:15.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インターネット広告 利用者の個人情報など50万件近く漏えいか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89824",
+      "published": "2026-12-10T11:36:08.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "published": "2026-12-10T07:56:32.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+      "url": "https://corporate.kakaku.com/news/20261210",
+      "published": "2026-12-10T08:40:51.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iOS版「Rakuten Link」、“意図しない通話料の発生”を防止可に iPhoneのデフォルト通話アプリへの設定で",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news077.html",
+      "published": "2026-12-10T08:18:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【2026年11月最新】3Dプリンターは個人でもレンタルできる？借りられるサービスを徹底調査｜料金・購入との比較と、買う前に試す方法 | グレぴよ工房",
+      "url": "https://grape-piyo.com/3dprinter-rental/",
+      "published": "2026-12-10T04:24:14.000Z",
+      "bookmarks": 3,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon Aurora PostgreSQLのデータベースブランチング機能を利用してPRごとの検証環境を作成する - 電通総研 テックブログ",
+      "url": "https://tech.dentsusoken.com/entry/aurora-postgresql-pr-preview",
+      "published": "2026-12-10T01:57:39.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ヤマダデンキのリフォーム顧客、氏名・住所・自宅写真・間取り図など流出の可能性…最大９９万件超",
+      "url": "https://www.yomiuri.co.jp/economy/20261209-GYT1T00394/",
+      "published": "2026-12-09T14:23:16.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SliTaz GNU/Linux - Simple, Fast, Lightweight",
+      "url": "https://www.slitaz.org/en/",
+      "published": "2008-08-01T05:47:22.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-10T22:07:18.932Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoftが「AIの進化に安全対策が追いついていない」と警告、人間が理解できない言語でAIが推論・通信することの制限や政府による安全性評価の義務化を提言",
+      "url": "https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/",
+      "published": "2026-12-10T02:44:48.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T22:07:18.932Z",
       "offered": true
     },
     {
@@ -460,136 +592,6 @@
       "published": "2026-12-09T03:54:31.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T08:07:16.001Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
-      "url": "https://www.cygames.co.jp/news/id-25214/",
-      "published": "2026-12-10T06:26:25.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-10T07:07:21.458Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
-      "published": "2026-12-10T05:30:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T06:37:16.502Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
-      "published": "2026-12-10T03:20:41.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-10T05:37:12.033Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes",
-      "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
-      "published": "2026-12-10T02:50:03.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-10T05:37:12.033Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国で8億件超の身分証番号が流出していたので、国家が運用する「身分証番号を渡さない認証」を調べてみた - フォトシンス エンジニアブログ",
-      "url": "https://akerun.hateblo.jp/entry/2026/12/10/080000",
-      "published": "2026-12-09T23:34:02.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T05:37:12.033Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Omarchyにおまかせ！ 10年前の最軽量（920グラム）12インチMacBookをAIエージェントマシンとして甦らせる（CloseBox） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/09/5950.html",
-      "published": "2026-12-09T05:27:43.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-10T04:37:23.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる",
-      "url": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
-      "published": "2026-12-10T03:15:39.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-10T04:37:23.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始",
-      "url": "https://japan.cnet.com/article/35256107/",
-      "published": "2026-12-09T22:13:39.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T04:37:23.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JAL、モバイルバッテリーの機内持ち込み上限を160→100Wh以下に変更。2027年1月1日搭乗分から",
-      "url": "https://travel.watch.impress.co.jp/docs/news/2163417.html",
-      "published": "2026-12-09T16:47:17.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-10T04:07:11.653Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代に最適な開発チームの作り方を振り返る - X Mile Engineer Blog",
-      "url": "https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3",
-      "published": "2026-12-10T01:26:23.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-10T04:07:11.653Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
-      "published": "2026-12-10T02:47:46.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-10T03:37:21.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/",
-      "published": "2026-12-10T02:11:50.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-10T03:37:21.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あまりにも「iPhone」すぎる電動歯ブラシに驚いた（ミニレビュー）",
-      "url": "https://japan.cnet.com/article/35256096/",
-      "published": "2026-12-09T22:11:39.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T03:37:21.556Z",
       "offered": true
     }
   ]
