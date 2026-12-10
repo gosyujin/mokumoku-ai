@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:37:17.788Z",
+  "updatedAt": "2026-12-10T02:07:14.014Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【Hothotレビュー】 8インチ好きなら、iPad mini(A20 Pro)のOLEDと薄さに感動せざるを得ない",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2163232.html",
+      "published": "2026-12-09T22:06:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T02:07:14.014Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIを宇宙に移住させる――研究者が提案する、人類の滅亡リスクを下げる方法【AGI研究者・山川宏】 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_986/",
+      "published": "2026-12-10T00:50:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T02:07:14.014Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "published": "2026-12-10T01:33:50.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T02:07:14.014Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み - Tabelog Tech Blog",
       "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261210",
       "published": "2026-12-10T00:46:05.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +130,7 @@
       "published": "2026-12-10T01:07:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +140,7 @@
       "published": "2026-12-09T21:14:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -120,7 +150,7 @@
       "published": "2026-12-09T21:10:11.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -130,7 +160,7 @@
       "published": "2026-12-09T20:15:23.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T01:37:17.788Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-08T12:53:45.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T12:07:19.408Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕様書のいらない、AI時代の新開発フロー作ってみた - Qiita",
-      "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
-      "published": "2026-12-09T05:29:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T12:07:19.408Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2162953.html",
-      "published": "2026-12-08T11:00:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T12:07:19.408Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2.5ちゃんねる - Muse専用匿名掲示板",
-      "url": "https://25ch.jp/",
-      "published": "2026-12-09T11:01:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T11:37:17.547Z",
       "offered": true
     }
   ]
