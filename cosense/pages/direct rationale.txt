@@ -1,0 +1,77 @@
+定義
+ direct rationale は、Common Criteria で、PP、PP-Module、ST の書き方の型の1つです。
+  出典: [CC:2022 Part 1 3.34 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ SPD の要素を、SFR と運用環境の目的に、じかに対応づける型だと定義されているです。
+  出典: [CC:2022 Part 1 3.34 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ direct rationale には、TOE のセキュリティ目的が含まれないと注記されているです。
+  出典: [CC:2022 Part 1 3.34 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 略語は DR で、日本語にすると「直接の根拠づけ」くらいの意味だと思うですが、訳語は確かめていないです。
+
+登場背景
+ CC:2022 の前書きは、low assurance PP を取り除き、direct rationale の PP を入れた、と書いているです。
+  出典: [CC:2022 Part 5 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ ねらいは、SPD と運用環境の目的と SFR の間の、間接の段を減らすことだと書かれているです。
+  出典: [CC:2022 Part 1 B.5.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP は、標準の型と direct rationale の型のどちらで書いてもよいです。
+  出典: [CC:2022 Part 1 6.3.3.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ST でも、TOE の目的を省き、SFR を SPD にじかに対応づけるのが合う場合がある、と書かれているです。
+  出典: [CC:2022 Part 1 6.3.3.4.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+仕組み
+ 標準の型では、SPD から TOE の目的を導き、その目的から SFR を導くです。
+  出典: [CC:2022 Part 1 3.78 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ direct rationale では TOE の目的の段が無く、SFR が SPD の脅威や方針にじかに応えるです。
+  出典: [CC:2022 Part 1 3.78 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 運用環境の目的は残るので、前提に応える側はこれまでどおり書くです。
+  出典: [commoncriteria/pp-template wiki Security Objectives Section https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Section]
+ SFR には、自然な言葉の説明を添えて読みやすくすると書かれているです。
+  出典: [CC:2022 Part 1 B.5.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 要件の根拠は、SFR と環境の目的を SPD の要素に対応づけるもので、SPD の節の脅威ごとに置くのが勧められているです。
+  出典: [CC:2022 Part 1 B.5.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ST の根拠では、余分な SFR が無いことと、満たされない依存関係があればその理由も示すです。
+  出典: [CC:2022 Part 1 D.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 機能パッケージも、direct rationale では TOE の目的を省くです。
+  出典: [CC:2022 Part 1 9.2.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+評価で使うパッケージ
+ Part 5 には、PP の評価に使う PPA-DR と、ST の評価に使う STA-DR があるです。
+  出典: [CC:2022 Part 5 7.4.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ PPA-DR は APE_OBJ.1 と APE_REQ.1 を使い、標準の PPA-STD は APE_OBJ.2 と APE_REQ.2 を使うです。
+  出典: [CC:2022 Part 5 Table 15 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  APE_OBJ.1 の名前は、運用環境のセキュリティ目的です。
+ STA-DR も同じく ASE_OBJ.1 と ASE_REQ.1 を使い、STA-STD は ASE_OBJ.2 と ASE_REQ.2 を使うです。
+  出典: [CC:2022 Part 5 Table 18 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ 違いは、目的と要件の部品が .1 か .2 か、というところに出るです。
+
+組み合わせの決まり
+ direct rationale の PP は、direct rationale の PP にだけ適合を主張できるです。
+  出典: [CC:2022 Part 1 B.5.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  標準の PP が direct rationale の PP に適合を主張するのは、許されているです。
+ PP-Module は、土台の PP がすべて direct rationale のときだけ direct rationale にできるです。
+  出典: [CC:2022 Part 1 11.2.3.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ direct rationale の PP-Configuration は、部品がすべて direct rationale でなければならないです。
+  出典: [CC:2022 Part 1 11.3.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ direct rationale の ST は、direct rationale の PP と PP-Configuration にだけ適合を主張するです。
+  出典: [CC:2022 Part 1 12.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ exact conformance は、direct rationale と一緒に使えると表に書かれているです。
+  出典: [CC:2022 Part 1 Table E.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+似た概念との違い
+ 標準の型との違いは、TOE の目的という中間の段を書くかどうかです。
+ EAL1 の limited ST は、SFR を目的から導かずに述べるだけでよい、と書かれているです。
+  出典: [CC:2022 Part 5 4.4.2.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  EAL1 の表には ASE_SPD が無く、ASE_OBJ.1 と ASE_REQ.1 があるです。
+  出典: [CC:2022 Part 5 Table 2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  direct rationale は SPD を持つので、EAL1 の簡単な ST とは別のものだと読めるです。
+ low assurance PP の後を継ぐものだと見えるですが、前書きの書き方からの私の推測です。
+
+わからないこと
+ CC v3.1 の low assurance PP がどう定められていたかは、本文を読んでいないのでわからないです。
+ 実際に direct rationale で書かれた PP や、認証された ST があるのかは、確かめていないです。
+ Part 5 の 8.3 は、ST の評価の節なのに protection profile と書いていて、ST の書き間違いだと思うですが、わからないです。
+
+出会った記事
+ [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+関連
+ [Common Criteria] [Evaluation Assurance Level] [exact conformance] [PP-Configuration] [multi-assurance evaluation]
