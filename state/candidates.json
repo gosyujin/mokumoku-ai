@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:37:16.779Z",
+  "updatedAt": "2026-12-10T01:07:18.112Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "MIXI/freee/東京海上HD登壇Security×Engineering Conference2027年2月2日(火)開催",
+      "url": "https://security-x-engineering-con.findy-tools.io/2027/",
+      "published": "2026-12-10T00:53:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T01:07:18.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "a2iファイナルシーズンに寄せて、アナリティクスの歴史に自分の轍を重ねてみる - ブログ - 株式会社JADE",
+      "url": "https://blog.ja.dev/entry/blog/2026/12/10/a2i-final-season-analytics-history",
+      "published": "2026-12-10T00:31:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T01:07:18.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "published": "2026-12-09T22:43:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T01:07:18.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS) - HashiCorp Services Status",
+      "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+      "published": "2026-12-09T22:18:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T01:07:18.112Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「基本情報技術者試験 科目B 合格力養成コース」講座を公開しました！ #fe_b_bootcamp - log4ketancho",
       "url": "https://www.ketancho.net/entry/fe-b-bootcamp",
       "published": "2026-12-09T23:32:07.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T00:37:16.779Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -550,46 +590,6 @@
       "published": "2026-12-09T02:50:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T10:07:16.776Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
-      "published": "2026-12-08T02:00:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T10:07:16.776Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
-      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "published": "2026-12-09T03:30:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T10:07:16.776Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
-      "published": "2026-12-08T13:49:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T10:07:16.776Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-      "url": "https://forbesjapan.com/articles/detail/109541",
-      "published": "2026-12-09T04:54:09.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T09:37:26.667Z",
       "offered": true
     }
   ]
