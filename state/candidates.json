@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:37:16.502Z",
+  "updatedAt": "2026-12-10T07:07:21.458Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
+      "url": "https://www.cygames.co.jp/news/id-25214/",
+      "published": "2026-12-10T06:26:25.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-10T07:07:21.458Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
       "published": "2026-12-10T05:30:35.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-10T06:37:16.502Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -579,16 +589,6 @@
       "url": "https://clickandmagic.com/notes/the_art_of_ui_animation",
       "published": "2026-12-08T11:50:10.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
-      "url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack/",
-      "published": "2026-12-09T08:23:43.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     }
