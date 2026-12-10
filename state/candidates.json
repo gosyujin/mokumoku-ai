@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:07:22.741Z",
+  "updatedAt": "2026-12-10T03:37:21.556Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
+      "published": "2026-12-10T02:47:46.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-10T03:37:21.556Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/",
+      "published": "2026-12-10T02:11:50.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-10T03:37:21.556Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "あまりにも「iPhone」すぎる電動歯ブラシに驚いた（ミニレビュー）",
+      "url": "https://japan.cnet.com/article/35256096/",
+      "published": "2026-12-09T22:11:39.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T03:37:21.556Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-09T09:18:37.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T13:37:18.321Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Porsche Design System",
-      "url": "https://designsystem.porsche.com/v4/",
-      "published": "2026-12-09T02:20:10.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-09T13:07:16.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ、仕事が出来ない人は「あんなこといいな」という気持ちが無いのか？",
-      "url": "https://zenn.dev/pdfractal/articles/83b7716d0c4075",
-      "published": "2026-12-09T01:26:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T13:07:16.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "世界で空港システム障害 サイバー攻撃否定、JALは国内線100便超欠航 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/",
-      "published": "2026-12-09T07:12:23.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
     }
   ]
