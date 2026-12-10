@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:37:23.003Z",
+  "updatedAt": "2026-12-10T03:07:22.741Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-mock-better-product",
+      "published": "2026-12-10T02:35:12.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-10T03:07:22.741Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？",
       "url": "https://togetter.com/li/2780973",
       "published": "2026-12-10T01:52:15.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +110,7 @@
       "published": "2026-12-04T07:34:59.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +120,7 @@
       "published": "2026-12-10T01:05:39.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -579,16 +589,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/",
       "published": "2026-12-09T07:12:23.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-09T12:37:16.560Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Software Factory で実装量は爆増した。で、顧客の何が良くなった？ - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
-      "published": "2026-12-08T23:03:43.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
     }
