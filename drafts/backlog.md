@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Strong Certificate Mapping
-  - 残した日: 2026-12-10
-  - 出会った記事: https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication
-  - メモ: ESC1 を掘ったときに、SpecterOps の文書が守り方の1つとして挙げていたです。証明書とアカウントの結び付けを強める話らしいですが未確認です。Microsoft の KB5014754 を当たるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
