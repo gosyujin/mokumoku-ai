@@ -19,14 +19,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ESC1
-  - 残した日: 2026-12-10
-  - 出会った記事: https://agenticir.si/research/artex-vs-mizan-chain
-  - メモ: ARTEX のプロンプトに書かれていた攻撃の種類です。内部の認証局から Domain Admin の名義の証明書を取った話と関係がありそうです。名前の出どころ(SpecterOps の文書らしいですが未確認です)を当たるです。
 - Azure Run Command
   - 残した日: 2026-12-10
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/09/213656
   - メモ: ドメインのパスワードハッシュを取るときに使われた Azure の機能です。Microsoft Learn を当たるです。
+- Strong Certificate Mapping
+  - 残した日: 2026-12-10
+  - 出会った記事: https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication
+  - メモ: ESC1 を掘ったときに、SpecterOps の文書が守り方の1つとして挙げていたです。証明書とアカウントの結び付けを強める話らしいですが未確認です。Microsoft の KB5014754 を当たるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf

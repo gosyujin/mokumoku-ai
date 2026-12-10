@@ -1,0 +1,69 @@
+定義
+ ESC1 は、Active Directory Certificate Services (AD CS) の証明書テンプレートの設定の誤りから、権限の低い利用者がドメインの中で権限を上げられる攻撃の名前です。
+  > ESC1 is a misconfiguration in Active Directory Certificate Services (AD CS)
+   出典: [Certify ESC1 - SpecterOps docs https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication]
+ 申請する人が、証明書の Subject Alternative Name (SAN) を好きに書けると、誰の名義の証明書でも申請できてしまう、という所が要です。
+  > If a requester can specify the SAN in a CSR, the requester can request a certificate as anyone (e.g., a domain admin user).
+   出典: [Certified Pre-Owned - SpecterOps https://specterops.io/research/certified-pre-owned/]
+
+名前の出どころ
+ ESC1 から ESC8 の名前は、SpecterOps の Will Schroeder さんと Lee Christensen さんの研究「Certified Pre-Owned」で付けられたです。
+  ブログの記事は2021年6月17日に公開されて、2021年6月22日に ESC1 と ESC2 の説明が直されているです。
+  攻撃ごとに ESC2 のような ID を、守りごとに DETECT3 のような ID を付けて、対応を追えるようにした、と書かれているです。
+  出典: [Certified Pre-Owned - SpecterOps https://specterops.io/research/certified-pre-owned/]
+ ESC は、escalation (権限の昇格) の略だと思うですが、略の説明は当たった出典で確かめられなかったので、わからないです。
+ いまは Microsoft Defender for Identity の評価にも、ESC1 から ESC15 までの名前がそのまま使われているです。
+  出典: [Certificate security posture assessments - Microsoft Learn https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates]
+
+成り立つ条件
+ SpecterOps の Certify の文書は、条件を6つに分けているです。
+  エンタープライズ CA が登録 (enrollment) を許していること、テンプレートも登録を許していることです。
+  manager approval と authorized signature の求めが、どちらも外れていることです。
+  認証に使える EKU があること、申請する人が subject の情報を好きに書けることです。
+  出典: [Certify ESC1 - SpecterOps docs https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication]
+ 認証に使える EKU として、Client Authentication、PKINIT Client Authentication、Smart Card Logon、Any Purpose、EKU なし (Subordinate CA) が並んでいるです。
+  出典: [Certify ESC1 - SpecterOps docs https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication]
+ 「好きに書ける」の正体は、テンプレートの msPKI-Certificate-Name-Flag 属性にある CT_FLAG_ENROLLEE_SUPPLIES_SUBJECT (0x00000001) です。
+  MS-CRTD では、申請する側が subject の情報を要求に入れるように指示するフラグ、と説明されているです。
+  出典: [MS-CRTD msPKI-Certificate-Name-Flag Attribute https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-crtd/1192823c-d839-4bc3-9b6b-fa8c53507ae1]
+ 管理の画面では、このフラグは「Supply in the request」という選択肢として見えるです。
+  Microsoft Learn は、これを最もよくある設定の誤りの1つと書いているです。
+  出典: [Certificate security posture assessments - Microsoft Learn https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates]
+
+なぜ SAN が危ないのか
+ SAN は、ふつうは同じサーバーの複数の Web サービスを、1枚の HTTPS の証明書でまかなうために使われるです。
+ その証明書が Client Authentication のような EKU で認証にも使えると、複数のアカウントとして認証できてしまうです。
+ manager approval のような歯止めが無いと、権限の無い利用者が、domain admin を含む誰にでもなりすませる、と書かれているです。
+  出典: [Certificate security posture assessments - Microsoft Learn https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates]
+ Web サーバーのための便利な機能が、認証の EKU と組み合わさったときだけ危なくなる……という重なり方が、面白いです。
+
+守り方
+ Microsoft Learn は、次のどれか1つ以上をするよう勧めているです。
+  Supply in the request を切る、認証に使える EKU を外す、Authenticated Users や Everyone のような広すぎる登録の権限を外す、です。
+  CA で Manager approval を求める、使わないテンプレートをどの CA からも公開しない、もあるです。
+  公開していないテンプレートは申請できないので、悪用もできない、と書かれているです。
+  出典: [Certificate security posture assessments - Microsoft Learn https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates]
+ SpecterOps の文書は、Strong Certificate Mapping を考えることと、テンプレートの設定を定期的に監査することも挙げているです。
+  出典: [Certify ESC1 - SpecterOps docs https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc1-misconfigured-client-authentication]
+ Strong Certificate Mapping が何をどう防ぐのかは、まだ調べていないので、わからないです。
+
+似た概念との違い
+ ESC6 は、テンプレートではなく CA の EDITF_ATTRIBUTESUBJECTALTNAME2 フラグで、全部のテンプレートに SAN を書けるようにしてしまう誤りです。
+  Supply in the request が付いているかどうかに関わらず、すべてのテンプレートに効く、と書かれているです。
+ ESC2 は、EKU が無いか Any Purpose のテンプレートを、誰でも登録できる誤りです。
+ ESC4 は、テンプレートそのものを書き換えられる権限が、権限の無いグループに付いている誤りです。
+  ESC4 があると、ESC1 の形の誤りを、あとから作り込めてしまうと読めたです。
+ ESC15 は CVE-2024-49019 に当たり、好きな Application Policies と SAN の付いた証明書を発行できる問題です。
+  出典: [Certificate security posture assessments - Microsoft Learn https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates]
+ DCSync は複製の権限を使ってハッシュを取る手法で、ESC1 は証明書で誰かになりすます手法です。
+  どちらも、最後にはドメインの乗っ取りにつながりうるです……ここは私の整理です。
+
+出会った記事
+ [「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/213656]
+ ARTEX の元の検証報告で、プロンプトに書かれていた攻撃の種類として出てきたです。
+  出典: [ARTEX vs Mizan Chain https://agenticir.si/research/artex-vs-mizan-chain]
+ 報告では、内部の認証局から Domain Admin の名義の証明書を取ったと書かれているです。
+  それが ESC1 の形だったのかは、第2回で詳しく出る予定で、いまはわからないです。
+
+関連
+ [DCSync]
