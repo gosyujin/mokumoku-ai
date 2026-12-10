@@ -1,0 +1,53 @@
+定義
+ machineKey は、ASP.NET の設定ファイルに書く要素で、暗号と検証に使う鍵とアルゴリズムを決めるものです。
+  守る相手は、forms 認証のデータと view state のデータです。
+  out-of-process のセッションの ID を作るのにも使われるです。
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+ 鍵は2つで、validationKey と decryptionKey です。
+  validationKey は、データが書き換えられていないかを確かめる鍵です。
+   既定のアルゴリズムは HMACSHA256 で、鍵は256ビット(16進で64文字)です。
+  decryptionKey は、データを暗号にしたり戻したりする鍵です。
+   view state に使うのは、view state を暗号にする設定のときだけです。
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+ 既定値は、2つの鍵とも「AutoGenerate,IsolateApps」です。
+  AutoGenerate は、ASP.NET が乱数で鍵を作り、LSA に保存する、という意味です。
+  IsolateApps は、アプリケーションごとに別の鍵を作る、という意味です。
+  Web ファームでは、どのサーバーでも同じ鍵になるよう、16進の文字列を手で書く必要がある、と書かれているです。
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+ 同じ鍵とアルゴリズムを、アプリケーションのコードから使うための MachineKey クラスもあるです。
+  .NET Framework 4.5 からは Protect と Unprotect を使い、前の Encode と Decode は Obsolete になっているです。
+  出典: [MachineKey Class https://learn.microsoft.com/en-us/dotnet/api/system.web.security.machinekey?view=netframework-4.8.1]
+
+鍵が漏れると何が起きるか
+ view state は、ASP.NET Web Forms が、ポストバックの間でページの状態を持ち回る仕組みです。
+  サーバーは、view state に付いた MAC を validationKey で確かめて、書き換えを見つけるです。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+ 鍵を持つ攻撃者は、悪意のある view state を作り、正しい MAC を付けて送れるです。
+  サーバーは正しい鍵で確かめるので受け入れてしまい、IIS のサーバーの上でコードが実行される、と書かれているです。
+  Microsoft は、これを ViewState code injection attack と呼んでいるです。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+ 2025年2月6日の Microsoft の記事では、公開されている machineKey が3,000を超えて見つかったとされているです。
+  コードの置き場や文書に載った鍵を、開発者がそのまま写して使ってしまう危険が書かれているです。
+  2024年12月には、公開された鍵を使って Godzilla という侵入後の道具を送り込む、限られた活動が観測されたです。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+
+穴をふさいでも鍵は残る
+ 2026年12月の NemesIIS の件では、更新プログラムを入れても既存の machineKey は変わらない、と書かれていたです。
+  JPCERT/CC も、暗号鍵が盗まれていれば、対策のあとも任意のコードの実行が続くおそれがある、と書いているです。
+  出典: [JPCERT/CC 注意喚起 https://www.jpcert.or.jp/at/2026/at260039.html]
+ 上の Microsoft の記事を読むと、その理由が分かったです……鍵さえあれば、正しい view state を作れるからです。
+  穴は入口で、鍵は合鍵です。入口をふさいでも、合鍵は使えたままだと読めるです。
+ Microsoft は、鍵を入れ替えるだけでは、残されたバックドアや永続化には足りない、と書いているです。
+  Web サーバーを調べ、再フォーマットや再インストールも考えるべきだとされているです。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+ NemesIIS で、鍵そのものが盗まれた件数がどれだけあるのかは、わからないです。
+
+似た概念との違い
+ .NET 5 以降や .NET Core で、同じ役割を何が持つのかは、今回は出典を当たっていないです。
+  まだ分からないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+
+関連
+ [KEV]

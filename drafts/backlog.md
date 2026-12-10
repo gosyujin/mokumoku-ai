@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- machineKey
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: NemesIIS の記事で、更新を入れても変わらない鍵として出てきたです。何を守る鍵か、盗まれるとなぜコードの実行が続くのかを、Microsoft Learn で確かめるです。
 - cookieless セッション
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -51,6 +47,14 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
   - メモ: Bitdefender が検知名として挙げたランサムウェアです。公的な機関の出典があるかを先に確かめるです。
+- ViewState
+  - 残した日: 2026-12-11
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
+  - メモ: machineKey を掘ったときに、鍵が守る相手として出てきたです。なぜ中身を戻すとコードが動くのか(逆シリアル化)を、Microsoft Learn で確かめるです。
+- Godzilla(侵入後のフレームワーク)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
+  - メモ: machineKey を掘ったときに、公開された鍵で送り込まれた道具として出てきたです。Web シェルと一緒に見るです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
