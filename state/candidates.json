@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:07:18.932Z",
+  "updatedAt": "2026-12-10T22:37:18.040Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会",
+      "url": "https://www.zenginkyo.or.jp/news/2026/n121001/",
+      "published": "2026-12-10T13:41:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T22:37:18.040Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
       "published": "2026-12-10T06:57:20.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-10T08:07:16.001Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "開発環境から実行したバッチで本番DBを全消しした話 - Qiita",
-      "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0",
-      "published": "2026-12-09T03:54:31.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-10T08:07:16.001Z",
       "offered": true
     }
