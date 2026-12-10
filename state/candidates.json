@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:37:28.753Z",
+  "updatedAt": "2026-12-10T00:07:19.934Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
+      "published": "2026-12-09T22:26:00.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-10T00:07:19.934Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国民民主党 不正アクセス受け最大900人余の個人情報漏えいか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89032",
+      "published": "2026-12-09T13:30:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T00:07:19.934Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように／Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163025.html",
+      "published": "2026-12-09T23:03:58.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T00:07:19.934Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
+      "published": "2026-12-09T23:32:15.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T00:07:19.934Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」 - techtekt（テックテクト） | パーソルキャリアのDevelopers Blog",
+      "url": "https://techtekt.persol-career.co.jp/entry/tech/261207_01",
+      "published": "2026-12-08T13:13:24.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T00:07:19.934Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携",
       "url": "https://forest.watch.impress.co.jp/docs/news/2163214.html",
       "published": "2026-12-09T10:30:18.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-09T23:37:28.753Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +150,7 @@
       "published": "2026-12-09T16:06:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T23:37:28.753Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -540,56 +590,6 @@
       "published": "2026-12-08T17:03:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-09T09:37:26.667Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI新世紀：「とうとう来た」AIに仕事奪われたクリエーター 生き残り策は | 毎日新聞",
-      "url": "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
-      "published": "2026-12-09T01:54:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T09:07:18.756Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows Update証明書が2027年に期限切れ、Microsoftが再告知",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2163137.html",
-      "published": "2026-12-09T04:05:57.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T09:07:18.756Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Pull Requests: The Good Parts",
-      "url": "https://delta.dev/blog/pull-requests-the-good-parts",
-      "published": "2026-12-08T21:00:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T08:37:23.493Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Facebook元社員、Facebook暴露本「ケアレス・ピープル」を読む｜小関悠",
-      "url": "https://note.com/youkoseki/n/n3de10ad20a99",
-      "published": "2026-12-09T03:02:36.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T08:07:19.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Secure your repository in two minutes with gh secure",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "published": "2026-12-09T01:59:00.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-09T08:07:19.894Z",
       "offered": true
     }
   ]
