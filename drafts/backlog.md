@@ -19,14 +19,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- composite evaluation(COMP、ETR_COMP)
-  - 残した日: 2026-12-10
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
-  - メモ: multi-assurance evaluation を掘ったときに、評価のプロセスとして書き分けられていたです(Part 1 3.23、14.5)。composed evaluation(ACO、Part 1 3.22、ACO は Enhanced-basic までと 14.3.2)と並べて見るです。複数の主体がかかわる TOE で、評価の結果をどう再利用するのかを確かめるです。
 - low assurance PP
   - 残した日: 2026-12-10
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
   - メモ: direct rationale を掘ったときに、CC:2022 で取り除かれた PP の型として前書きに出てきたです。CC v3.1 の本文でどう定められていたかと、direct rationale が後を継ぐものなのかを確かめるです。
+- composed evaluation(ACO、CAP)
+  - 残した日: 2026-12-10
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
+  - メモ: composite evaluation を掘ったときに、比べる相手として出てきたです(Part 1 3.20、3.22、14.3.2)。CAP のレベルが EAL と比べられない理由と、ACO の部品を Part 3 と Part 5 で確かめるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
