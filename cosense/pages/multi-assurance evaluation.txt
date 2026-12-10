@@ -1,0 +1,91 @@
+定義
+ multi-assurance evaluation は、Common Criteria で、PP-Configuration を使い、その部品ごとに自分の保証要件のセットを持たせる評価です。
+  出典: [CC:2022 Part 1 3.60 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  少なくとも1つの部品が、ほかと違う保証要件を持つ、と注に書かれているです。
+  定義の中の参照番号は 3.68 ですが、PP-Configuration の定義は 3.69 なので、原文の誤記だと思うです。
+ 反対の言葉は single-assurance evaluation で、保証要件のセットを1つだけ使う評価です。
+  出典: [CC:2022 Part 1 3.85 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ TOE 全体にかかる保証のセットを、global assurance package と呼ぶです。
+  出典: [CC:2022 Part 1 3.52 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 1つの部品の SFR を正しく強制するために頼る機能を、sub-TSF と呼ぶです。
+  出典: [CC:2022 Part 1 3.87 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  sub-TSF は、single-assurance では使ってもよく、multi-assurance では必ず定めるです。
+  sub-TSF ごとに、自分の SAR のセットを持つです。
+
+登場の背景
+ CC:2022 の前書きで、新しく入った変更の1つとして挙げられているです。
+  出典: [CC:2022 Part 1 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ これまでの版の CC の評価は single-assurance で、SAR のセット1つを TOE 全体にかけていたです。
+  出典: [CC:2022 Part 1 6.3.4.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ねらいは、異種の要素を持つ製品を、1回の評価で扱うことです。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ multi-assurance が入る前は、スポンサーは同じ TOE を、ST を変えて何回も評価に出す必要があったです。
+  出典: [CC:2022 Part 1 14.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+向いている場面
+ 一部の機能にだけ高い保証が要る場合で、例は鍵の保管や secure boot です。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 一部の機能には高い保証が要らない場合で、例は個人エリアネットワークのプロトコルを持つインターネットゲートウェイです。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 製品ファミリの中で実装が違う場合で、例は生体認証の match-on-device と match-on-SE です。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 電子パスポートの BAC と EAC のように、違う保証パッケージを持つ複数の PP に適合する場合も、典型例として挙がっているです。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ sub-TSF の例は、認証プロトコル、firewall policy、boot process、暗号化と復号、TPM、暗号ライブラリ、カードリーダです。
+  出典: [CC:2022 Part 1 6.3.4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+仕組み
+ multi-assurance の ST は、multi-assurance の PP-Configuration にちょうど1つだけ適合し、ほかの PP には適合しないです。
+  出典: [CC:2022 Part 1 12.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  single-assurance の PP-Configuration に適合する ST は、multi-assurance にはなれないです。
+ PP-Configuration の部品の SAR が同一なら single-assurance、同一でなければ multi-assurance の PP-Configuration です。
+  出典: [CC:2022 Part 1 11.3.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP と PP-Module が1つずつなら、sub-TSF は2つです。
+  出典: [CC:2022 Part 1 11.3.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  sub-TSF が重なってもよく、重なった部分は複数の SAR のセットで評価されることがあるです。
+ exact conformance では、global のセットは、部品に共通する部分集合と同じにするです。
+  出典: [CC:2022 Part 1 11.3.2.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  例として、ADV_FSP.1、.2、.3 があれば ADV_FSP.1 を取り、どれかの sub-TSF に ADV_FSP が無ければ ADV_FSP は入らないです。
+  strict と demonstrable では、同じにするか、上乗せしてもよいです。
+  exact では、sub-TSF ごとの上乗せは許されないです。
+ multi-assurance の PP-Configuration に適合する ST は、SAR のセット1つを全体にかけて single-assurance で評価する道も選べるです。
+  出典: [CC:2022 Part 1 D.3.7.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  全部のセットを上乗せして揃えるのは、strict と demonstrable でだけ許されるです。
+  出典: [CC:2022 Part 1 12.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+評価のしかた
+ PP-Configuration の整合は ACE で、ST の整合は ASE で確かめるです。
+  出典: [CC:2022 Part 1 13.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 実際には、同じ TOE を違う PP で何回か評価するのに近い、と書かれているです。
+  出典: [CC:2022 Part 1 13.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ SAR が「TOE」と言えば TOE 全体を、「TSF」と言えば、その SAR がかかる sub-TSF を指すです。
+  出典: [CC:2022 Part 1 13.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 1つの sub-TSF に AVA_VAN.3 を選ぶと、依存関係で ADV_TDS.3 が要り、その評価では TOE の全サブシステムを見るです。
+  出典: [CC:2022 Part 1 13.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  sub-TSF に絞っても、設計の全体は見られることになる、と読めるです。
+ 2つの sub-TSF が共有するモジュールには、SAR のセットの和集合がかかるです。
+  出典: [CC:2022 Part 1 13.8 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+似た概念との違い
+ composed evaluation と composite evaluation は評価のプロセスで、multi-assurance は TOE の性質だと書き分けられているです。
+  出典: [CC:2022 Part 1 14.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  composition は、複数の主体がかかわる TOE と、評価の結果の再利用に向くです。
+  multi-assurance はどんなアーキテクチャにも使え、composition は特定のアーキテクチャに使うです。
+  両方を一緒に使えるです。
+ composed evaluation は ACO を使い、composite evaluation は COMP のファミリを使うです。
+  出典: [CC:2022 Part 1 3.22 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  出典: [CC:2022 Part 1 3.23 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ Evaluation Assurance Level のような定義済みのパッケージも、複数かけられるです。
+  出典: [CC:2022 Part 1 11.3.2.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+わからないこと
+ 実際に multi-assurance で認証された製品や、multi-assurance の PP-Configuration があるのかは、調べていなくてわからないです。
+ ACE の具体的な要件は Part 3 にあるはずですが、この回では読んでいないです。
+ 前書きでは新しく入ったものとされているですが、CC v3.1 の時代に、似た扱いが補足文書などで先にあったのかはわからないです。
+ 実務で sub-TSF をどこで切り分けるのかは、例が並んでいるだけで、わからないです。
+
+出会った記事
+ [CC:2022 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+関連
+ [Common Criteria] [PP-Configuration] [exact conformance] [Evaluation Assurance Level]
