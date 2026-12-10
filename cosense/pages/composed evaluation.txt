@@ -1,0 +1,86 @@
+定義
+ composed evaluation は、Common Criteria で、composed TOE を、composed TOE 向けの技法で評価することです。
+  出典: [CC:2022 Part 1 3.22 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  注では、CC Part 3 にある ACO のクラスを指す、と書かれているです。
+ composed TOE は、別々に識別された2つ以上の部品だけからなり、部品の TSF どうしにセキュリティの関係がある TOE です。
+  出典: [CC:2022 Part 1 3.21 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  注では、部品の1つ1つが、それ自体 TOE だとされているです。
+ component TOE は、別の composed TOE の部品になっている、評価済みの TOE です。
+  出典: [CC:2022 Part 1 3.19 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ CAP は composed assurance package の略で、主に ACO のクラスから部品を集めた保証パッケージです。
+  出典: [CC:2022 Part 1 3.20 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  composition の保証について、あらかじめ決めた尺度の上の1点を表すものとされているです。
+
+登場の背景
+ CC:2022 の前書きは、変更の1つとして composition of assurance が入ったことを挙げているです。
+  出典: [CC:2022 Part 1 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ Part 5 の前書きは、Part 5 が CC v3.1 Revision 5 の Part 3 の関係する節をもとにしている、と書いているです。
+  出典: [CC:2022 Part 5 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  ACO や CAP が CC v3.1 の時代にどう書かれていたかは、この回では読んでいないです。
+ 評価済みの base component の上で dependent component を評価しても、部品どうしのやり取りの保証にはならないです。
+  出典: [CC:2022 Part 5 5.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  組み合わせたことで入り込む脆弱性も、それだけでは見られない、と書かれているです。
+  CAP は、このやり取りを見て、レベルが上がると部品の間のインタフェースのテストも求めるです。
+
+仕組み
+ ACO が扱うのは、別々に評価された2つの TOE を、層の形に組み合わせた TOE です。
+  出典: [CC:2022 Part 1 14.3.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  下は base TOE、上は dependent TOE で、2つの評価の結果を再利用し、やり取りを評価するです。
+ CAP は EAL と似た作りで、EAL は component TOE に、CAP は composed TOE にかかるです。
+  出典: [CC:2022 Part 5 5.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  ACO の部品を、component TOE の評価の augmentation に使ってはならない、とも書かれているです。
+ CAP は、CAP-A、CAP-B、CAP-C の3つで、上ほど保証が高いです。
+  出典: [CC:2022 Part 5 5.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  CAP-A は structurally composed、CAP-B は methodically composed です。
+  CAP-C は methodically composed, tested and reviewed です。
+ ACO のファミリは、ACO_COR、ACO_CTT、ACO_DEV、ACO_REL、ACO_VUL の5つです。
+  出典: [CC:2022 Part 5 Table 9 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  CAP-A は、ACO_COR.1 composition rationale と ACO_REL.1 basic reliance information を含むです。
+  出典: [CC:2022 Part 5 Table 10 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  CAP-C では、ACO_DEV.3 detailed evidence of design と ACO_VUL.3 になるです。
+  出典: [CC:2022 Part 5 Table 12 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  ACO のほかに、AGD、ALC_CMC と ALC_CMS、ASE の部品も入っているです。
+ CAP-A は、base component の開発者が関わらなくてもよく、dependent component の開発者の協力で進むです。
+  出典: [CC:2022 Part 5 5.4.1.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ composed TOE の基本の保証は EAL1 で得られ、EAL1 より上のレベルの代わりの道が CAP だとされているです。
+  出典: [CC:2022 Part 5 5.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  EAL1 は、component TOE にも composed TOE にもかけられる、と書かれているです。
+
+上限が Enhanced-Basic である理由
+ CAP が考える攻撃者は、Enhanced-Basic の attack potential までです。
+  出典: [CC:2022 Part 5 5.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  理由は、ACO_DEV で渡せる設計の情報に限りがあり、評価者の脆弱性分析の深さが制限されるからです。
+  composed TOE の保証は限られても、中の部品の保証はずっと高いことがある、とも書かれているです。
+ 評価者の脆弱性の見方は、CAP ごとに深くなるです。
+  CAP-A は composed TOE の vulnerability review です。
+  出典: [CC:2022 Part 5 5.4.1.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  CAP-B は Basic、CAP-C は Enhanced-Basic の攻撃者への耐性を示す分析です。
+  出典: [CC:2022 Part 5 5.4.2.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+  出典: [CC:2022 Part 5 5.4.3.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+似た概念との違い
+ composite evaluation は COMP の技法で、dependent component は単独で評価済みでなくてよいです。
+  出典: [CC:2022 Part 1 14.3.3.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  composite evaluation は、どの EAL でも、AVA_VAN.5 の High まで使えるです。
+  ACO は CAP によって Enhanced-basic までに限られる、と比べて書かれているです。
+ dependent TOE という語は composed TOE にだけ使い、composite product には使わないです。
+  出典: [CC:2022 Part 1 3.32 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  base component、base TOE、dependent component は、両方で使う語です。
+ multi-assurance evaluation は TOE の性質で、composed と composite は評価のプロセスだと書き分けられているです。
+  出典: [CC:2022 Part 1 14.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  composed evaluation は、やり取りする sub-TOE それぞれの保証レベルから、組み合わせた保証レベルを得るものとされているです。
+
+わからないこと
+ CAP の略の展開が、文書の中で揃っていないです。
+  Part 1 の 3.20 と Part 5 の 5.1 は composed assurance package です。
+  Part 1 の略語の節と Part 5 の 5.4 の題は composition assurance package です。
+  どちらが正しいのか、意味に違いがあるのかは、わからないです。
+ ACO の各部品の要件の本文は、Part 3 を読んでいないので、わからないです。
+ CAP で認証された製品が実際にどれくらいあるのかは、調べていないです。
+ ネットワーク型や埋め込み型の組み合わせを、CC がこの先どう扱うのかは、わからないです。
+
+出会った記事
+ [CC:2022 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+関連
+ [Common Criteria] [composite evaluation] [multi-assurance evaluation] [Evaluation Assurance Level]

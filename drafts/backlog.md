@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- composed evaluation(ACO、CAP)
-  - 残した日: 2026-12-10
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
-  - メモ: composite evaluation を掘ったときに、比べる相手として出てきたです(Part 1 3.20、3.22、14.3.2)。CAP のレベルが EAL と比べられない理由と、ACO の部品を Part 3 と Part 5 で確かめるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
