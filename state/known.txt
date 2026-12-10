@@ -107,6 +107,7 @@ SRP
 SSVC
 stateful hash-based signatures
 store now, decrypt later
+Strong Certificate Mapping
 test oracle
 TOCTOU
 TPM

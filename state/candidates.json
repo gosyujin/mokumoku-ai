@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:07:14.014Z",
+  "updatedAt": "2026-12-10T02:37:23.003Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？",
+      "url": "https://togetter.com/li/2780973",
+      "published": "2026-12-10T01:52:15.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-10T02:37:23.003Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "避けて通れない「AI教養」の本 未来とリスクが見える、部長お薦めの9冊",
+      "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
+      "published": "2026-12-04T07:34:59.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-10T02:37:23.003Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話 - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/10/100000",
+      "published": "2026-12-10T01:05:39.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T02:37:23.003Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-08T23:03:43.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-09T12:37:16.560Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CIAが米AI企業に中国のAI関連情報を提供か、中国が「深刻な懸念」",
-      "url": "https://www.afpbb.com/articles/-/3666567",
-      "published": "2026-12-09T09:48:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T12:37:16.560Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/daily-linux-261208",
-      "published": "2026-12-09T01:15:34.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T12:07:19.408Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェアスタジオ――ソフトウェアファクトリーの一歩先へ",
-      "url": "https://zenn.dev/nrs/articles/59993f1865031b",
-      "published": "2026-12-08T12:53:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T12:07:19.408Z",
       "offered": true
     }
   ]
