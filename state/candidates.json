@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:37:21.118Z",
+  "updatedAt": "2026-12-10T08:07:16.001Z",
   "items": [
     {
       "feed": "publickey",
@@ -80,6 +80,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
+      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+      "published": "2026-12-10T03:03:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T08:07:16.001Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+      "published": "2026-12-10T06:57:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T08:07:16.001Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開発環境から実行したバッチで本番DBを全消しした話 - Qiita",
+      "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0",
+      "published": "2026-12-09T03:54:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T08:07:16.001Z",
       "offered": true
     },
     {
@@ -559,36 +589,6 @@
       "url": "https://gigazine.net/news/20261209-claude-math-statements/",
       "published": "2026-12-09T11:03:23.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続けていたら最終的に怒鳴られた話",
-      "url": "https://togetter.com/li/2780695",
-      "published": "2026-12-09T13:02:51.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Donald Knuth, Near The End — LessWrong",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "published": "2026-12-08T22:23:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "UIアニメーションを心地よくするための匙加減 | click and magic",
-      "url": "https://clickandmagic.com/notes/the_art_of_ui_animation",
-      "published": "2026-12-08T11:50:10.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-12-09T22:07:18.863Z",
       "offered": true
     }
