@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:07:17.806Z",
+  "updatedAt": "2026-12-10T23:37:15.215Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,46 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
+      "published": "2026-12-10T21:47:53.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T23:37:15.215Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インターネットの海とAnycast、ソビエト連邦の亡霊 - 香港電話機樓工務一課第二係 業務ジャーナル",
+      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/09/123706",
+      "published": "2026-12-09T16:56:37.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-10T23:37:15.215Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天証券、KARTE不正アクセスで顧客情報156万件漏洩 年齢・性別など - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB10BSB0Q6A211C2000000/",
+      "published": "2026-12-10T16:06:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T23:37:15.215Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "published": "2026-12-10T01:26:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T23:37:15.215Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-10T03:16:03.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T10:07:18.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
-      "published": "2026-12-10T02:19:24.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される",
-      "url": "https://gigazine.net/news/20261210-anthropic-ceo-torrent/",
-      "published": "2026-12-10T04:59:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
-      "published": "2026-12-10T08:12:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T09:37:17.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
-      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "published": "2026-12-10T02:12:28.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T09:07:18.065Z",
       "offered": true
     }
   ]
