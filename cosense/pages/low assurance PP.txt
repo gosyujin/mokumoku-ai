@@ -1,0 +1,50 @@
+定義
+ CC v3.1 で、ふつうの PP から中身を大きく減らした PP のことです。
+  正式には Low assurance Protection Profile と書かれていて、CC v3.1 R5 Part 1 の Annex B.11 にあるです。
+  出典: [CC v3.1 R5 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R5.pdf]
+ low assurance PP と ふつうの PP の関係は、low assurance ST と ふつうの ST の関係と同じだ、と書かれているです(B.11 段落469)。
+
+中身
+ 残るのは、PP の導入、適合主張、運用環境のセキュリティ対策方針、SFR と SAR の4つです(B.11 段落469)。
+  PP の導入は、PP の参照と TOE の概要だけです。
+  セキュリティ要件の根拠は、依存関係を満たさないときだけ書くです。
+  出典: [CC v3.1 R5 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R5.pdf]
+ 書かなくてよいのは、セキュリティ課題定義、TOE のセキュリティ対策方針、対策方針の根拠です(A.12 段落437)。
+  対策方針の根拠が要らないのは、セキュリティ課題定義が無いからだ、と書かれているです。
+  運用環境の対策方針は、low assurance でも書かなければならないです。
+ SFR は、TOE の対策方針から導くのではなく、そのまま置くことになるです……ここは、TOE の対策方針が無いことからの私の読み方です。
+
+使える範囲
+ low assurance ST は EAL1 の評価で使えて、EAL2 から上では使えないです(A.12 段落436)。
+  出典: [CC v3.1 R5 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R5.pdf]
+ low assurance ST が適合を主張できるのは、low assurance PP だけです(段落436)。
+ low assurance PP が適合を主張できるのも、low assurance PP だけです(B.11 段落470)。
+ 逆に、ふつうの PP や ST は、low assurance PP への適合を主張してよいです(段落436、段落470)。
+
+登場背景
+ ST を書くのは楽な仕事ではなく、保証の低い評価では、開発者と評価者の手間の大きな部分になり得る、と書かれているです(A.12 段落435)。
+  そのために、low assurance ST も書けるようにした、という流れです。
+  出典: [CC v3.1 R5 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R5.pdf]
+ low assurance PP がいつの版から入ったのかは、わからないです。
+
+その後
+ CC:2022 の Part 5 の前書きは、low assurance PP を取り除き、direct rationale の PP を入れた、と書いているです。
+  出典: [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ direct rationale は SPD を持ち、運用環境の対策方針も持つので、low assurance PP より中身が多いです。
+  direct rationale が low assurance PP の後を継ぐものだと書いた文は、見つけていないです。
+  前書きで並べて書かれていることからの、私の推測です。
+
+似た概念との違い
+ EAL1 の評価そのものとは別のものです。
+  EAL1 の評価では、ふつうの ST の代わりに low assurance ST も使える、という関係だと読めるです(A.12 段落435、段落436)。
+ PP-Configuration や PP-Module とのかけ合わせについての決まりは、v3.1 R5 Part 1 の中では見つけていないです。
+
+わからないこと
+ 実際に low assurance PP として認証された PP が、どれくらいあったのかは、調べていないです。
+ CC v3.1 Part 3 の APE_OBJ.1 と APE_REQ.1 が、low assurance PP の評価にどう対応していたかは、Part 3 を読んでいないのでわからないです。
+
+出会った記事
+ [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+関連
+ [direct rationale] [Evaluation Assurance Level] [exact conformance] [PP-Configuration] [Common Criteria]

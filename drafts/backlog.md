@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- low assurance PP
-  - 残した日: 2026-12-10
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
-  - メモ: direct rationale を掘ったときに、CC:2022 で取り除かれた PP の型として前書きに出てきたです。CC v3.1 の本文でどう定められていたかと、direct rationale が後を継ぐものなのかを確かめるです。
 - composed evaluation(ACO、CAP)
   - 残した日: 2026-12-10
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
