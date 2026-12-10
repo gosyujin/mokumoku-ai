@@ -19,6 +19,38 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- machineKey
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: NemesIIS の記事で、更新を入れても変わらない鍵として出てきたです。何を守る鍵か、盗まれるとなぜコードの実行が続くのかを、Microsoft Learn で確かめるです。
+- cookieless セッション
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: NemesIIS の連鎖の2つ目で、パスとクエリの混同の元として出てきたです。攻撃の手順は書かず、仕組みだけを見るです。
+- WinSxS
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: Windows のフォルダで、何を置く場所なのかが分からなかったです。
+- CWE(Common Weakness Enumeration)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: NemesIIS が CWE-94 に分類されていたです。CVE や CVSS との役割の違いも一緒に見るです。
+- HTTP.sys
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: iis2bleed(CVE-2026-145705)の場所として出てきたです。IIS との関係を確かめるです。
+- Cobalt Strike
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: 侵入のあとのバックドアの例として、名前だけ出てきたです。MITRE ATT&CK の記載を当たるです。
+- Web シェル
+  - 残した日: 2026-12-11
+  - 出会った記事: https://www.jpcert.or.jp/at/2026/at260039.html
+  - メモ: 侵入のあとに置かれるものとして出てきたです。MITRE ATT&CK の記載を当たるです。
+- Mallox
+  - 残した日: 2026-12-11
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: Bitdefender が検知名として挙げたランサムウェアです。公的な機関の出典があるかを先に確かめるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
