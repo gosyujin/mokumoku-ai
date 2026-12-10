@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:07:19.611Z",
+  "updatedAt": "2026-12-10T13:37:17.564Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アラビックヤマトがスタンプに 押すだけでのり付け、紙のシワ抑制",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163530.html",
+      "published": "2026-12-10T03:50:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T13:37:17.564Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
+      "published": "2026-12-10T06:59:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T13:37:17.564Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "急増する bot に、AWS WAF でどう向き合ったか - Uzabase for Engineers",
+      "url": "https://tech.uzabase.com/entry/2026/12/10/134619",
+      "published": "2026-12-10T10:02:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T13:37:17.564Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-10T01:52:15.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "避けて通れない「AI教養」の本 未来とリスクが見える、部長お薦めの9冊",
-      "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
-      "published": "2026-12-04T07:34:59.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話 - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/10/100000",
-      "published": "2026-12-10T01:05:39.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T02:37:23.003Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【Hothotレビュー】 8インチ好きなら、iPad mini(A20 Pro)のOLEDと薄さに感動せざるを得ない",
-      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2163232.html",
-      "published": "2026-12-09T22:06:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T02:07:14.014Z",
       "offered": true
     }
   ]
