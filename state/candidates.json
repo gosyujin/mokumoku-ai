@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:07:11.653Z",
+  "updatedAt": "2026-12-10T04:37:23.340Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Omarchyにおまかせ！ 10年前の最軽量（920グラム）12インチMacBookをAIエージェントマシンとして甦らせる（CloseBox） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/09/5950.html",
+      "published": "2026-12-09T05:27:43.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-10T04:37:23.340Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる",
+      "url": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
+      "published": "2026-12-10T03:15:39.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-10T04:37:23.340Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始",
+      "url": "https://japan.cnet.com/article/35256107/",
+      "published": "2026-12-09T22:13:39.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T04:37:23.340Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-09T03:21:17.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-09T22:07:18.863Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026 年 Google 検索ランキングを発表",
-      "url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/",
-      "published": "2026-12-09T09:02:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T14:07:20.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトウェア幼年期の終り - keroxpのScrapbox",
-      "url": "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
-      "published": "2026-12-09T10:54:15.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-09T14:07:20.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "モスバーガー「note」好調 なぜ、AI時代に“手づくりの記事“にこだわるのか",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
-      "published": "2026-12-09T01:02:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-09T14:07:20.903Z",
       "offered": true
     }
   ]

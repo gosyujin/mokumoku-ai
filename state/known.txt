@@ -36,6 +36,7 @@ Elicitation
 environment (GitHub Actions)
 ESC1
 Evaluation Assurance Level
+exact conformance
 Executive Order 14412
 FIPS 140
 FIPS 199
