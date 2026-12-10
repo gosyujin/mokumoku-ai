@@ -19,14 +19,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- PP-Configuration / PP-Module
-  - 残した日: 2026-12-10
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
-  - メモ: exact conformance を掘ったときに、PP を積み重ねるための仕組みとして出てきたです。PP-Module Base と allowed-with statement も一緒に見るです。CC:2022 Part 1 の 11 章にあるです。
 - multi-assurance evaluation
   - 残した日: 2026-12-10
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
-  - メモ: exact conformance を掘ったときに、CC:2022 の前書きで、新しく入った変更の1つとして挙げられていたです。sub-TSF ごとに保証を変える話のようですが、まだ読んでいないです。
+  - メモ: exact conformance を掘ったときに、CC:2022 の前書きで、新しく入った変更の1つとして挙げられていたです。sub-TSF ごとに保証を変える話のようですが、まだ読んでいないです。2026-12-10 15時に PP-Configuration を掘ったとき、PP-Configuration にも single-assurance と multi-assurance の型がある(Part 1 11.1、11.3.1)と分かったです。
 - direct rationale
   - 残した日: 2026-12-10
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf

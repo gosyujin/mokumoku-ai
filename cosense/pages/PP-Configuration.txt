@@ -1,0 +1,67 @@
+定義
+ PP-Configuration は、Common Criteria で、1つの PP に、ほかの PP や PP-Module を組み合わせた要件の束です。
+  出典: [CC:2022 Part 1 3.69 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 少なくとも1つの PP と、空でない PP や PP-Module の集まりを持つ、と定義されているです。
+  出典: [CC:2022 Part 1 3.69 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Module は、1つ以上の base PP を補う、実装に依らない安全の必要の記述です。
+  出典: [CC:2022 Part 1 3.71 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Module が土台として指定する PP や PP-Module の集まりを、PP-Module Base と呼ぶです。
+  出典: [CC:2022 Part 1 3.72 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  土台をたどると、最後は PP だけを土台に持つ PP-Module に行き着く、と書かれているです。
+ PP-Configuration に入る PP や PP-Module は、PP-Configuration component と呼ばれるです。
+  出典: [CC:2022 Part 1 3.70 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+なぜ PP-Module があるか
+ PP-Module は、ある TOE の種類のすべての製品に一律には求められない機能を扱うためのものです。
+  出典: [CC:2022 Part 1 11.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 例として、生体認証、Bluetooth、WLAN クライアントが挙げられているです。
+  出典: [CC:2022 Part 1 11.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ Bluetooth と WLAN クライアントの PP-Module を、OS の PP か携帯端末の PP と組み合わせると、PP-Configuration が6通りできる例が載っているです。
+  出典: [CC:2022 Part 1 6.3.3.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 機能ごとに部品を分けておけば、PP を組み合わせの数だけ書かずに済む、という狙いだと読めるですが、ここは私の推測です。
+
+仕組み
+ PP-Module は PP-Configuration の中でだけ使われ、PP や ST が PP-Module に直接適合を主張することはできないです。
+  出典: [CC:2022 Part 1 11.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ > The evaluation of a PP-Module alone is meaningless.
+  出典: [CC:2022 Part 1 11.2.3.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Module は、少なくとも1つの PP-Module Base と一緒に、PP-Configuration の一部として評価されるです。
+  出典: [CC:2022 Part 1 11.2.3.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  PP-Module は空でない SFR の集まりを定め、土台との一貫性の根拠を書かなければならないです。
+ PP-Module は単独では評価されず、PP-Configuration を評価するときに ACE クラスで評価されるです。
+  出典: [CC:2022 Part 1 13.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 土台の書き方は、B1 AND … Bn の組か、S1 OR … Sk の選択肢として書くです。
+  出典: [CC:2022 Part 1 C.2.2.2.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Configuration は、1つの PP と、少なくとも1つのほかの部品を持ち、PP-Module Base も含めなければならないです。
+  出典: [CC:2022 Part 1 11.3.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Configuration そのものは何も足さず、部品の SPD、目的、SFR を参照でそのまま持つです。
+  出典: [CC:2022 Part 1 11.3.2.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  PP-Configuration が、別の PP-Configuration への適合を主張することはできないです。
+ ST が適合を主張できる PP-Configuration は、ちょうど1つです。
+  出典: [CC:2022 Part 1 12.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+exact conformance との関係
+ exact conformance の PP は、一緒に使ってよい PP と PP-Module を allowed-with statement で挙げるです。
+  出典: [CC:2022 Part 1 10.8.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  部品どうしは互いに相手を挙げていなければならず、PP-Module は自分の土台を挙げる必要がないです。
+  出典: [CC:2022 Part 1 C.3.6.5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ exact の PP は足し算ができないので、積み重ねたいときの道として PP-Configuration がある、と読めるです。
+  出典: [CC:2022 Part 1 10.10.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+似た概念との違い
+ PP は単独で評価でき、ST が直接適合を主張できるですが、PP-Module はどちらもできないです。
+  出典: [CC:2022 Part 1 11.2.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ PP-Configuration には、保証が1つの single-assurance と、部品ごとに保証が違う multi-assurance の2つの型があるです。
+  出典: [CC:2022 Part 1 11.3.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+わからないこと
+ CC:2022 の前書きは exact conformance や multi-assurance を新しい点に挙げているですが、PP-Module を新しいとは書いていないです。
+  出典: [CC:2022 Part 1 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  PP-Module が CC v3.1 の時代に CCDB の addenda などで先に出ていたのかは、確かめていないのでわからないです。
+ 実際の認証で、どの PP-Module がよく使われているのかは、この回では調べていなくてわからないです。
+
+出会った記事
+ [CC:2022 Part 1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+関連
+ [Common Criteria] [exact conformance] [collaborative Protection Profile] [Evaluation Assurance Level]
