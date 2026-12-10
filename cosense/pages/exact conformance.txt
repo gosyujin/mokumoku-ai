@@ -1,0 +1,97 @@
+定義
+ exact conformance は、Common Criteria で、ST が PP に適合すると主張するときの型の1つです。
+  出典: [CC:2022 Part 1 3.46 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ST の要件がすべて、PP か PP-Configuration だけから取られている、という上下の関係として定義されているです。
+  出典: [CC:2022 Part 1 3.46 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 略語は EC で、日本語にすると「正確適合」くらいの意味だと思うですが、訳語は確かめていないです。
+ 適合の型は exact、strict、demonstrable の3つで、どれを求めるかは PP の側が conformance statement で決めるです。
+  出典: [CC:2022 Part 1 6.3.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ST は、1つ以上の PP か、1つだけの PP-Configuration に対して、exact conformance を主張できるです。
+  出典: [CC:2022 Part 1 3.46 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+登場背景
+ CC v3.1 には strict と demonstrable の2つしか無く、exact conformance は CCDB の addenda で後から足されたです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ addenda の最初の版は2017年5月で、2021年9月30日に v2.0 になり、技術の編集は NIAP が受け持ったと書かれているです。
+  出典: [CCDB-013 v2.0 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ きっかけは、改定された CCRA が cPP を、調達する側が安全の必要を示す仕組みとして入れたことだと書かれているです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ CCRA の annex K.3 は、cPP に適合する認証が、cPP と Supporting Document の保証要件だけを扱うことを求めているです。
+  同じく、機能要件も cPP で定められたものだけを書くことを求めている、と addenda は言い換えているです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ この求めに応える型として、strict と demonstrable に exact conformance が足されたです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ CC:2022 は、addenda だった exact conformance を、規格の本文に取り込んだです。
+  出典: [CC:2022 Part 1 Foreword https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+仕組み
+ exact conformance の ST は、PP の脅威、前提、方針、目的を、過不足なくそのまま持つです。
+  出典: [CC:2022 Part 1 12.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ ST の書き手は、PP に無い要件や、階層が上の要件を足してはいけないです。
+  出典: [CC:2022 Part 1 12.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  PP の SFR を繰り返したり、絞り込んだりすることは、許されているです。
+ PP が optional とした SFR は、入れても入れなくてもよいです。
+  出典: [CC:2022 Part 1 12.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  addenda は optional を、書き手が選べる elective と、機能があれば必ず入れる conditional に分けているです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ selection-based の SFR は、もとになる選択肢を選んだときだけ入れ、選ばなければ入れないです。
+  出典: [CC:2022 Part 1 12.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ optional と selection-based は、足せない型の中で、PP の書き手が認めた幅だけを残す仕掛けだと読めるです。
+  出典: [CCDB-013 v2.0 2.26 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ exact conformance を求める PP は、ほかの PP への適合を主張できないです。
+  出典: [CC:2022 Part 1 10.8.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  exact に適合する PP は元の PP と同じものになってしまう、というのが addenda の説明です。
+  出典: [CCDB-013 v2.0 2.28 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ PP を積み重ねたいときは、PP-Module と PP-Configuration を使うです。
+  出典: [CC:2022 Part 1 10.10.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ exact の PP は allowed-with statement で、一緒に主張してよい PP と PP-Module を名指しするです。
+  出典: [CC:2022 Part 1 10.8.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  名指しされた側も exact で、互いに相手を挙げていなければならないです。
+ exact の部品と、strict や demonstrable の部品は、1つの PP-Configuration や ST の中で混ぜられないです。
+  出典: [CC:2022 Part 1 11.3.2.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+EAL を上乗せできない理由
+ exact conformance を主張する ST は、どのパッケージへの適合も主張できないです。
+  出典: [CC:2022 Part 1 12.2 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  PP 自身が主張しているパッケージも、ST の側では主張しないと書かれているです。
+ EAL は保証要件のパッケージで、上乗せは EAL に保証の部品を足すか、上の部品に替えることです。
+  出典: [CC:2022 Part 5 4.3 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+ exact では SAR も PP が決めたものだけなので、足すことになる上乗せは成り立たないです。
+  出典: [CC:2022 Part 1 10.8.1 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ > An EAL cannot be augmented if it is included in an ST that claims exact conformance to a PP.
+  出典: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
+ PP-Configuration の段でも、exact の型では SAR の上乗せは許されないです。
+  出典: [CC:2022 Part 1 11.3.2.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+ 理由をひとことで言うと、機能と保証の両方を PP の書き手が握る型だから、だと読めるです。
+  出典: [CC:2022 Part 1 Annex E.4 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+
+似た概念との違い
+ strict conformance は、PP の要件がすべて ST にあればよく、ST はそれより多くを持ってよいです。
+  出典: [CC:2022 Part 1 3.86 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  SFR や SAR を足すことも、階層が上のものに替えることもできるです。
+ demonstrable conformance は、PP と同じか、より厳しい解き方であることを、根拠を書いて示す型です。
+  出典: [CC:2022 Part 1 3.29 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf]
+  ST の書き方は PP と違っていてもよいです。
+ 並べると、demonstrable は同等以上、strict は PP 以上、exact は PP ちょうど、という違いです。
+ exact は、strict や demonstrable に取って代わるものではなく、3つとも有効な型のままです。
+  出典: [CCDB-013 v2.0 1.1 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+
+使われる場面
+ addenda は、技術の集まりが要件と確かめ方には合意したが、PP に無い機能の扱いには合意していない場面を挙げているです。
+  出典: [CCDB-013 v2.0 2.28 https://www.commoncriteriaportal.org/files/ccfiles/CCDB-013-v2.0-2021-Sep-30-Final-CCaddenda-Exact_Conformance.pdf]
+ iTC が cPP を作るときの事情に重なって見えるですが、ここは私の推測です。
+ 米国の PP の雛形の説明には、ST はこの PP に exact conformance を主張しなければならない、という文があるです。
+  出典: [commoncriteria/pp-template wiki Conformance Claims 2024 https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024]
+
+わからないこと
+ CCRA の annex K.3 の本文は、この回では自分で読んでいなくて、addenda の言い換えに頼っているです。
+ いまポータルに載っている cPP が、どれも exact conformance を求めているのかは、確かめていないのでわからないです。
+ 2017年5月の addenda が v0.5 なのか V1.0 なのかは、v2.0 の前書きと改訂の記録で書き方が違っていて、わからないです。
+ exact にすると評価の費用や期間がどれだけ変わるのかは、読んだ文書には書かれていなくて、わからないです。
+ ISO/IEC TR 22216 に変更の説明があるようですが、読んでいないです。
+
+出会った記事
+ [CC:2022 Part 5 https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf]
+
+関連
+ [Common Criteria] [collaborative Protection Profile] [Evaluation Assurance Level] [ALC_FLR] [ALC_TDA] [NIAP]

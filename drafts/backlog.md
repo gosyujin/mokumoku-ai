@@ -19,14 +19,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- exact conformance
-  - 残した日: 2026-12-09
-  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
-  - メモ: Evaluation Assurance Level を掘ったときに、PP への exact conformance を主張する ST では EAL を上乗せできない、として出てきたです。CC:2022 の前書きでは、評価が主張の範囲を越えることを禁じる考え方と書かれていたです。cPP とのつながりも見るです。定義は CC:2022 Part 1 にあるはずです。
 - ALC_TAT
   - 残した日: 2026-12-09
   - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART3R1.pdf
   - メモ: ALC_TDA を掘ったときに、関係が深い family(開発ツールと技法)として出てきたです。ALC_TDA.3 はこれの .1 に依存するです。
+- PP-Configuration / PP-Module
+  - 残した日: 2026-12-10
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
+  - メモ: exact conformance を掘ったときに、PP を積み重ねるための仕組みとして出てきたです。PP-Module Base と allowed-with statement も一緒に見るです。CC:2022 Part 1 の 11 章にあるです。
+- multi-assurance evaluation
+  - 残した日: 2026-12-10
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART1R1.pdf
+  - メモ: exact conformance を掘ったときに、CC:2022 の前書きで、新しく入った変更の1つとして挙げられていたです。sub-TSF ごとに保証を変える話のようですが、まだ読んでいないです。
+- direct rationale
+  - 残した日: 2026-12-10
+  - 出会った記事: https://www.commoncriteriaportal.org/files/ccfiles/CC2022PART5R1.pdf
+  - メモ: exact conformance を掘ったときに、CC:2022 で low assurance PP の代わりに入った PP と ST の形として出てきたです。Part 5 の PPA-DR と STA-DR も一緒に見るです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
