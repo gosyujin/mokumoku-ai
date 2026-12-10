@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:37:18.040Z",
+  "updatedAt": "2026-12-10T23:07:17.806Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
+      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
+      "published": "2026-12-10T11:58:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-10T23:07:17.806Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "富裕層の申告漏れ、初の1000億円超 AI分析浸透し10年で2倍超 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUD07AED0X01C26A2000000/",
+      "published": "2026-12-10T11:31:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-10T23:07:17.806Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2163601.html",
+      "published": "2026-12-10T08:52:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-10T23:07:17.806Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「目標未達なら交代」と告げられたAI同士が循環取引、市場価格の約60倍で取引して売上を水増し あずさ監査法人とSakana AIが実験 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/10/5968.html",
+      "published": "2026-12-10T08:31:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-10T23:07:17.806Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会",
       "url": "https://www.zenginkyo.or.jp/news/2026/n121001/",
       "published": "2026-12-10T13:41:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T22:37:18.040Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-10T02:12:28.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T09:07:18.065Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What’s a “software factory” anyway?",
-      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-      "published": "2026-12-09T11:26:49.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T09:07:18.065Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ウェブサイト閉鎖のお知らせ| 関西大学デジタルアーカイブ",
-      "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/news/20261207",
-      "published": "2026-12-10T00:29:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T08:37:21.735Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
-      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
-      "published": "2026-12-10T03:03:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T08:07:16.001Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
-      "published": "2026-12-10T06:57:20.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T08:07:16.001Z",
       "offered": true
     }
   ]
