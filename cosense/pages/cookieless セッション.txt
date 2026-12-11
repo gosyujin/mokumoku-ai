@@ -1,0 +1,68 @@
+定義
+ ASP.NET で、セッションの ID を Cookie ではなく URL に入れて受け渡す仕組みです。
+  既定では、ID は Cookie で送られ、設定を変えると URL に入るです。
+  出典: [ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/ms178581%28v=vs.140%29]
+ ID は、アプリケーション名の次のパスの位置に、(S(...)) の形で埋め込まれるです。
+  例として、https://www.example.com/(S(lit3py55t21z5v55vlm25s55))/orderform.aspx の形が載っているです。
+  この位置なのは、SessionStateModule が動く前に、アプリケーション名を決められるようにするためだと書かれているです。
+  出典: [ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/ms178581%28v=vs.140%29]
+
+設定
+ web.config の sessionState 要素の cookieless 属性で選ぶです。
+  値は true、false、AutoDetect、UseCookies、UseUri、UseDeviceProfile で、既定は UseCookies です。
+  出典: [sessionState Element https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/h6bb9cz9%28v=vs.100%29]
+ 値の型は HttpCookieMode という列挙で、.NET Framework 4.8.1 まで載っているです。
+  UseUri は、ブラウザーが Cookie を使えるかどうかに関係なく、ID を URL に入れるです。
+  AutoDetect と UseDeviceProfile は、ブラウザーが Cookie を使えるかを見て、使えなければ URL に入れるです。
+  この列挙は、セッションだけでなく、cookieless の認証を持つ機能のすべてで使われると書かれているです。
+  出典: [HttpCookieMode Enum https://learn.microsoft.com/en-us/dotnet/api/system.web.httpcookiemode]
+ ID と forms 認証のチケットなどを合わせて URL の長さの上限を超えると、400 Bad Request になるです。
+  出典: [sessionState Element https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/h6bb9cz9%28v=vs.100%29]
+
+仕組み
+ 2005年5月の Dino Esposito さんの記事では、2つの部品で動くと説明されているです。
+  最初のリクエストで、SessionStateModule が新しい ID を作り、URL に入れて 302 でリダイレクトするです。
+  次のリクエストからは、IIS の ISAPI フィルター aspnet_filter.dll が、ASP.NET より先に URL を見るです。
+  括弧の中の ID を取り出して AspFilterSessionId というヘッダーに写し、URL を元の形に書き戻すです。
+  出典: [Cookieless ASP.NET https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29]
+ ASP.NET は、ページの中のアプリケーション相対のリンクに、ID を埋め込んで返すです。
+  絶対パスのリンクは書き換えられないので、そこを踏むと新しいセッションになるです。
+  出典: [ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/ms178581%28v=vs.140%29]
+ つまり、URL のパスの一部が、リソースの場所ではなく、取り除かれる値として扱われるです。
+  NemesIIS の記事で「パスの混同」の元として挙げられていたのは、この性質だと思うです……ここは私の推測です。
+
+登場背景
+ Cookie を無効にしているブラウザーでも、セッションを使えるようにするためだと書かれているです。
+  ASP.NET 2.0 からは、forms 認証も cookieless で動かせるようになったです。
+  出典: [Cookieless ASP.NET https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29]
+
+危うさ
+ ID がアドレス欄に見えるので、URL を渡すだけでセッションが乗っ取られやすいです。
+  Esposito さんは、cookieless で安全になると考えるのは大きな間違いだ、と書いているです。
+  出典: [Cookieless ASP.NET https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29]
+ ID の入ったリンクが、検索エンジンやメールで広まると、何人かでセッションを共有してしまうことがあるです。
+  regenerateExpiredSessionId を true にすると、期限の切れた ID で来たリクエストに、新しい ID を出し直すです。
+  そのとき POST のデータは、リダイレクトのために失われるです。
+  ログアウトで Abandon を呼ぶことも勧められているです。
+  出典: [ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/ms178581%28v=vs.140%29]
+ ASP.NET AJAX のクライアントのライブラリは、URL に入れる形に対応していないので、AJAX のサイトでは UseCookies だけを使うよう書かれているです。
+  出典: [sessionState Element https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/h6bb9cz9%28v=vs.100%29]
+
+資料の食い違い
+ HttpCookieMode の説明は、ID を「query string」に入れると書いているです。
+  実際の例では、ID はクエリではなくパスの中にあるです。
+  どちらが正しいかではなく、説明の言葉が古いままなのかもしれないです。ここは私の推測です。
+ regenerateExpiredSessionId の既定は、sessionState 要素の説明では true です。
+  Session State Overview では、既定では期限の切れた ID が使い回され、true にすると出し直す、と読める書き方です。
+  どちらが今の既定なのかは、わからないです。
+
+似た概念との違い
+ Cookie を使うセッションとは、ID を運ぶ場所だけが違い、ID を平文で送ることは同じだと書かれているです。
+  出典: [ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/ms178581%28v=vs.140%29]
+ ASP.NET Core に同じ仕組みがあるかは、出典を当たっていないので、まだ分からないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+
+関連
+ [machineKey]

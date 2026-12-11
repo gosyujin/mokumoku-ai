@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- cookieless セッション
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: NemesIIS の連鎖の2つ目で、パスとクエリの混同の元として出てきたです。攻撃の手順は書かず、仕組みだけを見るです。
 - WinSxS
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -51,6 +47,10 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
   - メモ: machineKey を掘ったときに、鍵が守る相手として出てきたです。なぜ中身を戻すとコードが動くのか(逆シリアル化)を、Microsoft Learn で確かめるです。
+- ISAPI フィルター
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29
+  - メモ: cookieless セッションを掘ったときに、aspnet_filter.dll が ASP.NET より先に URL を書き戻す部品として出てきたです。HTTP モジュールとの違いと、今の IIS でも使われているかを確かめるです。HTTP.sys と一緒に見るとよいです。
 - Godzilla(侵入後のフレームワーク)
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
