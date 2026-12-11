@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:07:17.519Z",
+  "updatedAt": "2026-12-11T11:37:17.189Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,66 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "published": "2026-12-11T10:17:59.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "E2891 – NDLOCR-Liteの公開とその背景",
+      "url": "https://current.ndl.go.jp/e2891",
+      "published": "2026-06-25T06:50:57.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国製AI、世界トップ10から姿消す―米勢が中国勢のコスト優位も崩す | 財経新聞",
+      "url": "https://www.zaikei.co.jp/article/20261211/881796.html",
+      "published": "2026-12-11T04:23:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
+      "url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
+      "published": "2026-12-11T09:12:23.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AEL: The Agentic Engineering Language",
+      "url": "https://ael.sh/",
+      "published": "2026-12-11T10:32:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day11/entry",
+      "published": "2026-12-10T23:04:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T11:37:17.189Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -532,66 +592,6 @@
       "published": "2026-12-11T01:14:45.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T03:07:16.326Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「依頼される」から「湧き上がる」技術広報へ",
-      "url": "https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr",
-      "published": "2026-12-10T11:35:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T03:07:16.326Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散|セキュリティニュースのセキュリティ対策Lab",
-      "url": "https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/",
-      "published": "2026-12-10T01:15:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T03:07:16.326Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者も影響か",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
-      "published": "2026-12-10T23:07:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T02:37:15.454Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHubで受け取るはずの寄付金が全額手数料として徴収されていたことが判明",
-      "url": "https://gigazine.net/news/20261211-github-sponsors-donation-fee/",
-      "published": "2026-12-11T01:00:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T02:07:17.145Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが作ったPR、レビューする人は何を見てマージするのか：認知コストを下げるSAST対応の設計 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261211",
-      "published": "2026-12-11T00:06:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T02:07:17.145Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コーディングを丸投げし続けるために",
-      "url": "https://speakerdeck.com/fujiwara3/findy-thanksgiving-2026",
-      "published": "2026-12-10T11:55:19.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T02:07:17.145Z",
       "offered": true
     }
   ]

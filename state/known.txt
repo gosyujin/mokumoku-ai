@@ -62,6 +62,7 @@ HTTP.sys
 IDOR
 IND-CCA2
 IoC
+ISAPI フィルター
 JPKI
 JWA
 JWK
