@@ -15,6 +15,7 @@ CIRG
 claude -p
 CNSSP 11
 CNSSP 15
+Cobalt Strike
 collaborative Protection Profile
 Commercial National Security Algorithm Suite 2.0
 Common Criteria
