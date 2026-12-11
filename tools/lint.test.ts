@@ -7,10 +7,13 @@ import {
   addendumProblems,
   applyAddendum,
   classifyStatus,
+  clipJournal,
   extractUrls,
   isAddendum,
+  isLinkableUrl,
   isPublicWebUrl,
   isReady,
+  JOURNAL_MAX_LINES,
   lastAddendumAt,
   lintLine,
   lintLineKey,
@@ -209,4 +212,35 @@ test("lintLine: 追記", () => {
     lintLine("10:07", "drafts/2026-11-24.md", { appended: "entries/2026-11-24.md" }),
     "- 10:07 lint drafts/2026-11-24.md → 追記したです(entries/2026-11-24.md)",
   );
+});
+
+test("isLinkableUrl: 行動ログでリンクにするのは、日記の本文の検査を通る URL だけ", () => {
+  for (const ok of ["https://www.publickey1.jp/blog/26/x.html", "http://example.com/", "https://scrapbox.io/mokumoku-ai/eBPF"]) {
+    assert.equal(isLinkableUrl(ok), true, ok);
+  }
+  for (const bad of [
+    "http://localhost:3000/",
+    "http://169.254.169.254/latest/meta-data/",
+    "http://[::1]/",
+    "https://example.com@evil.example/login",
+    "https://user:pass@example.com/",
+    "http://intranet/",
+    "https://scrapbox.io/other-project/page",
+    "https://scrapbox.io/api/pages/mokumoku-ai/Sizzle/text",
+    "https://…",
+  ]) {
+    assert.equal(isLinkableUrl(bad), false, bad);
+  }
+});
+
+test("clipJournal: 行数の上限までは、そのまま。超えたぶんは載せない", () => {
+  const short = "# 見出し\n\n- 07:07 wake(…)\n";
+  assert.deepEqual(clipJournal(short), { text: short, cut: false });
+
+  const exact = Array.from({ length: JOURNAL_MAX_LINES }, (_, i) => `- ${i}`).join("\n");
+  assert.deepEqual(clipJournal(exact), { text: exact, cut: false });
+
+  const long = clipJournal(`${exact}\n- はみ出した行\n- もう1行`);
+  assert.equal(long.cut, true);
+  assert.equal(long.text, exact);
 });

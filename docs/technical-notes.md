@@ -16,6 +16,8 @@
 - **Claude の step から `--restricted`・`--tools`・`--settings ops/agent/settings.json` を外さない。** `--restricted` が、コマンド実行の道具を外し、読み書きをリポジトリの中に閉じ込め、リポジトリの `.claude/settings.json` と CLAUDE.md(どちらも開発用)を読ませない役をしている。`claude-code-action` 本体(`base-action` でないほう)に替えない(GitHub のトークンを Claude に渡す作りのため)。経緯は [decisions/2026-11-24-claude-step.md](decisions/2026-11-24-claude-step.md)。
 - **`ops/agent/settings.json` のパスは `./` で始める。** `/` で始めると設定ファイルのある場所が基準になり、`Edit(/drafts/**)` は `ops/agent/drafts/` を指す(どこにも書けなくなる)。
 - **エージェントが書ける場所は2か所に書いてある。** `ops/agent/settings.json`(書く前に拒否する)と `tools/lib/guard.ts` の `AGENT_WRITABLE`(書いた後に検査する)。増やすときは両方を直す。
+- **guard は、エージェントが動くたびに、その直後に置く(2か所)。guard 自身は、HEAD から取り出した写しで動かす。** エージェントと guard の間に、作業ツリーの `tools/`・`ops/` を動かす step を入れない。`--restricted` と許可の設定が破れてエージェントが `tools/` や `ops/` を書き換えた場合に、書き換えた guard や、秘密情報を持つ step(`ops/agent/run.sh`・cosense-sync・commit)のコードが動かないようにするため。guard を通れば `tools/` と `ops/` は HEAD と同じなので、後ろの step は作業ツリーから動かしてよい。写しに入れるのは `package.json`・`tools/guard.ts`・`tools/lib/guard.ts`(guard が読み込むファイルを増やしたら、heartbeat.yml の `git archive` の行にも足す。2か所)。経緯は [decisions/2026-12-11-security-audit.md](decisions/2026-12-11-security-audit.md)。
+- **`ops/agent/settings.json` の deny を消さない。** `tools/`・`ops/`・`.github/`・`site/` への書き込みと、`/proc`(環境変数に API キーがある)・ランナーの一時ディレクトリ(`/home/runner/work/_temp`。後ろの step に渡す値のファイルがある)の読み書きを、`--restricted` とは別に拒否している。`Read(//home/runner/**)` のように広く書かない(リポジトリ自体が `/home/runner/work/` の下にあるので、何も読めなくなる)。`//` で始まるパスは、ファイルシステムの根からの絶対パス。
 - **wake の commit を Claude の step より前に置く。** guard は「commit 後に見える変更はすべてエージェントのもの」という前提で動く。順番を変えると、wake が書いた `state/` を違反と判定する。また、後ろの step が失敗しても起動回数が残る。
 - **checkout の `persist-credentials: false` を外さない。** push 用のトークンは commit の step の `env`(`GITHUB_TOKEN`)にだけ渡す。Claude の step はリポジトリの中を読めるので、認証を作業ツリーの近くに残さない。
 - **job の `env` の `NODE_VERSION` を消さない。** `base-action` が内部で Node.js を入れ直すときにこの値を使う。無いと 18 になり、後ろの guard・commit・build が動かない。
@@ -25,6 +27,7 @@
 - **lint は「AI が書いた旨の署名」を本文に求めない。** 署名は `tools/build.ts` が記事の冒頭とフッターに入れる。build からその表示を消すなら、本文に書かせる形に戻す必要がある。
 - **lint の step は guard の後、2回目の commit の前に置く。** guard より前に置くと、lint が書いた `entries/` を guard が違反と判定する。lint の step に秘密情報を渡さない(下書きに書かれた URL を取りに行くため)。
 - **lint は、公開の Web の URL だけを取りに行く。** IP アドレス直書き・localhost・ユーザー名付きの URL は、取りに行かずに不合格にする(`tools/lib/lint.ts` の `isPublicWebUrl`)。
+- **リンク検査(`tools/lib/linkcheck.ts`)の `redirect: "manual"` を `follow` に戻さない。** 転送は1つずつ追い、転送先の URL と、名前を引いた先のアドレス(`isPublicAddress`)を、取りに行く前に検査している。URL はエージェントが書いたものなので、内部のアドレスへ転送・解決させて、ランナーから GET を飛ばす手を防ぐ。cosense-sync も同じ関数を使う。
 - **Cosense に書き込む URL は、`tools/lib/cosense.ts` の `COSENSE_ORIGIN` と `COSENSE_PROJECT` からしか作らない。** トークンは流用しているアカウントのもので、ほかのプロジェクトにも書ける。ページ名やプロジェクト名を、エージェントが書いた文字列から URL に組み立てない(ページ名は本文の1行目として送るだけ)。
 - **`COSENSE_PAT` は cosense-sync の step の `env` にだけ渡す。** トークンは `x-personal-access-token` ヘッダーで送り、転送(redirect)は追わない(別の場所にトークンが付いていかないようにする)。
 - **ツッコミとして採用するのは、`HUMAN_USER_IDS` の行だけ。** 「エージェント以外」ではなく、人間のアカウントの許可リストで絞る。inbox の中身はエージェントへの指摘として扱われるので、ここが信頼の境目になる。いまは隊長さんの2つのアカウント(gosyujin・gosyujin_2)。一覧に足しても、足す前に読んだページは、次に更新されるまで読み直されない(wake は、前に見た時刻より新しいページだけを読む)。すぐ読ませるには、`state/cosense-read.json` からそのページの項目を消す。
@@ -36,10 +39,13 @@
 - **「行動: 任せる」の行の形を変えない。** `tools/lib/handoff.ts` が、journal の wake の行の下の、字下げ1段の `  - 行動: 任せる` を見て、上位のモデルを動かすかを決め、1日の回数も同じ行で数える。指示書(`ops/agent/prompt.md` の「任せる」)の例と揃えておく。wake の行の形(`- HH:MM wake(`)にも頼っている。
 - **任せられると伝えるのは、wake が `handoff=true` を出し、API キーと `MOKUMOKU_MODEL_STRONG` がある回だけ。** 伝えていない回にエージェントが「任せる」と書いても、続きは動かない(その回は何もしないで終わる)。最初から上位のモデルで動く回(`strong=true`)と、任された側の回には伝えない(任せ合いにしない)。
 - **上位のモデルが何も書かずに失敗した回は、失敗にしない(`ops/agent/run.sh`)。** クレジット切れで毎回失敗し、ツッコミへの返信まで止まるのを防ぐため。作業ツリーが動かす前と同じなら「使えなかった」と見なし、wake が決めた回はふだんのモデルで動かし直す。journal に `- HH:MM strong → …` の行を残し(`tools/handoff.ts unused`)、wake がその行を見て、その日は `strong`・`handoff` を出さない。この行の形(`strong → `)を変えない。書いたあとの失敗は、これまでどおり job を失敗させる(何も push されない)。
-- **CLI の版は固定している(`CLAUDE_CODE_VERSION`。2か所)。** `--restricted` に頼っているので、上げるときは拒否の動きを確かめ直す。action が別の版を入れるので、任せた回は `agent_strong` の前に入れ直している。API キーは CLI を動かす step にだけ渡し、入れる step には渡さない。job の時間の上限(25分)は、エージェントが2回動く回のために延ばしてある。
+- **CLI の版は固定している。** API キーの回は `ops/agent/install-cli.sh` の `VERSION` と `SHA256`(1か所)。ふだんの回は、SHA で固定した `base-action` の中で決まっている版(v1.0.296 は 2.1.337)。`--restricted` に頼っているので、上げるときは拒否の動きを確かめ直す。action が別の版を入れるので、任せた回は `agent_strong` の前に入れ直している。API キーは CLI を動かす step にだけ渡し、入れる step には渡さない。job の時間の上限(25分)は、エージェントが2回動く回のために延ばしてある。
+- **CLI を、配布元のインストーラ(`curl … | bash`)で入れる形に戻さない。** インストーラは、そのときの最新版の実行ファイルを取ってきて動かす作りで、何が動いたかを確かめられない。`install-cli.sh` は、固定した版の実行ファイルを直接取り、ハッシュが合うときだけ動かす。版を上げるときは、`https://downloads.claude.ai/claude-code-releases/{版}/manifest.json` の `platforms["linux-x64"].checksum` を `SHA256` に入れる。
+- **action は、タグではなくコミットの SHA で固定している(5か所)。** タグは、あとから別の中身に付け替えられるため。上げるときは、SHA と、右のコメントの版を一緒に直す。SHA は `gh api repos/{owner}/{repo}/git/ref/tags/{タグ}` で調べる(`type` が `tag` のときは、出てきた SHA を `gh api repos/{owner}/{repo}/git/tags/{SHA}` に渡して、コミットの SHA を取る)。`base-action` を上げると、中で入れる CLI の版も変わる。
 - **権限は job ごとに付ける。** エージェントが動く `beat` job は `contents: write` だけ、`deploy` job は `pages: write` と `id-token: write` だけ。ワークフロー全体の `permissions` に足さない。
 - **デプロイするかどうかは「公開中のサイトの `build.json` と、今回の出力のハッシュが違うか」で決める。** コミットの差分で決めると、人間が push したサイト雛形の変更を拾えないため。`build.json` の `builtAt` はハッシュに含めない(含めると毎回デプロイになる)。Atom の日時も日記の日付から作り、ビルド時刻を使わない。行動ログのページ(`journal/*.html`)もハッシュに入るので、wake が journal に1行書いた回は毎回デプロイになる(2026-12-01 から。それまでは日記が変わった回だけだった)。
-- **サイトは日記・行動ログの中の生の HTML を通さない。** どちらも AI が外部の記事を読んで書くので、`tools/lib/markdown.ts` は全体をエスケープしてから、http(s) のリンクと強調だけをタグにする。HTML を通す機能を足さない。行動ログは lint を通らずにサイトに載る(リポジトリではもともと公開されている)。
+- **サイトは日記・行動ログの中の生の HTML を通さない。** どちらも AI が外部の記事を読んで書くので、`tools/lib/markdown.ts` は全体をエスケープしてから、http(s) のリンクと強調だけをタグにする。HTML を通す機能を足さない。行動ログは lint を通らずにサイトに載る(リポジトリではもともと公開されている)。代わりに build が、日記の本文の検査と同じ決まり(`tools/lib/lint.ts` の `isLinkableUrl`)を通る URL だけをリンクにし、1日ぶんは `JOURNAL_MAX_LINES` 行までを載せる。`loadJournals` の `linkable` を外さない。
+- **全ページに CSP を入れている(`tools/build.ts` の `CSP`)。** 上の変換が破れたときの備え。許すのは、同じオリジンのファイルと、`footer.js` が読むこのリポジトリの raw のファイルだけ。`site/` のスクリプトに通信先を足す、ページにインラインの `<script>`・`style` 属性・`on…` 属性を足す、よその画像やフォントを読む、のどれかをするときは、CSP も直す(直さないと、ブラウザが黙って止める。コンソールに違反が出る)。
 - **検索の、語を切り出す正規表現は1か所にだけ書く(`tools/lib/search.ts` の `WORD`)。** build がそれを `search.json` の `pattern` に入れ、ブラウザ(`site/search.js`)は受け取ったものをそのまま使う。索引を作る側と探す側で切り出し方がずれると、索引にある語が探せなくなるため。`search.js` に同じ正規表現を書き写さない。
 - **`search.json` に本文を入れない。並び順に `localeCompare` を使わない。** 本文は量が多い(2026-12-06 の時点で1日あたり約3.7万字)。語の索引でも、1ページあたり約5KB ずつ増える。合成した索引での試算では、1年後に 3.0〜4.7MB(gzip で 1.2〜1.9MB)、3年後に 9〜15MB。PC では1年後も支障が無い。gzip で 500KB を超えたら測り直す。候補の右の「Nページ」は、入力のたびに数えない(候補1件ごとに索引を端から端まで見るので、入力がもたつく。`fillNotes` が、入力が止まってから1件ずつ数える)。残りの効く手(行動ログを外す・年ごとに分ける)と数字は [decisions/2026-12-06-search-index.md](decisions/2026-12-06-search-index.md)。並び順は文字コードの順で決めている(実行環境で順番が変わると、デプロイの判定に使うハッシュが変わるため)。
 - **ヘッダーの検索フォームの `id`(`search-toggle`・`site-search`・`search-input`・`search-suggest`・`search-results`)は、`tools/build.ts` の `page()` と `site/search.js` で揃える。** 1つでも見つからないと、`search.js` は何もせずに終わり、フォームは `hidden` のまま出ない。索引から取った値は `textContent` と `href` にだけ入れる(HTML として解釈させない)。
@@ -59,6 +65,15 @@
 ## 未検証
 
 実機確認が必要で、まだ確かめていないもの。確認できたら消し、CHANGELOG に「確認済み」と1行残す。
+
+- セキュリティ監査への対応(2026-12-11)。手元(テストは Deno 1.41、CLI は 2.1.345、macOS)で確かめただけで、Actions 上では動かしていない。見ること:
+  - SHA で固定した action(5つ)で、ふだんの回が最後まで動くこと(checkout・setup-node・`agent`・Pages への公開)。
+  - 「guard(エージェントの直後)」「guard(任された側のエージェントの直後)」の2つの step が、`エージェントの変更: N 件` と `guard: 問題なし` を出して成功すること(`git archive` と、写しからの実行が Node.js 24 で動くこと)。
+  - その日の最初の回(`agent_api` の回)で、`ops/agent/install-cli.sh` の step が、`…: OK`(ハッシュの一致)と `2.1.335 (Claude Code)` を出して成功し、続く `agent_api` が動くこと。実行ファイルを自分自身の版で `install` する形は、手元では動かしていない。
+  - 新しい `ops/agent/settings.json` で、エージェントがこれまでどおり読み書きできること(journal と下書きが書かれること)。`Read(//proc/**)` などの絶対パスの deny が、Linux 上で働くこと(手元の macOS には `/proc` が無い)。
+  - `--restricted` が、Actions 上でリポジトリの外(`/proc/self/environ` など)の Read を拒否すること。確かめるなら、手動でだけ動く別のワークフローで、同じ引数の CLI に `/proc/version`(中身は無害)・`$RUNNER_TEMP` に置いた印のファイル・`../` を読ませ、実行ログの `permission_denials` に並ぶパスだけを表示する(ファイルの中身は表示しない。`/proc/self/environ` そのものは読ませない)。
+  - 公開先で、ページの表示・検索・最終起床が動き、ブラウザのコンソールに CSP の違反が出ないこと。
+  - lint と cosense-sync のリンク検査が、Node.js 24 で、これまで通っていた出典の URL を通すこと(転送を自分で追う形に変えた)。
 
 - 検索フォーム(2026-12-06)。手元のビルド(Deno 1.41 で代用)を、アプリ内のブラウザの PC 幅(1280px)とスマホ幅(375px)で動かしただけ。見ること:
   - Actions 上(Node.js 24)の build が `search.json` を作り、公開先でフォームが動くこと。

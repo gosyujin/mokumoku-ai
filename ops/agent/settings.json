@@ -10,7 +10,14 @@
     ],
     "deny": [
       "Read(./.git/**)",
-      "Edit(./.git/**)"
+      "Edit(./.git/**)",
+      "Edit(./tools/**)",
+      "Edit(./ops/**)",
+      "Edit(./.github/**)",
+      "Edit(./site/**)",
+      "Read(//proc/**)",
+      "Read(//home/runner/work/_temp/**)",
+      "Edit(//home/runner/work/_temp/**)"
     ]
   }
 }

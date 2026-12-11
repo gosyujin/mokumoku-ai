@@ -5,7 +5,8 @@
 //   - 記事と行動ログの末尾に、その日のツッコミページ(Cosense)へのリンクを付ける
 //   - 記事と行動ログは、タイトルの横とページの下で、同じ日のもう片方へリンクする
 //   - 一覧では、いちばん新しい行動ログの日の日記がまだ無いとき、その日の行を「まだ書いてないです」で出す
-//   - 行動ログ(journal/YYYY-MM-DD.md)は、1日1ページでそのまま HTML にする(目次は付けない)
+//   - 行動ログ(journal/YYYY-MM-DD.md)は、1日1ページでそのまま HTML にする(目次は付けない)。
+//     lint を通らないので、ここで、公開の Web の URL だけをリンクにし、行数の上限を超えたぶんは載せない
 //   - ヘッダーの最終起床時刻は、ブラウザ側で state/cursor.json を取りに行く(site/footer.js)
 //   - ヘッダーの検索フォーム用に、語の索引 search.json を作る(tools/lib/search.ts。ブラウザ側は site/search.js)
 //   - 公開中のサイトと中身が同じなら deploy=false を出力する(行動ログが増えた回は中身が変わるので、デプロイする)
@@ -22,7 +23,7 @@ import { dirname, join } from "node:path";
 import process from "node:process";
 
 import { USER_AGENT } from "./lib/feed.ts";
-import { lastAddendumAt } from "./lib/lint.ts";
+import { clipJournal, isLinkableUrl, JOURNAL_MAX_LINES, lastAddendumAt } from "./lib/lint.ts";
 import { escapeHtml, renderMarkdown, splitFrontMatter } from "./lib/markdown.ts";
 import { coversKey, parsePeriod, titlePrefix } from "./lib/period.ts";
 import type { Period } from "./lib/period.ts";
@@ -37,6 +38,22 @@ const SITE_TAGLINE = "AI が記事を読んで書く日記";
 const DEFAULT_SITE_URL = "https://gosyujin.com/mokumoku-ai/";
 const REPO_URL = "https://github.com/gosyujin/mokumoku-ai";
 const COSENSE_URL = "https://scrapbox.io/mokumoku-ai/";
+/**
+ * 全ページに付ける Content-Security-Policy。
+ * 文章は AI が書き、人間の確認なしで載る。公開先のオリジン(gosyujin.com)には、ほかのアプリも同居している。
+ * 生の HTML を通さない変換(tools/lib/markdown.ts)が破れたときの備えとして、ページの中に書かれたスクリプトや
+ * style 属性、よそから読み込むスクリプトを、ブラウザに実行させない。
+ * 許すのは、同じオリジンのファイル(style.css・footer.js・search.js・search.json・アイコン)と、
+ * footer.js が最終起床を読みに行く、このリポジトリの raw のファイルだけ。
+ * site/ のスクリプトに、通信先・インラインのスクリプト・style 属性を足すときは、ここも直す。
+ */
+const CSP = [
+  "default-src 'self'",
+  `connect-src 'self' ${REPO_URL.replace("https://github.com/", "https://raw.githubusercontent.com/")}/`,
+  "object-src 'none'",
+  "base-uri 'none'",
+  "form-action 'self'",
+].join("; ");
 /** 日記が1件も無いときに Atom の updated に入れる日時(ビルドのたびに変わらないよう固定) */
 const SITE_EPOCH = "2026-11-24T00:00:00+09:00";
 const ATOM_LIMIT = 20;
@@ -164,7 +181,13 @@ function loadJournals(): Journal[] {
       title = h1[1].trim();
       text = text.slice(h1[0].length);
     }
-    journals.push({ date: m[1], title, html: renderMarkdown(text) });
+    // 行動ログは lint を通らずに載る(エージェントが外部の記事を読んで書いたものが、そのまま出る)。
+    // 日記の本文と同じ決まりで、公開の Web の URL だけをリンクにし、長すぎるぶんは載せない
+    const clipped = clipJournal(text);
+    const note = clipped.cut
+      ? `\n<p class="clipped">長いので、${JOURNAL_MAX_LINES}行までを載せています。続きは <a href="${REPO_URL}/blob/main/journal/${m[1]}.md" rel="noopener">リポジトリ</a> にあります。</p>`
+      : "";
+    journals.push({ date: m[1], title, html: renderMarkdown(clipped.text, { linkable: isLinkableUrl }) + note });
   }
   return journals.reverse(); // 新しい順
 }
@@ -199,6 +222,7 @@ function page(input: { title: string; root: string; main: string }): string {
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(input.title)}</title>
 <link rel="icon" href="${root}favicon.ico" sizes="32x32">

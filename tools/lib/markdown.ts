@@ -47,8 +47,24 @@ function unquote(s: string): string {
   return q ? q[1] : t;
 }
 
-/** 行内の記法。先に全体をエスケープしてから、http(s) のリンクと強調だけをタグにする */
-export function renderInline(raw: string): string {
+/** escapeHtml の逆(エスケープ済みの文字列から、元の URL を取り出すのに使う) */
+function unescapeHtml(s: string): string {
+  return s
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, "&");
+}
+
+/** リンクにしてよい URL かを決める関数。渡さなければ、http(s) の URL はすべてリンクにする */
+export type Linkable = (url: string) => boolean;
+
+/**
+ * 行内の記法。先に全体をエスケープしてから、http(s) のリンクと強調だけをタグにする。
+ * linkable が false を返した URL は、リンクにせず、書かれたままの文字で出す。
+ */
+export function renderInline(raw: string, linkable?: Linkable): string {
   return raw
     .split(/(`[^`]+`)/)
     .map((part) => {
@@ -58,8 +74,9 @@ export function renderInline(raw: string): string {
       return escapeHtml(part)
         .replace(
           /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(https?:\/\/[^\s<>()「」、。]+)/g,
-          (_whole, label: string | undefined, href: string | undefined, bare: string | undefined) => {
+          (whole: string, label: string | undefined, href: string | undefined, bare: string | undefined) => {
             const url = href ?? bare ?? "";
+            if (linkable && !linkable(unescapeHtml(url))) return whole;
             return `<a href="${url}" rel="noopener">${label ?? url}</a>`;
           },
         )
@@ -77,7 +94,7 @@ interface ListRow {
 }
 
 /** rows[start..end) を1つのリストにする。先頭の項目より字下げが深い行は、その直前の項目の中のリストにする */
-function renderList(rows: readonly ListRow[], start: number, end: number): string {
+function renderList(rows: readonly ListRow[], start: number, end: number, inline: (raw: string) => string): string {
   const base = rows[start].indent;
   const tag = rows[start].ordered ? "ol" : "ul";
   let html = `<${tag}>`;
@@ -87,15 +104,16 @@ function renderList(rows: readonly ListRow[], start: number, end: number): strin
     while (next < end && rows[next].indent > base) next++;
     // 項目が > で始まるときは、原文そのままの引用として出す
     const quote = /^>\s?(.*)$/.exec(rows[k].text);
-    const inner = quote ? `<blockquote><p>${renderInline(quote[1])}</p></blockquote>` : renderInline(rows[k].text);
-    html += `<li>${inner}${next > k + 1 ? renderList(rows, k + 1, next) : ""}</li>`;
+    const inner = quote ? `<blockquote><p>${inline(quote[1])}</p></blockquote>` : inline(rows[k].text);
+    html += `<li>${inner}${next > k + 1 ? renderList(rows, k + 1, next, inline) : ""}</li>`;
     k = next;
   }
   return `${html}</${tag}>`;
 }
 
-export function renderMarkdown(source: string): string {
+export function renderMarkdown(source: string, options: { linkable?: Linkable } = {}): string {
   const lines = source.replace(/\r\n?/g, "\n").split("\n");
+  const inline = (raw: string) => renderInline(raw, options.linkable);
   const out: string[] = [];
   let i = 0;
   const isBlank = (s: string | undefined) => s === undefined || s.trim() === "";
@@ -119,7 +137,7 @@ export function renderMarkdown(source: string): string {
     if (heading) {
       // 記事タイトルが h1 なので、本文の見出しは1段下げる
       const level = Math.min(heading[1].length + 1, 5);
-      out.push(`<h${level}>${renderInline(heading[2].trim())}</h${level}>`);
+      out.push(`<h${level}>${inline(heading[2].trim())}</h${level}>`);
       i++;
       continue;
     }
@@ -131,7 +149,7 @@ export function renderMarkdown(source: string): string {
     if (/^>\s?/.test(line)) {
       const quote: string[] = [];
       while (i < lines.length && /^>\s?/.test(lines[i])) quote.push(lines[i++].replace(/^>\s?/, ""));
-      out.push(`<blockquote><p>${quote.map(renderInline).join("<br>")}</p></blockquote>`);
+      out.push(`<blockquote><p>${quote.map(inline).join("<br>")}</p></blockquote>`);
       continue;
     }
     if (LIST_ITEM.test(line)) {
@@ -143,14 +161,14 @@ export function renderMarkdown(source: string): string {
         rows.push({ indent: m[1].replace(/\t/g, "  ").length, ordered: /\d/.test(m[2]), text: m[3] });
         i++;
       }
-      out.push(renderList(rows, 0, rows.length));
+      out.push(renderList(rows, 0, rows.length, inline));
       continue;
     }
     const para: string[] = [];
     while (i < lines.length && !isBlank(lines[i]) && !(para.length > 0 && startsBlock(lines[i]))) {
       para.push(lines[i++].trim());
     }
-    out.push(`<p>${para.map(renderInline).join("<br>")}</p>`);
+    out.push(`<p>${para.map(inline).join("<br>")}</p>`);
   }
   return out.join("\n");
 }

@@ -129,6 +129,7 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 ### guard(`tools/guard.ts`)
 
 エージェントの step の後で `git status` を見て、次のどれかがあれば job を失敗させる(後ろの commit が動かないので、エージェントの変更は1つも push されない)。
+エージェントが動くたびに、その直後に動く(ふだんの回のあとと、任された側の回のあとの2か所)。ワークフローでは、作業ツリーのものではなく、HEAD から取り出した写しを動かす(エージェントが guard を書き換えても効かないようにするため)。
 
 - 書いてよい場所(`drafts/`・`journal/`・`cosense/pages/`・`cosense/append/`)の外の変更(追加・変更・削除)
 - 決まった拡張子以外のファイル(`drafts/`・`journal/` は `.md`、`cosense/` は `.txt`)、`cosense/` の下の階層
@@ -147,7 +148,7 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 - 同じ日付の日記がすでにあれば上書きしない。1回の実行で公開するのは1件まで。
 - 公開済みの日記への訂正・続き(追記): 同じ日付の下書きに `kind: addendum` と `status: ready` があれば、日記の末尾に `## 追記(日付 時刻)` の見出しつきで足す。元の本文は変えない。追記の `sources`・`terms` は、まだ無いものだけ front matter に足す。追記は4000文字まで、1回の実行で1件まで。
 - 公開済みの日付で `kind: addendum` の無い下書きは不合格(日記の作り直しを追記として足さない)。未来の日付の下書きは公開しない。
-- URL の生存確認: 404・存在しないサイトは不合格。5xx・時間切れは次の起床でやり直し。403・429 は警告だけ出して通す。
+- URL の生存確認: 404・存在しないサイトは不合格。5xx・時間切れは次の起床でやり直し。403・429 は警告だけ出して通す。転送は1つずつ追い、公開の Web でない場所(内部のアドレス・localhost など)へ転送・解決される URL は、取りに行かずに不合格にする。
 - 関門を通った起床のときだけ動く(稼働時間外・20分未満の回は動かない)。
 
 ### cosense-sync(`tools/cosense-sync.ts`)
@@ -204,7 +205,7 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
 
 起動は schedule(毎時22分・52分)と workflow_dispatch だけ。Repository variable `MOKUMOKU_PAUSED` を `true` にすると全体が止まる。`MOKUMOKU_AGENT` が `on` でなければ、エージェントだけが止まる(wake と記録は続く)。
 
-- `beat` job: wake → commit → エージェント → guard → lint → cosense-sync → commit → build。`deploy=true` のときだけサイトを artifact として上げる。
+- `beat` job: wake → commit → エージェント → guard → lint → cosense-sync → commit → build。`deploy=true` のときだけサイトを artifact として上げる。action はコミットの SHA で固定し、API キーの回の CLI は、ハッシュを確かめて入れる(`ops/agent/install-cli.sh`)。
 - `deploy` job: `beat` が `deploy=true` を出したときだけ GitHub Pages に公開する。
 - 手動で公開し直すときは、実行時に `deploy` を有効にする(中身が同じでも公開する)。wake の関門(稼働時間外・20分未満)に関係なく動く。
 - Cosense への送信だけを手動で動かすときは、実行時に `sync` を有効にする。wake の関門に関係なく cosense-sync が動く(エージェントと lint は動かない)。

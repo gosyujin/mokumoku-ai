@@ -28,3 +28,23 @@ test("renderMarkdown: 箇条書きの項目が > で始まるときは、引用�
 test("renderMarkdown: 生の HTML は通さない(入れ子の中でも)", () => {
   assert.equal(renderMarkdown("- a\n  - <script>x</script>"), "<ul><li>a<ul><li>&lt;script&gt;x&lt;/script&gt;</li></ul></li></ul>");
 });
+
+test("renderMarkdown: linkable が断った URL は、リンクにせず書かれたままの文字で出す(行動ログ用)", () => {
+  const linkable = (url: string) => !url.includes("inner");
+  const html = renderMarkdown(
+    ["- 対象: https://example.com/a?x=1&y=2", "  - メモ: http://inner.example/ は開けない", "", "> [名前](http://inner.example/b) と [公式](https://example.com/c)"].join("\n"),
+    { linkable },
+  );
+  assert.equal(
+    html,
+    '<ul><li>対象: <a href="https://example.com/a?x=1&amp;y=2" rel="noopener">https://example.com/a?x=1&amp;y=2</a><ul><li>メモ: http://inner.example/ は開けない</li></ul></li></ul>\n' +
+      '<blockquote><p>[名前](http://inner.example/b) と <a href="https://example.com/c" rel="noopener">公式</a></p></blockquote>',
+  );
+});
+
+test("renderMarkdown: linkable には、エスケープする前の URL が渡る。渡さなければ、これまでどおり全部リンクにする", () => {
+  const seen: string[] = [];
+  renderMarkdown("https://example.com/a?x=1&y=2", { linkable: (url) => (seen.push(url), true) });
+  assert.deepEqual(seen, ["https://example.com/a?x=1&y=2"]);
+  assert.equal(renderMarkdown("http://localhost:3000/"), '<p><a href="http://localhost:3000/" rel="noopener">http://localhost:3000/</a></p>');
+});

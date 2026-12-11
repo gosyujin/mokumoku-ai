@@ -77,6 +77,31 @@ export function isPublicWebUrl(raw: string): boolean {
   return host.includes(".");
 }
 
+/** Cosense の URL なのに、このプロジェクトの用語ページ(COSENSE_PREFIX)ではないもの */
+function isForeignCosense(url: string): boolean {
+  const host = new URL(url).hostname.toLowerCase();
+  const isCosense = host === "scrapbox.io" || host.endsWith(".scrapbox.io") || host === "cosen.se";
+  return isCosense && !url.startsWith(COSENSE_PREFIX);
+}
+
+/**
+ * サイトでリンクにしてよい URL か。日記の本文の検査(bodyProblems)と同じ決まり。
+ * 行動ログ(journal)は lint を通らずにサイトに載るので、build がこの決まりで、リンクにするかを決める。
+ */
+export function isLinkableUrl(url: string): boolean {
+  return isPublicWebUrl(url) && !isForeignCosense(url);
+}
+
+/** 行動ログ1日ぶんのうち、サイトに載せる行数の上限。超えたぶんは載せない(リポジトリには残る) */
+export const JOURNAL_MAX_LINES = 2000;
+
+/** 行動ログを、サイトに載せる行数で切る。切ったら cut が true */
+export function clipJournal(text: string): { text: string; cut: boolean } {
+  const lines = text.split("\n");
+  if (lines.length <= JOURNAL_MAX_LINES) return { text, cut: false };
+  return { text: lines.slice(0, JOURNAL_MAX_LINES).join("\n"), cut: true };
+}
+
 /** 引用の行。行頭の `>` と、箇条書きの項目の中の `- > …`(字下げしていてもよい) */
 const QUOTE_LINE = /^(?:>|\s*[-*]\s+>)\s?/;
 
@@ -114,9 +139,7 @@ function bodyProblems(body: string): string[] {
       problems.push(`本文に公開の Web の URL でないものがある: ${url}`);
       continue;
     }
-    const host = new URL(url).hostname.toLowerCase();
-    const isCosense = host === "scrapbox.io" || host.endsWith(".scrapbox.io") || host === "cosen.se";
-    if (isCosense && !url.startsWith(COSENSE_PREFIX)) {
+    if (isForeignCosense(url)) {
       problems.push(`用語リンクは ${COSENSE_PREFIX}{用語} の形にする: ${url}`);
     }
   }

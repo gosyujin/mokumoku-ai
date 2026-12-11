@@ -37,11 +37,14 @@ jobs:
       # Claude の action も、この名前の値で Node.js を入れ直す(無いと 18 に戻り、後ろの tools が動かなくなる)
       NODE_VERSION: "24"
     steps:
+      # action は、タグではなくコミットの SHA で固定する(タグは、あとから別の中身に付け替えられる)。
+      # 上げるときは、右のコメントの版と SHA を一緒に直す(SHA の調べ方は docs/technical-notes.md)
+      #
       # 認証を .git に残さない。push 用のトークンは commit の step にだけ渡す(Claude の step から読めないようにする)
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
       - id: wake
@@ -77,11 +80,11 @@ jobs:
         env:
           FIRST: ${{ secrets.ANTHROPIC_API_KEY != '' && vars.MOKUMOKU_MODEL_STRONG != '' && steps.wake.outputs.strong == 'true' && 'strong' || 'normal' }}
           HANDOFF: ${{ secrets.ANTHROPIC_API_KEY != '' && vars.MOKUMOKU_MODEL_STRONG != '' && steps.wake.outputs.handoff == 'true' }}
-      # CLI を入れる step には API キーを渡さない。版は固定する(--restricted の挙動を、確かめた版から勝手に変えない)
+      # CLI を入れる step には API キーを渡さない。版は固定する(--restricted の挙動を、確かめた版から勝手に変えない)。
+      # 配布元のインストーラを取ってきてそのまま動かすのではなく、固定した版の実行ファイルを、ハッシュを確かめてから入れる
+      # (版とハッシュは ops/agent/install-cli.sh)
       - if: steps.plan.outputs.first == 'strong'
-        run: curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
-        env:
-          CLAUDE_CODE_VERSION: "2.1.335"
+        run: bash ops/agent/install-cli.sh
       - id: agent_api
         if: steps.plan.outputs.first == 'strong'
         timeout-minutes: 10
@@ -96,7 +99,8 @@ jobs:
       - id: agent
         if: steps.plan.outputs.first == 'normal' || steps.agent_api.outputs.unused == 'true'
         timeout-minutes: 10
-        uses: anthropics/claude-code-action/base-action@v1
+        # この SHA の base-action が入れる CLI は 2.1.337(action の中で固定されている。SHA を上げると、CLI の版も変わる)
+        uses: anthropics/claude-code-action/base-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
@@ -111,6 +115,17 @@ jobs:
             --strict-mcp-config
             --model ${{ vars.MOKUMOKU_MODEL || 'opus' }}
             --max-turns 40
+      # guard: 書いてよい場所の外に変更があれば、ここで失敗させる(後ろの commit が動かないので、何も push されない)。
+      # エージェントが動いた直後、作業ツリーの tools/ や ops/ を次に動かすより前に置く(下の agent_strong のあとにも、もう1回ある)。
+      # guard 自身は、作業ツリーのものではなく、HEAD(wake の commit)から取り出した写しで動かす。
+      # エージェントが tools/ や ops/ を書き換えられたとしても、書き換えた検査や、秘密情報を持つ step
+      # (ops/agent/run.sh・cosense-sync・commit)で書き換えたコードが動かないようにするため。
+      # ここを通れば、tools/ と ops/ は HEAD と同じなので、後ろの step は作業ツリーのものを動かしてよい
+      - name: guard(エージェントの直後)
+        run: |
+          rm -rf "$RUNNER_TEMP/guard" && mkdir "$RUNNER_TEMP/guard"
+          git archive HEAD package.json tools/guard.ts tools/lib/guard.ts | tar -x -C "$RUNNER_TEMP/guard"
+          node "$RUNNER_TEMP/guard/tools/guard.ts"
       # エージェントが「行動: 任せる」と書いたかを見る(秘密情報は渡さない)
       - id: handoff
         if: steps.plan.outputs.handoff == 'true' && steps.agent.conclusion == 'success'
@@ -120,9 +135,7 @@ jobs:
           MOKUMOKU_TIME: ${{ steps.wake.outputs.time }}
       # action が別の版の CLI を入れているので、固定した版を入れ直す
       - if: steps.handoff.outputs.handoff == 'true'
-        run: curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
-        env:
-          CLAUDE_CODE_VERSION: "2.1.335"
+        run: bash ops/agent/install-cli.sh
       - id: agent_strong
         if: steps.handoff.outputs.handoff == 'true'
         timeout-minutes: 10
@@ -141,15 +154,20 @@ jobs:
           jq -r '[.. | objects | select(.type? == "result")] | last | {subtype, is_error, num_turns, result}' "$EXECUTION_FILE" || echo "実行ログを読めなかった"
         env:
           EXECUTION_FILE: ${{ steps.agent.outputs.execution_file || format('{0}/claude-execution-output.json', runner.temp) }}
+      # guard(2回目)。任された側のエージェント(agent_strong)が書いたものを見る。上の guard と同じく、HEAD の写しで動かす。
+      # agent_strong が動かなかった回も、そのまま通す(見える変更は、上の guard が見たものと同じ)
+      - name: guard(任された側のエージェントの直後)
+        run: |
+          rm -rf "$RUNNER_TEMP/guard" && mkdir "$RUNNER_TEMP/guard"
+          git archive HEAD package.json tools/guard.ts tools/lib/guard.ts | tar -x -C "$RUNNER_TEMP/guard"
+          node "$RUNNER_TEMP/guard/tools/guard.ts"
       # 上位のモデルが使えなかった回は、journal に1行残す(wake が読んで、その日はもう使わない)。
-      # エージェントが書き終えたあと、guard の前に置く(journal/ は、エージェントの書ける場所なので guard を通る)
+      # guard の後に置く(guard より前に、作業ツリーの tools を動かさない)
       - if: steps.agent_api.outputs.unused == 'true' || steps.agent_strong.outputs.unused == 'true'
         run: node tools/handoff.ts unused
         env:
           MOKUMOKU_DATE: ${{ steps.wake.outputs.date }}
           MOKUMOKU_TIME: ${{ steps.wake.outputs.time }}
-      # 書いてよい場所の外に変更があれば、ここで失敗させる(後ろの commit が動かないので、何も push されない)
-      - run: node tools/guard.ts
       # 仕上がった下書き(status: ready)を検査し、合格したものだけ entries/ に移す。
       # guard の後に置く(guard が見るのはエージェントの変更だけにする)。秘密情報は渡さない
       - if: steps.wake.outputs.beat == 'true'
@@ -169,7 +187,7 @@ jobs:
         env:
           FORCE_DEPLOY: ${{ inputs.deploy }}
       - if: steps.build.outputs.deploy == 'true'
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: _site
 
@@ -187,4 +205,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
