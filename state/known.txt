@@ -20,6 +20,7 @@ Commercial National Security Algorithm Suite 2.0
 Common Criteria
 composed evaluation
 composite evaluation
+cookieless セッション
 coverage-guided fuzzing
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials

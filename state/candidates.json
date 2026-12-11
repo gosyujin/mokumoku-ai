@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:07:23.977Z",
+  "updatedAt": "2026-12-11T01:37:19.436Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,56 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "published": "2026-12-09T03:29:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T01:37:19.436Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ＧＭＯグローバルサインＨＤ、不正アクセスでサーバーの管理者権限奪われる…利用者情報流出（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae",
+      "published": "2026-12-11T00:16:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T01:37:19.436Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ポケットに入る約430gの超小型PCにIntel Arc G3 Extreme搭載の8型ゲーミングPCも！ 天空が発表した新製品3モデルを見てきた",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news048.html",
+      "published": "2026-12-08T03:07:22.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T01:37:19.436Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ＧＭＯグローバルサインＨＤ、不正アクセスでサーバーの管理者権限奪われる…利用者情報流出",
+      "url": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00498/",
+      "published": "2026-12-10T21:05:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T01:37:19.436Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『ソリティア』や『マインスイーパー』はただの暇つぶしじゃなかった―タスクマネージャー開発者が語る、Windows同梱ゲームの意外な存在理由 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "url": "https://www.gamespark.jp/article/2026/12/09/175874.html",
+      "published": "2026-12-10T12:14:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T01:37:19.436Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "published": "2026-12-09T04:50:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-10T12:07:26.272Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[石野純也の「スマホとお金」] 楽天モバイル海外ローミング10GB無料「ボーダレスプログラム」の仕組み、1078円維持の条件とiPhoneでの注意点",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/value/2162979.html",
-      "published": "2026-12-10T03:25:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T12:07:26.272Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マツダがOpenAIと協力して自動車開発にAIを活用する取り組みを進行中、Astraが「CX-5の空力最適化」「衝突安全性の向上」などに役立つ",
-      "url": "https://gigazine.net/news/20261210-mazda-openai-automotive-design/",
-      "published": "2026-12-10T09:18:52.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コダックが発売予定の「数世紀保存でき、サイバー攻撃にも無類の強さを誇るメディア」とは？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163487.html",
-      "published": "2026-12-10T03:01:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オープンAI、ChatGPTの電力・水消費量を公表 依頼内容で大きな差",
-      "url": "https://www.afpbb.com/articles/-/3666797",
-      "published": "2026-12-10T08:59:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T11:37:16.629Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
-      "published": "2026-12-10T03:59:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T11:37:16.629Z",
       "offered": true
     }
   ]
