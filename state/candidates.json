@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:07:22.036Z",
+  "updatedAt": "2026-12-11T23:37:17.630Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+      "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+      "published": "2026-12-11T09:44:18.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-11T23:37:17.630Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
