@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:37:14.687Z",
+  "updatedAt": "2026-12-11T08:07:29.615Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,72 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
+      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+      "published": "2026-12-11T07:37:23.000Z",
+      "bookmarks": 54,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オブザーバビリティで開発者の選択肢を増やす — 電子カルテSaaSの性能改善と、その先の課題 - 株式会社ヘンリー エンジニアブログ",
+      "url": "https://dev.henry.jp/entry/2026/12/11/090000",
+      "published": "2026-12-11T02:46:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック",
+      "url": "https://www.afpbb.com/articles/-/3666913",
+      "published": "2026-12-11T03:03:12.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "“作家性” こそヘヴィメタルだ 〜AI時代にSmartHRでプロダクトをデザインするお前らに遺す〜｜oujimiyahara",
+      "url": "https://note.com/oujimiyahara/n/n288a2fb7f869",
+      "published": "2026-12-11T04:51:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "published": "2026-12-10T23:39:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHubのPRをターミナルでさばくTUIクライアント rui を公開した - ちなみに",
+      "url": "https://blog.nishimu.land/entry/2026/12/11/123705",
+      "published": "2026-12-11T06:40:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T08:07:29.615Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Androidスマートフォン上で本物のiOSを普通のアプリとして起動できる「iDroid」が登場",
       "url": "https://gigazine.net/news/20261211-idroid/",
       "published": "2026-12-11T02:17:23.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-11T07:37:14.687Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -532,66 +592,6 @@
       "published": "2026-12-10T21:47:53.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-10T23:37:15.215Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インターネットの海とAnycast、ソビエト連邦の亡霊 - 香港電話機樓工務一課第二係 業務ジャーナル",
-      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/09/123706",
-      "published": "2026-12-09T16:56:37.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-10T23:37:15.215Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天証券、KARTE不正アクセスで顧客情報156万件漏洩 年齢・性別など - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB10BSB0Q6A211C2000000/",
-      "published": "2026-12-10T16:06:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T23:37:15.215Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "published": "2026-12-10T01:26:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T23:37:15.215Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
-      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
-      "published": "2026-12-10T11:58:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T23:07:17.806Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "富裕層の申告漏れ、初の1000億円超 AI分析浸透し10年で2倍超 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUD07AED0X01C26A2000000/",
-      "published": "2026-12-10T11:31:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T23:07:17.806Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2163601.html",
-      "published": "2026-12-10T08:52:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-10T23:07:17.806Z",
       "offered": true
     }
   ]
