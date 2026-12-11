@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:37:15.454Z",
+  "updatedAt": "2026-12-11T03:07:16.326Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "フロントエンドカンファレンス東京で登壇した / フロントエンドの拡大と、願望について - マルシテイア",
+      "url": "https://blog.amagi.dev/entry/fec2026",
+      "published": "2026-12-11T01:14:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T03:07:16.326Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「依頼される」から「湧き上がる」技術広報へ",
+      "url": "https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr",
+      "published": "2026-12-10T11:35:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T03:07:16.326Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/",
+      "published": "2026-12-10T01:15:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T03:07:16.326Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者も影響か",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
       "published": "2026-12-10T23:07:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T02:37:15.454Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
       "published": "2026-12-10T10:42:52.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-10T12:37:16.768Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ドメイン知識は、どこまで AI に任せられるか——輸血機能をソフトウェアファクトリーでつくって確かめたこと - 株式会社ヘンリー エンジニアブログ",
-      "url": "https://dev.henry.jp/entry/2026/12/10/094420",
-      "published": "2026-12-10T01:08:28.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T12:37:16.768Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる - Qiita",
-      "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
-      "published": "2026-12-09T11:44:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T12:37:16.768Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gemini Notebook、Gemini 4で誤答93%減 Web検索の無効化も",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163741.html",
-      "published": "2026-12-10T08:26:29.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-10T12:37:16.768Z",
       "offered": true
     }
