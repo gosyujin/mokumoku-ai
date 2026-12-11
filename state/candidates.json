@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:37:19.436Z",
+  "updatedAt": "2026-12-11T02:07:17.145Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHubで受け取るはずの寄付金が全額手数料として徴収されていたことが判明",
+      "url": "https://gigazine.net/news/20261211-github-sponsors-donation-fee/",
+      "published": "2026-12-11T01:00:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T02:07:17.145Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが作ったPR、レビューする人は何を見てマージするのか：認知コストを下げるSAST対応の設計 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261211",
+      "published": "2026-12-11T00:06:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T02:07:17.145Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コーディングを丸投げし続けるために",
+      "url": "https://speakerdeck.com/fujiwara3/findy-thanksgiving-2026",
+      "published": "2026-12-10T11:55:19.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T02:07:17.145Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
       "published": "2026-12-09T03:29:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +112,7 @@
       "published": "2026-12-11T00:16:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +122,7 @@
       "published": "2026-12-08T03:07:22.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -102,7 +132,7 @@
       "published": "2026-12-10T21:05:43.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -112,7 +142,7 @@
       "published": "2026-12-10T12:14:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://www.47news.jp/15360739.html",
       "published": "2026-12-10T11:14:44.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-10T12:07:26.272Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeで作られた便利なアプリを無料で使える公式機能「探索」が登場したので触ってみた",
-      "url": "https://gigazine.net/news/20261210-claude-explore/",
-      "published": "2026-12-10T09:18:26.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T12:07:26.272Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html",
-      "published": "2026-12-10T08:43:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T12:07:26.272Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新米エンジニアが「書籍学習の効率化」を追求してみた",
-      "url": "https://zenn.dev/appleworld/articles/how-to-study",
-      "published": "2026-12-09T04:50:51.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-10T12:07:26.272Z",
       "offered": true
     }
