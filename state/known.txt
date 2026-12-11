@@ -69,6 +69,7 @@ Lean
 localhost.run
 low assurance PP
 machine user
+machineKey
 Merkle Tree Certificates
 metamorphic testing
 microVM
