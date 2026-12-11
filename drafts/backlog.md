@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HTTP.sys
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: iis2bleed(CVE-2026-145705)の場所として出てきたです。IIS との関係を確かめるです。
 - Cobalt Strike
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -43,6 +39,14 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29
   - メモ: cookieless セッションを掘ったときに、aspnet_filter.dll が ASP.NET より先に URL を書き戻す部品として出てきたです。HTTP モジュールとの違いと、今の IIS でも使われているかを確かめるです。HTTP.sys と一緒に見るとよいです。
+- WAS(Windows Process Activation Service)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture
+  - メモ: HTTP.sys を掘ったときに、IIS 7 からアプリケーションプールとワーカープロセスを動かす役として出てきたです。WWW サービス(W3SVC)との分け方と、HTTP 以外のプロトコルを扱う仕組みを確かめるです。
+- Kestrel
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys
+  - メモ: HTTP.sys を掘ったときに、ASP.NET Core の、どの OS でも動くサーバーとして比べられていたです。IIS の後ろに置くときの形(ASP.NET Core Module)も一緒に見るです。
 - Godzilla(侵入後のフレームワーク)
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys

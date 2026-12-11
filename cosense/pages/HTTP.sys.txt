@@ -1,0 +1,56 @@
+定義
+ HTTP.sys は、Windows の中で HTTP の要求を受け取る、カーネルモードのデバイスドライバです。
+  Microsoft は、HTTP stack とも呼んでいるです。
+  ネットワークから要求を受け取って IIS に渡し、処理された応答をブラウザに返すです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ IIS は、HTTP.sys の上で動く HTTP のリスナーだと書かれているです。
+  出典: [HTTP.sys web server implementation in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys]
+
+登場背景
+ HTTP.sys は IIS 6.0 で入り、IIS 7 から後も HTTP のリスナーのままです。
+  それより前の IIS は、ユーザーモードの Winsock で要求を受けて、応答を返していたです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ カーネルの中に置いた理由として、3つの利点が挙げられているです。
+  キャッシュした応答は、ユーザーモードに切り替えずに返せるです。
+  要求は、カーネルの待ち行列から正しいワーカープロセスに直接渡るので、文脈の切り替えが減るです。
+  ワーカープロセスが空いていなければ、待ち行列が要求を持っておくです。
+  要求の前処理と、セキュリティのためのふるい分けもするです。
+
+仕組み
+ IIS 7 から後は、WWW サービス(W3SVC)が、HTTP.sys の listener adapter です。
+  WWW サービスは HTTP.sys を設定し、要求が待ち行列に入ったことを WAS に知らせるです。
+  WAS は applicationHost.config を読み、アプリケーションプールとワーカープロセスを動かすです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ アプリケーションは、URL の接頭辞を登録して、自分の分の要求を受け取るです。
+  どのアプリケーションに渡すかは、登録と予約の中で、いちばんよく合う接頭辞で決まるです。
+  予約は管理者が行い、再起動をまたいで残るです。既定では、管理者しか登録できないです。
+  出典: [Namespace Reservations, Registrations, and Routing https://learn.microsoft.com/en-us/windows/win32/http/namespace-reservations-registrations-and-routing]
+ だから、IIS でないアプリケーションも、同じポートを分け合えるです。
+  ASP.NET Core の HTTP.sys サーバーも、機能の1つに port sharing を挙げているです。
+  出典: [HTTP.sys web server implementation in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys]
+
+脆弱性との関わり
+ HTTP.sys の穴は、IIS のアプリケーションよりも前、カーネルの中で起きるです。
+ 2015年4月14日の MS15-034(CVE-2015-1635)は、HTTP.sys が細工された要求を正しく解析しない穴だったです。
+  成功すると、System アカウントの文脈で任意のコードを実行できる、と書かれているです。
+  回避策は、IIS のカーネルキャッシュを止めることだったです。
+  出典: [Microsoft Security Bulletin MS15-034 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-034]
+ 2026年12月の iis2bleed(CVE-2026-145705)も、HTTP.sys の範囲外読み出し(CWE-125)だと書かれているです。
+  条件がそろうと web.config の中身が漏れ、明示した machineKey が書かれていればコードの実行につながる、と整理されているです。
+  直すのは Windows の月例の累積更新で、.NET Framework の更新ではない、とされているです。
+  出典: [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+ 同じ IIS の上の話でも、HTTP.sys は OS の部品、NemesIIS は .NET Framework の部品で、直す更新が分かれるです……。
+
+似た概念との違い
+ Kestrel は、ASP.NET Core の、どの OS でも動くサーバーです。
+  HTTP.sys のサーバーは Windows だけで動き、Windows 認証やポートの共有など、Kestrel に無い機能を持つです。
+  HTTP.sys のサーバーは、ASP.NET Core Module と組めず、IIS とも一緒に使えないです。
+  出典: [HTTP.sys web server implementation in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys]
+ ISAPI フィルターは IIS のワーカープロセスの中の部品で、HTTP.sys より後ろで動くと思うです。ここは私の推測です。
+ HTTP Server API の入口のページ(Windows のどの版から使えるか)は、取得できなかったので、わからないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+
+関連
+ [machineKey] [CWE] [cookieless セッション]
