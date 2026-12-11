@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:07:17.787Z",
+  "updatedAt": "2026-12-11T22:37:23.143Z",
   "items": [
     {
       "feed": "publickey",
@@ -47,22 +47,14 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
-      "published": "2026-12-08T17:27:37.000Z",
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
-      "published": "2026-12-08T15:40:56.000Z",
-      "foundAt": "2026-12-08T22:07:21.186Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIの使用に対するSIerからの嘆願書｜Yusuke Suzuki",
+      "url": "https://note.com/arclamp/n/n54226311ddcc",
+      "published": "2026-12-11T02:21:39.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-11T22:37:23.143Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
