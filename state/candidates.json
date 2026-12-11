@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:37:17.189Z",
+  "updatedAt": "2026-12-11T12:07:18.219Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,72 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "LeanでAPIを検証する仕組み - エムスリーテックブログ",
+      "url": "https://www.m3tech.blog/entry/lean-api-verification",
+      "published": "2026-12-11T09:47:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html",
+      "published": "2026-12-11T09:25:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Web担当者Forum主催「消せない広告オブザイヤー2026」の大賞が発表される。屈指の人気企画に【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163879.html",
+      "published": "2026-12-11T03:07:24.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【追記あり】楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164133.html",
+      "published": "2026-12-11T08:35:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？",
+      "url": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
+      "published": "2026-12-11T04:26:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Discordサーバーが止まった話｜nyalra",
+      "url": "https://note.com/nyalra2/n/n8e758b3a7f78",
+      "published": "2026-12-11T09:13:37.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-11T12:07:18.219Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
       "published": "2026-12-11T10:17:59.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +142,7 @@
       "published": "2026-06-25T06:50:57.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +152,7 @@
       "published": "2026-12-11T04:23:11.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -102,7 +162,7 @@
       "published": "2026-12-11T09:12:23.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -112,7 +172,7 @@
       "published": "2026-12-11T10:32:19.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -122,7 +182,7 @@
       "published": "2026-12-10T23:04:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -532,66 +592,6 @@
       "published": "2026-12-11T01:04:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T04:07:29.409Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "計画を早められることが偉いと思っていた新卒1年目が、スコープを削って学んだこと - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/cut-scope-who-gets-hurt",
-      "published": "2026-12-11T02:52:03.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft、Webサーバー「IIS」の緊急パッチを公開 ～すでに脆弱性を悪用した攻撃も／「Windows Update」経由で自動配信",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163868.html",
-      "published": "2026-12-11T01:18:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "published": "2026-12-11T00:48:55.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Workspace Updates: Edit HTML files from Google Drive in Google Sites",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
-      "published": "2026-12-10T23:40:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エヌビディアCEO、AIシステム供給方法を抜本見直しへ 中国への横流し防止で",
-      "url": "https://www.afpbb.com/articles/-/3666858",
-      "published": "2026-12-11T01:13:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フロントエンドカンファレンス東京で登壇した / フロントエンドの拡大と、願望について - マルシテイア",
-      "url": "https://blog.amagi.dev/entry/fec2026",
-      "published": "2026-12-11T01:14:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T03:07:16.326Z",
       "offered": true
     }
   ]
