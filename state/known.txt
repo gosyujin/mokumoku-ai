@@ -75,6 +75,7 @@ localhost.run
 low assurance PP
 machine user
 machineKey
+Mallox
 Merkle Tree Certificates
 metamorphic testing
 microVM

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:07:15.942Z",
+  "updatedAt": "2026-12-11T09:37:23.492Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,46 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "令和に外国人が作った「2ショットチャットサービス」が大流行中…日本人向けも開発され様々な出会いの物語が生まれる",
+      "url": "https://togetter.com/li/2781663",
+      "published": "2026-12-11T07:57:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T09:37:23.492Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cookie がないのに！？ AWS WAF と ELB for Envoy の検知挙動の違いについて",
+      "url": "https://zenn.dev/cscloud_blog/articles/481325e14cfd2b",
+      "published": "2026-12-11T04:52:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T09:37:23.492Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "published": "2026-12-10T12:31:27.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T09:37:23.492Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米国が急ぐ耐量子暗号(PQC)移行と次期マイナカードの課題【鈴木淳也のPay Attention】",
+      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2163872.html",
+      "published": "2026-12-11T02:59:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T09:37:23.492Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-10T12:14:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T01:37:19.436Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ストップがかかるとは」と刑事は驚愕 最高裁が捜査機関によるスマホデータ抽出に「違法」判断 | AERA DIGITAL（アエラデジタル）",
-      "url": "https://dot.asahi.com/articles/-/299484?page=1",
-      "published": "2026-12-10T06:49:24.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マルチエージェントハーネスを試してみた / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/88638/",
-      "published": "2026-12-10T22:07:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代に見直したエンジニアのキャリアマップ ― 基礎力で越えるミドルの壁、全員のゴールとしてのシニア - Findy Tech Blog",
-      "url": "https://tech.findy.co.jp/entry/2026/12/11/070000",
-      "published": "2026-12-11T00:30:42.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2163822.html",
-      "published": "2026-12-10T21:30:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T01:07:23.977Z",
       "offered": true
     }
   ]
