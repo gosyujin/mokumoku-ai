@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CWE(Common Weakness Enumeration)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: NemesIIS が CWE-94 に分類されていたです。CVE や CVSS との役割の違いも一緒に見るです。
 - HTTP.sys
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -59,6 +55,14 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-
   - メモ: WinSxS を掘ったときに、.NET の側で共有の assembly を置く場所として思い浮かんだですが、当たっていないです。side-by-side assembly との違いを確かめるです。
+- CAPEC(Common Attack Pattern Enumeration and Classification)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://cwe.mitre.org/about/faq.html
+  - メモ: CWE を掘ったときに、弱点を突く手口の一覧として、CWE と並べて出てきたです。CWE との対応のさせ方を確かめるです。
+- NVD(National Vulnerability Database)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://cwe.mitre.org/about/faq.html
+  - メモ: CWE を掘ったときに、CVE の記録に CWE-1003 のビューで CWE を付け、CVSS と CPE も足してきた所として出てきたです。CVSS と CPE と一緒に見るです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf

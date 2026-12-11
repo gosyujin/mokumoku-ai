@@ -147,6 +147,7 @@
     "Squid.txt": "6c12b9ea863d5445ef78299ace2decd8009ae8dc02a0ce32a85cc1e7bc1cb900",
     "machineKey.txt": "582e33bb4ccd0ab823168538c963792c8ed7eda34974bc4f0df2f3c1803c4941",
     "cookieless セッション.txt": "8541083a7cdbc627f901ce8c9db86391741313a3191171a95cdcfbe3fae4f4f4",
-    "WinSxS.txt": "28d355fbfb1457664044feaf29ff8e5364fb4a3a9544f9f3cbb1e0e0cbd1c28c"
+    "WinSxS.txt": "28d355fbfb1457664044feaf29ff8e5364fb4a3a9544f9f3cbb1e0e0cbd1c28c",
+    "CWE.txt": "a9ad641b5433ed1e1d356ec305965dfd5ff862d3330ca42365af86356cdad379"
   }
 }

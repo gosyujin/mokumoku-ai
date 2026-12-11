@@ -1,0 +1,63 @@
+定義
+ CWE(Common Weakness Enumeration)は、ソフトウェアとハードウェアのよくある弱点を、コミュニティで作った一覧です。
+  出典: [About CWE https://cwe.mitre.org/about/index.html]
+  運営は MITRE が動かす HSSEDI で、スポンサーは米国の CISA です。
+  出典: [About CWE https://cwe.mitre.org/about/index.html]
+ 弱点(weakness)は、ある条件のもとで、脆弱性を生むもとになり得る、部品の状態のことです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+ 脆弱性(vulnerability)は、特定の製品の中にある、悪用できる弱点の具体的な一例として書き分けられているです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+
+CVE との違い
+ CWE と CVE は、役割の違う姉妹のプログラムだと書かれているです。
+  CVE は個々の脆弱性に番号を付け、CWE はその根にある弱点の種類に番号を付けるです。
+  1つの CWE の項目が、たくさんの CVE の記録の根の原因になり得るです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+ 攻撃の手口の一覧は、別に CAPEC があるです。
+  CWE が弱点を並べ、CAPEC はそれを突く方法を並べる、という分け方です。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+ NVD は、CVE の記録に CWE-1003 のビューで CWE を付け、CVSS と CPE も足してきたです。
+  NVD と CWE は別のプログラムだと、わざわざ書かれているです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+
+抽象の段
+ 弱点の項目は、抽象の高い順に Pillar、Class、Base、Variant の4つに分かれるです。
+  出典: [CWE Glossary https://cwe.mitre.org/documents/glossary/index.html]
+  Pillar は、もうそれ以上は抽象にできない、いちばん上の段です。
+  Class は、特定の言語や技術によらない、とても抽象的な書き方です。
+  Base は、見つけ方や防ぎ方が思い浮かぶくらいの細かさがある段です。
+  Variant は、特定の言語や技術に結びついた、いちばん細かい段です。
+ 弱点ではない項目もあるです。
+  Category は、共通の性質で項目を束ねるための入れ物で、それ自体は弱点ではないです。
+  View は、CWE を眺めるための部分集合で、開発者向けの 699 や、研究向けの 1000 などがあるです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+
+例: CWE-94
+ CWE-94 は「Improper Control of Generation of Code ('Code Injection')」で、段は Base です。
+  出典: [CWE-94 https://cwe.mitre.org/data/definitions/94.html]
+  外から影響を受けた入力でコードの一部を組み立てるのに、構文や動きを変える要素を無害にしていない、という弱点です。
+  親は Class の CWE-74 と CWE-913 で、子には CWE-95 や CWE-1336 があるです。
+  ページに出ていた版は、2026年10月28日の CWE 5.0 です。
+ NemesIIS(CVE-2026-142748)は、この CWE-94 に分類されていたです。
+  1つの CVE は「どの製品の、どの穴か」、CWE-94 は「どういう種類の失敗か」を答えている……と読めるです。
+
+登場背景
+ 1999年に CVE を始めたとき、MITRE は脆弱性のおおまかな分類も作ったですが、コードを調べる業界で使うには粗かったです。
+  出典: [CWE History https://cwe.mitre.org/about/history.html]
+ 2005年に、NIST の SAMATE の中で PLOVER を作り、1,500を超える実例を290の弱点の型にまとめたです。
+  出典: [CWE History https://cwe.mitre.org/about/history.html]
+ 2006年に、最初の CWE の一覧が出たです。
+  2014年にモバイルアプリ、2020年にハードウェアの弱点が加わったです。
+  出典: [CWE History https://cwe.mitre.org/about/history.html]
+  2026年に20周年を迎え、CWE-94 のページには2026年10月28日の CWE 5.0 が出ていたです。
+  出典: [CWE-94 https://cwe.mitre.org/data/definitions/94.html]
+
+わからないこと
+ CVE の記録の CWE を、だれがどの段の項目で付けるべきかの細かい決まりは、まだ読んでいないです。
+ CWE 5.0 で何が変わったのかも、わからないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+
+関連
+ [KEV] [SSVC] [OSV]
