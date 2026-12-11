@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:37:15.424Z",
+  "updatedAt": "2026-12-11T04:07:29.409Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい 管理者権限奪われる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+      "published": "2026-12-11T02:17:53.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T04:07:29.409Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "published": "2026-12-11T01:14:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T04:07:29.409Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職",
+      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
+      "published": "2026-12-11T02:27:32.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-11T04:07:29.409Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CQ出版株式会社 - Webサービスの停止に関するお知らせ（第3報）",
+      "url": "https://www.cqpub.co.jp/web2610-3.html",
+      "published": "2026-12-11T01:40:44.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T04:07:29.409Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMOグローバルサインHD、「WADAX byGMO」の「あんしんWPサーバー」で不正アクセス、一部サーバーの設定ファイルなど含むデータが漏えい",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163869.html",
+      "published": "2026-12-11T01:04:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T04:07:29.409Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "計画を早められることが偉いと思っていた新卒1年目が、スコープを削って学んだこと - Speee DEVELOPER BLOG",
       "url": "https://tech.speee.jp/entry/cut-scope-who-gets-hurt",
       "published": "2026-12-11T02:52:03.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +132,7 @@
       "published": "2026-12-11T01:18:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +142,7 @@
       "published": "2026-12-11T00:48:55.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -102,7 +152,7 @@
       "published": "2026-12-10T23:40:05.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -112,7 +162,7 @@
       "published": "2026-12-11T01:13:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T03:37:15.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "published": "2026-12-09T14:23:16.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SliTaz GNU/Linux - Simple, Fast, Lightweight",
-      "url": "https://www.slitaz.org/en/",
-      "published": "2008-08-01T05:47:22.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoftが「AIの進化に安全対策が追いついていない」と警告、人間が理解できない言語でAIが推論・通信することの制限や政府による安全性評価の義務化を提言",
-      "url": "https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/",
-      "published": "2026-12-10T02:44:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "YAPC::Tokyo 2026で生み落としたコンテンツたちの狙いと今後 #yapcjapan_smarthr",
-      "url": "https://speakerdeck.com/pastak/yapcjapan-smarthr",
-      "published": "2026-12-10T12:02:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T14:07:20.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スマホ値引き「4万4000円上限」見直しへ 3キャリアが緩和要求も、楽天モバイルは「通信と端末の一体化」に反対",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html",
-      "published": "2026-12-10T11:00:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T14:07:20.556Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アラビックヤマトがスタンプに 押すだけでのり付け、紙のシワ抑制",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163530.html",
-      "published": "2026-12-10T03:50:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T13:37:17.564Z",
       "offered": true
     }
   ]
