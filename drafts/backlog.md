@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- C2(コマンド&コントロール)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components
-  - メモ: Cobalt Strike を掘ったときに、Team Server の役として出てきたです。MITRE ATT&CK の Command and Control の戦術(TA0011)の記載を当たるです。Malleable C2 profile も一緒に見るです。
 - Mallox
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -51,6 +47,10 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
   - メモ: Web シェルを掘ったときに、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。ATT&CK の Software のページを当たるです。
+- ASPXSpy
+  - 残した日: 2026-12-11
+  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
+  - メモ: Web シェルを掘ったときに、Exchange や OWA のサーバーに置かれた Web シェルとして China Chopper と並んでいたです。上限で足せなかった分を、C2 を掘って空いた所に足したです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store

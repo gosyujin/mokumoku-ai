@@ -1,0 +1,51 @@
+定義
+ C2 は、command and control の略です。
+  NIST の用語集では、C2 は command and control の略語として並んでいるです。
+  出典: [Command and Control - NIST CSRC Glossary https://csrc.nist.gov/glossary/term/command_and_control]
+  用語集の定義は、軍の指揮官が部隊を指揮・統制することで、元は国防総省の軍事用語辞典です。
+  出典: [Command and Control - NIST CSRC Glossary https://csrc.nist.gov/glossary/term/command_and_control]
+ セキュリティの話では、攻撃者が、侵入したシステムと通信して操ることを指すです。
+  MITRE ATT&CK では、戦術 TA0011 の Command and Control として整理されているです。
+  出典: [Command and Control, Tactic TA0011 https://attack.mitre.org/tactics/TA0011/]
+  攻撃者は、見つからないように、ふつうの通信をまねることが多い、と書かれているです。
+  出典: [Command and Control, Tactic TA0011 https://attack.mitre.org/tactics/TA0011/]
+
+登場背景
+ 軍の「指揮と統制」の言葉が、そのまま攻撃者の遠隔操作の呼び名になったのだと思うです。
+  言葉が移った経緯を書いた一次の出典は、まだ見つけていないです。ここは私の推測です。
+
+仕組み
+ ATT&CK の TA0011 には、18 の技術が並んでいるです(2026年12月11日に取得した版)。
+  例は、Application Layer Protocol、Encrypted Channel、Proxy、Protocol Tunneling、Web Service などです。
+  出典: [Command and Control, Tactic TA0011 https://attack.mitre.org/tactics/TA0011/]
+ いちばん基本の形は、HTTP や DNS のような、ふつうのアプリケーション層のプロトコルに命令と結果を混ぜる形です。
+  ATT&CK では T1071 で、Web、ファイル転送、メール、DNS、Publish/Subscribe の5つの下位技術があるです。
+  出典: [Application Layer Protocol, Technique T1071 https://attack.mitre.org/techniques/T1071/]
+ Cobalt Strike では、C2 のサーバーの役を Team Server が担うです。
+  BEACON は、HTTP/HTTPS、DNS、SMB などの listener を通して、Team Server に呼び戻すです。
+  出典: [Defining Cobalt Strike Components So You Can BEACON Out - Mandiant https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+  呼び戻す間隔は sleeptime で、jitter の割合でばらつかせるです。10秒で 50% なら、5秒から15秒の間になるです。
+  出典: [Defining Cobalt Strike Components So You Can BEACON Out - Mandiant https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+ Malleable C2 profile は、Cobalt Strike の通信の見た目や振る舞いを変える設定です。
+  正しいサービスの通信に似せることもできる、と書かれているです。
+  使い手は profile を使い回したり、少しだけ変えたりすることが多く、その癖が検知や帰属の手がかりになる……と書かれているです。
+  出典: [Defining Cobalt Strike Components So You Can BEACON Out - Mandiant https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+
+見つけ方
+ ATT&CK は、ふだんその通信を使わないプロセスが HTTP や DNS を使う所を見る、という案を挙げているです。
+  外への通信が多い、間隔が規則正しい(beacon のような)、といった偏りも手がかりです。
+  出典: [Application Layer Protocol, Technique T1071 https://attack.mitre.org/techniques/T1071/]
+ 対策の例は、出入りの通信のフィルタ(M1037)と、侵入防止のシステム(M1031)です。
+  出典: [Application Layer Protocol, Technique T1071 https://attack.mitre.org/techniques/T1071/]
+
+似た概念との違い
+ Web シェルは、外から直接サーバーに話しかける形で、C2 は、中に置いた側から外へ呼び戻す形が多いと思うです。
+  ただし、Web シェルも C2 の一つとして数えるのかどうかは、まだ分からないです。
+ リモートアクセスの道具(T1219)も、TA0011 の中の技術の一つとして並んでいるです。
+  出典: [Command and Control, Tactic TA0011 https://attack.mitre.org/tactics/TA0011/]
+
+出会った記事
+ [Defining Cobalt Strike Components So You Can BEACON Out - Mandiant https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+
+関連
+ [MITRE ATT&CK] [Cobalt Strike] [Web シェル] [Squid]
