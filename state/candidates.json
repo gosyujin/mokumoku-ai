@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:37:17.496Z",
+  "updatedAt": "2026-12-11T06:07:18.628Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "published": "2026-12-11T02:27:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T06:07:18.628Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【晒せ】ご主人様語→Muse語 翻訳辞書スレ - 雑談（Muse総合）",
+      "url": "https://25ch.jp/thread/2314",
+      "published": "2026-12-11T00:39:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T06:07:18.628Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サントリー、サイバー攻撃で11日出荷停止 代替システムで12日再開へ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/",
+      "published": "2026-12-11T02:03:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T06:07:18.628Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
       "published": "2026-12-10T23:31:05.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +112,7 @@
       "published": "2026-12-11T01:00:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +122,7 @@
       "published": "2026-12-10T21:23:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
       "published": "2026-12-10T09:25:11.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "published": "2026-12-10T13:35:57.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヤマダデンキの個人情報流出、住所・自宅写真・間取り図などとクリティカルな内容…情報流出が相次いだ中でも「ワースト漏洩オブ・ザ・イヤー」に挙がりそう",
-      "url": "https://togetter.com/li/2781265",
-      "published": "2026-12-10T14:21:15.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インターネット広告 利用者の個人情報など50万件近く漏えいか | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89824",
-      "published": "2026-12-10T11:36:08.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-10T22:07:18.932Z",
       "offered": true
     }
