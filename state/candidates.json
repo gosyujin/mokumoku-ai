@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:07:17.115Z",
+  "updatedAt": "2026-12-11T13:37:23.488Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,46 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "所得税の追徴税額1539億円過去最高 「AI使い膨大なデータから幅広い分析」国税庁",
+      "url": "https://www.sankei.com/article/20261210-UTWL3FKRUBOMJKNQMK5EFZTHOM/",
+      "published": "2026-12-11T04:30:19.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T13:37:23.488Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "18.5型×4画面のモンスター級！ ノートPCと合わせて5画面を実現するDIGI+「DGP-QDS1801」を試す",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news052.html",
+      "published": "2026-12-11T03:02:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T13:37:23.488Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ショート動画を「やめられない」大人は半数超 “ドパおじ”“ドパおば”から抜け出すヒントは若者にあった",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html",
+      "published": "2026-12-10T23:14:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T13:37:23.488Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法（プレジデントオンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/4b4b30b217136c32cc86b7be9a836112ef094d73",
+      "published": "2026-12-11T04:40:28.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T13:37:23.488Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -552,46 +592,6 @@
       "published": "2026-12-11T01:00:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Rexで複数のエージェントを見守りながら、自分の作業も止めない - じゃあ、おうちで学べる",
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134",
-      "published": "2026-12-10T21:23:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "細かい手順を捨てたらAIは大胆になった ISUCON2026優勝エージェントの生ログが見せた設計判断",
-      "url": "https://codezine.jp/article/detail/30600",
-      "published": "2026-12-11T04:04:17.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T04:37:19.620Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】楽天証券、顧客情報156万件漏えい",
-      "url": "https://www.47news.jp/15362625.html",
-      "published": "2026-12-11T01:37:29.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T04:37:19.620Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "EU、ネット接続なしでも支払える「デジタルユーロ」 制度案で合意",
-      "url": "https://japan.cnet.com/article/35256178/",
-      "published": "2026-12-11T00:14:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T04:37:19.620Z",
       "offered": true
     }
   ]
