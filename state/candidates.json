@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:07:18.628Z",
+  "updatedAt": "2026-12-11T06:37:17.963Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,56 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+      "published": "2026-12-11T04:08:24.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T06:37:17.963Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SRE/PfE目線でre:Invent 2026を振り返る - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/11/121243",
+      "published": "2026-12-11T03:24:08.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-11T06:37:17.963Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し",
+      "url": "https://gigazine.net/news/20261211-cloudflare-1111-withdrawal-from-belgium/",
+      "published": "2026-12-11T03:01:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T06:37:17.963Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIのPRの7割を自動でマージする、品質ゲートの置き方 - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/11/070000",
+      "published": "2026-12-11T00:02:50.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-11T06:37:17.963Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+      "published": "2026-12-10T22:23:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T06:37:17.963Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "published": "2026-12-10T08:31:43.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-10T23:07:17.806Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会",
-      "url": "https://www.zenginkyo.or.jp/news/2026/n121001/",
-      "published": "2026-12-10T13:41:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T22:37:18.040Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
-      "published": "2026-12-10T10:05:19.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO系でまた情報漏洩、顧客712件のメアドなど サーバー管理に不備 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/",
-      "published": "2026-12-10T14:05:35.000Z",
-      "bookmarks": 33,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163769.html",
-      "published": "2026-12-10T10:35:15.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行 一部データの漏えいも確認",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
-      "published": "2026-12-10T09:25:11.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-10T22:07:18.932Z",
       "offered": true
     }
   ]

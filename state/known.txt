@@ -131,6 +131,7 @@ use-after-free
 Verifiable Credentials
 Vulnerability Exploitability eXchange
 Web Bot Auth
+Web シェル
 WebMCP
 WinSxS
 X25519
