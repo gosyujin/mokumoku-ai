@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:37:23.488Z",
+  "updatedAt": "2026-12-11T14:07:16.221Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub - Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "url": "https://github.com/Koimsurai/Arke",
+      "published": "2026-11-29T23:36:58.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T14:07:16.221Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "所得税の追徴税額1539億円過去最高 「AI使い膨大なデータから幅広い分析」国税庁",
       "url": "https://www.sankei.com/article/20261210-UTWL3FKRUBOMJKNQMK5EFZTHOM/",
       "published": "2026-12-11T04:30:19.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-11T03:02:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +102,7 @@
       "published": "2026-12-10T23:14:46.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -102,7 +112,7 @@
       "published": "2026-12-11T04:40:28.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -580,16 +590,6 @@
       "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
       "published": "2026-12-10T23:31:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T05:37:17.496Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JTCでAIミートプロキシやってるが、そろそろ限界が近づいてきた",
-      "url": "https://anond.hatelabo.jp/20261211094822",
-      "published": "2026-12-11T01:00:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T05:37:17.496Z",
       "offered": true
