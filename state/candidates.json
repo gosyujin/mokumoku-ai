@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:07:29.409Z",
+  "updatedAt": "2026-12-11T04:37:19.620Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "細かい手順を捨てたらAIは大胆になった ISUCON2026優勝エージェントの生ログが見せた設計判断",
+      "url": "https://codezine.jp/article/detail/30600",
+      "published": "2026-12-11T04:04:17.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T04:37:19.620Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】楽天証券、顧客情報156万件漏えい",
+      "url": "https://www.47news.jp/15362625.html",
+      "published": "2026-12-11T01:37:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T04:37:19.620Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "EU、ネット接続なしでも支払える「デジタルユーロ」 制度案で合意",
+      "url": "https://japan.cnet.com/article/35256178/",
+      "published": "2026-12-11T00:14:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T04:37:19.620Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news077.html",
       "published": "2026-12-10T08:18:56.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【2026年11月最新】3Dプリンターは個人でもレンタルできる？借りられるサービスを徹底調査｜料金・購入との比較と、買う前に試す方法 | グレぴよ工房",
-      "url": "https://grape-piyo.com/3dprinter-rental/",
-      "published": "2026-12-10T04:24:14.000Z",
-      "bookmarks": 3,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazon Aurora PostgreSQLのデータベースブランチング機能を利用してPRごとの検証環境を作成する - 電通総研 テックブログ",
-      "url": "https://tech.dentsusoken.com/entry/aurora-postgresql-pr-preview",
-      "published": "2026-12-10T01:57:39.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-10T22:07:18.932Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヤマダデンキのリフォーム顧客、氏名・住所・自宅写真・間取り図など流出の可能性…最大９９万件超",
-      "url": "https://www.yomiuri.co.jp/economy/20261209-GYT1T00394/",
-      "published": "2026-12-09T14:23:16.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-10T22:07:18.932Z",
       "offered": true
     }
