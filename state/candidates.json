@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:07:17.145Z",
+  "updatedAt": "2026-12-11T02:37:15.454Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者も影響か",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
+      "published": "2026-12-10T23:07:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T02:37:15.454Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-12-10T08:26:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-10T12:37:16.768Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】マイクロソフト製品に深刻な脆弱性",
-      "url": "https://www.47news.jp/15360739.html",
-      "published": "2026-12-10T11:14:44.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-10T12:07:26.272Z",
       "offered": true
     }
   ]

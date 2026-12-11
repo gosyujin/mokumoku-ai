@@ -129,6 +129,7 @@ Verifiable Credentials
 Vulnerability Exploitability eXchange
 Web Bot Auth
 WebMCP
+WinSxS
 X25519
 X25519MLKEM768
 x402
