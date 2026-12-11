@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:37:16.024Z",
+  "updatedAt": "2026-12-11T11:07:17.519Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "国税庁サイト停止続く 「不審な通信」で9日夜からメンテ、復旧のめど示さず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
+      "published": "2026-12-10T23:36:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T11:07:17.519Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠",
       "url": "https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000",
       "published": "2026-12-11T08:43:31.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-11T08:57:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +102,7 @@
       "published": "2026-12-10T10:22:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-12-10T11:55:19.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T02:07:17.145Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
-      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "published": "2026-12-09T03:29:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T01:37:19.436Z",
       "offered": true
     }
   ]
