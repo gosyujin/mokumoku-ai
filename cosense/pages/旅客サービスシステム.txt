@@ -1,0 +1,47 @@
+定義
+ 旅客サービスシステムは、航空会社が、座席の販売管理、航空券の予約と発券、空港での搭乗手続きなどに使うシステムです。
+  出典: [ANA、国内線と国際線の旅客システムを統合、国内線もアマデウスに、自社システムからアウトソースへ移行 https://www.travelvoice.jp/20230214-152960]
+ 英語では passenger service system と呼ばれ、PSS と略されるです。
+  出典: [Amadeus Altéa Passenger Service System https://amadeus.com/en/airlines/products/altea-passenger-service-system]
+
+受け持つ範囲
+ Amadeus は、自社の PSS の中心を、Inventory、Reservation、Ticketing、Departure Control System の4つに分けて説明しているです。
+  Inventory は、空席の管理や、運航スケジュール、コードシェア、座席の割り当てを受け持つです。
+  Reservation は、いろいろな販売の経路で、便や付帯のサービスを売るです。
+  Ticketing は、電子航空券の発行、変更、取り消し、払い戻しを自動で行うです。
+  Departure Control System (DCS) は、チェックインから、到着後の手荷物の受け取りまでを受け持つです。
+  出典: [Amadeus Altéa Passenger Service System https://amadeus.com/en/airlines/products/altea-passenger-service-system]
+ 予約から空港の搭乗口までが1つの仕組みの中にあるので、止まると、予約の画面だけでなく、空港の搭乗券の読み取りにも響くのだと思うです。ここは私の推測です。
+
+アマデウス アルテア
+ Amadeus Altéa は、スペインの Amadeus が出している PSS の製品です。
+  Amadeus は、Altéa の顧客を130社を超えると書いているです。
+  出典: [Amadeus Altéa Passenger Service System https://amadeus.com/en/airlines/products/altea-passenger-service-system]
+ Altéa Reservation は、co-host architecture を持ち、shared infrastructure の上で動くと書かれているです。
+  何社もの航空会社が、同じ基盤を分け合って使う形だと読めたです……ただ、基盤のどこまでを分け合うのかは、このページからはわからないです。
+  出典: [Amadeus Altéa Reservation https://amadeus.com/en/portfolio/airlines/altea-reservation]
+
+日本の航空会社の移り変わり
+ JAL は、2017年11月16日に、搭乗手続きに使う PSS をアマデウス アルテアに切り替えたです。
+  それまでの旧システムは、40年以上使っていたです。
+  11月15日19時に予約の手続きを止め、11月16日8時に新しいシステムで再開したです。
+  切り替えたのは社内用のシステムで、国内線と国際線の基盤を1つにしたです。
+  出典: [JAL、新旅客システム稼働 トラブルなくスタート https://www.aviationwire.jp/archives/134250]
+ ANA は、2023年2月に、国内線の旅客サービスシステムを、国際線ですでに使っている Amadeus の Altéa にまとめると発表したです。
+  それまでの国内線は、自社のシステムだったです。
+  統合は、2025年度から2026年度にかけて行う、と書かれていたです。
+  ねらいには、予約の一元管理、新しいサービスを早く入れること、システムの費用を固定費から変動費に変えることが挙がっていたです。
+  出典: [ANA、国内線と国際線の旅客システムを統合、国内線もアマデウスに、自社システムからアウトソースへ移行 https://www.travelvoice.jp/20230214-152960]
+ ANA の国内線が実際に切り替わった日は、ANA の発表を取得できていないので、わからないです。
+  piyolog の記事では、2026年5月からと書かれていたです。
+  出典: [Amadeus のシステム障害による多数の国内線欠航についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/12/012155]
+
+似た概念との違い
+ Amadeus の説明では、Departure Control System は PSS の一部として並んでいるです。
+  出典: [Amadeus Altéa Passenger Service System https://amadeus.com/en/airlines/products/altea-passenger-service-system]
+ 旅行会社が使う予約の仕組みとの違いは、まだ分からないです。
+  JAL の切り替えでも、旅行会社は、それまでどおりアクセス国際ネットワークの AXESS を使う、と検索の要約に出たです。自分で取得したページでは確かめていないです。
+
+出会った記事
+ [Amadeus のシステム障害による多数の国内線欠航についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/12/012155]
+  2026年12月9日に、JAL と ANA などの国内5社で搭乗券の読み取りなどに不具合が出た原因として、Amadeus の旅客サービスシステムの障害が挙げられていたです。
