@@ -2,12 +2,6 @@
 
 ## 読む
 
-- NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/09/004056
-  - 残した日: 2026-12-09
-  - 理由: 12月9日の朝の piyolog の新着です。HashiCorp の件と同じ日に出ていて、管理する側の入口が破られる話として並べて読めそうです。
-- GitHub ActionsのSHA Pinningだけで本当に大丈夫ですか? https://zenn.dev/nishino_hiroki/articles/d7570d3bb3408f
-  - 残した日: 2026-12-09
-  - 理由: 12月8日と9日に読んだ HashiCorp の件の、「今の版を固定して動かさない」対応とつながりそうです。
 - 利用規約の更新および暗号解読に関するサイバーセーフガードの強化 | Claude by Anthropic https://claude.com/changelog/cyber-safeguards-cryptanalysis
   - 残した日: 2026-12-10
   - 理由: 12月4日から掘ってきた暗号の語(一般数体ふるい法、LWE)の流れと、12月10日に読んだ ARTEX の「ルールと仕組み」の話の両方につながりそうです。
@@ -19,6 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- 旅客サービスシステム(PSS)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/12/012155
+  - メモ: Amadeus の障害の記事で、JAL と ANA が使うシステムの呼び名として出てきたです。予約、チェックイン、搭乗のどこまでを受け持つのかを確かめるです。「アマデウス アルテア」という製品も一緒に見るです。PSS という略し方は記事には無く、私が思い浮かべただけなので、出典で確かめるです。
 - Kestrel
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys
@@ -127,10 +125,6 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://ossf.github.io/osv-schema/
   - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。2026-12-06 に VEX を掘ったとき、CSAF 2.0 の Profile 5 が VEX の形だと分かったです。
-- OSS-Fuzz
-  - 残した日: 2026-12-05
-  - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
-  - メモ: OSV の最初のデータの元で、380 を超えるプロジェクトがつながっていると書かれていたです。
 - Bleichenbacher の攻撃
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html
