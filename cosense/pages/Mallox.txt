@@ -1,0 +1,57 @@
+定義
+ Mallox は、Windows のシステムを狙うランサムウェアの系統です。
+  Unit 42 は、2021年6月に初めて見つかったと書いているです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ TargetCompany、FARGO、Tohnichi という別の名前でも呼ばれているです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+
+名前の移り変わり
+ TargetCompany という名前は、暗号化したファイルに、狙った会社の名前を付けていたことから、業界の分析者が付けたです。
+  出典: [Trend Micro Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+ 2022年の半ばから後半は、拡張子 .FARGO3 から Fargo と呼ばれたです。
+  そのあとの版は .mallox や .xollam を使い、Mallox は、のちの漏洩サイトの名前でもあるです。
+  出典: [Trend Micro Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+ 名前が拡張子や漏洩サイトから付くので、同じものに名前がいくつも並ぶのだと思うです。ここは私の推測です。
+
+入口
+ 守りの弱い MS-SQL のサーバーに、よくあるパスワードで辞書攻撃をかけて入るのが、主な入口です。
+  入ったあとは、コマンドラインや PowerShell で本体を取ってくるです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ Trend Micro は、SQL Server の xp_cmdshell が使われた可能性や、既知の穴を使うことも挙げているです。
+  挙げられた番号は CVE-2019-1069 と CVE-2020-0618 です。
+  出典: [Trend Micro Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+  検索の要約では、Unit 42 の別の記事が CVE-2019-1068 と書いている、と出たです。自分では取得していないので、どちらが正しいかはわからないです。
+
+恐喝のやり方
+ Unit 42 は、暗号化の前にデータを盗み、漏洩サイトに載せると脅す、二重の恐喝だと書いているです。
+  漏洩サイトは Tor の上にあり、被害者ごとに交渉用の鍵を渡すです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ Unit 42 は、仲間を募って攻撃させる ransomware-as-a-service の形も取っていると書いているです。
+  2023年1月のインタビューでは、メンバーが、比較的小さく閉じたグループだと話していたです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ Unit 42 は、2023年に、攻撃が前の年に比べて約174%増えたと書いているです。
+  比べた相手は、要約では「前の年」と「2022年の後半」の2つの書き方があったです……どちらなのかは、わからないです。
+  出典: [Unit 42 Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ Trend Micro は、ロシア語やウクライナ語などの言語のシステムでは、動作を止めると書いているです。
+  出典: [Trend Micro Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+
+復号
+ Avast は、2022年1月に TargetCompany の復号ツールを出したですが、2022年2月に穴が直されて使えなくなったです。
+  出典: [Gen Decrypted: Mallox ransomware https://www.gendigital.com/blog/news/innovation/decrypted-mallox-ransomware]
+ Gen は、2024年10月22日に、Mallox の復号ツールを出したです。
+  コンパイルの日付で、2023年1月ごろから2024年2月ごろまでの版が対象です。
+  2024年3月ごろに穴が直され、それより後の版で暗号化されたデータは戻せないです。
+  出典: [Gen Decrypted: Mallox ransomware https://www.gendigital.com/blog/news/innovation/decrypted-mallox-ransomware]
+
+似た概念との違い
+ Mallox は、ランサムウェアの系統の名前で、使う人たちの集まりの名前とは別に呼ばれることがあるようです。
+  検索の要約では、Trend Micro は使う集団を Water Gatpanapun と呼ぶ、と出たです。自分で取得したページには無かったので、まだ確かめていないです。
+ ほかのランサムウェアとの違いは、まだ分からないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+  NemesIIS の侵入のあとで、Bitdefender が Mallox として検知されるランサムウェアの展開の試みを確認した、と書かれていたです。
+ [2026年12月11日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-11.html]
+
+関連
+ [Web シェル] [C2] [MITRE ATT&CK]

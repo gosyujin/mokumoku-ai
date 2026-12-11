@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Mallox
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: Bitdefender が検知名として挙げたランサムウェアです。公的な機関の出典があるかを先に確かめるです。
 - ViewState
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
@@ -51,6 +47,10 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
   - メモ: Web シェルを掘ったときに、Exchange や OWA のサーバーに置かれた Web シェルとして China Chopper と並んでいたです。上限で足せなかった分を、C2 を掘って空いた所に足したです。
+- RFI(Remote File Inclusion)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
+  - メモ: Web シェルを掘ったときに、Web シェルを置く入口として出てきたです。LFI(Local File Inclusion)も一緒に見るです。上限で足せなかった分を、Mallox を掘って空いた所に足したです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store
