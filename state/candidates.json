@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:07:16.221Z",
+  "updatedAt": "2026-12-11T22:07:17.787Z",
   "items": [
     {
       "feed": "publickey",
@@ -11,12 +11,12 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
-      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
-      "published": "2026-12-08T15:04:14.000Z",
-      "foundAt": "2026-12-08T14:07:19.691Z",
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
+      "published": "2026-12-11T16:21:55.000Z",
+      "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
     },
     {
@@ -62,6 +62,166 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マイクロソフト製品に重大な脆弱性 各地で悪用確認、日本に攻撃も：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
+      "published": "2026-12-11T10:34:53.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
+      "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+      "published": "2026-12-11T15:08:11.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明 - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
+      "published": "2026-12-11T11:16:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」",
+      "url": "https://togetter.com/li/2781732",
+      "published": "2026-12-11T13:20:22.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhoneをローンで購入できる「Managed Financing」をAppleが発表、滞納するとアプリがブロックされることも",
+      "url": "https://gigazine.net/news/20261211-iphone-managed-financing/",
+      "published": "2026-12-11T03:38:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】楽天証券への不正アクセス 資産情報漏えいした約271万件の顧客に対し見舞金2000円 楽天証券の441万件情報流出「実際のデータを役員に申請なくテストに使用」（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/52ae31fdbb0b59c2992a4661c4c38ce87c4db634",
+      "published": "2026-12-11T08:28:41.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/11/5978.html",
+      "published": "2026-12-11T11:26:37.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた",
+      "url": "https://togetter.com/li/2781743",
+      "published": "2026-12-11T13:21:05.000Z",
+      "bookmarks": 32,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "published": "2026-12-11T13:31:27.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "published": "2026-12-11T11:26:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "published": "2026-12-11T04:07:32.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "published": "2026-12-11T14:04:39.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法",
+      "url": "https://president.jp/articles/-/123697",
+      "published": "2026-12-11T05:10:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Muse 30本ノック 〜MetaのパーソナルAIエージェントに私生活を丸投げしてみた〜 | SIOS Tech Lab",
+      "url": "https://tech-lab.sios.jp/archives/57104",
+      "published": "2026-12-06T22:12:54.000Z",
+      "bookmarks": 25,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "第4回しろおびセキュリティ 振り返り - 2LoD.sec",
+      "url": "https://nikinusu.hatenablog.com/entry/2026/12/11/183336",
+      "published": "2026-12-11T11:48:14.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
+      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote?slide=68",
+      "published": "2026-12-11T01:40:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
     },
     {
@@ -432,166 +592,6 @@
       "published": "2026-12-09T21:52:26.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
-      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
-      "published": "2026-12-11T07:37:23.000Z",
-      "bookmarks": 54,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オブザーバビリティで開発者の選択肢を増やす — 電子カルテSaaSの性能改善と、その先の課題 - 株式会社ヘンリー エンジニアブログ",
-      "url": "https://dev.henry.jp/entry/2026/12/11/090000",
-      "published": "2026-12-11T02:46:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック",
-      "url": "https://www.afpbb.com/articles/-/3666913",
-      "published": "2026-12-11T03:03:12.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "“作家性” こそヘヴィメタルだ 〜AI時代にSmartHRでプロダクトをデザインするお前らに遺す〜｜oujimiyahara",
-      "url": "https://note.com/oujimiyahara/n/n288a2fb7f869",
-      "published": "2026-12-11T04:51:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Issue artifacts are now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "published": "2026-12-10T23:39:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHubのPRをターミナルでさばくTUIクライアント rui を公開した - ちなみに",
-      "url": "https://blog.nishimu.land/entry/2026/12/11/123705",
-      "published": "2026-12-11T06:40:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T08:07:29.615Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Androidスマートフォン上で本物のiOSを普通のアプリとして起動できる「iDroid」が登場",
-      "url": "https://gigazine.net/news/20261211-idroid/",
-      "published": "2026-12-11T02:17:23.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T07:37:14.687Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
-      "published": "2026-12-11T04:08:24.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T06:37:17.963Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SRE/PfE目線でre:Invent 2026を振り返る - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/11/121243",
-      "published": "2026-12-11T03:24:08.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-11T06:37:17.963Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し",
-      "url": "https://gigazine.net/news/20261211-cloudflare-1111-withdrawal-from-belgium/",
-      "published": "2026-12-11T03:01:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T06:37:17.963Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIのPRの7割を自動でマージする、品質ゲートの置き方 - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/11/070000",
-      "published": "2026-12-11T00:02:50.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-11T06:37:17.963Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-      "published": "2026-12-10T22:23:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T06:37:17.963Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "published": "2026-12-11T02:27:57.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T06:07:18.628Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【晒せ】ご主人様語→Muse語 翻訳辞書スレ - 雑談（Muse総合）",
-      "url": "https://25ch.jp/thread/2314",
-      "published": "2026-12-11T00:39:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T06:07:18.628Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サントリー、サイバー攻撃で11日出荷停止 代替システムで12日再開へ - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/",
-      "published": "2026-12-11T02:03:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T06:07:18.628Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "published": "2026-12-10T23:31:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T05:37:17.496Z",
       "offered": true
     }
   ]

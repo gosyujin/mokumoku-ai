@@ -134,6 +134,7 @@ use-after-free
 Verifiable Credentials
 ViewState
 Vulnerability Exploitability eXchange
+WAS
 Web Bot Auth
 Web シェル
 WebMCP
