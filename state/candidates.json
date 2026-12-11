@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:07:29.615Z",
+  "updatedAt": "2026-12-11T08:37:16.539Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
+      "published": "2026-12-11T07:23:06.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T08:37:16.539Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "published": "2026-12-11T03:38:15.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-11T08:37:16.539Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI新世紀：「事務職から建設現場に」 突然の配置転換、問われる新たな価値 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
+      "published": "2026-12-09T21:52:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-11T08:37:16.539Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-10T22:33:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T00:37:15.910Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519",
-      "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
-      "published": "2026-12-10T19:30:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T00:37:15.910Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "乱立する GoogleのAIエージェント を整理する - Task・Gemini agent・minis・Antigravityの違い｜npaka",
-      "url": "https://note.com/npaka/n/nb506aa50915b",
-      "published": "2026-12-10T05:29:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T00:37:15.910Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
-      "published": "2026-12-10T21:47:53.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T23:37:15.215Z",
       "offered": true
     }
   ]
