@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Web シェル
-  - 残した日: 2026-12-11
-  - 出会った記事: https://www.jpcert.or.jp/at/2026/at260039.html
-  - メモ: 侵入のあとに置かれるものとして出てきたです。MITRE ATT&CK の記載を当たるです。
 - C2(コマンド&コントロール)
   - 残した日: 2026-12-11
   - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components
@@ -50,7 +46,11 @@
 - Godzilla(侵入後のフレームワーク)
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
-  - メモ: machineKey を掘ったときに、公開された鍵で送り込まれた道具として出てきたです。Web シェルと一緒に見るです。
+  - メモ: machineKey を掘ったときに、公開された鍵で送り込まれた道具として出てきたです。Web シェル(2026-12-11 に掘った)とのつながりを見るです。China Chopper と一緒に見るとよいです。
+- China Chopper
+  - 残した日: 2026-12-11
+  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
+  - メモ: Web シェルを掘ったときに、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。ATT&CK の Software のページを当たるです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store

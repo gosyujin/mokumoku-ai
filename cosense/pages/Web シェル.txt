@@ -1,0 +1,53 @@
+定義
+ Web シェルは、Web サーバーに置かれて、外からそのサーバーを操作できるようにするスクリプトです。
+  CISA の2015年の注意喚起(TA15-314A)では、Web サーバーに上げられて、遠隔からの管理を許すスクリプトと説明されているです。
+  出典: [Compromised Web Servers and Web Shells - Threat Awareness and Guidance https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+  書く言語は、サーバーが動かせるものなら何でもよく、多いのは PHP と ASP だと書かれているです。
+ MITRE ATT&CK では T1505.003 で、T1505(Server Software Component)の下にある技術です。
+  出典: [Web Shell, Technique T1505.003 https://attack.mitre.org/techniques/T1505/003/]
+  戦術は Persistence で、入ったあとに出入りを続けるための仕組みとして分けられているです。
+  対象の platform は、Linux、Network Devices、Windows、macOS の4つです。
+
+置かれ方
+ 入口は、外に開いた Web アプリケーションやサーバーの脆弱性が多いです。
+  TA15-314A は、SQL injection、CMS の穴、アップロードの扱いの甘さ、RFI と LFI、開いた管理画面を挙げているです。
+  出典: [TA15-314A https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+ Microsoft は、修正が出て4日後に攻撃のコードが出回り、すぐ Web シェルが置かれた例 (CVE-2020-5902) を挙げているです。
+  出典: [Web shell attacks continue to rise https://www.microsoft.com/en-us/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/]
+ 置かれたあとは、データや資格情報を盗む、別の道具を送る、内側の機械へ足場にする、などに使われるです。
+  出典: [TA15-314A https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+
+数と見つけにくさ
+ Microsoft は、2020年8月から2021年1月に、サーバーの上で月平均 140,000 件の Web シェルに出会ったと書いているです。
+  出典: [Web shell attacks continue to rise https://www.microsoft.com/en-us/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/]
+  前の年の月平均は 77,000 件で、ほぼ倍になったです。
+ 見つけにくい理由は、小さくて、使われるまで役目が見えないことです。
+  読める語が「eval」の1語だけの例も挙げられているです。
+  画像のような、実行されないはずのファイルに中身を隠す手も書かれているです。
+ ATT&CK の手順の例には、Exchange や OWA のサーバーに置かれた China Chopper や ASPXSpy が並んでいるです。
+  出典: [Web Shell, Technique T1505.003 https://attack.mitre.org/techniques/T1505/003/]
+  AI のエージェントに Web シェルを置かせた、と報じられた作戦 (C0064) も載っているです。
+
+守り方と見つけ方
+ ATT&CK の緩和策は、PHP の eval() のような危ない機能を止めることと、Web のディレクトリを書き換えられる権限を絞ることの2つです。
+  出典: [Web Shell, Technique T1505.003 https://attack.mitre.org/techniques/T1505/003/]
+ 見つけ方として、Web サーバーのプロセスがシェルを起動することに目を付ける、と複数の出典が書いているです。
+  Microsoft の例では、IIS の w3wp.exe が cmd.exe や powershell.exe を起動する所を見るです。
+  出典: [Web shell attacks continue to rise https://www.microsoft.com/en-us/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/]
+ TA15-314A は、最後の更新より新しいファイル、cmd.exe や eval を含むファイル、作った人しか来ないページを手がかりに挙げているです。
+  出典: [TA15-314A https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+
+似た概念との違い
+ Web シェルは、Web サーバーの仕組みの上に乗るので、サーバーの穴をふさいでも、置かれたファイルは残るです。
+  Microsoft も、取り除くことが立て直しに欠かせない、と書いているです。
+  出典: [Web shell attacks continue to rise https://www.microsoft.com/en-us/security/blog/2021/02/11/web-shell-attacks-continue-to-rise/]
+  machineKey が盗まれたときに、更新のあとも実行が続くのと、残り方が似ている……と思うです。ここは私の推測です。
+ Cobalt Strike の BEACON のような、ふつうのバックドアとの違いは、Web の要求を入口にする所だと読めるです。
+  細かい線引きを書いた一次の出典は、まだ見つけていないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+ [JPCERT/CC の注意喚起 https://www.jpcert.or.jp/at/2026/at260039.html]
+
+関連
+ [MITRE ATT&CK] [machineKey] [Cobalt Strike] [HTTP.sys] [KEV]
