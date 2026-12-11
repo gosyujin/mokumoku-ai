@@ -1,0 +1,58 @@
+定義
+ WinSxS は、Windows のフォルダ(例: c:\Windows\WinSxS)で、Windows Component Store のファイルを置く場所です。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ Component Store は、Windows のカスタマイズと更新に要る働きを支えるものだと説明されているです。
+  使い道の例は、Windows Update での新しい版の導入、機能の有効化と無効化、エディションの移行、壊れたときの回復、問題のある更新の削除、side-by-side assembly で動くプログラムです。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ 中の部品は、変更を巻き戻したり、壊れたファイルを直したりするときのために置かれているです。
+  出典: [Determine the Actual Size of the WinSxS Folder https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/determine-the-actual-size-of-the-winsxs-folder]
+
+登場背景
+ Component Store は、Windows XP で side-by-side assembly のために入ったです。
+  Windows Vista からは、OS を作るすべての部品を追跡して更新する役に広げられたです。
+  部品は、ファイル、ディレクトリ、レジストリキー、サービスを追跡し、特定の版の部品が package にまとめられるです。
+  package は、Windows Update と DISM が Windows を更新するときに使うです。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ side-by-side assembly は、DLL などをまとめた単位で、manifest で説明されるです。
+  Windows XP から、同じ assembly の複数の版を、アプリケーションが同時に使えるようになったです。
+  例として、Comctl32.DLL の 5.0 と 6.0 が両方置かれ、manifest に 6.0 への依存があれば 6.0 が読み込まれる、と書かれているです。
+  ねらいの1つは、DLL の版の衝突を起こりにくくすることです。
+  出典: [About Side-by-Side Assemblies https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-]
+ SxS は side-by-side の略だと思うですが、略だと書いた文は見つけていないです……ここは私の推測です。
+
+大きさとハードリンク
+ WinSxS は、エクスプローラーで見るほど大きくない、と Microsoft は説明しているです。
+  Windows が使う多くのファイルは、ハードリンクで、WinSxS の中と外の両方に現れるからです。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ ディレクトリの大きさは、何をしたいかで答えが変わる、という例が面白かったです。
+  1MB の組と 2MB の組をハードリンクした例で、読むなら 4 MB、コピーするなら 3 MB、消して空くのは 1 MB です。
+  WinSxS が余分に使う量に近いのは、3つ目の「消して空く量」だと書かれているです。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ 本当の大きさは、Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore で確かめられるです。
+  余分な量は、Backups and Disabled Features と Cache and Temporary Data の和です。
+  例の出力では、見かけ 4.98 GB に対して、余分な量は 507.18 MB だったです。
+  出典: [Determine the Actual Size of the WinSxS Folder https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/determine-the-actual-size-of-the-winsxs-folder]
+
+片付け方
+ WinSxS の中のファイルやフォルダ全体を消すと、起動できなくなったり、更新できなくなったりするおそれがある、と警告されているです。
+  大事なシステムファイルの中には、WinSxS にしか無いものがあるです。
+  出典: [Determine the Actual Size of the WinSxS Folder https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/determine-the-actual-size-of-the-winsxs-folder]
+ 片付けは、Windows に入っている道具で行うです。
+  StartComponentCleanup のタスクは、更新した部品を入れてから少なくとも30日待って、前の版を消すです(1時間で打ち切られるです)。
+  DISM の /StartComponentCleanup は、30日を待たずに前の版をすぐ消すです。
+  /ResetBase を付けると、置き換えられた版がすべて消え、今ある更新はもうアンインストールできなくなるです。
+  出典: [Clean Up the WinSxS Folder https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/clean-up-the-winsxs-folder]
+ 巻き戻せる余地と、ディスクの空きを引き換えにしている……と読めたです。
+
+似た概念との違い
+ .NET の GAC(グローバルアセンブリキャッシュ)との違いは、まだ当たっていないので、わからないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+ NemesIIS の記事では、WinSxS の下にある Windows 標準の ASP.NET のページが、攻撃のたどり着く先として挙げられていたです。
+  WinSxS を通る経路は、対象のサイトが %SystemRoot% と同じドライブにあることが前提だと書かれていたです。
+  検知を WinSxS のパスに絞ると、ほかの .aspx を狙う形を見逃すおそれがある、とも書かれていたです。
+ 更新のために OS が持っている部品の置き場が、そのまま攻撃の足場にもなる……という所が気になったです。
+
+関連
+ [machineKey] [cookieless セッション]

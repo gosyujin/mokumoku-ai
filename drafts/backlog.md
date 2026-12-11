@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- WinSxS
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: Windows のフォルダで、何を置く場所なのかが分からなかったです。
 - CWE(Common Weakness Enumeration)
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
@@ -55,6 +51,14 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
   - メモ: machineKey を掘ったときに、公開された鍵で送り込まれた道具として出てきたです。Web シェルと一緒に見るです。
+- DISM(Deployment Image Servicing and Management)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store
+  - メモ: WinSxS を掘ったときに、Windows Update と並んで package で Windows を更新する道具として出てきたです。オンラインとオフラインのイメージの違いも確かめるです。
+- GAC(グローバルアセンブリキャッシュ)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-
+  - メモ: WinSxS を掘ったときに、.NET の側で共有の assembly を置く場所として思い浮かんだですが、当たっていないです。side-by-side assembly との違いを確かめるです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
