@@ -19,14 +19,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- WAS(Windows Process Activation Service)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture
-  - メモ: HTTP.sys を掘ったときに、IIS 7 からアプリケーションプールとワーカープロセスを動かす役として出てきたです。WWW サービス(W3SVC)との分け方と、HTTP 以外のプロトコルを扱う仕組みを確かめるです。
 - Kestrel
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys
   - メモ: HTTP.sys を掘ったときに、ASP.NET Core の、どの OS でも動くサーバーとして比べられていたです。IIS の後ろに置くときの形(ASP.NET Core Module)も一緒に見るです。
+- WCF(Windows Communication Foundation)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture
+  - メモ: WAS を掘ったときに、HTTP 以外のプロトコル(net.tcp、net.pipe、net.msmq)の listener adapter を持つ技術として出てきたです。何をするための枠組みなのかと、今の .NET での扱いを確かめるです。
 - Godzilla(侵入後のフレームワーク)
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys

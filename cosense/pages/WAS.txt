@@ -1,0 +1,75 @@
+定義
+ WAS は Windows Process Activation Service の呼び名で、ワーカープロセスを作り、その寿命を管理する Windows のサービスです。
+  出典: [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+ IIS 7 から後では、アプリケーションプールの設定とワーカープロセスを、WWW サービスの代わりに WAS が管理するです。
+  HTTP のサイトと、HTTP でないサイトとで、同じ設定とプロセスのモデルを使えるようになったです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ ワーカープロセスの実行ファイルは w3wp.exe で、アプリケーションプール1つが、ワーカープロセス1つに当たるです。
+  出典: [Hosting in Windows Process Activation Service https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/hosting-in-windows-process-activation-service]
+
+登場背景
+ IIS 6.0 では、WWW サービスが、HTTP の設定、プロセスの管理、性能の監視の3つをまとめて受け持っていたです。
+  プロセスの管理には、ワーカープロセスの起動、停止、リサイクルと、健康の監視が入っていたです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ IIS 7 で、WWW サービスだけが受け持っていた働きが、WWW サービスと WAS の2つに分けられたです。
+  WAS のプロセスのモデルは、IIS 6.0 の HTTP サーバーのモデルから、HTTP への依存を取り除いて一般化したもの、と書かれているです。
+  出典: [Hosting in Windows Process Activation Service https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/hosting-in-windows-process-activation-service]
+ 分けた理由は、HTTP と HTTPS のほかのプロトコルでも、サイトを動かせるようにするためと読めたです。
+  IIS 7 の説明の最初に、WAS は HTTP と HTTPS のほかのプロトコルをサイトで使えるようにする、と書かれているです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+
+WWW サービスとの分け方
+ WWW サービス(W3SVC)は、IIS 7 から後では、ワーカープロセスを管理しないです。
+  代わりに、HTTP.sys のための listener adapter になったです。
+  仕事は、HTTP.sys を設定すること、設定が変わったら HTTP.sys に伝えること、要求が待ち行列に入ったら WAS に知らせることです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ Web サイトの性能カウンターは、WWW サービスに残ったです。
+  だから性能カウンターは HTTP だけのもので、WAS には当てはまらない、と書かれているです。
+ WAS と WWW サービスは、LocalSystem として、同じ Svchost.exe のプロセスの中で動き、同じバイナリを分け合っているです。
+  2つに分かれていても、別々のプロセスではない……という所は、読むまで知らなかったです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ HTTP の働きが要らなければ、WWW サービスなしで WAS だけを動かせるです。
+
+仕組み
+ WAS は、起動のときに ApplicationHost.config を読み、その中身を listener adapter に渡すです。
+  読むのは、全体の設定、プロトコルの設定、アプリケーションプールの設定、サイトの設定、アプリケーションの設定です。
+  ApplicationHost.config が変わると、WAS が通知を受けて、listener adapter に新しい中身を伝えるです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ listener adapter は、WAS と、HTTP.sys のような protocol listener との間をつなぐ部品です。
+  protocol listener は、プロトコルごとの要求を受け取り、IIS に渡し、応答を返す側です。
+ protocol listener が要求を受け取ると、WAS は、ワーカープロセスが動いているかを確かめるです。
+  動いていれば、listener adapter が要求をそのワーカープロセスに渡すです。
+  アプリケーションプールにワーカープロセスが無ければ、WAS が起動するです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ WAS がワーカープロセスを起動すると、process protocol handler を読み込み、application manager にアプリケーションドメインを作らせるです。
+  アプリケーションドメインは、アプリケーションのコードと、AppDomain protocol handler を読み込むです。
+  出典: [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+
+HTTP 以外のプロトコル
+ HTTP 以外のプロトコルは、WCF(Windows Communication Foundation)の listener adapter が受け持つです。
+  net.tcp は NetTcpActivator、net.pipe は NetPipeActivator、net.msmq と msmq.formatname は NetMsmqActivator です。
+  http の listener adapter は W3SVC で、IIS 7.0 と WCF の両方に HTTP での起動を提供するです。
+  NetTcpActivator は、NetTcpPortSharing というサービスに依存するです。
+  出典: [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+ WCF の listener adapter は、protocol listener の働きも合わせ持つです。
+  HTTP では、受け取る側(HTTP.sys)とつなぐ側(WWW サービス)が分かれているのに、WCF では1つになっているです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ listener adapter は applicationHost.config の listenerAdapters に、protocol handler はマシンの Web.config の protocols に登録されるです。
+  出典: [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+ サイトの binding に http と net.tcp の両方を書くと、同じアプリケーションが2つの URI で届くようになるです。
+  違うプロトコルのアプリケーションを、同じアプリケーションプールで動かすこともできるです。
+  出典: [Hosting in Windows Process Activation Service https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/hosting-in-windows-process-activation-service]
+
+似た概念との違い
+ HTTP.sys は、カーネルモードで HTTP の要求を受け取るドライバです。
+  WAS は、要求を受け取らず、要求を処理するワーカープロセスを用意する側です。
+ Web シェルの見つけ方で出てきた w3wp.exe は、WAS が起動するワーカープロセスだと分かったです。
+  w3wp.exe の親が WAS のいる Svchost.exe になるのかは、取得したページに書かれていなかったので、わからないです。
+ WAS が、いつワーカープロセスをリサイクルしたり止めたりするかの細かい決まりは、今回は当たっていないです。
+ Windows のどの版から WAS が入ったかは、IIS 7.0 が Windows Server 2008 のもの、という記載から先は確かめていないです。
+
+出会った記事
+ [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+
+関連
+ [HTTP.sys] [ISAPI フィルター] [Web シェル]
