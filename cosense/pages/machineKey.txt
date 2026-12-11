@@ -2,18 +2,18 @@
  machineKey は、ASP.NET の設定ファイルに書く要素で、暗号と検証に使う鍵とアルゴリズムを決めるものです。
   守る相手は、forms 認証のデータと view state のデータです。
   out-of-process のセッションの ID を作るのにも使われるです。
-  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9%28v=vs.100%29]
  鍵は2つで、validationKey と decryptionKey です。
   validationKey は、データが書き換えられていないかを確かめる鍵です。
    既定のアルゴリズムは HMACSHA256 で、鍵は256ビット(16進で64文字)です。
   decryptionKey は、データを暗号にしたり戻したりする鍵です。
    view state に使うのは、view state を暗号にする設定のときだけです。
-  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9%28v=vs.100%29]
  既定値は、2つの鍵とも「AutoGenerate,IsolateApps」です。
   AutoGenerate は、ASP.NET が乱数で鍵を作り、LSA に保存する、という意味です。
   IsolateApps は、アプリケーションごとに別の鍵を作る、という意味です。
   Web ファームでは、どのサーバーでも同じ鍵になるよう、16進の文字列を手で書く必要がある、と書かれているです。
-  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9(v=vs.100)]
+  出典: [machineKey Element (ASP.NET Settings Schema) https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/w8h3skw9%28v=vs.100%29]
  同じ鍵とアルゴリズムを、アプリケーションのコードから使うための MachineKey クラスもあるです。
   .NET Framework 4.5 からは Protect と Unprotect を使い、前の Encode と Decode は Obsolete になっているです。
   出典: [MachineKey Class https://learn.microsoft.com/en-us/dotnet/api/system.web.security.machinekey?view=netframework-4.8.1]
