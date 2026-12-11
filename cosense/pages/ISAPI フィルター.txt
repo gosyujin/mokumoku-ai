@@ -1,0 +1,61 @@
+定義
+ ISAPI フィルターは、IIS の働きを変えたり足したりするための DLL です。
+  IIS の上で常に動き、自分が扱う要求が来るまで、すべての要求をふるいにかけるです。
+  入ってくるデータと出ていくデータの両方を見て、書き換えられるです。
+  出典: [ISAPI Filter Overview https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524610%28v=vs.90%29]
+ ISAPI エクステンションと違って、フィルターの DLL は URL で直接呼び出せないです。
+  ISAPI フィルターも ISAPI エクステンションも、C か C++ でしか作れない、と書かれているです。
+  出典: [ISAPI Filter Overview https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524610%28v=vs.90%29]
+ ISAPI が何の略かは、今回取得したページには書かれていなかったので、わからないです。
+
+仕組み
+ フィルターの DLL は、GetFilterVersion と HttpFilterProc の2つを必ず公開し、TerminateFilter は任意です。
+  GetFilterVersion は、読み込まれたときに1回だけ呼ばれるです。
+  フィルターはそこで、受け取りたいイベントの通知と、優先度(high、medium、low)を伝えるです。
+  登録したイベントが起きるたびに、IIS が HttpFilterProc を呼ぶです。
+  出典: [ISAPI Filter Overview https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524610%28v=vs.90%29]
+ 同じイベントに複数のフィルターがあれば、優先度の高い順に呼ばれるです。
+  優先度が同じなら、FilterLoadOrder の並び順で決まるです。
+ フィルターは、サイトごとか、サーバー全体に登録され、ワーカープロセスが起動するときに初期化されるです。
+  出典: [ISAPI Filter Overview https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524610%28v=vs.90%29]
+ できることの例として、クライアントが送った URL やヘッダーの書き換え、URL とファイルの対応づけ、独自の認証、ログが並んでいるです。
+
+今の IIS での扱い
+ IIS 7.0 から、設定は applicationHost.config か web.config の isapiFilters 要素に書くです。
+  IIS 6.0 の metabase の FilterPath と FilterEnableCache を置き換えたもので、IIS 10.0 まで変わっていないです。
+  使うには、IIS の役割の中の ISAPI Filters の機能を入れる必要があるです。
+  出典: [ISAPI Filters isapiFilters https://learn.microsoft.com/en-us/iis/configuration/system.webserver/isapifilters/]
+ Microsoft は、IIS 7 も ISAPI フィルターに対応するが、機能を足すならモジュールを使うよう勧めているです。
+  出典: [ISAPI Filters isapiFilters https://learn.microsoft.com/en-us/iis/configuration/system.webserver/isapifilters/]
+ IIS 7 から後は、IsapiFilterModule(Inetsrv\Filter.dll)というネイティブのモジュールが、ISAPI フィルターを支えるです。
+  ISAPI エクステンションのほうは、IsapiModule(Inetsrv\Isapi.dll)が受け持つです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+ filter 要素の preCondition で、32ビットか64ビットか、integratedMode か ISAPIMode か、.NET の版で、読み込む条件を絞れるです。
+  enableCache は、フィルターを通した応答を HTTP.sys にキャッシュさせるかの設定で、既定は false です。
+  出典: [Filter filter https://learn.microsoft.com/en-us/iis/configuration/system.webserver/isapifilters/filter]
+
+ASP.NET との関わり
+ 2005年の Dino Esposito さんの記事では、cookieless セッションを SessionStateModule と aspnet_filter.dll の2つで実現すると書かれているです。
+  aspnet_filter.dll は、ISAPI フィルターとして働く小さな Win32 のコードです。
+  要求が ASP.NET に渡るずっと前に、URL の丸括弧の中のセッション ID を AspFilterSessionId というヘッダーへ写し、URL を元の形に書き戻すです。
+  出典: [Cookieless ASP.NET https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29]
+ 同じ記事は、HTTP モジュールと ISAPI フィルターを、同じ考えの別の実装として説明しているです。
+  HTTP モジュールはマネージドコードで、ASP.NET と CLR が要るです。
+  ISAPI フィルターは IIS が直接呼び、どちらも IIS の要求処理のイベントに割り込むです。
+ IIS 7 の統合モードで、aspnet_filter.dll が今も同じ役を担っているかは、まだ確かめていないので、わからないです。
+
+似た概念との違い
+ HTTP.sys は、カーネルモードで要求を受け取るドライバです。
+  ISAPI フィルターは、ワーカープロセスの起動のときに初期化されるので、ユーザーモードのワーカープロセスの中で動くと読めるです。
+  HTTP.sys のページで推測と書いた「HTTP.sys より後ろで動く」は、出典と合っていたです……ただ、直接そう書いた一文は見つけていないです。
+  出典: [ISAPI Filter Overview https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524610%28v=vs.90%29]
+ ISAPI エクステンションは、URL で呼ばれて応答を作る側で、フィルターはすべての要求の途中に割り込む側です。
+  クラシックモードの ASP.NET は、Aspnet_isapi.dll という ISAPI エクステンションに要求を渡して動いていたです。
+  出典: [Introduction to IIS Architectures https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture]
+
+出会った記事
+ [Cookieless ASP.NET https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29]
+ [2026年12月11日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-11.html]
+
+関連
+ [HTTP.sys] [cookieless セッション]

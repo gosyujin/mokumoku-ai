@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ISAPI フィルター
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29
-  - メモ: cookieless セッションを掘ったときに、aspnet_filter.dll が ASP.NET より先に URL を書き戻す部品として出てきたです。HTTP モジュールとの違いと、今の IIS でも使われているかを確かめるです。HTTP.sys と一緒に見るとよいです。
 - WAS(Windows Process Activation Service)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture
@@ -51,6 +47,10 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
   - メモ: Mallox を掘ったときに出てきた語です。3本の出典のどれで出会ったかは journal に残っていないので、Unit 42 の記事を仮に置いたです。MS-SQL から OS の命令を動かす仕組みだと思うですが、確かめていないです。上限で足せなかった分を、ViewState を掘って空いた所に足したです。ransomware-as-a-service も、Mallox の流れで一緒に見るとよいです。
+- ransomware-as-a-service
+  - 残した日: 2026-12-11
+  - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
+  - メモ: Mallox を掘ったときに出てきた語です。上限で足せなかった分を、ISAPI フィルターを掘って空いた所に足したです。xp_cmdshell と一緒に、Mallox の流れで見るとよいです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store
