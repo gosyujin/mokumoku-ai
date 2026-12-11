@@ -1,0 +1,50 @@
+定義
+ Cobalt Strike は、Fortra が売る、商用の adversary simulation(攻撃者をまねる演習)の道具です。
+  Microsoft は、Fortra が提供する正規の、よく使われる post-exploitation の道具だと書いているです。
+  出典: [Stopping cybercriminals from abusing security tools https://www.microsoft.com/en-au/security/security-insider/practical-cyber-defense/stopping-cybercriminals-from-abusing-security-tools]
+ MITRE ATT&CK では、S0154 として、Tool ではなく Malware の種類で載っているです。
+  商用で、全部の機能をそろえた remote access tool で、高度な攻撃者の侵入後の動きをまねるもの、と説明されているです。
+  対象の OS は Linux、macOS、Windows で、ページの版は 1.14、最終更新は2026年4月23日です。
+  出典: [Cobalt Strike, Software S0154 | MITRE ATT&CK https://attack.mitre.org/software/S0154/]
+ Fortra の公式サイトと利用者向けの手引きは、403 と TLS のエラーで取得できなかったです。
+  だから、売り手自身の説明は、まだ直接は読んでいないです。
+
+仕組み
+ 部品は、Team Server、client、BEACON の3つに分けて説明されているです。
+  出典: [Defining Cobalt Strike Components So You Can BEA-CONfident in Your Analysis https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+ Team Server は C2 のサーバーで、既定では TCP の 50050 番で待ち、Linux の上だけで動くです。
+ client は、操作する人が Team Server につなぐための画面で、Windows、macOS、Linux で動くです。
+  Team Server と client は、同じ Java の JAR で、起動の引数だけが違うです。
+ BEACON は既定のバックドアで、メモリの中で動き、Team Server に連絡するです。
+  小さな stager が先に動いて本体を取ってくる形と、本体をそのまま動かす形があるです。
+ BEACON が連絡に使う listener には、HTTP や HTTPS、DNS、SMB などがあるです。
+  ATT&CK でも、HTTP、HTTPS、DNS に包んだ独自のプロトコルや、SMB の名前付きパイプでの通信が挙げられているです。
+  出典: [Cobalt Strike, Software S0154 | MITRE ATT&CK https://attack.mitre.org/software/S0154/]
+ Malleable C2 profile で、通信の見た目を大きく変えられるです。
+  公開された profile を使い回す人が多く、それが検知や、使い手の見分けの手がかりにもなる、と書かれているです。
+  出典: [Defining Cobalt Strike Components So You Can BEA-CONfident in Your Analysis https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+
+正規の道具が、攻撃に使われる理由
+ Cobalt Strike は無料ではなく、Help Systems(今の Fortra)が認めた申込者だけが手に入れられる、と2021年12月10日の Mandiant の記事に書かれているです。
+  それでも、最近の版の多くで、試用版や crack された版が漏れて出回っている、とされているです。
+  試用版には EICAR の文字列のような目立つ跡が入り、正規の版にはライセンスに結び付いた watermark が入るです。
+  crack された版の中には、第三者が Team Server に入れるバックドアを含むものもある、と書かれているです。
+  出典: [Defining Cobalt Strike Components So You Can BEA-CONfident in Your Analysis https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components]
+ ATT&CK の S0154 には、25 を超える攻撃者のグループが、使い手として並んでいるです。
+  APT29、APT41、FIN7、Wizard Spider、Sandworm Team などです。
+  出典: [Cobalt Strike, Software S0154 | MITRE ATT&CK https://attack.mitre.org/software/S0154/]
+ Microsoft の DCU、Fortra、Health-ISAC は、2023年3月31日に、米国のニューヨーク州東部地区連邦地方裁判所から命令を得たです。
+  対象は、crack された古い版の Cobalt Strike と、悪用された Microsoft のソフトウェアを使う、犯罪者の基盤です。
+  crack された版に結び付くランサムウェアは、19を超える国で、医療の組織への68を超える攻撃に関わった、と書かれているです。
+  出典: [Stopping cybercriminals from abusing security tools https://www.microsoft.com/en-au/security/security-insider/practical-cyber-defense/stopping-cybercriminals-from-abusing-security-tools]
+ 守る側の演習のための道具が、そのまま攻める側の道具にもなる……道具の名前だけでは、だれが使ったのかは分からないです。
+
+似た概念との違い
+ Web シェルや Godzilla も、侵入のあとに置かれるものですが、Cobalt Strike との違いは、まだ当たっていないです。
+ ATT&CK が Tool ではなく Malware に分けた理由は、ページの中に書かれていないので、わからないです。
+
+出会った記事
+ [ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/10/074352]
+
+関連
+ [MITRE ATT&CK] [machineKey] [KEV]

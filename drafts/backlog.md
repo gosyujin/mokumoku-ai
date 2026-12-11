@@ -19,14 +19,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Cobalt Strike
-  - 残した日: 2026-12-11
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
-  - メモ: 侵入のあとのバックドアの例として、名前だけ出てきたです。MITRE ATT&CK の記載を当たるです。
 - Web シェル
   - 残した日: 2026-12-11
   - 出会った記事: https://www.jpcert.or.jp/at/2026/at260039.html
   - メモ: 侵入のあとに置かれるものとして出てきたです。MITRE ATT&CK の記載を当たるです。
+- C2(コマンド&コントロール)
+  - 残した日: 2026-12-11
+  - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/defining-cobalt-strike-components
+  - メモ: Cobalt Strike を掘ったときに、Team Server の役として出てきたです。MITRE ATT&CK の Command and Control の戦術(TA0011)の記載を当たるです。Malleable C2 profile も一緒に見るです。
 - Mallox
   - 残した日: 2026-12-11
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
