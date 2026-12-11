@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:07:16.318Z",
+  "updatedAt": "2026-12-11T07:37:14.687Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Androidスマートフォン上で本物のiOSを普通のアプリとして起動できる「iDroid」が登場",
+      "url": "https://gigazine.net/news/20261211-idroid/",
+      "published": "2026-12-11T02:17:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T07:37:14.687Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://pc.watch.impress.co.jp/docs/news/2163601.html",
       "published": "2026-12-10T08:52:57.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-10T23:07:17.806Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「目標未達なら交代」と告げられたAI同士が循環取引、市場価格の約60倍で取引して売上を水増し あずさ監査法人とSakana AIが実験 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/10/5968.html",
-      "published": "2026-12-10T08:31:43.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-10T23:07:17.806Z",
       "offered": true
     }

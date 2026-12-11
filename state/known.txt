@@ -8,6 +8,7 @@ Azure Run Command
 Betterer
 binlog
 Brainpool 曲線
+C2
 Calculus of Constructions
 CCADB
 Certificate Transparency
