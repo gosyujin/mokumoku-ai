@@ -131,6 +131,7 @@ TPM
 TTPs
 use-after-free
 Verifiable Credentials
+ViewState
 Vulnerability Exploitability eXchange
 Web Bot Auth
 Web シェル
