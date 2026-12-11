@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:37:16.539Z",
+  "updatedAt": "2026-12-11T09:07:15.942Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Lenovo製Androidタブレットにシステム改ざんのリスク、アップデートまたは買い替えを呼びかけ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163995.html",
+      "published": "2026-12-11T04:58:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T09:07:15.942Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "楽天証券の情報漏洩「古典的な手口で破られた」 専門家に聞く - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB077L80X01C26A2000000/",
+      "published": "2026-12-11T00:26:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T09:07:15.942Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
+      "url": "https://qwen.ai/blog?id=qwen-svg",
+      "published": "2026-12-11T04:14:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T09:07:15.942Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初 | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
       "published": "2026-12-11T07:23:06.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +112,7 @@
       "published": "2026-12-11T03:38:15.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +122,7 @@
       "published": "2026-12-09T21:52:26.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-10T21:30:20.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "かつてギークに愛されたDiscordはなぜ牙を剥くのか——大規模鯖の「巻き込み処分」とユーザーに逃げ場がない構造｜k_n",
-      "url": "https://note.com/k_____n/n/nc51bc36b6918",
-      "published": "2026-12-10T23:03:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Terraform と SOPS (Secrets OPerationS) を組み合わせてシークレット値を扱おう - kakakakakku blog",
-      "url": "https://kakakakakku.hatenablog.com/entry/2026/06/18/090158",
-      "published": "2026-06-18T03:24:56.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T01:07:23.977Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Obsidian just got a major upgrade, and you barely need to touch the app anymore",
-      "url": "https://www.makeuseof.com/obsidian-major-upgrade-barely-touch-app/",
-      "published": "2026-12-10T22:33:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T00:37:15.910Z",
       "offered": true
     }
   ]
