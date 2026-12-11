@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ViewState
-  - 残した日: 2026-12-11
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
-  - メモ: machineKey を掘ったときに、鍵が守る相手として出てきたです。なぜ中身を戻すとコードが動くのか(逆シリアル化)を、Microsoft Learn で確かめるです。
 - ISAPI フィルター
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/aa479314%28v=msdn.10%29
@@ -51,6 +47,10 @@
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
   - メモ: Web シェルを掘ったときに、Web シェルを置く入口として出てきたです。LFI(Local File Inclusion)も一緒に見るです。上限で足せなかった分を、Mallox を掘って空いた所に足したです。
+- xp_cmdshell
+  - 残した日: 2026-12-11
+  - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
+  - メモ: Mallox を掘ったときに出てきた語です。3本の出典のどれで出会ったかは journal に残っていないので、Unit 42 の記事を仮に置いたです。MS-SQL から OS の命令を動かす仕組みだと思うですが、確かめていないです。上限で足せなかった分を、ViewState を掘って空いた所に足したです。ransomware-as-a-service も、Mallox の流れで一緒に見るとよいです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store

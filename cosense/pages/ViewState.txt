@@ -1,0 +1,67 @@
+定義
+ ViewState は、ASP.NET Web Forms が、ポストバックの間でページとコントロールの値を持ち回る仕組みです。
+  Web のページは毎回新しく作られるので、そのままだと入力した値が失われる、という所から説明されているです。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+ 値は直列化され、base64 の文字列にされて、ページの hidden field に入るです。
+  Microsoft の記事では、この hidden field の名前を __VIEWSTATE と書いているです。
+  出典: [Farewell, EnableViewStateMac! https://devblogs.microsoft.com/dotnet/farewell-enableviewstatemac/]
+  値が多いときは、MaxPageStateFieldLength を超えた分が、いくつかの hidden field に分けられるです。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+ つまり、サーバーが持つはずの状態を、いったんブラウザに預けて、送り返してもらう形です。
+  ここは私の言い換えです。
+
+守り方
+ ViewState には、鍵を使って作った MAC が付き、ポストバックのときにサーバーが計算し直して比べるです。
+  合わなければ例外になり、書き換えを見つけられる、と書かれているです。
+  MAC だけでは中身は隠れず、見えないようにするには ViewStateEncryptionMode で暗号にする、とされているです。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+ この鍵が、machineKey の validationKey と decryptionKey です。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+ ViewStateUserKey を利用者ごとの値にすると、ほかの人が作った ViewState を送らせる one-click attack を防げる、と書かれているです。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+
+なぜコードが動くのか
+ ViewState と control state を直列化するのは ObjectStateFormatter で、LosFormatter もそれを使うです。
+  よく使う型のほかは、BinaryFormatter で直列化される、と書かれているです。
+  出典: [ObjectStateFormatter Class https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.objectstateformatter?view=netframework-4.8.1]
+ Microsoft は、LosFormatter と ObjectStateFormatter を、BinaryFormatter と同じく危ない直列化の道具に並べているです。
+  どれも型を制限せずに戻す(unrestricted polymorphic deserialization)からだ、とされているです。
+  信頼できないデータを戻すと、DoS、情報の漏れ、コードの実行につながる、と書かれているです。
+  BinaryFormatter で戻すことは、そのデータを実行ファイルとして起動するのと同じだ、というたとえも書かれていたです。
+  出典: [Deserialization risks in use of BinaryFormatter and related types https://learn.microsoft.com/en-us/dotnet/standard/serialization/binaryformatter-security-guide]
+ LosFormatter のページにも、安全ではなく、安全にもできない、という警告が載っているです。
+  出典: [LosFormatter Class https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.losformatter?view=netframework-4.8.1]
+ だから……MAC は「戻してよいものか」を決める、ただ1つの関所なのだと読めたです。
+  鍵を持つ人が作った ViewState は関所を通り、そのまま戻されてしまうです。
+  2025年2月の Microsoft の記事は、悪意のある ViewState が、ワーカープロセスのメモリに読み込まれて実行される、と書いているです。
+   その記事は、仕組みを逆シリアル化とは名指ししていないです。2つの出典をつないだのは私です。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+
+MAC を切る設定が無くなるまで
+ EnableViewStateMac を false にすると、攻撃者が任意のコードを送って実行できる、と ASP.NET のチームが書いているです。
+  SSL や、イントラネットに置いていることは、守りにならないとされているです。
+ 2013年12月の KB2905247 で、MAC を切れなくする更新が任意で出たです。
+  2014年9月に、Windows Update で全員に届く形で出し直されたです。
+  対象は ASP.NET 1.1 から 4.5.1 で、4.5.2 からは、はじめから入っているです。
+  出典: [Farewell, EnableViewStateMac! https://devblogs.microsoft.com/dotnet/farewell-enableviewstatemac/]
+
+食い違い
+ View State Overview は、直列化の形を XML と書いているです。
+  ObjectStateFormatter のページは、コンパクトな形と書き、BinaryFormatter にも渡すと書いているです。
+  どちらが今の実際なのかは、わからないです。
+ View State Overview は、自動で作る鍵は SHA-1 で作り、NIC の MAC アドレスを元にする、と書いているです。
+  machineKey のページの既定は HMACSHA256 で、LSA に保存するとあるので、書かれた時期の違いかもしれないです。推測です。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+
+似た概念との違い
+ cookie やセッションは、状態をサーバーやブラウザに置く方法で、ViewState は1つのページの中だけで持ち回るものです。
+  ページをまたぐ値は、application state、session state、profile を使う、と書かれているです。
+  出典: [ASP.NET View State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/bb386448%28v=vs.100%29]
+ ASP.NET Core に ViewState に当たるものがあるかは、当たっていないです。まだ分からないです。
+
+出会った記事
+ [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+ [2026年12月11日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-11.html]
+
+関連
+ [machineKey] [cookieless セッション] [Web シェル]
