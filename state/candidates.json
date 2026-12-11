@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:07:16.326Z",
+  "updatedAt": "2026-12-11T03:37:15.424Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,56 @@
       "published": "2026-12-08T15:40:56.000Z",
       "foundAt": "2026-12-08T22:07:21.186Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "計画を早められることが偉いと思っていた新卒1年目が、スコープを削って学んだこと - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/cut-scope-who-gets-hurt",
+      "published": "2026-12-11T02:52:03.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-11T03:37:15.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft、Webサーバー「IIS」の緊急パッチを公開 ～すでに脆弱性を悪用した攻撃も／「Windows Update」経由で自動配信",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163868.html",
+      "published": "2026-12-11T01:18:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-11T03:37:15.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "published": "2026-12-11T00:48:55.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T03:37:15.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google Workspace Updates: Edit HTML files from Google Drive in Google Sites",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+      "published": "2026-12-10T23:40:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-11T03:37:15.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エヌビディアCEO、AIシステム供給方法を抜本見直しへ 中国への横流し防止で",
+      "url": "https://www.afpbb.com/articles/-/3666858",
+      "published": "2026-12-11T01:13:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-11T03:37:15.424Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "published": "2026-12-10T03:50:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
-      "published": "2026-12-10T06:59:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "急増する bot に、AWS WAF でどう向き合ったか - Uzabase for Engineers",
-      "url": "https://tech.uzabase.com/entry/2026/12/10/134619",
-      "published": "2026-12-10T10:02:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T13:37:17.564Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米国NAND工場建設を断念 対中輸出規制で揺れるSK hynix",
-      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news092.html",
-      "published": "2026-12-09T20:59:46.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-10T13:07:19.611Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163478.html",
-      "published": "2026-12-10T09:26:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-10T13:07:19.611Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsのサーバー向けソフト「IIS」などに脆弱性 日米の政府機関、悪用を確認 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
-      "published": "2026-12-10T10:42:52.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-10T12:37:16.768Z",
       "offered": true
     }
   ]
