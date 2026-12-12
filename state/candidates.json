@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:07:15.587Z",
+  "updatedAt": "2026-12-12T09:37:16.263Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+      "published": "2026-12-12T01:29:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T09:37:16.263Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90512",
+      "published": "2026-12-12T04:13:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T09:37:16.263Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "6 Windows settings that make your Wi-Fi drop out for no obvious reason",
+      "url": "https://www.makeuseof.com/windows-settings-causing-wifi-disconnections/",
+      "published": "2026-12-11T02:00:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T09:37:16.263Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIが推論中に使う一時データを高価なメモリーからSSDへ、容量単価は約99％減 MiniMaxが基盤ソフト「MFlashKV」を公開 | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/11/5973.html",
       "published": "2026-12-11T03:48:27.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T09:07:15.587Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-11T10:23:58.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T12:37:14.770Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11の12月セキュリティパッチでBluetoothハンズフリー通話に不具合／「スマートフォン連携」アプリなどに影響",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163852.html",
-      "published": "2026-12-11T01:12:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T12:37:14.770Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LeanでAPIを検証する仕組み - エムスリーテックブログ",
-      "url": "https://www.m3tech.blog/entry/lean-api-verification",
-      "published": "2026-12-11T09:47:56.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T12:07:18.219Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html",
-      "published": "2026-12-11T09:25:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T12:07:18.219Z",
       "offered": true
     }
   ]
