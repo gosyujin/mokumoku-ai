@@ -3,6 +3,7 @@ ALC_FLR
 ALC_TAT
 ALC_TDA
 Artifactory
+ASPXSpy
 ASVS
 Azure Run Command
 Betterer
