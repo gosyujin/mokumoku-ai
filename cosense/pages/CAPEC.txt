@@ -1,0 +1,56 @@
+定義
+ CAPEC は Common Attack Pattern Enumeration and Classification の略で、よくある攻撃の型を集めた、公開の一覧です。
+  CAPEC の説明では、攻撃の型を、知られた弱点を突くときに攻撃する側が使う、共通の性質とやり方の記述としているです。
+  出典: [About CAPEC https://capec.mitre.org/about/index.html]
+ CAPEC は、米国の国土安全保障省 (DHS) の Software Assurance の取り組みの一部として作られたです。
+  最初の公開は2007年で、運営は MITRE です。
+  出典: [About CAPEC https://capec.mitre.org/about/index.html]
+ 攻撃の型は、設計のパターンの考え方を、作る側ではなく壊す側に当てはめたもの、と説明されているです。
+  実際の攻撃の例を詳しく分析して作る、とも書かれているです。
+  出典: [CAPEC FAQ https://capec.mitre.org/about/faq.html]
+
+仕組み
+ 攻撃の型には、Meta、Standard、Detailed の3つの抽象度があるです。
+  Meta は、技術を決めない、やり方の抽象的な記述です。
+  Standard は、1つのやり方に絞って、目的にどう近づくかが分かる程度に書いたものです。
+  Detailed は、特定の技術を狙い、攻撃の流れを最後まで書いた、いちばん具体的なものです。
+  出典: [CAPEC Glossary https://capec.mitre.org/about/glossary.html]
+ 攻撃の型のほかに、Category と View があるです。
+  Category は、やり方ではなく、効果や目的が共通するものをまとめた入れ物で、それ自体は攻撃ではないです。
+  View は、攻撃の型の一覧を、ある見方で切り出したものです。
+  出典: [CAPEC Glossary https://capec.mitre.org/about/glossary.html]
+ CAPEC 3.9 では、廃止したものを除いて、攻撃の型が559、Category が21、View が13 あるです。
+  出典: [CAPEC 3.8 と 3.9 の差分 https://capec.mitre.org/data/reports/diff_reports/v3.8_v3.9.html]
+  CAPEC 3.9 がいつ公開されたか、いまの最新の版が何かは、取得したページでは確かめられなかったです。
+
+たどってみた例
+ CAPEC-193 PHP Remote File Inclusion は Detailed で、親は CAPEC-253 Remote Code Inclusion です。
+  関係する弱点として、CWE-98 と CWE-80 が挙がっているです。
+  出典: [CAPEC-193 https://capec.mitre.org/data/definitions/193.html]
+ CAPEC-253 は Standard で、親は Meta の CAPEC-175 Code Inclusion です。
+  子には、CAPEC-193 のほかに、CAPEC-101 Server Side Include (SSI) Injection と CAPEC-500 WebView Injection があるです。
+  関係する弱点は CWE-829 で、ほかの分類との対応として WASC の 05 Remote File Inclusion が挙がっているです。
+  出典: [CAPEC-253 https://capec.mitre.org/data/definitions/253.html]
+ CAPEC-650 Upload a Web Shell to a Web Server は Detailed で、ATT&CK の T1505.003 Web Shell に対応づけられているです。
+  関係する弱点は CWE-287 と CWE-553 です。
+  出典: [CAPEC-650 https://capec.mitre.org/data/definitions/650.html]
+ Meta から Detailed へ下りると、技術の名前が出てきて、Web シェルを掘ったときの話に近づく……という順に読めたです。
+
+似た概念との違い
+ CWE は弱点の種類の一覧で、CAPEC はその弱点を突くやり方の一覧です。
+  CWE の FAQ は、2つを一緒に使うと、作る人と守る人に情報と手引きを渡せる、と書いているです。
+  出典: [CWE FAQ https://cwe.mitre.org/about/faq.html]
+ ATT&CK との違いは、CAPEC が application security、ATT&CK が network defense に向いている、と説明されているです。
+  CAPEC は、弱い所への攻撃を並べ、social engineering や supply chain も含むです。
+  ATT&CK は、threat intelligence と red team の調べに基づき、侵入のあとの Persistence や Lateral Movement まで追うです。
+  用途は、CAPEC が application の脅威モデリング、開発者の教育、ペネトレーションテストとされているです。
+  2つは、合うときに、攻撃の型と ATT&CK の技術を互いに参照し合う、と書かれているです。
+  出典: [ATT&CK Comparison https://capec.mitre.org/about/attack_comparison.html]
+
+出会った記事
+ 2026年12月11日に CWE を掘ったとき、CWE の FAQ で、弱点を突くやり方の一覧として CWE と並べて出てきたです。
+  [CWE FAQ https://cwe.mitre.org/about/faq.html]
+ 2026年12月12日に RFI を掘ったとき、CAPEC-193 を出典にしたです。
+
+関連
+ [CWE] [MITRE ATT&CK] [RFI] [Web シェル]

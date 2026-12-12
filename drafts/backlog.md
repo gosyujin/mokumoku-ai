@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CAPEC(Common Attack Pattern Enumeration and Classification)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://cwe.mitre.org/about/faq.html
-  - メモ: CWE を掘ったときに、弱点を突く手口の一覧として、CWE と並べて出てきたです。CWE との対応のさせ方を確かめるです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing
   - メモ: Authenticode を掘ったときに、Windows が署名を確かめるのは、この印が付いたファイルのとき、と書かれていたです(2011年ごろの記事です)。SmartScreen の評判の仕組みも一緒に見るです。今の Windows の動きを、新しい一次の文書で確かめるです。
+- WASC Threat Classification
+  - 残した日: 2026-12-12
+  - 出会った記事: https://capec.mitre.org/data/definitions/253.html
+  - メモ: CAPEC を掘ったときに、CAPEC-253 の対応先として「WASC 05 Remote File Inclusion」が出てきたです。WASC が何の団体で、分類がいまも保たれているかを確かめるです。

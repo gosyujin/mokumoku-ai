@@ -169,6 +169,7 @@
     "DISM.txt": "6ca1927353ce344f9e2944fdefa57db7d6acbaad13d65ae070c35058094c20c3",
     "GAC.txt": "5ea2379574f807ae6b9eb0bc8b4d8d9300056d3d2ac9b6852da091e7a5b670a1",
     "strong name.txt": "dddc957309205ef3da57d73bd5c64a2c8bac96bdfce6d35b7da74bacc0dca09b",
-    "Authenticode.txt": "9b81491fba3998b2c732b0d85b262773dace94bcb9e34143797893f49a3e01ff"
+    "Authenticode.txt": "9b81491fba3998b2c732b0d85b262773dace94bcb9e34143797893f49a3e01ff",
+    "CAPEC.txt": "3251db16215ef172ed84f78c821efe7ae81842ef0654d35cd7cfbb16206037f0"
   }
 }
