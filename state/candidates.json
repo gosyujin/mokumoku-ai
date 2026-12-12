@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:07:17.197Z",
+  "updatedAt": "2026-12-12T11:37:18.953Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+      "published": "2026-12-11T02:32:31.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-12T11:37:18.953Z",
       "offered": true
     },
     {
@@ -583,16 +593,6 @@
       "url": "https://note.com/nyalra2/n/n19997eca01fd",
       "published": "2026-12-11T11:41:36.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-11T13:07:17.115Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY",
-      "url": "https://note.com/hiromu0228/n/n5a8035a86245",
-      "published": "2026-12-11T01:56:47.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-11T13:07:17.115Z",
       "offered": true
     }
