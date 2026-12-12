@@ -68,6 +68,7 @@ JWA
 JWK
 JWS と JWE
 JWT
+Kestrel
 KEV
 Knip
 layered cyber deterrence
@@ -135,6 +136,7 @@ Verifiable Credentials
 ViewState
 Vulnerability Exploitability eXchange
 WAS
+WCF
 Web Bot Auth
 Web シェル
 WebMCP

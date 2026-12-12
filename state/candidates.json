@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:07:29.552Z",
+  "updatedAt": "2026-12-12T01:37:17.257Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+      "url": "https://japan.cnet.com/article/35256246/",
+      "published": "2026-12-11T21:19:51.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-12T01:37:17.257Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
+      "published": "2026-12-11T14:51:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T01:37:17.257Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-11T04:14:10.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T09:07:15.942Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
-      "published": "2026-12-11T07:23:06.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "published": "2026-12-11T03:38:15.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-11T08:37:16.539Z",
       "offered": true
     }
   ]
