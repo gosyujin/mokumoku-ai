@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ransomware-as-a-service
-  - 残した日: 2026-12-11
-  - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
-  - メモ: Mallox を掘ったときに出てきた語です。上限で足せなかった分を、ISAPI フィルターを掘って空いた所に足したです。xp_cmdshell と一緒に、Mallox の流れで見るとよいです。
 - DISM(Deployment Image Servicing and Management)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://attack.mitre.org/techniques/T1505/001/
   - メモ: xp_cmdshell を掘ったときに、ストアドプロシージャに CLR のアセンブリをつないで .NET のコードを動かす道として出てきたです。xp_cmdshell との違いと、既定で有効かどうかを確かめるです。
+- access broker(Initial Access Broker)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/
+  - メモ: ransomware-as-a-service を掘ったときに、侵入済みの入口を売る役として出てきたです。管理者のアカウントつきだと値が上がる、と書かれていたです。

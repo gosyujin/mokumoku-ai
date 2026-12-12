@@ -1,0 +1,51 @@
+定義
+ ransomware-as-a-service (RaaS) は、ランサムウェアを作る側と、それを使って侵入する側が分かれて組む形です。
+  Microsoft は、operator と affiliate の間の取り決め、と説明しているです。
+  出典: [Ransomware as a service: Understanding the cybercrime gig economy https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/]
+ operator は、payload を作る道具や支払いの窓口を作って保ち、漏洩サイトや脅迫の手伝いも受け持つことがあるです。
+ affiliate は、侵入と権限の引き上げをして、ランサムウェアを置いて動かすです。
+  2つの側は、得たお金を分け合うと書かれているです。分ける割合は、記事に書かれていないです。
+  出典: [Microsoft 2022年5月9日 https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/]
+
+お金の受け渡し
+ CISA は、RaaS の集団が、ランサムウェアへの利用権を affiliate に売り、展開を手伝う、と書いているです。
+  支払いは、前払い、利用料、利益の取り分、それらの組み合わせと、集団によって違うです。
+  出典: [CISA AA23-165A https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a]
+ LockBit は、affiliate が先に身代金を受け取り、そこから中心の集団に取り分を送る形にしていたです。
+  ほかの RaaS の集団は、先に自分たちが受け取る、と比べられているです。
+  出典: [CISA AA23-165A https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a]
+
+もう1つの役 access broker
+ Microsoft は、侵入済みの入口を売る access broker を、operator と affiliate の外の役として挙げているです。
+  公開された RDP や、直していないシステムを探して、まとめて入口を作る者もいるです。
+  affiliate は、入口がどう作られたかを気にせず、お金に換える道として使うことが多い、と書かれているです。
+  出典: [Microsoft 2022年5月9日 https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/]
+
+名前で追うことの難しさ
+ ランサムウェアの名前で事件を呼ぶと、1つの集団がやったように見えるですが、実際の affiliate は技量も手口もばらばらです。
+  affiliate は、RaaS が閉じたり、よいものが出たりすると、使う payload を乗り換えるです。
+  名前を何度も変える operator もいて、別の集団のように見えるです。
+  出典: [Microsoft 2022年5月9日 https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/]
+ CISA も、LockBit では、つながりの無い affiliate が多いので、手口が大きく違う、と書いているです。
+  出典: [CISA AA23-165A https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a]
+
+例 Mallox
+ Unit 42 は、2023年7月20日に、Mallox の一味がハッキングのフォーラムで affiliate を募っている、と書いたです。
+  2022年5月に nulled.to で、2023年の初めに RAMP で、募集の投稿があったです。
+  出典: [Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+ Mallox は、名前が拡張子や漏洩サイトから次々に付いたうえに、affiliate も募っていたです……同じ名前でも、同じ人の仕業とは限らないのだと思ったです。ここは私の推測です。
+
+似た概念との違い
+ Microsoft は、人が侵入先を見ながら手を決めていく攻撃を、human-operated ransomware と呼んでいるです。
+  RaaS は分業の形の呼び名で、human-operated は攻め方の呼び名だと読めたですが、2つの関係をはっきり書いた文は見つけていないです。
+  出典: [Microsoft 2022年5月9日 https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/]
+
+わからないこと
+ operator と affiliate の取り分の割合は、取得した3つの出典のどれにも数字が無かったです。
+ RaaS という呼び名が、いつ、誰から使われ始めたかは、わからないです。
+
+出会った記事
+ [Threat Group Assessment: Mallox Ransomware https://unit42.paloaltonetworks.com/mallox-ransomware/]
+
+関連
+ [Mallox] [xp_cmdshell] [Web シェル]
