@@ -133,7 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism
   - メモ: DISM を掘ったときに、オフラインのイメージを変更する場所として出てきたです。Windows RE との違いと、どこで起動されるかを確かめるです。
-- strong name(厳密名)
+- Authenticode
   - 残した日: 2026-12-12
-  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named
-  - メモ: GAC を掘ったときに、GAC に置く条件として出てきたです。「安全のために頼るな」と警告されているので、署名なのに何を守らないのかを確かめるです。公開鍵トークンと Sn.exe も一緒に見るです。
+  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming
+  - メモ: strong name を掘ったときに、作り手が誰かを確かめたいなら使うように、と勧められていたです。strong name の署名と、何が違うのか(証明書と、誰が鍵を持つか)を確かめるです。NuGet Package Signing も一緒に見るです。

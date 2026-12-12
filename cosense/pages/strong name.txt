@@ -1,0 +1,76 @@
+定義
+ strong name は、.NET の assembly に、ほかと重ならない身元を与える仕組みです。
+  日本語では「厳密名」と呼ばれているです。
+  strong name を持つ assembly には、名前、版、カルチャー(省ける)、デジタル署名、署名に使った秘密鍵と対になる公開鍵が入るです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+ strong name は、秘密鍵と、assembly そのものから作られるです。
+  assembly の manifest には、assembly を作るすべてのファイルの名前とハッシュが入っているです。
+  同じ strong name の assembly は、同じものであるはず、と書かれているです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+
+署名なのに、安全のためには頼れない
+ Microsoft は、strong name を安全のために頼るな、身元を与えるだけだ、と警告しているです。
+  > Do not rely on strong names for security. They provide a unique identity only.
+   出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+ 作り手が誰かを確かめたいときは、Authenticode と NuGet Package Signing を使うように勧められているです。
+  出典: [Strong naming and .NET libraries - .NET https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+ オープンソースのライブラリは、秘密鍵ごと鍵の組をソース管理に入れることも勧められているです。
+  誰でも同じ鍵で作り直せるようにするためです。
+  Newtonsoft.Json、AutoMapper、NodaTime が、鍵の組をリポジトリに入れている例として挙がっているです。
+  ただし、昔その鍵で partial trust の特別な権限を与えていたなら、公開してはいけない、と書かれているです。
+  出典: [Strong naming and .NET libraries - .NET https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+ 秘密鍵を公開してよい、と勧められている……という所で、作り手を証明するための署名ではないことが、いちばんはっきり分かったです。
+  ここは、私がそう読んだだけです。
+ .NET Framework には、full trust の assembly の strong name を、読み込むときに確かめない既定があるです。
+  Sn.exe の -Pb は strong-name bypass policy の設定で、既定は y(確かめない)です。
+  出典: [Sn.exe (Strong Name Tool) - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/tools/sn-exe-strong-name-tool]
+ Sn.exe の -Vr で、確かめるのを飛ばす assembly を登録できるです。
+  これは開発のときだけ使え、登録すると脆弱性になる、と注意されているです。
+  悪い assembly が、登録された assembly の名前・版・カルチャー・公開鍵トークンを名乗れば、確かめを飛ばせてしまうためです。
+  出典: [Sn.exe (Strong Name Tool) - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/tools/sn-exe-strong-name-tool]
+
+公開鍵トークン
+ 公開鍵トークンは、公開鍵からハッシュ関数で計算した短い値です。
+  ほかの strong name の assembly への参照を manifest に書くときに、場所を節約するために使われるです。
+  Sn.exe の -T でトークンを見られるですが、署名は確かめないので、信頼の判断に使うな、と書かれているです。
+  出典: [Sn.exe (Strong Name Tool) - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/tools/sn-exe-strong-name-tool]
+
+Sn.exe
+ Sn.exe は、鍵の管理、署名、署名の確かめをする道具です。
+  -k で鍵の組を作り、-p で公開鍵だけを取り出し、-v で確かめるです。
+  -k で鍵の大きさを省くと、Microsoft enhanced cryptographic provider があれば1,024ビットです。
+  出典: [Sn.exe (Strong Name Tool) - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/tools/sn-exe-strong-name-tool]
+ delay signing では、作るときに公開鍵だけを入れ、署名の場所を空けておくです。
+  あとで秘密鍵が手に入ったときに、Sn.exe の -R で署名し直すです。
+  出典: [Sn.exe (Strong Name Tool) - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/tools/sn-exe-strong-name-tool]
+
+.NET Framework で strong name が要る所
+ .NET Framework では、strong name の assembly は、strong name の assembly しか参照できないです。
+  Microsoft は、これを「viral」と書いているです。
+  出典: [Strong naming and .NET libraries - .NET https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+ strong name があると、GAC に置け、同じ名前のほかの版と並べて読み込めるです。
+  publisher policy で版を向け直すにも、GAC に入れるので strong name が要るです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+ いちばんの困りごとは、参照した版と、読み込む版が、ぴったり合わないといけないことです。
+  合わせるために、binding redirect の設定を書くことになるです。
+  この厳しい読み込みは .NET Framework だけのもので、.NET Core や .NET 5 以降には無いです。
+  出典: [Strong naming and .NET libraries - .NET https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+
+今の .NET では
+ .NET Core と .NET 5 以降の runtime は、strong name の署名を確かめず、結び付けにも使わないです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+ .NET Core と .NET 5 以降だけを相手にするライブラリは、strong name を付けなくてよいです。
+  .NET Framework か .NET Standard も相手にするなら、付けるように勧められているです。
+  一度付けた鍵は、足したり外したり変えたりしてはいけない、と書かれているです(身元が変わって、使う側が壊れるためです)。
+  出典: [Strong naming and .NET libraries - .NET https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+
+わからないこと
+ strong name が、.NET Framework のどの版から入ったかは、取得したページに無かったです。
+ bypass の既定が、いつから y になったかも、取得したページには無かったです。
+
+出会った記事
+ [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ GAC を掘ったときに、GAC に置く条件として出てきたです。
+
+関連
+ [GAC] [WinSxS]

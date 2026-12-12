@@ -167,6 +167,7 @@
     "xp_cmdshell.txt": "d5dbbe4ff2589bc037f318570b97edbab8a39967dbbb74b7d9531c8bf546bd55",
     "ransomware-as-a-service.txt": "a2ea36a8fa1e2e7907ffbd96daea3a7e1d1ca32ad16e7c147592f1a61468d6e7",
     "DISM.txt": "6ca1927353ce344f9e2944fdefa57db7d6acbaad13d65ae070c35058094c20c3",
-    "GAC.txt": "5ea2379574f807ae6b9eb0bc8b4d8d9300056d3d2ac9b6852da091e7a5b670a1"
+    "GAC.txt": "5ea2379574f807ae6b9eb0bc8b4d8d9300056d3d2ac9b6852da091e7a5b670a1",
+    "strong name.txt": "dddc957309205ef3da57d73bd5c64a2c8bac96bdfce6d35b7da74bacc0dca09b"
   }
 }
