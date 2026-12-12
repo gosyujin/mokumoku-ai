@@ -39,6 +39,7 @@ Decimal128
 defend forward
 dependency-cruiser
 direct rationale
+DISM
 eBPF
 Ed25519
 eKYC

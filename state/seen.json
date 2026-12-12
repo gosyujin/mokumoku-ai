@@ -105,22 +105,23 @@
     },
     "hatebu": {
       "seen": [
-        "https://ascii.jp/elem/000/004/460/4460024/",
         "https://newsdig.tbs.co.jp/articles/-/3150776",
+        "https://ascii.jp/elem/000/004/460/4460024/",
         "https://zenn.dev/pdfractal/articles/c996862f085b5b",
         "https://japan.cnet.com/article/35256246/",
         "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
         "https://gigazine.net/news/20261212firefox-on-ios/",
         "https://www.watch.impress.co.jp/docs/news/2164081.html",
         "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
-        "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
         "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+        "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
         "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90512",
         "https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry",
+        "https://news.web.nhk/newsweb/na/nd-20261212de90512",
+        "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
+        "https://www.techno-edge.net/article/2026/12/11/5973.html",
         "https://www.makeuseof.com/windows-settings-causing-wifi-disconnections/",
         "https://developers.gmo.jp/technology/89786/",
-        "https://www.techno-edge.net/article/2026/12/11/5973.html",
         "https://internet.watch.impress.co.jp/docs/news/2164272.html",
         "https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch",
         "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
@@ -130,8 +131,8 @@
         "https://opentofu.org/blog/supply-chain-26-12-05/",
         "https://github.com/RitOnchain/awesome-free-ai-apis",
         "https://news.yahoo.co.jp/articles/9b69dbd74c2ba8df984bd2e65a1740a6582fe4a3",
-        "https://doratex.hatenablog.jp/entry/20261211/1796968620",
         "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+        "https://doratex.hatenablog.jp/entry/20261211/1796968620",
         "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
         "https://note.com/hiromu0228/n/n5a8035a86245",
         "https://togetter.com/li/2781732",
@@ -603,8 +604,7 @@
         "https://gigazine.net/news/20261207-micromorts/",
         "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
         "https://togetter.com/li/2779718",
-        "https://pc.watch.impress.co.jp/docs/news/2162576.html",
-        "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64"
+        "https://pc.watch.impress.co.jp/docs/news/2162576.html"
       ]
     }
   }
