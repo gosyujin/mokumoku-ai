@@ -13,14 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Godzilla(侵入後のフレームワーク)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
-  - メモ: machineKey を掘ったときに、公開された鍵で送り込まれた道具として出てきたです。Web シェル(2026-12-11 に掘った)とのつながりを見るです。China Chopper と一緒に見るとよいです。
 - China Chopper
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
-  - メモ: Web シェルを掘ったときに、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。ATT&CK の Software のページを当たるです。
+  - メモ: Web シェルを掘ったときに、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。ATT&CK の Software のページを当たるです。2026-12-12 に掘った Godzilla(操る道具と言語ごとの payload の組)との違いを見るです。
 - ASPXSpy
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/

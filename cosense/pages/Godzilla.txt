@@ -1,0 +1,45 @@
+定義
+ Godzilla は、Web サーバーに置いた Web シェルを、手元から操るための道具です。
+  GitHub の公開リポジトリでは「哥斯拉」の名前で、BeichenDream という名前の作者が公開しているです。
+  README では、サーバーの側に置く payload と、通信を暗号化する encryptor と、plugin の3つで説明されているです。
+  出典: [BeichenDream/Godzilla https://github.com/BeichenDream/Godzilla]
+ Microsoft は、Godzilla を post-exploitation framework と呼び、命令の実行や、プロセスへの shellcode の注入ができると書いているです。
+  出典: [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+
+仕組み
+ payload は、Java、C#、PHP、ASP の4つの言語の分があると README に書かれているです。
+  Java は jsp と jspx、C# は aspx、asmx、ashx の形で置くです。
+  C# の payload は .NET 2.0 以降、Java の payload は Java 1.0 以降で動く、と書かれているです。
+  出典: [BeichenDream/Godzilla https://github.com/BeichenDream/Godzilla]
+ 通信の暗号化は、Java と C# が AES、PHP が XOR です。
+  暗号文をそのまま送る RAW と、さらに base64 にする BASE64 の2つの形があるです。
+  出典: [BeichenDream/Godzilla https://github.com/BeichenDream/Godzilla]
+ Unit 42 は、JSP の Godzilla が、平文の鍵の MD5 の先頭16文字を AES の鍵にしていると説明しているです。
+  届いた POST を復号して、その中身を実行する作りだと書かれているです。
+  出典: [Unit 42 2021年11月7日 https://unit42.paloaltonetworks.com/manageengine-godzilla-nglite-kdcsponge/]
+ README には、memory shell や仮想端末など、20ほどの組み込みの plugin が並んでいるです。
+  出典: [BeichenDream/Godzilla https://github.com/BeichenDream/Godzilla]
+
+使われた例
+ 2021年9月から10月、ManageEngine ADSelfService Plus の脆弱性 CVE-2021-40539 を突いたあとに、JSP の Godzilla が置かれたです。
+  Unit 42 は、悪用から最初の Web シェルへのアクセスまで、4分あまりだったと書いているです。
+  出典: [Unit 42 2021年11月7日 https://unit42.paloaltonetworks.com/manageengine-godzilla-nglite-kdcsponge/]
+ 2024年8月30日に、Trend Micro は、Confluence の CVE-2023-22527 を突いたあと、メモリの中だけで動く Godzilla が使われたと報告したです。
+  ディスクに残らないので、ディスクを調べる検知をかわせる、と書かれているです。
+  出典: [Godzilla Fileless Backdoors https://www.trendmicro.com/en_us/research/24/h/godzilla-fileless-backdoors.html]
+ 2024年12月、公開されていた ASP.NET の machine key を使った ViewState の code injection で、Godzilla が送り込まれたです。
+  Godzilla の部品が reflection で読み込まれ、そのあとに plugin のモジュールが続いた、と書かれているです。
+  出典: [Microsoft 2025年2月6日 https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+
+似た概念との違い
+ ふつうの Web シェルは、置いたファイル1つで命令を受けるものですが、Godzilla は、操る側の道具と、言語ごとの payload と、plugin の組み合わせです。
+  ここは README と Microsoft の説明から、私がまとめた理解です。
+ China Chopper とどう違うかは、まだ分からないです。
+ MITRE ATT&CK の Software に Godzilla の項目があるかは、検索では見つけられなかったので、わからないです。
+
+出会った記事
+ 2026年12月11日に machineKey を掘ったとき、Microsoft の記事で出会ったです。
+  [Code injection attacks using publicly disclosed ASP.NET machine keys https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys]
+
+関連
+ [Web シェル] [machineKey] [ViewState]
