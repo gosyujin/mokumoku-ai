@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:07:16.053Z",
+  "updatedAt": "2026-12-12T23:37:17.345Z",
   "items": [
     {
       "feed": "piyolog",
@@ -11,12 +11,13 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/10/074352",
-      "published": "2026-12-09T22:43:52.000Z",
-      "foundAt": "2026-12-09T23:07:22.933Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+      "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+      "published": "2026-12-12T06:27:55.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-12T23:37:17.345Z",
       "offered": true
     },
     {
