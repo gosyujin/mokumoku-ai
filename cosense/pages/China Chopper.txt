@@ -1,0 +1,52 @@
+定義
+ China Chopper は、Web サーバーに置かれる Web シェルで、MITRE ATT&CK では Software の S0020 として載っているです。
+  感染した側から外の C2 サーバーへ呼び返さなくても、攻撃者が組織のネットワークに入れる、と説明されているです。
+  ATT&CK の種別は MALWARE で、Platforms は Windows です。
+  出典: [MITRE ATT&CK China Chopper S0020 https://attack.mitre.org/software/S0020/]
+ サーバーに置く部品と、攻撃者の手元で動かす操る側の部品の、2つでできているです。
+  出典: [Breaking Down the China Chopper Web Shell - Part I https://cloud.google.com/blog/topics/threat-intelligence/breaking-down-china-chopper-web-shell-part-i]
+
+仕組み
+ サーバーの側の部品は、とても小さく、aspx の版で73バイト、ディスクの上では4キロバイトと書かれているです。
+  ASP、ASPX、PHP、JSP、CFM のどれでも書けるです。
+  中身は、決めた名前の要求の値を、そのまま評価して実行する1行です。
+  その名前が、操る側が使う「パスワード」の役をするです。
+  出典: [Breaking Down the China Chopper Web Shell - Part I https://cloud.google.com/blog/topics/threat-intelligence/breaking-down-china-chopper-web-shell-part-i]
+ 操る側の部品は caidao.exe という Windows の実行ファイルで、UPX で詰められて220,672バイトです。
+  詰めを外すと700,416バイトで、Microsoft Visual C++ 6.0 で書かれていたです。
+  出典: [Breaking Down the China Chopper Web Shell - Part I https://cloud.google.com/blog/topics/threat-intelligence/breaking-down-china-chopper-web-shell-part-i]
+ Talos は、サーバーの側の働きは、要求の値を評価することだけだ、と書いているです。
+  操る側は、z0 から zn までの値を base64 にして POST で送り、z0 の中身が、ほかの値を読んで命令を動かし、結果を返すです。
+  操る側には、仮想端末、ファイルの管理、データベースの管理、簡単な脆弱性スキャナーがあるです。
+  出典: [China Chopper still active 9 years later https://blog.talosintelligence.com/china-chopper-still-active-9-years-later/]
+ ATT&CK には、ファイルの一覧、ファイルの上げ下ろし、タイムスタンプの書き換え、認証画面へのパスワードの推測が、できることとして並んでいるです。
+  出典: [MITRE ATT&CK China Chopper S0020 https://attack.mitre.org/software/S0020/]
+
+使われた例
+ ATT&CK は、使ったグループとして、HAFNIUM、APT41、Mustang Panda、Threat Group-3390、GALLIUM など9つを挙げているです。
+  APT41 は、侵入した Microsoft Exchange のサーバーに居座るために使った、と書かれているです。
+  出典: [MITRE ATT&CK China Chopper S0020 https://attack.mitre.org/software/S0020/]
+ Talos は、2019年8月27日に、見つかってから9年経っても使われ続けていると報告したです。
+  2017年6月からの2年ほどで、アジアの政府機関、レバノンの組織の公開サイト、アジアのホスティング事業者への攻撃で見つけたです。
+  レバノンの件では、何組もの攻撃者が、ランサムウェアや暗号通貨の採掘の道具を置こうとしたです。
+  広く出回っているので、ほとんどどの攻撃者でも使える、とも書かれているです。
+  出典: [China Chopper still active 9 years later https://blog.talosintelligence.com/china-chopper-still-active-9-years-later/]
+ 最初に見つかった年は、取得したページにははっきり書かれていなかったので、わからないです。
+  Talos の「9年」から数えると2010年ごろですが、ここは私の計算です。
+
+似た概念との違い
+ Godzilla と並べると、どちらも操る側の道具とサーバーに置く部品の組ですが、置く部品の作りが違うと読めたです。
+  China Chopper のサーバーの部品は、届いた値を評価するだけの1行で、働きは操る側が送るコードに任されているです。
+  Godzilla は、言語ごとの payload が、通信を AES や XOR で暗号化し、20ほどの plugin を持つです。
+  ここは、それぞれの出典から私がまとめた理解で、2つを比べた一次の出典は見つけていないです。
+  出典: [China Chopper still active 9 years later https://blog.talosintelligence.com/china-chopper-still-active-9-years-later/]
+  出典: [BeichenDream/Godzilla https://github.com/BeichenDream/Godzilla]
+ Talos の説明では、China Chopper の値は base64 にされるだけで、暗号化については書かれていなかったです。
+  だから、通信の中身が見えやすく、検知の手がかりにもなる……と私は思ったですが、確かめていないです。
+
+出会った記事
+ 2026年12月11日に Web シェルを掘ったとき、ATT&CK の Web Shell の手口のページで、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。
+  [Server Software Component: Web Shell https://attack.mitre.org/techniques/T1505/003/]
+
+関連
+ [Web シェル] [Godzilla]

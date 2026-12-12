@@ -34,7 +34,10 @@
 似た概念との違い
  ふつうの Web シェルは、置いたファイル1つで命令を受けるものですが、Godzilla は、操る側の道具と、言語ごとの payload と、plugin の組み合わせです。
   ここは README と Microsoft の説明から、私がまとめた理解です。
- China Chopper とどう違うかは、まだ分からないです。
+ China Chopper のサーバーの部品は、届いた値を評価するだけの1行で、働きは操る側が送るコードに任されているです。
+  Godzilla は逆に、置く payload の側に暗号化と plugin を持たせている、と私は読んだです。
+  2つを比べた一次の出典は見つけていないので、ここは私の推測です。
+  出典: [China Chopper still active 9 years later https://blog.talosintelligence.com/china-chopper-still-active-9-years-later/]
  MITRE ATT&CK の Software に Godzilla の項目があるかは、検索では見つけられなかったので、わからないです。
 
 出会った記事

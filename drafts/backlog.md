@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- China Chopper
-  - 残した日: 2026-12-11
-  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
-  - メモ: Web シェルを掘ったときに、HAFNIUM や Mustang Panda が使った Web シェルとして並んでいたです。ATT&CK の Software のページを当たるです。2026-12-12 に掘った Godzilla(操る道具と言語ごとの payload の組)との違いを見るです。
 - ASPXSpy
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
@@ -133,3 +129,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md
   - メモ: WCF を掘ったときに、今の .NET での移り先として出てきたです。HTTP/2 と Protobuf の上に、どう RPC を乗せているかを確かめるです。
+- HAFNIUM
+  - 残した日: 2026-12-12
+  - 出会った記事: https://attack.mitre.org/software/S0020/
+  - メモ: China Chopper を掘ったときに、使ったグループの1つとして並んでいたです。Exchange のサーバーへの攻撃とのつながりを、ATT&CK のグループのページ(G0125)と Microsoft の発表で確かめるです。
