@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- RFI(Remote File Inclusion)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
-  - メモ: Web シェルを掘ったときに、Web シェルを置く入口として出てきたです。LFI(Local File Inclusion)も一緒に見るです。上限で足せなかった分を、Mallox を掘って空いた所に足したです。
 - xp_cmdshell
   - 残した日: 2026-12-11
   - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/apt39-iranian-cyber-espionage-group-focused-on-personal-information
   - メモ: ASPXSpy を掘ったときに、APT39 が ASPXSPY と並べて置いた Web シェルとして出てきたです。どこで公開された道具かを確かめるです。
+- LFI(Local File Inclusion)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://cwe.mitre.org/data/definitions/98.html
+  - メモ: RFI を掘ったときに、CWE-98 の別名として出てきたです。RFI の用語ページの「似た概念との違い」に少し書いたです。ログやアップロードしたファイルを取り込ませて、コードの実行につなげる形があるかを、OWASP の WSTG の LFI の節(11.1)で確かめるです。CWE-23 との重なりも見るです。

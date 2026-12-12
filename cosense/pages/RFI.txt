@@ -1,0 +1,57 @@
+定義
+ RFI は Remote File Inclusion の略で、外のサーバーにあるファイルを、アプリケーションに読み込ませて動かさせる穴です。
+  OWASP の試験の手引きは、RFI を、遠くのファイルを取り込む処理と説明しているです。
+  取り込むパスを利用者の入力で決めていて、その入力を確かめないときに、外の URL を差し込まれると書かれているです。
+  出典: [OWASP WSTG v4.2 Testing for Remote File Inclusion https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.2-Testing_for_Remote_File_Inclusion]
+ CWE では CWE-98 で、PHP の include や require に渡すファイル名を、正しく制限していない弱点としてまとめられているです。
+  CWE-98 は、別名として RFI と LFI(Local File Inclusion)を挙げているです。
+  言語は PHP が Often Prevalent とされているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+ CAPEC では、手口の側から CAPEC-193 PHP Remote File Inclusion として載っていて、起きやすさも深刻さも High です。
+  前提は、PHP の require や include で遠くのファイルを取り込めるようにサーバーが設定されていること、と書かれているです。
+  出典: [CAPEC-193 https://capec.mitre.org/data/definitions/193.html]
+
+仕組み
+ OWASP の例では、要求の file の値に「.php」を足して、そのまま include に渡しているです。
+  file に攻撃する側のサイトの URL を入れると、そのサイトのページが取り込まれるです。
+  出典: [OWASP WSTG v4.2 Testing for Remote File Inclusion https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.2-Testing_for_Remote_File_Inclusion]
+ PHP で include に URL を渡せるのは、allow_url_include が有効なときだけです。
+  allow_url_include は既定で 0 で、使うには allow_url_fopen も有効である必要があるです。
+  allow_url_fopen は既定で 1 です。
+  allow_url_include は、PHP 7.4.0 で非推奨になったです。
+  出典: [PHP Manual Filesystem and Streams Configuration Options https://www.php.net/manual/en/filesystem.configuration.php]
+  出典: [PHP Manual Using remote files https://www.php.net/manual/en/features.remote-files.php]
+ OWASP は、起きることとして、サーバーでのコードの実行、利用者の側での JavaScript の実行、DoS、情報の漏洩を挙げているです。
+  出典: [OWASP WSTG v4.2 Testing for Remote File Inclusion https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.2-Testing_for_Remote_File_Inclusion]
+
+Web シェルとのつながり
+ CISA の2015年の注意喚起 TA15-314A は、Web シェルが置かれる入口の1つに、RFI と LFI の脆弱性を挙げているです。
+  守り方として、入力を確かめて、ローカルと遠くのファイルの取り込みの穴を絞るように、と書かれているです。
+  出典: [TA15-314A https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+ RFI なら、サーバーにファイルを書き込まなくても、外に置いたスクリプトをその場で動かせるです……ここは私の推測です。
+  RFI で取り込ませたものを、そのまま Web シェルとして使った例を書いた一次の出典は、まだ見つけていないです。
+
+守り方
+ OWASP は、利用者の入力を、ファイルシステムや枠組みの API に渡さないのがいちばん効く、と書いているです。
+  渡すしかないときは、取り込んでよいファイルの許可リストを持ち、番号のような識別子で選ばせるです。
+  出典: [OWASP WSTG v4.2 Testing for Remote File Inclusion https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.2-Testing_for_Remote_File_Inclusion]
+ CWE-98 は、allow_url_include を切ること、register_globals を使わないこと、新しい版の PHP を使うことを挙げているです。
+  allow_url_include を切っても、防げるのは RFI だけで、LFI は防げないと書かれているです。
+  allow_url_fopen を切っても、PHP の版によっては ftp:// などの形が通ることがある、とも書かれているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+
+似た概念との違い
+ LFI は、サーバーの中にすでにあるファイルを取り込ませる形です。
+  CWE-98 は、遠くから取ってくる道が閉じられているときによく使われる呼び名、と書いているです。
+  ファイル名の頭を攻撃する側が決められないときは、相対パスでたどる形 (CWE-23) になるです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+ ディレクトリトラバーサルとは、ローカルの取り込みの所で重なると書かれているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+ RFI は PHP の弱点として整理されているですが、ほかの言語で同じ形の穴がどう呼ばれるかは、まだわからないです。
+
+出会った記事
+ 2026年12月11日に Web シェルを掘ったとき、CISA の TA15-314A で、Web シェルを置く入口として LFI と並んで出てきたです。
+  [TA15-314A https://www.cisa.gov/news-events/alerts/2015/11/10/compromised-web-servers-and-web-shells-threat-awareness-and-guidance]
+
+関連
+ [Web シェル]
