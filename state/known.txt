@@ -12,6 +12,7 @@ C2
 Calculus of Constructions
 CCADB
 Certificate Transparency
+China Chopper
 CIRG
 claude -p
 CNSSP 11

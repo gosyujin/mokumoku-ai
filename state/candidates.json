@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:07:28.584Z",
+  "updatedAt": "2026-12-12T03:37:16.138Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TeXShopの開発引き継ぎ ― TeXShop 6 リリースまでの舞台裏 - TeX Alchemist Online",
+      "url": "https://doratex.hatenablog.jp/entry/20261211/1796968620",
+      "published": "2026-12-11T07:39:28.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-12T03:37:16.138Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "title": "Cookie がないのに！？ AWS WAF と ELB for Envoy の検知挙動の違いについて",
       "url": "https://zenn.dev/cscloud_blog/articles/481325e14cfd2b",
       "published": "2026-12-11T04:52:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T09:37:23.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "published": "2026-12-10T12:31:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T09:37:23.492Z",
       "offered": true
