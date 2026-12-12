@@ -133,7 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism
   - メモ: DISM を掘ったときに、オフラインのイメージを変更する場所として出てきたです。Windows RE との違いと、どこで起動されるかを確かめるです。
-- Authenticode
+- Mark-of-the-Web
   - 残した日: 2026-12-12
-  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming
-  - メモ: strong name を掘ったときに、作り手が誰かを確かめたいなら使うように、と勧められていたです。strong name の署名と、何が違うのか(証明書と、誰が鍵を持つか)を確かめるです。NuGet Package Signing も一緒に見るです。
+  - 出会った記事: https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing
+  - メモ: Authenticode を掘ったときに、Windows が署名を確かめるのは、この印が付いたファイルのとき、と書かれていたです(2011年ごろの記事です)。SmartScreen の評判の仕組みも一緒に見るです。今の Windows の動きを、新しい一次の文書で確かめるです。

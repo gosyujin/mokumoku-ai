@@ -1,0 +1,77 @@
+定義
+ Authenticode は、Microsoft のコード署名の技術です。
+  署名したソフトウェアの作り手が誰かを示し、署名のあとで中身が変わっていないことを確かめるです。
+  出典: [Authenticode Digital Signatures https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode]
+ 作り手が誰かは、署名の中の証明書を、信頼されたルート証明書までたどって確かめるです。
+  証明書は、CA が作り手の身元を確かめてから発行する、と書かれているです。
+  出典: [Authenticode Digital Signatures https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode]
+ 署名できる形式として、.cab、.exe、.ocx、.dll が挙がっているです。
+  出典: [Time Stamping Authenticode Signatures https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures]
+
+仕組み
+ 署名は、ファイルの実行されない所に埋め込むです(実行される部分は書き換えないです)。
+  出典: [Authenticode Digital Signatures https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode]
+ ドライバーの package では、カタログファイル(.cat)にファイルのハッシュを並べ、そのカタログに署名する形もあるです。
+  カタログファイルは、切り離された署名の一種だと説明されているです。
+  出典: [Authenticode Digital Signatures https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode]
+ 署名の形は PKCS #7 の SignedData で、SignTool はいつもこの形を出すです。
+  出典: [Time Stamping Authenticode Signatures https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures]
+
+タイムスタンプ
+ タイムスタンプを付けると、署名の証明書が期限切れになったあとも、署名を確かめられるです。
+  付けないと、証明書の期限が切れたときに署名は無効になり、Windows は署名の無いファイルとして扱う、と書かれているです。
+  出典: [Time Stamping Authenticode Signatures https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures]
+ タイムスタンプは、元の署名の値に、時刻を認める側がもう1つ署名を重ねる countersignature の形です。
+  証明書が失効したあとでも、署名した時点で正しかったなら信じられる、と説明されているです。
+  出典: [Time Stamping Authenticode Signatures https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures]
+ 新しい署名には、ダイジェストに SHA-256、タイムスタンプに RFC 3161 を使うように勧められているです。
+  SHA-1 だけの署名は、Windows 10 以降で段階的に信頼されなくなっている、と警告されているです。
+  出典: [Time Stamping Authenticode Signatures https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures]
+ 証明書に lifetime signer の OID が入っていると、タイムスタンプがあっても、証明書の期限で署名が無効になるです。
+  CA が失効の一覧を、いつまでも保つ負担を無くすため、と書かれているです。
+  出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+
+署名が示すことと、示さないこと
+ 署名が示すのは、中身が変わっていないことと、誰が署名したかだけです。
+  悪いファイルにも署名はできるので、署名があるから安全とは言えない、と書かれているです。
+  出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+ そこで、SmartScreen の評判の仕組みが、署名から作り手を見分けて、評判を積むのに使う、と説明されているです。
+  秘密鍵を盗まれると、その証明書で署名したもの全部の評判が汚れる、と注意されているです。
+  出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+ Windows は、ふだん、入れたプログラムを動かすたびには署名を確かめない、と書かれているです。
+  確かめるのは、インターネットから来た印(Mark-of-the-Web)が付いているときです。
+  出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+ ここに挙げたブログは、コメントが2011年3月から付いている古い記事です……今の Windows の動きと同じかは、確かめていないです。
+
+似た概念との違い
+ strong name との違い
+  strong name は、.NET の assembly に身元を与えるだけで、安全のために頼るな、と警告されているです。
+   出典: [Strong-named assemblies https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+  作り手を確かめたいなら、strong name ではなく Authenticode と NuGet Package Signing を使うように、と勧められているです。
+   出典: [Strong naming and .NET libraries https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+  strong name の鍵は自分で作る組で、Authenticode の鍵は、CA が身元を確かめた証明書に結び付いている……という所が、いちばんの違いだと読めたです。
+   ここは、上の2つの出典を並べた私のまとめです。
+  strong name は、Windows の中では .NET Framework にしか認識されない、と書かれているです。
+   出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+  両方を付けるときは、先に strong name、あとに Authenticode の順にする、と書かれているです(2007年1月の記事です)。
+   Authenticode は strong name を知らないが、CLR は Authenticode の署名の所を飛ばしてハッシュを取るので、この順なら両方が通るです。
+   出典: [Combining Strong Names with Authenticode https://learn.microsoft.com/en-us/archive/blogs/shawnfa/combining-strong-names-with-authenticode]
+ NuGet Package Signing との違い
+  NuGet の署名は、package の改ざんを防ぎ、X.509 証明書で出どころを示すです(NuGet 4.6.0 から)。
+   作り手が付ける author signature と、置き場が付ける repository signature の2つがあるです。
+   nuget.org に上げた package には、すべて repository signature が自動で付くです。
+   出典: [Signed Packages https://learn.microsoft.com/en-us/nuget/reference/signed-packages-reference]
+  証明書には、コード署名の用途(id-kp-codeSigning)と、2048 ビット以上の RSA の鍵が要るです。
+   出典: [Signed Packages https://learn.microsoft.com/en-us/nuget/reference/signed-packages-reference]
+  NuGet の署名が package の入れ物にかかり、Authenticode は中の .dll 1つずつにかかる、と私は読んだです。
+   2つの関係をはっきり書いた一次の文は、まだ見つけていないです。
+
+わからないこと
+ Authenticode がいつ、どの Windows や Internet Explorer の版で始まったかは、取得したページに無かったです。
+ 署名の埋め込み先の、PE ファイルの中の場所の細かい形は、白書のリンクを辿っていないので、まだわからないです。
+
+出会った記事
+ [Strong naming and .NET libraries https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/strong-naming]
+
+関連
+ [strong name] [GAC]
