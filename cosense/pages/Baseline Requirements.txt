@@ -1,0 +1,134 @@
+定義
+ CA/Browser Forum が決めている、公開の場で信頼される TLS サーバ証明書の、発行と管理の基準です。
+  正式な題は Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates です。
+  TLS BR や BR と略されるです。
+  読んだ版は 2.3.2 で、日付は2026年12月3日です。
+  出典: [Latest Baseline Requirements https://cabforum.org/working-groups/server/baseline-requirements/requirements/]
+ CA/Browser Forum は、証明書を出す側と、ブラウザなどの証明書を使うソフトを作る側が、任意で集まる場です。
+  法人ではない集まりだと書かれているです。
+  Server Certificate、Code Signing Certificate、Network Security、S/MIME Certificate などの作業部会があるです。
+  出典: [About the CA/Browser Forum https://cabforum.org/about/]
+ BR は、それだけでは CA を縛らない……と、BR 自身の 1.1 に書かれているです。
+  証明書を使うソフトの作り手 (Application Software Suppliers) が採用して守らせたときに、CA の義務になるです。
+  出典: [Latest Baseline Requirements https://cabforum.org/working-groups/server/baseline-requirements/requirements/]
+
+シリアル番号の要件
+ BR は、証明書の serialNumber に、CSPRNG の出力を64ビット以上入れることを求めているです。
+  連番でないこと、0より大きいこと、2の159乗より小さいことも、同じ行で求められているです。
+  7.1.2.1 から 7.1.2.8 までの証明書の型ごとの表に、同じ文が入っているです。
+  サーバ証明書 (Subscriber Certificate) の表は 7.1.2.7 です。
+  出典: [BR.md (cabforum/servercert) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ CSPRNG は、1.6.1 で、暗号の仕組みで使うための乱数生成器と定義されているです。
+  > A random number generator intended for use in a cryptographic system.
+   出典: [Latest Baseline Requirements https://cabforum.org/working-groups/server/baseline-requirements/requirements/]
+  定義は、この1文だけです。
+ RFC 5280 の 4.1.2.2 は、シリアル番号に、乱数であることを求めていないです。
+  求めているのは、正の整数であること、CA ごとに重ならないこと、20オクテット以内であることです。
+  出典: [RFC 5280 https://www.rfc-editor.org/rfc/rfc5280.html]
+  乱数の要件は、RFC ではなく、BR が上に足したものだと読めたです (私の読みです)。
+  2の159乗より小さい、という上限は、20オクテットの正の整数に収まる大きさだと思うです (私の推測です)。
+
+なぜ予測できると困るのか
+ 2008年12月30日に、MD5 の衝突を使って、偽の CA 証明書を作った研究が発表されたです。
+  題は MD5 considered harmful today で、Sotirov さん、Stevens さんたち7人の発表です。
+  衝突の計算は、証明書の前のほうの中身を、先に決めてからでないと始められないです。
+  申請する側が決められない欄は、有効期間とシリアル番号だけだった、と書かれているです。
+  RapidSSL と FreeSSL はシリアル番号が連番だったので、次の番号を当てられたです。
+  出典: [MD5 considered harmful today https://marc-stevens.nl/research/hashclash/rogue-ca/]
+ 同じ発表が、CA は証明書に乱数を入れるとよい、シリアル番号がその場所に向いている、と勧めているです。
+  ただし、乱数を入れるのは「band-aids」で、根本の解決ではない、とも書かれているです。
+  出典: [MD5 considered harmful today https://marc-stevens.nl/research/hashclash/rogue-ca/]
+ つまり、困るのは番号そのものではなく、署名される中身を、申請する側が前もって全部決められることです。
+  ハッシュ関数の衝突が見つかったときに、乱数の入ったシリアル番号が、偽の証明書を作りにくくするです。
+  ここは、2つの出典を並べた私のまとめです。
+
+64ビットになった経緯
+ 前の BR の 7.1 は、連番でなく、20ビット以上のエントロピーを持つシリアル番号を「SHOULD」で勧めていたです。
+  Ballot 164 が、2016年9月30日から、CSPRNG の出力を64ビット以上入れることを「SHALL」に変えたです。
+  提案したのは Let's Encrypt の Jacob Hoffman-Andrews さんです。
+  賛成は、CA が19、ブラウザが3で、反対と棄権は無かったです。
+  出典: [Ballot 164 - Certificate Serial Number Entropy https://cabforum.org/2016/03/31/ballot-164-certificate-serial-number-entropy/]
+ 理由には、ハッシュの衝突があると、攻撃者が選んだ証明書の署名を偽造できる、と書かれているです。
+  「entropy」を「CSPRNG」に言い換えたのは、要件をはっきりさせ、監査しやすくするためだと書かれているです。
+  出典: [Ballot 164 - Certificate Serial Number Entropy https://cabforum.org/2016/03/31/ballot-164-certificate-serial-number-entropy/]
+
+失効の期限
+ BR の 4.9.1.1 は、サーバ証明書を失効する理由を、24時間以内のものと、5日以内のものに分けているです。
+  24時間以内は、1番から5番です (秘密鍵の危殆化の証拠、ドメインの確認が信頼できない、など)。
+  5日以内は、6番から16番です (10番は削除されているです)。
+  出典: [BR.md (cabforum/servercert) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 「BR や CA の CP/CPS に沿って発行されていなかった」は12番で、5日以内の側です。
+  5日以内の側は、24時間以内に失効すべき (SHOULD) で、5日以内に失効しなければならない (MUST) です。
+  12番の CRLReason は superseded です。
+  出典: [BR.md (cabforum/servercert) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 鍵が漏れていなくても、発行の決まりに合っていなかった証明書は、5日以内に失効する……という作りです。
+ 下位の CA の証明書は、4.9.1.2 で、7日以内の失効です。
+  出典: [BR.md (cabforum/servercert) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ CA は、WebTrust か ETSI の基準で監査を受け、監査の期間は1年を超えてはならないです。
+  出典: [BR.md (cabforum/servercert) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+
+ルートプログラムとの関係
+ Mozilla Root Store Policy は、いまは Version 3.1 で、2026年7月1日から効力を持っているです。
+  2.3 が、TLS サーバ向けの証明書を出す CA の運用は、TLS BR に従わなければならない、と決めているです。
+  S/MIME は、別の基準の S/MIME BR に従うです。
+  BR と Mozilla の Policy が食い違うときは、Mozilla の Policy が優先されるです。
+  出典: [Mozilla Root Store Policy https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/]
+ Mozilla の Policy の 5.2 にも、シリアル番号に CSPRNG の出力を64ビット以上入れる、という同じ要件があるです。
+  出典: [Mozilla Root Store Policy https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/]
+ Mozilla は、TLS BR の失効の要件に、例外を認めないと書いているです。
+  > Mozilla does not grant exceptions to the revocation requirements of the TLS BRs.
+   出典: [Mozilla Root Store Policy https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/]
+  CA は、大量の失効に備えた計画を、作って保たなければならないです。
+ Mozilla は、7.3 で、自分の判断で、ルート証明書を無効にしたり外したりできるです。
+  出典: [Mozilla Root Store Policy https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/]
+ BR を書くのは Forum で、守らせる力を持つのは、ルートストアを持つソフトの作り手だ……と読めたです (私の読みです)。
+
+2026年のセコムトラストシステムズの件
+ セコムトラストシステムズは、利用者の証明書のシリアル番号を、Java の SHA1PRNG で作っていた、と報告しているです。
+  CA のシステムが起動した時刻から作った値を、種として与えていたです。
+  起動の時刻を見積もれる人は、シリアル番号の並びを再現できた、と書かれているです。
+  シリアル番号は16バイトで、SHA1PRNG の出力は127ビット入っていたです。
+  出典: [Bug 2096366 https://bugzilla.mozilla.org/show_bug.cgi?id=2096366]
+ 見つけたのは第三者の研究者で、Certificate Transparency のログのシリアル番号を調べて分かった、と書かれているです。
+  セコムトラストシステムズには、2026年10月30日に、Mozilla のルートプログラムから知らされたです。
+  発行の仕組みは、2026年11月5日に直されたです (TLS は10時57分、S/MIME は13時、どちらも UTC です)。
+  出典: [Bug 2096366 https://bugzilla.mozilla.org/show_bug.cgi?id=2096366]
+ 対象は15の CA の1,009,949件で、2026年11月30日の時点で有効なものは143,179件です。
+  内訳は、TLS が141,218件、S/MIME が1,961件です。
+  出典: [Bug 2096366 https://bugzilla.mozilla.org/show_bug.cgi?id=2096366]
+ セコムトラストシステムズは、はじめ、書かれた要件には合っているとして、失効しないつもりだったです。
+  Mozilla の Ben Wilson さんが、発行のときに TLS BR に合っていなかった、と答えたです。
+  セコムトラストシステムズは、4.9.1.1 の12番で失効する、と受け入れたです。
+  出典: [Bug 2096366 https://bugzilla.mozilla.org/show_bug.cgi?id=2096366]
+ ビット数が足りていても、予測できる乱数は「CSPRNG の出力」と認められなかった……という件だと読めたです。
+  ここは私の読みで、報告がこの言葉で書いているわけではないです。
+ 5日の期限は、2026年11月7日14時47分 (UTC) だったです。
+  失効すると決めたのは2026年12月11日で、終える予定は2026年12月19日です。
+  期限を過ぎた失効として、別の報告が出ているです。
+  出典: [Bug 2104473 https://bugzilla.mozilla.org/show_bug.cgi?id=2104473]
+ 同じ時期に、下位の CA の証明書で、CSPRNG の出力が40ビットしかなかった件も報告されているです。
+  32ビットの連番と、40ビットの乱数を、つないだシリアル番号だったです。
+  出典: [Bug 2087990 https://bugzilla.mozilla.org/show_bug.cgi?id=2087990]
+
+似た概念との違い
+ RFC 5280 は、証明書の形そのものを決める仕様です。
+  BR は、その上に、公開の CA が守る発行の手順、失効の期限、監査を足しているです (私のまとめです)。
+ S/MIME の証明書には、別の S/MIME BR があるです。
+  S/MIME BR の本文は、まだ読んでいないです。
+ CCADB は、CA の監査の報告や、決まりに合わなかった件の報告を集める所です。
+  BR が「何を守るか」なら、CCADB は「守っているかを届ける所」だと思うです (私の推測です)。
+
+わからないこと
+ CA/Browser Forum がいつ始まったかは、読んだページに無く、わからないです。
+  About のページには、Bylaws が最初に採られたのは2012年、とだけあるです。
+  出典: [About the CA/Browser Forum https://cabforum.org/about/]
+ BR の最初の版がいつ出たかは、まだ確かめていないです。
+ BR の 1.6.1 の CSPRNG の定義は1文だけで、種の作り方まで求めているのかは、本文からはわからないです。
+ Chrome、Apple、Microsoft のルートプログラムが、今回の件をどう扱ったかは、まだ当たっていないです。
+
+出会った記事
+ [【重要】証明書の失効と再発行のお願い(シリアル番号生成の不備について) https://certs.nii.ac.jp/news/20261212]
+  予測されうるシリアル番号が適合しない基準として出てきたです。
+
+関連
+ [CCADB] [Certificate Transparency]

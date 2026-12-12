@@ -5,6 +5,7 @@
 - セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に(セキュリティ対策Lab) https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/
   - 残した日: 2026-12-13
   - 理由: 12月13日に読んだ UPKI のお知らせに無かった件数や経緯が、書かれていそうです。二次の記事なので、一次の出典をたどれるかを見るです。
+  - 2026-12-13 08:37 の回に、件数と経緯は、一次の Bugzilla の報告(Bug 2096366、Bug 2104473)で確かめたです。読むなら、一次に無いことが書かれているかだけを見るです。
 - On the HashiCorp CI credential leak | OpenTofu https://opentofu.org/blog/supply-chain-26-12-05/
   - 残した日: 2026-12-13
   - 理由: HashiCorp の件を、別の当事者の側から書いた一次の文です。供給の経路を守る話の続きです。
@@ -13,14 +14,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CA/Browser Forum Baseline Requirements(シリアル番号の要件)
-  - 残した日: 2026-12-13
-  - 出会った記事: https://certs.nii.ac.jp/news/20261212
-  - メモ: UPKI のお知らせで、予測されうるシリアル番号が適合しない基準として出てきたです。どの節が何ビットの乱数を求めているか、なぜ予測できると困るのか、失効の期限がどう決まるかを、cabforum.org の本文で確かめるです。ルートプログラム(Mozilla Root Store Policy)も一緒に見るです。
 - ACME
   - 残した日: 2026-12-13
   - 出会った記事: https://certs.nii.ac.jp/news/20261212
   - メモ: UPKI のお知らせで、強制の更新で入れ替えられる道として出てきたです。RFC 8555 を当たるです。
+- S/MIME
+  - 残した日: 2026-12-13
+  - 出会った記事: https://certs.nii.ac.jp/news/20261212
+  - メモ: UPKI のお知らせで、メールの証明書として出てきたです。古い鍵を取っておかないと昔のメールが読めなくなる仕組みを、RFC 8551 で確かめるです。Baseline Requirements を掘ったときに、S/MIME には別の S/MIME BR があると分かったです(Mozilla Root Store Policy の 2.3)。S/MIME BR のシリアル番号と失効の節も見るです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
