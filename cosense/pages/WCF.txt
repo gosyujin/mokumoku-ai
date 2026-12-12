@@ -1,0 +1,53 @@
+定義
+ WCF は Windows Communication Foundation の呼び名で、サービス指向のアプリケーションを作るための、.NET Framework の枠組みです。
+  出典: [What is Windows Communication Foundation https://raw.githubusercontent.com/dotnet/docs/main/docs/framework/wcf/whats-wcf.md]
+ WCF では、サービスのエンドポイントの間で、データを非同期のメッセージとしてやり取りするです。
+  サービスは、IIS の中にも、ふつうのアプリケーションの中にも置けるです。
+  出典: [What is Windows Communication Foundation https://raw.githubusercontent.com/dotnet/docs/main/docs/framework/wcf/whats-wcf.md]
+
+できること
+ やり取りの形は、要求と応答、一方通行、双方向(duplex)の3つが挙がっているです。
+  出典: [What is Windows Communication Foundation https://raw.githubusercontent.com/dotnet/docs/main/docs/framework/wcf/whats-wcf.md]
+ 運ぶ道は、既定の HTTP のほかに、TCP、名前付きパイプ、MSMQ が使えるです。
+  メッセージは、テキスト(XML の SOAP)でも、バイナリでも送れるです。
+  運ぶ道や符号化を、自分で作って足すこともできるです。
+  出典: [What is Windows Communication Foundation https://raw.githubusercontent.com/dotnet/docs/main/docs/framework/wcf/whats-wcf.md]
+ WSDL や XML Schema、WS-Policy でサービスの情報を公開し、ほかの基盤のクライアントともつながれるです。
+  出典: [What is Windows Communication Foundation https://raw.githubusercontent.com/dotnet/docs/main/docs/framework/wcf/whats-wcf.md]
+ TCP、名前付きパイプ、MSMQ で来た要求でプロセスを起こす役は、WAS の listener adapter が受け持つです。
+  net.tcp の NetTcpActivator、net.pipe の NetPipeActivator、net.msmq の NetMsmqActivator があるです。
+  出典: [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+
+今の .NET での扱い
+ 今の .NET(.NET Core 3.0 より後)で WCF のサービスを置く道として、Microsoft は CoreWCF と gRPC の2つを示しているです。
+  WCF のアプリは、ふつう .NET Framework の上にある、という前提で書かれているです。
+  出典: [Why migrate WCF to ASP.NET Core gRPC https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md]
+ CoreWCF は、WCF を .NET Core に移したもので、2019年6月にコミュニティのプロジェクトとして始まったです。
+  1.0 は2022年4月28日に出て、Microsoft の製品サポートが受けられるです。
+  1.0 で使えた運ぶ道は HTTP と NetTCP だけで、分散トランザクションと Message Queueing はまだだったです。
+  新しく作るなら、gRPC のような別の道も考えるように、と書かれているです。
+  出典: [CoreWCF 1.0 has been Released, WCF for .NET Core and .NET 5+ https://devblogs.microsoft.com/dotnet/corewcf-v1-released/]
+ CoreWCF のサポートは、その下で動く .NET のサポートに従うです。
+  2026年11月22日の更新では、CoreWCF 1.9(2026年4月24日)が .NET 11、.NET 10、.NET Framework 4.6.2 以降で支えられているです。
+  出典: [CoreWCF Support Policy https://dotnet.microsoft.com/en-us/platform/support/policy/corewcf]
+ gRPC は、WCF と同じ RPC の枠組みとして、HTTP/2 と Protobuf を使う移り先に挙がっているです。
+  WCF の双方向のサービスには、gRPC の双方向ストリーミングが当たる、と書かれているです。
+  既存の WCF のクライアントとつながったままにしたいときは、CoreWCF が勧められているです。
+  出典: [Why migrate WCF to ASP.NET Core gRPC https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md]
+
+登場背景
+ WCF がどの版の .NET Framework で入ったかは、取得したページに書かれていなかったので、わからないです。
+ 「今の .NET には WCF のサーバーの部分が入らなかった」ことを、はっきり書いた Microsoft の一次の文は、まだ取得できていないです。
+  CoreWCF が「WCF を .NET Core に移したもの」として作られたことから、そう読めるだけです。ここは私の読み方です。
+
+似た概念との違い
+ gRPC とは、RPC の枠組みという目的が同じで、運ぶ道とメッセージの形が違うです。
+  WCF は SOAP と XML を中心にいろいろな道を選べ、gRPC は HTTP/2 と Protobuf に決めているです。
+  出典: [Why migrate WCF to ASP.NET Core gRPC https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md]
+ HTTP だけでなく TCP やパイプでもプロセスを起こせるように、IIS 7 で WAS が HTTP から切り離された……と、WAS の話とつながったです。
+
+出会った記事
+ [WAS Activation Architecture https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture]
+
+関連
+ [WAS] [HTTP.sys]

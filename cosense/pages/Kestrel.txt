@@ -35,7 +35,7 @@ IIS の後ろに置くとき
   出典: [Web server implementations in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/]
  out-of-process では、要求は HTTP.sys から IIS に渡り、モジュールが Kestrel の乱数のポートへ転送するです。
   モジュールは、最初の要求が来たときにアプリのプロセスを起動し、落ちたら起動し直すです。
-  ポートは起動のときに環境変数で渡され、Kestrel は http://localhost:{PORT} で聞くです。
+  ポートは起動のときに環境変数で渡され、Kestrel は localhost の、そのポートで聞くです。
   モジュールから来たのでない要求は、断られるです。
   IIS が HTTPS で受けても、Kestrel へは HTTP で転送されるです。
   プロセスの名前は、in-process なら w3wp、out-of-process なら dotnet になるです。

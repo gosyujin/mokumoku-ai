@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- WCF(Windows Communication Foundation)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture
-  - メモ: WAS を掘ったときに、HTTP 以外のプロトコル(net.tcp、net.pipe、net.msmq)の listener adapter を持つ技術として出てきたです。何をするための枠組みなのかと、今の .NET での扱いを確かめるです。
 - Godzilla(侵入後のフレームワーク)
   - 残した日: 2026-12-11
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy
   - メモ: Kestrel を掘ったときに、リバースプロキシの後ろに置くなら要る、と警告されていたです。Kestrel が Host ヘッダーにかかわらず全部受け取ることと、どうつながるかを確かめるです。
+- gRPC
+  - 残した日: 2026-12-12
+  - 出会った記事: https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md
+  - メモ: WCF を掘ったときに、今の .NET での移り先として出てきたです。HTTP/2 と Protobuf の上に、どう RPC を乗せているかを確かめるです。
