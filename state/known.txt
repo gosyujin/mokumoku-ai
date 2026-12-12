@@ -54,6 +54,7 @@ gh-aw
 gh-ost
 GHSA
 GitHub Actions の OIDC
+Godzilla
 Groq
 GSI
 High Value Asset

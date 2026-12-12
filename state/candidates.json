@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:07:15.670Z",
+  "updatedAt": "2026-12-12T02:37:16.550Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
+      "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
+      "published": "2026-12-11T23:16:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T02:37:16.550Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+      "published": "2026-12-11T06:31:27.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-12T02:37:16.550Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サイバー攻撃でプーチン政権の「機密データ」が漏洩…暴かれたロシア軍「本当の限界」の中身（ニューズウィーク日本版） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/9b69dbd74c2ba8df984bd2e65a1740a6582fe4a3",
+      "published": "2026-12-11T20:39:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T02:37:16.550Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-10T12:31:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-11T09:37:23.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米国が急ぐ耐量子暗号(PQC)移行と次期マイナカードの課題【鈴木淳也のPay Attention】",
-      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2163872.html",
-      "published": "2026-12-11T02:59:34.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T09:37:23.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Lenovo製Androidタブレットにシステム改ざんのリスク、アップデートまたは買い替えを呼びかけ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163995.html",
-      "published": "2026-12-11T04:58:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T09:07:15.942Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天証券の情報漏洩「古典的な手口で破られた」 専門家に聞く - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB077L80X01C26A2000000/",
-      "published": "2026-12-11T00:26:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T09:07:15.942Z",
       "offered": true
     }
   ]
