@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-12T14:07:15.467Z",
+  "updatedAt": "2026-12-12T22:07:16.797Z",
   "items": [
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
-      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
-      "published": "2026-12-09T15:50:49.000Z",
-      "foundAt": "2026-12-09T14:07:20.903Z",
-      "offered": true
-    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -31,12 +22,142 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "電気工事士に逃げたエンジニアの末路",
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "published": "2026-12-12T14:10:03.000Z",
+      "bookmarks": 41,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
+      "url": "https://portablemarkdown.com/",
+      "published": "2026-12-12T11:13:36.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Go 製 Web フレームワーク Laravel Go を試してみた",
+      "url": "https://azukiazusa.dev/blog/try-laravel-go",
+      "published": "2026-12-12T13:51:21.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【悲報】歴代再生数1位がINMU KING解説になりました",
+      "url": "https://www.youtube.com/watch?v=VxkUKHoAsIc",
+      "published": "2026-12-12T13:16:46.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「iPhone Air 3」、Appleの2028年ロードマップに含まれず 「iPhone Air 2」でシリーズ終了へ - こぼねみ",
+      "url": "https://www.kobonemi.com/entry/2026/12/12/iPhone-Air-3-No-Apple-Product-Roadmap-2028",
+      "published": "2026-12-12T00:22:48.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【やじうまミニレビュー】 「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html",
+      "published": "2026-12-11T23:52:16.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年 俺が愛した本たち 技術書編 - じゃあ、おうちで学べる",
+      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103",
+      "published": "2026-12-08T09:06:16.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+      "published": "2026-12-12T06:49:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "published": "2026-12-12T10:18:09.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
+      "url": "https://gigazine.net/news/20261211-danish-sns-theta/",
+      "published": "2026-12-11T12:01:48.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "published": "2026-12-12T07:30:37.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "published": "2026-12-12T08:10:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
+      "published": "2026-12-12T00:51:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T22:07:16.797Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
       "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
       "published": "2026-12-12T02:20:56.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T14:07:15.467Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +167,7 @@
       "published": "2026-12-11T02:35:05.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-12T14:07:15.467Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -56,7 +177,7 @@
       "published": "2026-12-11T07:34:12.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T14:07:15.467Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -475,126 +596,6 @@
       "url": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
       "published": "2026-12-11T10:34:53.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
-      "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
-      "published": "2026-12-11T15:08:11.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明 - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
-      "published": "2026-12-11T11:16:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」",
-      "url": "https://togetter.com/li/2781732",
-      "published": "2026-12-11T13:20:22.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneをローンで購入できる「Managed Financing」をAppleが発表、滞納するとアプリがブロックされることも",
-      "url": "https://gigazine.net/news/20261211-iphone-managed-financing/",
-      "published": "2026-12-11T03:38:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】楽天証券への不正アクセス 資産情報漏えいした約271万件の顧客に対し見舞金2000円 楽天証券の441万件情報流出「実際のデータを役員に申請なくテストに使用」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/52ae31fdbb0b59c2992a4661c4c38ce87c4db634",
-      "published": "2026-12-11T08:28:41.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/11/5978.html",
-      "published": "2026-12-11T11:26:37.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた",
-      "url": "https://togetter.com/li/2781743",
-      "published": "2026-12-11T13:21:05.000Z",
-      "bookmarks": 32,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
-      "published": "2026-12-11T13:31:27.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
-      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "published": "2026-12-11T11:26:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "published": "2026-12-11T04:07:32.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
-      "url": "https://gigazine.net/news/20261211-openwhispr/",
-      "published": "2026-12-11T14:04:39.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法",
-      "url": "https://president.jp/articles/-/123697",
-      "published": "2026-12-11T05:10:47.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
     }
