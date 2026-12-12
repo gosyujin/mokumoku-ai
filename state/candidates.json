@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:37:15.047Z",
+  "updatedAt": "2026-12-12T06:07:16.029Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "published": "2026-12-11T23:28:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T06:07:16.029Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+      "published": "2026-12-12T02:09:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T06:07:16.029Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
       "url": "https://ascii.jp/elem/000/004/460/4460024/",
       "published": "2026-12-11T02:14:21.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-12T03:45:15.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +94,7 @@
       "published": "2026-12-10T01:20:13.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-10T23:04:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国税庁サイト停止続く 「不審な通信」で9日夜からメンテ、復旧のめど示さず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
-      "published": "2026-12-10T23:36:39.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T11:07:17.519Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠",
-      "url": "https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000",
-      "published": "2026-12-11T08:43:31.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-11T10:37:16.024Z",
       "offered": true
     }
   ]
