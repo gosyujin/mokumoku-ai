@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:37:20.499Z",
+  "updatedAt": "2026-12-12T09:07:15.587Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが推論中に使う一時データを高価なメモリーからSSDへ、容量単価は約99％減 MiniMaxが基盤ソフト「MFlashKV」を公開 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/11/5973.html",
+      "published": "2026-12-11T03:48:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T09:07:15.587Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html",
       "published": "2026-12-11T09:25:26.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-11T12:07:18.219Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Web担当者Forum主催「消せない広告オブザイヤー2026」の大賞が発表される。屈指の人気企画に【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163879.html",
-      "published": "2026-12-11T03:07:24.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-11T12:07:18.219Z",
       "offered": true
     }
