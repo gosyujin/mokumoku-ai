@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Kestrel
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys
-  - メモ: HTTP.sys を掘ったときに、ASP.NET Core の、どの OS でも動くサーバーとして比べられていたです。IIS の後ろに置くときの形(ASP.NET Core Module)も一緒に見るです。
 - WCF(Windows Communication Foundation)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/was-activation-architecture
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://www.aviationwire.jp/archives/134250
   - メモ: 旅客サービスシステムを掘ったときに、旅行会社の側の予約の仕組みとの違いが分からなかったです。JAL の切り替えでも旅行会社は AXESS を使い続けた、と検索の要約に出たですが、取得したページでは確かめていないです。Amadeus 自身も GDS を持つので、PSS との境目を確かめるです。
+- host filtering(ASP.NET Core)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy
+  - メモ: Kestrel を掘ったときに、リバースプロキシの後ろに置くなら要る、と警告されていたです。Kestrel が Host ヘッダーにかかわらず全部受け取ることと、どうつながるかを確かめるです。

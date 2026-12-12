@@ -1,0 +1,68 @@
+定義
+ Kestrel は、ASP.NET Core のための、どの OS でも動く Web サーバーです。
+  Windows、Linux、macOS で動くと書かれているです。
+  ただし macOS は、開発や試験には使えるですが、本番のサーバーとしては支えられていないです。
+  出典: [Kestrel web server in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel]
+ Microsoft は、Kestrel を ASP.NET Core に勧めるサーバーとしていて、プロジェクトのひな形でも最初から使われるです。
+  ひな形の WebApplication.CreateBuilder が、中で UseKestrel を呼んでいるです。
+  IIS で動かすときは、ひな形でも Kestrel を使わないことがあるです(下の「IIS の後ろに置くとき」)。
+  出典: [Kestrel web server in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel]
+ HTTP/1.1、HTTP/2、HTTP/3 と WebSockets を受け持ち、HTTPS も扱えるです。
+  .NET 11 からは、HTTP/3 で early request processing を使い、最初の要求の待ち時間を縮めると書かれているです。
+  出典: [Kestrel web server in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel]
+
+置き方
+ Kestrel は、単独でインターネットに向けて置くことも、リバースプロキシの後ろに置くこともできるです。
+  どちらの形も支えられている、と書かれているです。
+  リバースプロキシの例として、IIS、Nginx、Apache、YARP が挙がっているです。
+  出典: [When to use a reverse proxy with the ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy]
+ 単独で置くと、同じ IP アドレスとポートを、いくつものプロセスで分け合えないです。
+  Kestrel は、聞いているポートに来た通信を、Host ヘッダーにかかわらず全部受け取るです。
+  出典: [When to use a reverse proxy with the ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy]
+ 要らなくても、リバースプロキシを置くのはよい選び方かもしれない、と書かれているです。
+  外に見せる面を減らせることと、守りを重ねられることが、理由に挙がっているです。
+  公開のドメインの証明書を、リバースプロキシだけが持てばよくなるです。
+  リバースプロキシの後ろに置くときは、host filtering が要る、と警告されているです。
+  出典: [When to use a reverse proxy with the ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy]
+
+IIS の後ろに置くとき
+ IIS で動かすときの形は2つあり、Kestrel を使うのは out-of-process のほうだけです。
+  in-process では、アプリは IIS のワーカープロセス(w3wp.exe)の中で、IIS HTTP Server と一緒に動くです。
+  out-of-process では、アプリは別のプロセスで、Kestrel と一緒に動くです。
+  既定は in-process で、性能と診断がよいから、と書かれているです。
+  出典: [ASP.NET Core Module (ANCM) for IIS https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/aspnet-core-module]
+ 2つをつなぐのは ASP.NET Core Module(ANCM)という、IIS のネイティブのモジュールです。
+  出典: [Web server implementations in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/]
+ out-of-process では、要求は HTTP.sys から IIS に渡り、モジュールが Kestrel の乱数のポートへ転送するです。
+  モジュールは、最初の要求が来たときにアプリのプロセスを起動し、落ちたら起動し直すです。
+  ポートは起動のときに環境変数で渡され、Kestrel は http://localhost:{PORT} で聞くです。
+  モジュールから来たのでない要求は、断られるです。
+  IIS が HTTPS で受けても、Kestrel へは HTTP で転送されるです。
+  プロセスの名前は、in-process なら w3wp、out-of-process なら dotnet になるです。
+  出典: [Out-of-process hosting with IIS and ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/out-of-process-hosting]
+ 「モジュールから来たのでない要求を断る」の確かめ方は、取得したページには書かれていなかったので、わからないです。
+
+登場背景
+ はじめの ASP.NET Core は、非同期の入出力に libuv を使っていたです。
+  ASP.NET Core 2.0 で Socket を使う transport が作られ、2.1 から Kestrel の既定になったです。
+  libuv の transport は .NET 5 で obsolete になり、.NET 6 で取り除くとされたです。
+  出典: [Breaking change: Kestrel: Libuv transport marked as obsolete https://learn.microsoft.com/en-us/dotnet/core/compatibility/aspnet-core/5.0/kestrel-libuv-transport-obsolete]
+ Kestrel という名前の由来は、取得したページには書かれていなかったので、わからないです。
+
+似た概念との違い
+ HTTP.sys との比べ方は、Microsoft の説明にまとまっているです。
+  Kestrel のほうが、性能とメモリの使い方がよく、OS と別に直されて、どの OS でも動くです。
+  HTTP.sys には、ポートの共有、カーネルモードの Windows 認証、応答のキャッシュなどがあり、Kestrel には無いです。
+  Kestrel が支えるのは、ユーザーモードの認証だけです。
+  Kestrel に無い機能が要らない限り、HTTP.sys より Kestrel を勧める、と書かれているです。
+  出典: [Web server implementations in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/]
+ HTTP.sys はカーネルの中の共有の部品なのに対して、Kestrel はアプリのプロセスの中にいるです。
+  だから、ポートを分け合いたいときは、前にリバースプロキシを置く形になる……と読めたです。ここは私の読み方です。
+ out-of-process で、モジュールがプロセスを起動し直す動きは、WAS がワーカープロセスを管理する動きと、ほぼ同じだと書かれているです。
+  出典: [Out-of-process hosting with IIS and ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/out-of-process-hosting]
+
+出会った記事
+ [HTTP.sys web server implementation in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys]
+
+関連
+ [HTTP.sys] [WAS]
