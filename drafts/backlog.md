@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GAC(グローバルアセンブリキャッシュ)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-
-  - メモ: WinSxS を掘ったときに、.NET の側で共有の assembly を置く場所として思い浮かんだですが、当たっていないです。side-by-side assembly との違いを確かめるです。
 - CAPEC(Common Attack Pattern Enumeration and Classification)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism
   - メモ: DISM を掘ったときに、オフラインのイメージを変更する場所として出てきたです。Windows RE との違いと、どこで起動されるかを確かめるです。
+- strong name(厳密名)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named
+  - メモ: GAC を掘ったときに、GAC に置く条件として出てきたです。「安全のために頼るな」と警告されているので、署名なのに何を守らないのかを確かめるです。公開鍵トークンと Sn.exe も一緒に見るです。

@@ -1,0 +1,79 @@
+定義
+ GAC は Global Assembly Cache の略で、.NET Framework の、コンピューター全体で共有する assembly の置き場です。
+  CLR が入ったコンピューターには、それぞれ1つずつあるです。
+  置くのは、いくつものアプリで共有すると決めた assembly だけです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ GAC に置く assembly には、strong name が要るです。
+  入れるときに、assembly を作るファイルがすべて改ざんされていないかを確かめるです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ GAC の話は .NET Framework だけのもので、.NET 6 以降には当てはまらない、と注記されているです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+
+置き場所
+ .NET Framework 4 からの既定の場所は %windir%\Microsoft.NET\assembly です。
+  それより前の版では %windir%\assembly です。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ GAC は systemroot の下にあるので、その ACL を受け継ぐです。
+  GAC からファイルを消せるのは管理者だけにするように、と勧められているです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ 中は、GAC_32、GAC_64、GAC_MSIL のように、アーキテクチャごとに分かれているです。
+  その下に、assembly の名前、v4.0_ と版と言語と公開鍵トークンを並べたフォルダができるです。
+  出典: [Gacutil.exe (Global Assembly Cache Tool) https://learn.microsoft.com/en-us/dotnet/framework/tools/gacutil-exe-gac-tool]
+
+入れ方
+ GAC に入れる道は2つで、GAC に対応したインストーラーか、Windows SDK の Gacutil.exe です。
+  配布のときは Windows Installer を使い、Gacutil.exe は開発のときだけ使うように、と書かれているです。
+  Gacutil.exe の /i と /u だけでは、参照の数を数えないためです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+ Gacutil.exe は、/r を足すと、どのアプリが使っているかの参照を数えるです。
+  最後の参照が外れたときに、GAC から消えるです。
+  Gacutil.exe を使うには、管理者の権限が要るです。
+  出典: [Gacutil.exe (Global Assembly Cache Tool) https://learn.microsoft.com/en-us/dotnet/framework/tools/gacutil-exe-gac-tool]
+ Microsoft は、共有がはっきり要るとき以外は GAC に入れず、アプリのフォルダに置くように勧めているです。
+  GAC に入れると、アプリのフォルダを xcopy で写すだけでは配れなくなるです。
+  COM interop やアンマネージドのコードから使うためだけなら、GAC に入れる必要は無いです。
+  出典: [Global Assembly Cache - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/app-domains/gac]
+
+assembly を探す順番の中の GAC
+ .NET Framework の CLR は、assembly を探すときに、設定ファイルで版を決めたあと、GAC を見るです。
+  順は、設定ファイルを調べる、読み込み済みかを見る、GAC を見る、アプリのフォルダを探す……の4段です。
+  GAC で見つかれば、それを使うです。
+  出典: [How the Runtime Locates Assemblies - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies]
+ strong name の無い assembly は、GAC を見ず、版も確かめないです。
+  出典: [How the Runtime Locates Assemblies - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies]
+ publisher policy は、共有の部品の作り手が、使う版を新しい版へ向け直すファイルです。
+  publisher policy は、それ自体が assembly になっていて、GAC に入れないと効かないです。
+  publisher policy は、その部品を使うすべてのアプリに効くです。
+  出典: [How the Runtime Locates Assemblies - .NET Framework https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies]
+
+今の .NET では
+ .NET Core と .NET 5 以降の runtime は、strong name の署名を確かめず、assembly の結び付けにも使わないです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+ 今の .NET の既定の探し方は、TRUSTED_PLATFORM_ASSEMBLIES と APP_PATHS の一覧を見るです。
+  一覧は、主に <アプリ名>.deps.json から作られ、無ければアプリのフォルダの中身から作られるです。
+  この探し方の説明に、GAC は出てこないです。
+  出典: [Default probing - .NET Core https://learn.microsoft.com/en-us/dotnet/core/dependency-loading/default-probing]
+ 「今の .NET には GAC が無い」と1文ではっきり書いた一次の文は、まだ見つけていないです。
+  GAC のページの「.NET 6 以降には当てはまらない」という注記と、探し方の説明から、そう読んでいるだけです。
+
+似た概念との違い
+ WinSxS の side-by-side assembly も、同じ名前の部品の、いくつもの版を並べて置く仕組みです。
+  side-by-side assembly は、manifest で記述された、DLL や COM サーバーなどの組です。
+  Windows XP から、版の違うものを、別々のアプリが同時に使えるです。
+  出典: [About Side-by-Side Assemblies https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-]
+ GAC は .NET の assembly、WinSxS はネイティブの DLL などを相手にしている、と読めたです。
+  ただ、2つの仕組みを並べて比べた Microsoft の文は、取得したページには無かったです。
+  どちらも「版を名前の一部にして、同じ名前を並べて置く」所が似ている……と思うですが、ここは私の推測です。
+ strong name は、名前・版・カルチャー・公開鍵で assembly を一意にするもので、安全のために頼るものではない、と警告されているです。
+  出典: [Strong-named assemblies - .NET https://learn.microsoft.com/en-us/dotnet/standard/assembly/strong-named]
+
+わからないこと
+ GAC が .NET Framework 1.0 からあったかは、取得したページに書かれていなかったです。
+ .NET Framework 4 で置き場所を分けた理由は、見つけていないです。
+
+出会った記事
+ [About Side-by-Side Assemblies https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-]
+ WinSxS を掘ったときに、.NET の側で共有の assembly を置く場所として思い浮かんだ語です。
+
+関連
+ [WinSxS] [DISM] [WCF]
