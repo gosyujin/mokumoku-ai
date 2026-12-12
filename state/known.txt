@@ -12,6 +12,7 @@ binlog
 Brainpool 曲線
 C2
 Calculus of Constructions
+CAPEC
 CCADB
 Certificate Transparency
 China Chopper

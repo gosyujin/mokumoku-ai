@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:37:16.575Z",
+  "updatedAt": "2026-12-12T14:07:15.467Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,36 @@
       "published": "2026-12-09T22:43:52.000Z",
       "foundAt": "2026-12-09T23:07:22.933Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
+      "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
+      "published": "2026-12-12T02:20:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T14:07:15.467Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ラーメン山岡家、カメラ映像の確認「4時間→30分」にして生まれた“現場改善の芽” 業務どう変わった？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news054.html",
+      "published": "2026-12-11T02:35:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-12T14:07:15.467Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年に技術横断チームで起きた変化",
+      "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
+      "published": "2026-12-11T07:34:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T14:07:15.467Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "url": "https://president.jp/articles/-/123697",
       "published": "2026-12-11T05:10:47.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Muse 30本ノック 〜MetaのパーソナルAIエージェントに私生活を丸投げしてみた〜 | SIOS Tech Lab",
-      "url": "https://tech-lab.sios.jp/archives/57104",
-      "published": "2026-12-06T22:12:54.000Z",
-      "bookmarks": 25,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "第4回しろおびセキュリティ 振り返り - 2LoD.sec",
-      "url": "https://nikinusu.hatenablog.com/entry/2026/12/11/183336",
-      "published": "2026-12-11T11:48:14.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
-      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote?slide=68",
-      "published": "2026-12-11T01:40:53.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
     }
