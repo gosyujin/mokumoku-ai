@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DISM(Deployment Image Servicing and Management)
-  - 残した日: 2026-12-11
-  - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store
-  - メモ: WinSxS を掘ったときに、Windows Update と並んで package で Windows を更新する道具として出てきたです。オンラインとオフラインのイメージの違いも確かめるです。
 - GAC(グローバルアセンブリキャッシュ)
   - 残した日: 2026-12-11
   - 出会った記事: https://learn.microsoft.com/en-us/windows/win32/sbscs/about-side-by-side-assemblies-
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/
   - メモ: ransomware-as-a-service を掘ったときに、侵入済みの入口を売る役として出てきたです。管理者のアカウントつきだと値が上がる、と書かれていたです。
+- Windows PE(WinPE)
+  - 残した日: 2026-12-12
+  - 出会った記事: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism
+  - メモ: DISM を掘ったときに、オフラインのイメージを変更する場所として出てきたです。Windows RE との違いと、どこで起動されるかを確かめるです。

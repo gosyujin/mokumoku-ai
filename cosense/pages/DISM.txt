@@ -1,0 +1,68 @@
+定義
+ DISM は Deployment Image Servicing and Management の略で、Windows のイメージを整備・準備するコマンドラインの道具です。
+  対象には、Windows PE、Windows RE、Windows Setup に使うイメージも入るです。
+  扱えるのは .wim、.ffu、.vhd、.vhdx のファイルと、いま動いている OS です。
+  出典: [DISM Overview https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/what-is-dism]
+ DISM は Windows 10 と Windows 11 の c:\windows\system32 に入っていて、管理者のコマンドプロンプトで動かすです。
+  別の版の DISM が要るときは、Windows ADK から入れるです。
+  出典: [DISM Overview https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/what-is-dism]
+
+仕事の2つの種類
+ Microsoft は、DISM の仕事を2つに分けて説明しているです。
+  1つ目は、イメージの中身を扱う仕事です(部品・更新・ドライバー・アプリの一覧、イメージの取り込みや分割、マウント)。
+  2つ目は、イメージそのものを整備する仕事です(ドライバーやパッケージの追加と削除、言語の設定、機能の有効化と無効化、上位エディションへの移行)。
+  出典: [DISM Overview https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/what-is-dism]
+
+オンラインとオフライン
+ /Online は、いま動いている OS を相手にするときの指定です。
+ /Image: は、マウントしたイメージか、パーティションに適用したイメージを相手にするときの指定です。
+  オフラインのイメージは、その OS を起動しないまま変更できるです。
+  変更は、技術者の PC か WinPE から行うです。
+  出典: [Modify a Windows Image Using DISM https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism]
+ マウントは、WIM、VHD、FFU のファイルの中身をフォルダに映すことです。
+  外すときは、/Commit で変更を残すか、/Discard で捨てるかを、必ず選ぶです。
+  ドライバーの命令は、オフラインのイメージにしか使えないです。
+  出典: [Modify a Windows Image Using DISM https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism]
+ 使える命令は、相手の OS の版と、オンラインかオフラインかで変わるです。
+  出典: [DISM Overview https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/what-is-dism]
+
+制限
+ DISM は、自分より新しい版の Windows のイメージを扱えないです。
+  例として、Windows 10 の 1511 の DISM は、1511 と 1507 を扱えるが、1607 は扱えない、と書かれているです。
+ ネットワーク越しに別のコンピューターへパッケージを入れることは、支えられていないです。
+ 1行に、/Add-Driver と /Remove-Driver のような複数の命令は書けず、ワイルドカードも使えないです。
+ DISM は管理者の権限で動くので、パスなどの入力は信頼できる所から来たものだけを使うように、と注意されているです。
+  出典: [DISM Overview https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/what-is-dism]
+
+壊れたイメージの修復
+ /Cleanup-Image の /ScanHealth で壊れを探し、/CheckHealth で、健全か、直せるか、直せないかを確かめるです。
+  直せないと出たイメージは、捨ててやり直すように、と書かれているです。
+ 直せるときは /RestoreHealth で直すです。
+  修復の元は、Features on Demand と同じ所で、グループポリシーで決まるです。
+  /Source で元の場所を足せ、/LimitAccess を付けると、オンラインのイメージで Windows Update を元に使わなくなるです。
+  出典: [Repair a Windows Image https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/repair-a-windows-image]
+ 動いている OS をざっと調べるなら sfc /scannow、ストアの問題まで直すなら DISM /Cleanup-Image、と書き分けられているです。
+  出典: [Repair a Windows Image https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/repair-a-windows-image]
+
+登場背景
+ DISM は、Windows 7 で退役した pkgmgr、PEImg、IntlConfg の3つの道具を置き換えたです。
+  3つの道具の働きを、1つの道具にまとめた、と説明されているです。
+  pkgmgr を呼ぶ古いアプリには、DISM へ回す shim があるですが、PEImg と IntlConfg には無く、Windows 7 で呼ぶと失敗するです。
+  出典: [Deployment Image Servicing and Management (DISM) - Win32 apps https://learn.microsoft.com/en-us/windows/win32/win7appqual/dism-replaces-pkgmgr-peimg-and-intlconfg-tools]
+ WinSxS の Component Store の package は、Windows Update と DISM が Windows を更新するときに使う、と書かれているです。
+  出典: [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+
+似た概念との違い
+ sfc /scannow は、動いている OS のファイルを手早く調べて直す道具として、DISM と書き分けられているです。
+  sfc が何を元に直すのか、DISM の /RestoreHealth とどう組むのかは、取得したページに書かれていなかったので、わからないです。
+  出典: [Repair a Windows Image https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/repair-a-windows-image]
+ Windows Update が package を入れるのと、DISM の /Online で package を入れるのが、中でどう違うのかは、まだわからないです。
+
+出会った記事
+ [Manage the Component Store https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/manage-the-component-store]
+ WinSxS を掘ったときに、Windows Update と並んで、package で Windows を更新する道具として出てきたです。
+ WinSxS の片付けの /StartComponentCleanup と /ResetBase も、DISM の /Cleanup-Image の仲間です。
+  出典: [Clean Up the WinSxS Folder https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/clean-up-the-winsxs-folder]
+
+関連
+ [WinSxS]
