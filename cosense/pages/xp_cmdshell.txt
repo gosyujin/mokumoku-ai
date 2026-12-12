@@ -1,0 +1,48 @@
+定義
+ xp_cmdshell は、SQL Server の拡張ストアドプロシージャで、Windows のコマンドシェルを起こして、渡した文字列を実行するです。
+  出力は、nvarchar(255) の列の行として返ってくるです。
+  戻り値は、成功なら 0、失敗なら 1 です。
+  出典: [xp_cmdshell (Transact-SQL) - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql]
+ xp_cmdshell は同期で動き、コマンドが終わるまで呼び出し元に制御が戻らないです。
+  出典: [xp_cmdshell (Transact-SQL) - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql]
+
+誰の権限で動くか
+ xp_cmdshell が起こす Windows のプロセスは、SQL Server のサービスアカウントと同じ権限を持つです。
+  Microsoft は、サービスアカウントは、たいてい要る以上の権限を持っている、と書いているです。
+  出典: [xp_cmdshell (Transact-SQL) - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql]
+ 有効にした直後は、実行に CONTROL SERVER の権限が要るです。
+ sysadmin でない利用者に使わせるときは、##xp_cmdshell_proxy_account## という資格情報の Windows アカウントで動くです。
+  この資格情報は sp_xp_cmdshell_proxy_account で作り、無ければ xp_cmdshell は失敗するです。
+  sysadmin の利用者は、proxy を作っても、サービスアカウントの権限のままです。
+  出典: [xp_cmdshell (Transact-SQL) - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql]
+
+既定で無効
+ 新しく入れた SQL Server では、xp_cmdshell は既定で無効です。
+  sp_configure で 'show advanced options' を 1 にしてから、'xp_cmdshell' を 1 にして、RECONFIGURE で有効になるです。
+  出典: [Server Configuration: xp_cmdshell - Microsoft Learn https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/xp-cmdshell-server-configuration-option]
+ 既定で無効なのは、悪意のある利用者が xp_cmdshell で権限を上げようとすることがあるから、と説明されているです。
+  出典: [xp_cmdshell (Transact-SQL) - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql]
+ Microsoft は、新しいコードでは使わず、使うときも作業の間だけ有効にするよう勧めているです。
+  出典: [Server Configuration: xp_cmdshell - Microsoft Learn https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/xp-cmdshell-server-configuration-option]
+ どの版から既定で無効になったかは、取得したページに書かれていなかったので、わからないです。
+
+攻撃での使われ方
+ MITRE ATT&CK の T1505.001 では、SQL のストアドプロシージャを悪用して居座る手口の中で、OS の命令を動かすには xp_cmdshell のような機能を有効にする必要がある、と書かれているです。
+  使った例として、Stuxnet が挙がっているです。
+  出典: [SQL Stored Procedures, T1505.001 https://attack.mitre.org/techniques/T1505/001/]
+ TargetCompany(Mallox)の一味も、MS SQL のサーバーへの総当たりのあと、xp_cmdshell で遠くから命令を動かしているかもしれない、と Trend Micro は書いているです。
+  「possibly」と書かれていて、言い切ってはいないです。
+  出典: [Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+ SQL Server のログインを取られると、データだけでなく、サービスアカウントの権限で OS まで届く……xp_cmdshell は、その橋の1つだと思うです。ここは私の推測です。
+
+似た概念との違い
+ Web シェルは、Web サーバーに置いた部品から OS の命令を動かすです。
+  xp_cmdshell は、何も置かずに、データベースにもとから入っている機能で同じことができる点が違う、と思うです。ここは私の推測です。
+ ATT&CK の T1505.001 には、CLR のアセンブリをストアドプロシージャにつないで命令を動かす道も書かれているです。
+  CLR の道と xp_cmdshell の違いは、まだ詳しく調べていないです。
+
+出会った記事
+ [Ransomware Spotlight: TargetCompany https://www.trendaisecurity.com/en-us/resources-insights/research/ransomware-spotlight-targetcompany]
+
+関連
+ [Mallox] [Web シェル]

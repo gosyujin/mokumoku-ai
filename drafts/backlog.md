@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- xp_cmdshell
-  - 残した日: 2026-12-11
-  - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
-  - メモ: Mallox を掘ったときに出てきた語です。3本の出典のどれで出会ったかは journal に残っていないので、Unit 42 の記事を仮に置いたです。MS-SQL から OS の命令を動かす仕組みだと思うですが、確かめていないです。上限で足せなかった分を、ViewState を掘って空いた所に足したです。ransomware-as-a-service も、Mallox の流れで一緒に見るとよいです。
 - ransomware-as-a-service
   - 残した日: 2026-12-11
   - 出会った記事: https://unit42.paloaltonetworks.com/mallox-ransomware/
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://cwe.mitre.org/data/definitions/98.html
   - メモ: RFI を掘ったときに、CWE-98 の別名として出てきたです。RFI の用語ページの「似た概念との違い」に少し書いたです。ログやアップロードしたファイルを取り込ませて、コードの実行につなげる形があるかを、OWASP の WSTG の LFI の節(11.1)で確かめるです。CWE-23 との重なりも見るです。
+- SQL Server の CLR 統合
+  - 残した日: 2026-12-12
+  - 出会った記事: https://attack.mitre.org/techniques/T1505/001/
+  - メモ: xp_cmdshell を掘ったときに、ストアドプロシージャに CLR のアセンブリをつないで .NET のコードを動かす道として出てきたです。xp_cmdshell との違いと、既定で有効かどうかを確かめるです。
