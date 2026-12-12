@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:07:10.812Z",
+  "updatedAt": "2026-12-12T10:37:23.176Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyT",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "published": "2026-12-12T03:58:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T10:37:23.176Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "I turned old phones into a distributed NAS and gained 2TB of local storage",
       "url": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
       "published": "2026-12-12T04:48:59.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-12T10:07:10.812Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-11T01:56:47.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T13:07:17.115Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "お客様情報漏えいに関する取り組み進捗およびお客様への対応について（第4報）:楽天証券",
-      "url": "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html",
-      "published": "2026-12-11T08:59:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T12:37:14.770Z",
       "offered": true
     }
   ]
