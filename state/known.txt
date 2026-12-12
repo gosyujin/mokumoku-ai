@@ -109,6 +109,7 @@ PP-Configuration
 prompt injection
 property-based testing
 Quantum-resistant Root Store
+ransomware-as-a-service
 ReDoS
 RFI
 RLO
