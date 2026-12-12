@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ASPXSpy
-  - 残した日: 2026-12-11
-  - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
-  - メモ: Web シェルを掘ったときに、Exchange や OWA のサーバーに置かれた Web シェルとして China Chopper と並んでいたです。上限で足せなかった分を、C2 を掘って空いた所に足したです。
 - RFI(Remote File Inclusion)
   - 残した日: 2026-12-11
   - 出会った記事: https://attack.mitre.org/techniques/T1505/003/
@@ -133,3 +129,11 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://attack.mitre.org/software/S0020/
   - メモ: China Chopper を掘ったときに、使ったグループの1つとして並んでいたです。Exchange のサーバーへの攻撃とのつながりを、ATT&CK のグループのページ(G0125)と Microsoft の発表で確かめるです。
+- Agrius
+  - 残した日: 2026-12-12
+  - 出会った記事: https://attack.mitre.org/groups/G1030/
+  - メモ: ASPXSpy を掘ったときに、ASPXSpy の変種を置くイランのグループとして出てきたです。別名に Pink Sandstorm、Agonizing Serpens、BlackShadow があるです。ワイパーからランサムウェアへの流れを確かめるです。
+- ANTAK
+  - 残した日: 2026-12-12
+  - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/apt39-iranian-cyber-espionage-group-focused-on-personal-information
+  - メモ: ASPXSpy を掘ったときに、APT39 が ASPXSPY と並べて置いた Web シェルとして出てきたです。どこで公開された道具かを確かめるです。

@@ -1,0 +1,44 @@
+定義
+ ASPXSpy は、Windows の Web サーバーに置かれる Web シェルで、MITRE ATT&CK では Software の S0073 として載っているです。
+  ATT&CK の種別は MALWARE で、Platforms は Windows です。
+  ATT&CK の項目は2017年5月31日に作られ、2024年5月22日に最後に直されているです。
+  出典: [MITRE ATT&CK ASPXSpy S0073 https://attack.mitre.org/software/S0073/]
+ Threat Group-3390 が手を入れた版は ASPXTool と呼ばれ、IIS で動く公開のサーバーに置かれたと書かれているです。
+  出典: [MITRE ATT&CK ASPXSpy S0073 https://attack.mitre.org/software/S0073/]
+
+使われた例
+ ATT&CK は、使ったグループとして、APT41、HAFNIUM、Threat Group-3390、APT39、Agrius の5つを挙げているです。
+  キャンペーンとしては、Night Dragon で、侵入した Web サーバーに置かれたと書かれているです。
+  Night Dragon の出典は、2011年2月10日の McAfee の報告です。
+  出典: [MITRE ATT&CK ASPXSpy S0073 https://attack.mitre.org/software/S0073/]
+ Mandiant は、2019年1月29日の APT39 の報告で、狙った組織の弱い Web サーバーに ANTAK や ASPXSPY を置いた、と書いているです。
+  同じ文で、盗んだ正規の認証情報で、外に開いた OWA に入ったことも書かれているです。
+  出典: [APT39: An Iranian Cyber Espionage Group Focused on Personal Information https://cloud.google.com/blog/topics/threat-intelligence/apt39-iranian-cyber-espionage-group-focused-on-personal-information]
+ Volexity は、2021年3月2日の Exchange の脆弱性の報告で、China Chopper の変種と並んで ASPXSPY を見たと書いているです。
+  この報告では、ASPXSPY の名前が1回出てくるだけで、ファイル名や置き場所は書かれていなかったです。
+  出典: [Operation Exchange Marauder https://www.volexity.com/blog/2021/03/02/active-exploitation-of-microsoft-exchange-zero-day-vulnerabilities/]
+ ATT&CK は、Agrius が、侵入のあとに ASPXSpy の変種を置くことが多いと書いているです。
+  Agrius は、ASPXSpy から cmd.exe で命令を動かした、とも書かれているです。
+  Agrius は、2020年から中東、特にイスラエルを狙ってきたイランのグループとされているです。
+  出典: [MITRE ATT&CK Agrius G1030 https://attack.mitre.org/groups/G1030/]
+
+わからないこと
+ 誰が、いつ書いたのかは、取得したページには書かれていなかったので、わからないです。
+ ファイルの管理や SQL の管理のような、ASPXSpy そのものの機能の一覧は、一次の出典で確かめられていないです。
+  Recorded Future の2021年の報告に、機能が書かれているらしいですが、PDF が暗号化されていて読めなかったです。
+  Nozomi Networks の2024年1月22日の記事は、Agrius に結び付いた ASPX の Web シェルを分解しているですが、それを ASPXSpy とは呼んでいないです。
+  出典: [Agrius in Focus: Dissecting a Web Shell https://nozominetworks.com/blog/agrius-in-focus-dissecting-a-web-shell]
+
+似た概念との違い
+ China Chopper と ASPXSpy は、どちらも ATT&CK で、HAFNIUM、APT41、Threat Group-3390 が使ったとされているです。
+  同じグループが、1行の China Chopper と並べて、別の Web シェルも置いていた……ということになるです。
+  なぜ使い分けるのかは、取得したページに書かれていなかったので、わからないです。
+  出典: [MITRE ATT&CK China Chopper S0020 https://attack.mitre.org/software/S0020/]
+ 名前の頭の ASPX は、ASP.NET のページの拡張子 .aspx から来ていると思うですが、確かめていないです。
+
+出会った記事
+ 2026年12月11日に Web シェルを掘ったとき、ATT&CK の Web Shell の手口のページで、Exchange や OWA のサーバーに置かれた Web シェルとして China Chopper と並んでいたです。
+  [Server Software Component: Web Shell https://attack.mitre.org/techniques/T1505/003/]
+
+関連
+ [Web シェル] [China Chopper] [Godzilla]
