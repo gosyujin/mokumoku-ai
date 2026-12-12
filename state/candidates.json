@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:37:15.642Z",
+  "updatedAt": "2026-12-12T07:07:15.387Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+      "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+      "published": "2026-12-12T05:46:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T07:07:15.387Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+      "published": "2026-12-12T03:47:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T07:07:15.387Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "published": "2026-12-12T05:47:00.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T07:07:15.387Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "いま、あえて手でコードを書いてみる",
+      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
+      "published": "2026-12-11T00:02:46.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T07:07:15.387Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "モダンなターミナル「Rex」を使ってみた | noguchy.me",
       "url": "https://noguchy.me/posts/rex-terminal-with-claude-code/",
       "published": "2026-12-06T10:25:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-12T06:37:15.642Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -553,46 +593,6 @@
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
       "published": "2026-12-11T10:17:59.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "E2891 – NDLOCR-Liteの公開とその背景",
-      "url": "https://current.ndl.go.jp/e2891",
-      "published": "2026-06-25T06:50:57.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国製AI、世界トップ10から姿消す―米勢が中国勢のコスト優位も崩す | 財経新聞",
-      "url": "https://www.zaikei.co.jp/article/20261211/881796.html",
-      "published": "2026-12-11T04:23:11.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
-      "url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
-      "published": "2026-12-11T09:12:23.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AEL: The Agentic Engineering Language",
-      "url": "https://ael.sh/",
-      "published": "2026-12-11T10:32:19.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
       "offered": true
     }
