@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:37:15.700Z",
+  "updatedAt": "2026-12-12T13:07:15.666Z",
   "items": [
     {
       "feed": "publickey",
@@ -38,13 +38,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
-      "published": "2026-12-09T12:36:56.000Z",
-      "foundAt": "2026-12-09T12:37:16.560Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を要請、大学・病院・企業のシステム停止に警戒|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/",
+      "published": "2026-12-12T10:07:16.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-12T13:07:15.666Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今、セキュリティチームに必要なこと",
+      "url": "https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b",
+      "published": "2026-12-11T08:50:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T13:07:15.666Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +595,6 @@
       "published": "2026-11-29T23:36:58.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-11T14:07:16.221Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "所得税の追徴税額1539億円過去最高 「AI使い膨大なデータから幅広い分析」国税庁",
-      "url": "https://www.sankei.com/article/20261210-UTWL3FKRUBOMJKNQMK5EFZTHOM/",
-      "published": "2026-12-11T04:30:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T13:37:23.488Z",
       "offered": true
     }
   ]

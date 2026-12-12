@@ -5,6 +5,7 @@ ALC_TDA
 Artifactory
 ASPXSpy
 ASVS
+Authenticode
 Azure Run Command
 Betterer
 binlog
