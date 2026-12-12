@@ -110,6 +110,7 @@ prompt injection
 property-based testing
 Quantum-resistant Root Store
 ReDoS
+RFI
 RLO
 SCVS
 SEP

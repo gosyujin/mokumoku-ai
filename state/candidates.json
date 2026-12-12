@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:07:12.167Z",
+  "updatedAt": "2026-12-12T05:37:15.047Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
+      "url": "https://ascii.jp/elem/000/004/460/4460024/",
+      "published": "2026-12-11T02:14:21.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-12T05:37:15.047Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今日から始める AI×bot - Qiita",
+      "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+      "published": "2026-12-12T03:45:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T05:37:15.047Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "On the HashiCorp CI credential leak | OpenTofu",
+      "url": "https://opentofu.org/blog/supply-chain-26-12-05/",
+      "published": "2026-12-10T01:20:13.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T05:37:15.047Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-11T08:43:31.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "楽天証券社長が会見 おわびで2000円支払いへ 資産情報漏洩など271万件で",
-      "url": "https://www.sankei.com/article/20261211-4PB6IBFA6JPG5BSFDD6OQX26HY/?outputType=asynd",
-      "published": "2026-12-11T08:57:31.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年、NewsPicksの年間AWSコストを予算内に保つためにやったこと - Uzabase for Engineers",
-      "url": "https://tech.uzabase.com/entry/2026/12/10/174500",
-      "published": "2026-12-10T10:22:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-11T10:37:16.024Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-      "published": "2026-12-11T08:36:50.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T10:07:16.855Z",
       "offered": true
     }
   ]
