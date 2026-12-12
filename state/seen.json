@@ -106,16 +106,18 @@
     "hatebu": {
       "seen": [
         "https://ascii.jp/elem/000/004/460/4460024/",
-        "https://zenn.dev/pdfractal/articles/c996862f085b5b",
-        "https://newsdig.tbs.co.jp/articles/-/3150776",
         "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+        "https://newsdig.tbs.co.jp/articles/-/3150776",
+        "https://zenn.dev/pdfractal/articles/c996862f085b5b",
         "https://japan.cnet.com/article/35256246/",
         "https://gigazine.net/news/20261212firefox-on-ios/",
-        "https://www.watch.impress.co.jp/docs/news/2164081.html",
+        "https://certs.nii.ac.jp/news/20261212",
         "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+        "https://www.watch.impress.co.jp/docs/news/2164081.html",
         "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
-        "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
         "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+        "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+        "https://www.sourcenext.com/support/i/2026/1211_info/",
         "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
         "https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry",
@@ -127,9 +129,9 @@
         "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
         "https://developers.gmo.jp/technology/89786/",
         "https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch",
+        "https://noguchy.me/posts/rex-terminal-with-claude-code/",
         "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/",
         "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
-        "https://noguchy.me/posts/rex-terminal-with-claude-code/",
         "https://github.com/RitOnchain/awesome-free-ai-apis",
         "https://opentofu.org/blog/supply-chain-26-12-05/",
         "https://news.yahoo.co.jp/articles/9b69dbd74c2ba8df984bd2e65a1740a6582fe4a3",
@@ -602,9 +604,7 @@
         "https://tech.findy.co.jp/entry/2026/12/07/070000",
         "https://gigazine.net/news/20261207-microsoft-sico-gui/",
         "https://www.keisuke69.net/entry/2026/12/06/162108",
-        "https://kaminashi-developer.hatenablog.jp/entry/2026/12/07/reinvent-deterministic-agent-control",
-        "https://gigazine.net/news/20261207-micromorts/",
-        "https://www.itmedia.co.jp/news/article/2612/07/2000003717/"
+        "https://kaminashi-developer.hatenablog.jp/entry/2026/12/07/reinvent-deterministic-agent-control"
       ]
     }
   }

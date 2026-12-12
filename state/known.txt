@@ -134,6 +134,7 @@ SSVC
 stateful hash-based signatures
 store now, decrypt later
 Strong Certificate Mapping
+strong name
 test oracle
 TOCTOU
 TPM

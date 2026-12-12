@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:37:18.953Z",
+  "updatedAt": "2026-12-12T12:07:15.492Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス",
+      "url": "https://certs.nii.ac.jp/news/20261212",
+      "published": "2026-12-12T03:14:31.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-12T12:07:15.492Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト",
+      "url": "https://www.sourcenext.com/support/i/2026/1211_info/",
+      "published": "2026-12-12T10:00:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T12:07:15.492Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-10T23:14:46.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法（プレジデントオンライン） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/4b4b30b217136c32cc86b7be9a836112ef094d73",
-      "published": "2026-12-11T04:40:28.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Discordサーバーとインターネットコミュニティへの所感｜nyalra",
-      "url": "https://note.com/nyalra2/n/n19997eca01fd",
-      "published": "2026-12-11T11:41:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-11T13:07:17.115Z",
       "offered": true
     }
   ]
