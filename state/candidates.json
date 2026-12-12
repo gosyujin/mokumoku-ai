@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:07:15.492Z",
+  "updatedAt": "2026-12-12T12:37:15.700Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI時代の最低限セキュリティ - Qiita",
+      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+      "published": "2026-12-11T15:46:24.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-12T12:37:15.700Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "published": "2026-12-11T14:55:18.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T12:37:15.700Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス",
       "url": "https://certs.nii.ac.jp/news/20261212",
       "published": "2026-12-12T03:14:31.000Z",
       "bookmarks": 17,
       "foundAt": "2026-12-12T12:07:15.492Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +84,7 @@
       "published": "2026-12-12T10:00:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T12:07:15.492Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "url": "https://www.sankei.com/article/20261210-UTWL3FKRUBOMJKNQMK5EFZTHOM/",
       "published": "2026-12-11T04:30:19.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "18.5型×4画面のモンスター級！ ノートPCと合わせて5画面を実現するDIGI+「DGP-QDS1801」を試す",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news052.html",
-      "published": "2026-12-11T03:02:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-11T13:37:23.488Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ショート動画を「やめられない」大人は半数超 “ドパおじ”“ドパおば”から抜け出すヒントは若者にあった",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html",
-      "published": "2026-12-10T23:14:46.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-11T13:37:23.488Z",
       "offered": true
     }
