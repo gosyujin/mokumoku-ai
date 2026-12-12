@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:07:15.666Z",
+  "updatedAt": "2026-12-12T13:37:16.575Z",
   "items": [
     {
       "feed": "publickey",
@@ -29,12 +29,23 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "LGエネルギーソリューションへのサイバー攻撃についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/215225",
-      "published": "2026-12-09T12:52:25.000Z",
-      "foundAt": "2026-12-09T13:07:16.556Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+      "url": "https://gigazine.net/news/20261212-tsuzuri/",
+      "published": "2026-12-12T03:00:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T13:37:16.575Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "published": "2026-12-12T12:00:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T13:37:16.575Z",
       "offered": true
     },
     {
@@ -45,7 +56,7 @@
       "published": "2026-12-12T10:07:16.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-12T13:07:15.666Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +66,7 @@
       "published": "2026-12-11T08:50:27.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T13:07:15.666Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -585,16 +596,6 @@
       "published": "2026-12-11T01:40:53.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T22:07:17.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "url": "https://github.com/Koimsurai/Arke",
-      "published": "2026-11-29T23:36:58.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-11T14:07:16.221Z",
       "offered": true
     }
   ]
