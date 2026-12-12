@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:07:16.029Z",
+  "updatedAt": "2026-12-12T06:37:15.642Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "モダンなターミナル「Rex」を使ってみた | noguchy.me",
+      "url": "https://noguchy.me/posts/rex-terminal-with-claude-code/",
+      "published": "2026-12-06T10:25:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-12T06:37:15.642Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "title": "AEL: The Agentic Engineering Language",
       "url": "https://ael.sh/",
       "published": "2026-12-11T10:32:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-11T11:37:17.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day11/entry",
-      "published": "2026-12-10T23:04:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-11T11:37:17.189Z",
       "offered": true

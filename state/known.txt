@@ -148,6 +148,7 @@ WinSxS
 X25519
 X25519MLKEM768
 x402
+xp_cmdshell
 オンライン DDL
 キャッチオール
 ダークファクトリー
