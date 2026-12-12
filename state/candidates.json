@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:07:16.468Z",
+  "updatedAt": "2026-12-12T00:37:22.287Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-09T12:36:56.000Z",
       "foundAt": "2026-12-09T12:37:16.560Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/",
+      "published": "2026-12-11T23:28:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-12T00:37:22.287Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
       "published": "2026-12-11T03:38:15.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-11T08:37:16.539Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI新世紀：「事務職から建設現場に」 突然の配置転換、問われる新たな価値 | 毎日新聞",
-      "url": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
-      "published": "2026-12-09T21:52:26.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-11T08:37:16.539Z",
       "offered": true
     }
