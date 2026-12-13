@@ -1,0 +1,76 @@
+定義
+ CVSS (Common Vulnerability Scoring System) は、ソフトウェアの脆弱性の性質と深刻度を伝えるための、開かれた枠組みです。
+  ソフトウェア、ハードウェア、ファームウェアの脆弱性の、主な技術的な性質を表すです。
+  結果は、0.0から10.0の数のスコアと、文字列のベクトルで出てくるです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ 持ち主は FIRST.Org で、だれでも無料で使えるようにライセンスされているです。
+  今は FIRST の CVSS SIG が、仕様を手入れしているです。
+  出典: [Common Vulnerability Scoring System SIG https://www.first.org/cvss/]
+
+登場背景
+ 最初の文書は、米国の NIAC (National Infrastructure Advisory Council) が作ったです。
+  2005年4月14日の日付のページで、NIAC が FIRST を CVSS の管理役に選んだ、と書かれているです。
+  出典: [CVSS v1 Archive https://www.first.org/cvss/v1/]
+ v4.0 は、2023年11月に最初の版が出たです(仕様書の v1.0 が2023年11月1日です)。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ v1 から v3.1 の間の、それぞれの版の出た日は、取得したページに書かれていなかったので、わからないです。
+
+仕組み (v4.0)
+ 指標は、Base、Threat、Environmental、Supplemental の4つのまとまりに分かれているです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ Base は、時間や環境で変わらない、脆弱性そのものの性質です。
+  攻撃のしやすさは、AV、AC、AT、PR、UI の5つで表すです。
+  影響は、脆弱なシステムの VC、VI、VA と、その先のシステムの SC、SI、SA に分けて表すです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ Threat は、攻撃コードの成熟度 (Exploit Maturity) の1つだけです。
+ Environmental は、使う側の機密性・完全性・可用性の要求と、Base を自分の環境に合わせて書き換える指標です。
+ Supplemental は、Safety や Automatable などの6つで、スコアは変えないです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ どの指標を使ったかを、CVSS-B、CVSS-BT、CVSS-BE、CVSS-BTE の名前で書き分けるです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ 深刻度の言葉は、0.0が None、0.1から3.9が Low、4.0から6.9が Medium、7.0から8.9が High、9.0から10.0が Critical です。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+
+スコアの出し方 (v4.0)
+ v4.0 は、v3.1 までのような式ではなく、表を引いてスコアを出すです。
+  CVSS-BTE のベクトルは1500万通りあり、それを270の重ならない組に分けたところから始めた、と書かれているです。
+  似た深刻度のベクトルの組を MacroVector と呼び、EQ1 から EQ6 の6つの同値の組で決めるです。
+  MacroVector ごとのスコアは、専門家の比較で決めた表 (参照の計算機の cvss_lookup.js) にあるです。
+  1つのベクトルのスコアは、MacroVector のスコアから、下の MacroVector との距離の分を引いて、小数1桁に丸めるです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ 1500万通りを人が比べるのは無理なので、組に分けて比べた……ということだと思うです。
+  これは私の読みです。
+
+v3.1 からの変わり目
+ v3.1 の Scope は無くなり、脆弱なシステムとその先のシステムの影響を、別の指標で書くようになったです。
+ v3.1 の Attack Complexity は、AC と AT (Attack Requirements) の2つに分けられたです。
+ Temporal のまとまりは Threat に名前が変わり、Remediation Level と Report Confidence は外されたです。
+ User Interaction は、None、Passive、Active の3つになったです。
+  出典: [CVSS v4.0 User Guide https://www.first.org/cvss/v4.0/user-guide]
+ v3.1 の Base は、AV、AC、PR、UI、S、C、I、A の8つだったです。
+  出典: [CVSS v3.1 Specification Document https://www.first.org/cvss/v3.1/specification-document]
+
+深刻度とリスク
+ v4.0 の User Guide は、CVSS-B のスコアは深刻度を測るもので、それだけでリスクを測るのに使うべきではない、と書いているです。
+  Base に、Threat と Environmental の値を足して使うことを勧めているです。
+  出典: [CVSS v4.0 User Guide https://www.first.org/cvss/v4.0/user-guide]
+ 規制の要件や金銭の損失のようなことは、CVSS の範囲の外だ、と仕様書に書かれているです。
+  出典: [CVSS v4.0 Specification Document https://www.first.org/cvss/v4.0/specification-document]
+ NVD は、2026年4月15日から、CNA が深刻度のスコアを付けているときは、自分のスコアを決まって足すことはしなくなったです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ 日記で見かけた「CVSS 3.1: 9.8」のような値は、ほとんどが Base だけの CVSS-B で、使う側の環境はまだ入っていない値……と読むのがよさそうです。
+  これは私の読みです。
+
+似た概念との違い
+ SSVC は、数のスコアではなく、決定木で「いつ、どう対応するか」を決める枠組みです。
+  SSVC を掘ったときに、CVSS の数を並べる使い方を避けようとしたもの、として出てきたです。
+ CWE は弱点の種類の分類で、CVSS は1つの脆弱性の重さの表し方です。
+ KEV は、実際に悪用された脆弱性の一覧で、CVSS の Threat の指標とは別に、悪用の事実を示すです。
+  KEV と CVSS の Threat の関係を、一次の出典で比べたことは、まだないです。
+
+出会った記事
+ [Prioritizing Vulnerability Response: A Stakeholder-Specific Vulnerability Categorization https://www.sei.cmu.edu/library/prioritizing-vulnerability-response-a-stakeholder-specific-vulnerability-categorization/]
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+
+関連
+ [SSVC] [NVD] [CWE] [KEV]

@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CVSS(Common Vulnerability Scoring System)
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.sei.cmu.edu/library/prioritizing-vulnerability-response-a-stakeholder-specific-vulnerability-categorization/
-  - メモ: SSVC を掘ったときに、SSVC が避けようとした相手として出てきたです。v4 の入力の組み合わせが1500万を超える話も確かめるです。2026-12-13 に NVD を掘ったとき、NIST が2026年4月から、CNA のスコアがあれば自分のスコアを足さなくなったと分かったです。
 - CNA(CVE Numbering Authority)
   - 残した日: 2026-12-13
   - 出会った記事: https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth
