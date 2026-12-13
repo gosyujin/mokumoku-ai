@@ -1,0 +1,66 @@
+定義
+ ACME は Automatic Certificate Management Environment の略で、証明書の発行と、ドメインの確認を自動でする手順です。
+  RFC 8555 で、2019年3月に IETF の Standards Track として出たです。
+  書いたのは、Cisco、EFF、Let's Encrypt、University of Michigan の4人です。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+ 人が手で操作しなくても、サーバーが自分で証明書を取れるようにするための枠組みだ、と書かれているです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+
+仕組み
+ 発行は、アカウント、注文、確認、仕上げ、受け取りの順に進むです。
+  クライアントは鍵の組を作り、その鍵で署名して newAccount にアカウントを作るです。
+  newOrder に、証明書に入れたいドメイン名を並べて注文するです。
+  サーバーは、ドメインごとに authorization を返し、クライアントは、その中の challenge に答えるです。
+  確認が全部済んだら、PKCS#10 の CSR を finalize に送り、発行された証明書を受け取るです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+ リクエストは、どれも JWS で署名して送るです。
+  署名の保護されたヘッダーには、alg、nonce、url と、jwk か kid のどちらかが入るです。
+  alg に none や MAC は使えず、サーバーは ES256 を必ず扱えないといけないです。
+  サーバーが Replay-Nonce ヘッダーで渡した nonce を1回だけ使うことで、同じリクエストの使い回しを防ぐです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+
+ドメインの確認(challenge)
+ 確認では、ドメインを持っていることと、アカウントの鍵を持っていることを、一緒に示すです。
+  key authorization は、challenge の token と、アカウントの公開鍵の JWK thumbprint(SHA-256、base64url)を「.」でつないだ文字列です。
+  token は128ビット以上のエントロピーを持つこと、と書かれているです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+ http-01 は、/.well-known/acme-challenge/ の下に token の名前で key authorization を置き、サーバーが取りに来るです。
+  取りに来るのは HTTP の GET で、TCP の80番ポートです(HTTPS ではないです)。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+ dns-01 は、_acme-challenge をドメイン名の前に付けた名前に、TXT レコードを置くです。
+  TXT の値は、key authorization の SHA-256 のダイジェストを base64url にしたものです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+ Let's Encrypt では、ワイルドカードの証明書を取れるのは DNS-01 だけです。
+  TLS の443番ポートで確かめる TLS-ALPN-01 もあり、こちらは RFC 8737 で決められているです。
+  TLS-SNI-01 は、2019年3月に使えなくなったです。
+  出典: [Challenge Types - Let's Encrypt https://letsencrypt.org/docs/challenge-types/]
+
+失効
+ 失効は、revokeCert に、証明書と、RFC 5280 の理由のコードを送ってするです。
+  署名には、アカウントの鍵か、証明書そのものの鍵の組を使えるです。
+  発行したアカウントと、証明書のドメインを全部確認済みのアカウントは、失効を頼めるです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+
+Baseline Requirements とのつながり
+ Baseline Requirements の 3.2.2.4.19 は、RFC 8555 の 8.3 の HTTP の challenge を、ドメインの確認の方法の1つとして認めているです。
+  token は、作ってから30日を超えて使ってはいけないです。
+  ほかの経路からも同じ token が見えることを確かめる、MPIC が求められているです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 3.2.2.4.20 は RFC 8737 の TLS-ALPN を、3.2.2.4.21 は、まだ RFC になっていない dns-account-01 を認めているです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ RFC 8555 の 10.2 も、確認を、ネットワークの複数の地点からするように勧めているです。
+  DNS を偽れる攻撃者は、dns-01 も、http-01 の取りに行く先も、ねじ曲げられるからです。
+  出典: [RFC 8555 https://www.rfc-editor.org/rfc/rfc8555.html]
+
+似た概念との違い
+ ACME は、発行を頼む側と CA の間の手順で、発行のときに CA が守る基準そのものは Baseline Requirements の側にあるです。
+  ACME で取った証明書でも、シリアル番号の作り方などは、CA が Baseline Requirements に沿って決めるです。
+  ここは、2つの出典を並べた私のまとめです。
+ ACME より前に、証明書の発行をどう頼んでいたかは、まだ調べていないです。
+
+出会った記事
+ [【重要】証明書の失効と再発行のお願い(シリアル番号生成の不備について) https://certs.nii.ac.jp/news/20261212]
+  UPKI のお知らせで、ACME を使っている所は、クライアントで強制の更新をすれば入れ替えられる、と書かれていたです。
+
+関連
+ [Baseline Requirements] [JWK] [Certificate Transparency]

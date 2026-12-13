@@ -14,10 +14,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ACME
+- MPIC(Multi-Perspective Issuance Corroboration)
   - 残した日: 2026-12-13
-  - 出会った記事: https://certs.nii.ac.jp/news/20261212
-  - メモ: UPKI のお知らせで、強制の更新で入れ替えられる道として出てきたです。RFC 8555 を当たるです。
+  - 出会った記事: https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+  - メモ: ACME を掘ったときに、Baseline Requirements の 3.2.2.4.19 などで、ドメインの確認に求められていたです。3.2.2.9 の本文と、いつから求められたか(Ballot の番号)を確かめるです。RFC 8555 の 10.2 の「複数の地点から確かめる」勧めともつながるです。
 - S/MIME
   - 残した日: 2026-12-13
   - 出会った記事: https://certs.nii.ac.jp/news/20261212
