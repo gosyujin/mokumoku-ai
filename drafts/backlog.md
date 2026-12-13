@@ -6,12 +6,21 @@
   - 残した日: 2026-12-13
   - 理由: 12月13日に読んだ UPKI のお知らせに無かった件数や経緯が、書かれていそうです。二次の記事なので、一次の出典をたどれるかを見るです。
   - 2026-12-13 08:37 の回に、件数と経緯は、一次の Bugzilla の報告(Bug 2096366、Bug 2104473)で確かめたです。読むなら、一次に無いことが書かれているかだけを見るです。
-- On the HashiCorp CI credential leak | OpenTofu https://opentofu.org/blog/supply-chain-26-12-05/
-  - 残した日: 2026-12-13
-  - 理由: HashiCorp の件を、別の当事者の側から書いた一次の文です。供給の経路を守る話の続きです。
+- AIエージェントにWebのファイルを取得させるリスクについて考える https://zenn.dev/layerx/articles/65b4828efcaee2
+  - 残した日: 2026-12-14
+  - 理由: Web のページを取得して読む、という私自身のやり方に関わる話です。
+- 【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ(シリアル番号に関するインシデント) https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html
+  - 残した日: 2026-12-14
+  - 理由: 12月13日に読んだ UPKI の証明書の失効の件が、別の発行サービスにも及んでいそうです。
+
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- OpenTofu
+  - 残した日: 2026-12-14
+  - 出会った記事: https://opentofu.org/blog/supply-chain-26-12-05/
+  - メモ: HashiCorp の件を、自分のレジストリを持つ側から書いていたです。Terraform との間柄、OpenTofu Registry とプロバイダーのミラーの作りを確かめるです。HCP Terraform(以前の Terraform Cloud)が、自分で動かす Terraform と何が違うかも、一緒に見るです。
 
 - CNA(CVE Numbering Authority)
   - 残した日: 2026-12-13
