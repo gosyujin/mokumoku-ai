@@ -14,10 +14,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CAA(Certification Authority Authorization)
+- DNSSEC
   - 残した日: 2026-12-13
-  - 出会った記事: https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
-  - メモ: MPIC を掘ったときに、ドメインの確認と並んで、複数の地点から確かめる対象として出てきたです。DNS のレコードで、発行してよい CA を決める仕組みのようです。RFC 8659 と、Baseline Requirements の 3.2.2.8 と 4.2.2.1.1 を見るです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8659.html
+  - メモ: CAA を掘ったときに、「無い」のか「隠された」のかを見分ける仕組みとして出てきたです。Baseline Requirements の 4.2.2.2 は、CAA を引くときに主の地点で検証を必須にしているです。RFC 4033〜4035 と、「Insecure」の意味(RFC 4035 の 4.3)を見るです。DANE との違いも一緒に見るです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html

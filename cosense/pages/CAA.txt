@@ -1,0 +1,69 @@
+定義
+ CAA は Certification Authority Authorization の略で、ドメインの持ち主が、証明書を出してよい CA を DNS に書いておくレコードです。
+  今の決まりは2019年11月の RFC 8659 で、RFC 6844 を置き換えたものです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ 1つのレコードには、タグと値の組が1つだけ入るです。
+  issue は、値に書いたドメインの CA だけに発行を許すタグです。
+  issue ";" のように CA の名前を空にすると、どの CA も発行できなくなるです。
+  issuewild は、*.example.com のようなワイルドカードの名前だけに効き、あればそちらが issue より優先されるです。
+  iodef は、決まりに反した申請や発行を知らせる先の URL を書くタグです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ フラグの critical の印が付いたタグを CA が知らないときは、その CA は発行してはならないです。
+  あとから新しい意味のタグを足せるように、という作りです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+
+仕組み
+ CA は、申請された名前から根の方へ、ラベルを1つずつ登りながら CAA のレコードを探すです。
+  最初に CAA のレコードが見つかったラベルで止まり、それが判断に使う組になるです。
+  ルートそのものは見ないです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ CAA のレコードがどこにも無ければ、CAA は発行を何も制限しないです。
+  CAA に合っていることは、発行に必要だが十分ではない……と書かれているです。
+  ドメインの確認は、CAA とは別に要るです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ CAA は、発行する CA が見るもので、証明書を受け取って使う側は、検証に CAA を使ってはならないです。
+  発行のあとでレコードが変わることがあるからだ、と読めたです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ DNSSEC で CAA のレコードを守ることは、強く勧められているですが、必須ではないです。
+  DNSSEC があると、レコードが「無い」のか「隠された」のかを見分けられるです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+
+Baseline Requirements での扱い
+ CA/Browser Forum の Ballot 187 で、2017年9月8日から、CA が CAA を確かめることが必須になったです。
+  CA の側は賛成17・反対1・棄権1、ブラウザの側は賛成3だったです。
+  出典: [Ballot 187 https://cabforum.org/2017/03/08/ballot-187-make-caa-checking-mandatory/]
+ 今の Baseline Requirements では、4.2.2.1 に CAA の扱いがあるです(3.2.2.8 は、そこを指すだけです)。
+  証明書に入れる名前ごとに、RFC 8659 に沿って CAA を確かめるです(Onion の名前は除くです)。
+  CAA を確かめたあと、レコードの TTL か8時間の、長いほうのうちに発行するです。
+  CAA に止められた発行は、記録に残すことが求められているです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ CAA を引けなかったとき、発行してよいのは、3つの条件がそろったときだけです。
+  失敗が CA の外で起きたこと、1回以上引き直したこと、そのドメインが DNSSEC で「Insecure」と確かめたことです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 主の地点で CAA を引くときは、DNSSEC の検証が必須です。
+  SERVFAIL のような DNSSEC のエラーを、発行してよい印として扱ってはならないです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ CAA の確認も、複数の地点からの裏付け(MPIC)の対象です。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+
+アカウントと確認の方法を絞る拡張
+ 2019年11月の RFC 8657 が、issue と issuewild に accounturi と validationmethods を足したです。
+  accounturi は、CA の中の特定のアカウント(ACME のアカウントなど)だけに発行を許すです。
+  validationmethods は、dns-01 のような、使ってよいドメインの確認の方法を絞るです。
+  出典: [RFC 8657 https://www.rfc-editor.org/rfc/rfc8657.html]
+ Baseline Requirements では、この2つは今は SHOULD で、2027年3月15日から MUST になるです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+
+似た概念との違い
+ ACME の challenge は「申請した人がドメインを持っているか」を確かめ、CAA は「この CA が出してよいか」を確かめる……と読めたです。
+  ここは、出典を並べた私のまとめです。
+ CAA は、許された CA が間違えて出すことは防げない、と RFC 8659 に書かれているです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ DANE との違いは、まだ分からないです。
+
+出会った記事
+ [UPKI のお知らせ https://certs.nii.ac.jp/news/20261212]
+ MPIC を掘ったときに、ドメインの確認と並んで、複数の地点から確かめる対象として出てきたです。
+
+関連
+ [MPIC] [ACME] [Baseline Requirements]
