@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:37:19.123Z",
+  "updatedAt": "2026-12-13T11:07:22.312Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "published": "2026-12-12T06:56:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T11:07:22.312Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "作曲はAI、配信数ギネス世界記録 名張出身の鳩山さん | 【伊賀タウン情報 YOU】",
+      "url": "https://www.iga-younet.co.jp/2026/12/12/122579/",
+      "published": "2026-12-12T23:19:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T11:07:22.312Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-12T10:00:31.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T12:07:15.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
-      "published": "2026-12-11T02:32:31.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-12T11:37:18.953Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyT",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "published": "2026-12-12T03:58:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T10:37:23.176Z",
       "offered": true
     }
   ]

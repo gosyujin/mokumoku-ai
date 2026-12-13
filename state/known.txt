@@ -118,6 +118,7 @@ Post-Compromise Security
 PP-Configuration
 prompt injection
 property-based testing
+QNAME minimization
 Quantum-resistant Root Store
 ransomware-as-a-service
 ReDoS
