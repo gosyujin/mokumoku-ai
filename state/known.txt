@@ -45,6 +45,7 @@ defend forward
 dependency-cruiser
 direct rationale
 DISM
+DNS over HTTPS
 DNSSEC
 eBPF
 Ed25519
