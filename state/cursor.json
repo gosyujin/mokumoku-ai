@@ -1,7 +1,7 @@
 {
-  "lastBeat": "2026-12-13T04:07:24.158Z",
-  "elapsedMinutes": 30,
-  "trigger": "dispatch",
+  "lastBeat": "2026-12-13T04:34:30.429Z",
+  "elapsedMinutes": 27,
+  "trigger": "schedule",
   "act": false,
   "reasons": [],
   "llm": {
