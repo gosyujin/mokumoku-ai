@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- EDNS(0)
-  - 残した日: 2026-12-13
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7871.html
-  - メモ: QNAME minimization を掘ったときに、ECS が載る拡張の仕組みとして出てきたです。OPT の擬似レコードと、DNSSEC の大きな答えとの関係を、RFC 6891 で確かめるです。ECS と QNAME minimization を同時に使うとどうなるかも、見つかれば見るです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
@@ -137,3 +133,7 @@
   - 残した日: 2026-12-13
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8551.html
   - メモ: S/MIME を掘ったときに、署名や暗号化をした本文を包む形として出てきたです。PKCS #7 から来たもので、SignedData と EnvelopedData の作りを RFC 5652 で確かめるです。Authenticode の署名も PKCS #7 の形かを見るです。
+- DNS Cookie
+  - 残した日: 2026-12-13
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc6891.html
+  - メモ: EDNS(0) を掘ったときに、OPT に乗るほかの OPTION-CODE として、まだ調べていない語です。DNS Flag Day 2020 の偽の断片の話と、送り元を偽る攻撃への備えとして、RFC 7873 で確かめるです。

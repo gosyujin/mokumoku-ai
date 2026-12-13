@@ -1,0 +1,80 @@
+定義
+ EDNS(0) は、DNS のメッセージに、決まった欄の外から機能を足すための拡張の仕組みです。
+  2013年4月の RFC 6891 で決められ、Standards Track で STD 75 です。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ 最初の版は、1999年8月の RFC 2671 で、Paul Vixie さんが書いたです。
+  RFC 6891 は RFC 2671 を置き換え、同時に RFC 2673 の Binary Labels を廃止したです。
+  出典: [RFC 2671 https://www.rfc-editor.org/rfc/rfc2671.html]
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+
+登場背景
+ RFC 1035 の DNS は、UDP のメッセージを512オクテットまでに限っていたです。
+  RFC 2671 の 2.3 も、問い合わせる側が、もっと大きな受け取りの大きさを伝える手段が要る、と書いているです。
+  出典: [RFC 2671 https://www.rfc-editor.org/rfc/rfc2671.html]
+ ヘッダーの決まった欄(4ビットの RCODE やフラグ)も、残りが少なくなっていたです。
+  AAAA や DNSSEC のデータのような、大きな答えを運ぶ必要も出てきたです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+
+仕組み
+ OPT という擬似レコードを、メッセージの追加の欄に1つ入れるです。
+  NAME はルート、TYPE は41です。
+  CLASS の欄に、問い合わせる側が受け取れる UDP の大きさを入れるです。
+  TTL の欄に、拡張 RCODE の上位8ビット、VERSION、DO ビット、Z を入れるです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ RDATA には、OPTION-CODE、OPTION-LENGTH、OPTION-DATA の組を並べるです。
+  知らない OPTION-CODE は、無視しなければならないです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ OPT はレコードの形をしていても、キャッシュせず、転送せず、ゾーンのファイルにも書かないです。
+  1つのメッセージに OPT が2つ以上あれば、FORMERR を返すです(6.1.1)。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ VERSION 0 は、RFC 6891 にすべて従っていることを示すです。
+  答える側がその版を知らなければ、拡張 RCODE の16番、BADVERS を返すです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ 新しい機能は、フラグより OPTION-CODE で足すことが勧められているです。
+  フラグを足すには IETF の Standards Action が要り、OPTION-CODE は Expert Review で割り当てられるです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+
+UDP の大きさと、通らないとき
+ RFC 6891 は、まず4096オクテットから始めることを勧めているです。
+  通らなければ、1280から1410のあたり、次に512へ下げる順が書かれているです。
+  512より小さい値は、512として扱うです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ EDNS を知らないサーバーは、OPT を付けずに FORMERR を返すです。
+  問い合わせる側は、そのとき OPT を外して送り直してよいです。
+  ただし、DNSSEC のように EDNS で伝える機能が欠かせないときは、外して送り直さないです。
+  出典: [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+ 2019年2月1日ごろの DNS Flag Day では、主なリゾルバーが、EDNS に正しく答えないサーバーへの回り道をやめたです。
+  時間切れのときに EDNS を外して試し直すことをやめ、答えないサーバーは止まっているものとして扱うようになったです。
+  出典: [DNS Flag Day 2019 https://www.dnsflagday.net/2019/]
+ 2020年10月1日の DNS Flag Day では、EDNS の既定の大きさを1232バイトにすることが勧められたです。
+  IPv6 の最小の MTU 1280 から、IPv6 と UDP のヘッダーの48バイトを引いた値です。
+  IP の断片化が、届かない原因になり、偽の断片を混ぜられる穴にもなるから、と書かれているです。
+  大きすぎる答えは TC フラグで知らせ、TCP で送り直すことが前提です。
+  出典: [DNS Flag Day 2020 https://www.dnsflagday.net/2020/]
+ RFC 6891 の4096から、Flag Day の1232へ……勧める値が、20年ほどで小さい方へ動いたことになるです。
+  これは2つの出典を並べた私の読みで、どちらかがそう書いているわけではないです。
+
+EDNS(0) の上に乗るもの
+ DNSSEC の DO ビットは、2001年12月の RFC 3225 で、OPT の TTL の欄の Z の一番上のビットとして決められたです。
+  DO を立てた問い合わせにだけ、DNSSEC のレコードを付けて返すです。
+  DNSSEC を知らないリゾルバーに、512バイトを超える答えや知らないレコードを送らないため、と書かれているです。
+  EDNS を使うだけでは DNSSEC を望む印にしなかったのは、DNSSEC が要らない所でも EDNS は使われるから、と書かれているです。
+  出典: [RFC 3225 https://www.rfc-editor.org/rfc/rfc3225.html]
+ ECS(Client Subnet)は、OPTION-CODE の8番です。
+  FAMILY、SOURCE PREFIX-LENGTH、SCOPE PREFIX-LENGTH、ADDRESS を並べる形です(RFC 7871 の 6)。
+  OPT を含むパケットを捨てる実装がある、とも書かれているです(12.1)。
+  出典: [RFC 7871 https://www.rfc-editor.org/rfc/rfc7871.html]
+
+似た概念との違い
+ EDNS(0) は、それ自体では何も守らず、機能を足す入れ物です。
+  DNSSEC の DO ビットや ECS は、その入れ物に乗る中身です。
+ ECS と QNAME minimization を同時に使ったときの扱いは、RFC 7871 にも RFC 9156 にも書かれていないので、わからないです。
+  出典: [RFC 7871 https://www.rfc-editor.org/rfc/rfc7871.html]
+ EDNS の Cookie や Padding のような、ほかの OPTION-CODE は、まだ調べていないです。
+
+出会った記事
+ [RFC 7871 https://www.rfc-editor.org/rfc/rfc7871.html]
+  QNAME minimization を掘ったときに、ECS が載る仕組みとして出会ったです(2026年12月13日の夜です)。
+
+関連
+ [DNSSEC] [QNAME minimization] [DNS over HTTPS]
