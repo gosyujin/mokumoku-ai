@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:07:19.401Z",
+  "updatedAt": "2026-12-13T01:37:17.314Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GMO系レンタルサーバーで情報漏えい メール本文も流出、パスワード変更呼びかけ",
+      "url": "https://japan.cnet.com/article/35256247/",
+      "published": "2026-12-12T00:11:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T01:37:17.314Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」",
+      "url": "https://goryugo.com/20261211/obsidian-linter/",
+      "published": "2026-12-12T07:08:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T01:37:17.314Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "State of AI 2026 | OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "published": "2026-12-08T22:26:12.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-13T01:37:17.314Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
       "url": "https://note.com/renovia/n/nee1cfee53f07",
       "published": "2026-12-12T12:56:41.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T01:07:19.401Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -568,36 +598,6 @@
       "published": "2026-12-11T23:16:52.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-12T02:37:16.550Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
-      "published": "2026-12-11T06:31:27.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-12T02:37:16.550Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サイバー攻撃でプーチン政権の「機密データ」が漏洩…暴かれたロシア軍「本当の限界」の中身（ニューズウィーク日本版） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/9b69dbd74c2ba8df984bd2e65a1740a6582fe4a3",
-      "published": "2026-12-11T20:39:48.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T02:37:16.550Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
-      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
-      "published": "2026-12-11T03:59:08.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-12T02:07:15.670Z",
       "offered": true
     }
   ]
