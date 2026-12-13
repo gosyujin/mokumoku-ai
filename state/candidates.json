@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-13T14:07:17.095Z",
+  "updatedAt": "2026-12-13T22:07:18.047Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "published": "2026-12-13T15:16:27.000Z",
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "published": "2026-12-13T15:08:28.000Z",
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -13,12 +31,122 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "published": "2026-12-13T13:20:11.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "published": "2026-12-11T23:41:54.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本で使える住所正規化ツールまとめ（OSS／公的データ／商用） - 一色政彦の技術ノート",
+      "url": "https://blog.masahiko.info/entry/2026/11/23/113000",
+      "published": "2026-11-24T09:01:01.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
+      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
+      "published": "2026-12-13T09:19:49.000Z",
+      "bookmarks": 32,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
+      "url": "https://note.com/katobungen/n/nece0bd45bee5",
+      "published": "2026-12-13T11:03:03.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
+      "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
+      "published": "2026-12-13T12:41:30.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用 | Amazon Web Services",
+      "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+      "published": "2026-12-04T05:32:40.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、Kindle Paperwhite、書見台…読書がはかどるグッズあれこれ",
+      "url": "https://togetter.com/li/2781629",
+      "published": "2026-12-13T04:00:35.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ウォンテッドリー、不正アクセスで全サービスを一時停止 名刺管理の「Wantedly People」も",
+      "url": "https://japan.cnet.com/article/35256282/",
+      "published": "2026-12-13T11:56:29.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国税庁のWebサイトが約3日ぶりに復旧 e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
+      "published": "2026-12-13T07:12:18.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国系ハッカーが米政府機関のシステムに侵入 数時間で80サイト以上",
+      "url": "https://www.cnn.co.jp/tech/35256274.html",
+      "published": "2026-12-13T03:35:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T22:07:18.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
       "published": "2026-12-13T12:50:32.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T14:07:17.095Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -468,136 +596,6 @@
       "published": "2026-12-12T02:58:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T00:07:15.844Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
-      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "published": "2026-12-12T03:12:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T00:07:15.844Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
-      "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
-      "published": "2026-12-12T06:27:55.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-12T23:37:17.345Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "電気工事士に逃げたエンジニアの末路",
-      "url": "https://anond.hatelabo.jp/20261212230235",
-      "published": "2026-12-12T14:10:03.000Z",
-      "bookmarks": 41,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
-      "url": "https://portablemarkdown.com/",
-      "published": "2026-12-12T11:13:36.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Go 製 Web フレームワーク Laravel Go を試してみた",
-      "url": "https://azukiazusa.dev/blog/try-laravel-go",
-      "published": "2026-12-12T13:51:21.000Z",
-      "bookmarks": 23,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【悲報】歴代再生数1位がINMU KING解説になりました",
-      "url": "https://www.youtube.com/watch?v=VxkUKHoAsIc",
-      "published": "2026-12-12T13:16:46.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「iPhone Air 3」、Appleの2028年ロードマップに含まれず 「iPhone Air 2」でシリーズ終了へ - こぼねみ",
-      "url": "https://www.kobonemi.com/entry/2026/12/12/iPhone-Air-3-No-Apple-Product-Roadmap-2028",
-      "published": "2026-12-12T00:22:48.000Z",
-      "bookmarks": 23,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【やじうまミニレビュー】 「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた",
-      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html",
-      "published": "2026-12-11T23:52:16.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年 俺が愛した本たち 技術書編 - じゃあ、おうちで学べる",
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103",
-      "published": "2026-12-08T09:06:16.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
-      "published": "2026-12-12T06:49:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "published": "2026-12-12T10:18:09.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
-      "url": "https://gigazine.net/news/20261211-danish-sns-theta/",
-      "published": "2026-12-11T12:01:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "published": "2026-12-12T07:30:37.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-12T22:07:16.797Z",
       "offered": true
     }
   ]
