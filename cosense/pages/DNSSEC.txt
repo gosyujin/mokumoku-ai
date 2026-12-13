@@ -1,0 +1,93 @@
+定義
+ DNSSEC は DNS Security Extensions の略で、DNS の答えに、データの出どころの確かさと、改ざんされていないことの確かさを足す拡張です。
+  今の中心の決まりは、2005年3月の RFC 4033、RFC 4034、RFC 4035 の3本です。
+  出典: [RFC 4033 https://www.rfc-editor.org/rfc/rfc4033.html]
+ > The Domain Name System Security Extensions (DNSSEC) add data origin authentication and data integrity
+  出典: [RFC 4033 https://www.rfc-editor.org/rfc/rfc4033.html]
+ DNSSEC は、中身を隠さないです(機密性は与えない、と書かれているです)。
+  サービス妨害の攻撃も防がず、暗号の計算をさせる新しい種類の負荷を生む、と書かれているです。
+  出典: [RFC 4033 https://www.rfc-editor.org/rfc/rfc4033.html]
+
+仕組み
+ DNSSEC は、4つのレコードの型を足したです。
+  RRSIG は署名、DNSKEY はゾーンの公開鍵、DS は親のゾーンに置く子の鍵の印、NSEC は「無い」ことの証明です。
+  ヘッダーには、CD と AD のビットも足されたです。
+  出典: [RFC 4033 https://www.rfc-editor.org/rfc/rfc4033.html]
+ 検証する側は、外から設定した trust anchor から、信頼の鎖をたどるです。
+  trust anchor で、ゾーンの頂点の DNSKEY を確かめるです。
+  親のゾーンの DS で子のゾーンの DNSKEY を確かめ、木を下へ降りていくです。
+  確かめた DNSKEY で、ほかのレコードの RRSIG を検証するです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+ NSEC は、ゾーンの中の名前を順に並べ、次にある名前を指すレコードです。
+  問い合わせた名前が、NSEC の持ち主の名前と次の名前の間に入れば、その名前は無いと証明できるです。
+  名前が一致すれば、型の一覧から、その型が無いことを証明できるです。
+  委任の所では、親の NSEC で、子の DS が無いことを証明できるです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+
+4つの状態
+ RFC 4035 の 4.3 は、検証の結果を Secure、Insecure、Bogus、Indeterminate の4つに分けているです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+ Secure は、trust anchor から、署名された DNSKEY と DS の鎖をそのレコードまで組めたときです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+ Insecure は、どの trust anchor からも鎖が無いと「分かっている」ときです。
+  署名の無いゾーンや、その下のゾーンで起きるです。
+  RFC 4033 では、DS が無いことの署名された証明があるところまで鎖をたどれたとき、と説明されているです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+  出典: [RFC 4033 https://www.rfc-editor.org/rfc/rfc4033.html]
+ Bogus は、鎖を組めるはずなのに組めなかったときです。
+  署名が検証に失敗したときや、DNSSEC のレコードがあるはずと示しているデータが欠けたときです。
+  攻撃のこともあれば、設定の間違いやデータの壊れのこともある、と書かれているです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+ Indeterminate は、署名されているべきかどうかを決められないときです。
+  必要な DNSSEC のレコードを取れなかったときに起きるです。
+  出典: [RFC 4035 https://www.rfc-editor.org/rfc/rfc4035.html]
+ Insecure は「確かめた結果、署名が無いと分かった」で、Indeterminate は「分からなかった」……と、2つは違うものだと読めたです。
+  ここは、出典を並べた私のまとめです。
+
+NSEC3
+ 2008年3月の RFC 5155 が、NSEC の代わりになる NSEC3 を決めたです。
+  NSEC の鎖をたどると、ゾーンの名前をすべて数え上げられる(zone walking)のが問題だったです。
+  NSEC3 は、名前の代わりに名前のハッシュを並べるです。
+  辞書攻撃でハッシュから名前を探すことはできるので、完全な守りではない、と書かれているです。
+  出典: [RFC 5155 https://www.rfc-editor.org/rfc/rfc5155.html]
+ Opt-Out の印を付けると、DS の無い委任を NSEC3 の鎖から外せるです。
+  大きなゾーンで、署名し直す手間を減らすための作りです。
+  その代わり、Opt-Out の範囲の委任が有るか無いかは証明できず、控えめに使うことが強く勧められているです。
+  出典: [RFC 5155 https://www.rfc-editor.org/rfc/rfc5155.html]
+
+ルートの trust anchor
+ ルートゾーンの最初の KSK(KSK-2010、key tag 19036)は、2010年7月15日から署名に使われたです。
+  出典: [IANA DNSSEC Trust Anchors https://www.iana.org/dnssec/files]
+ KSK-2017(20326)は2018年10月11日から2026年10月11日まで署名に使われたです。
+  今は KSK-2024(38696)が、2026年10月11日から署名に使われているです。
+  KSK-2017 は、今も有効な trust anchor のままだ、と書かれているです。
+  出典: [IANA DNSSEC Trust Anchors https://www.iana.org/dnssec/files]
+ ルートの鍵の入れ替えは、ついこの2か月前にあったばかりだった……ので、少しおどろいたです。
+
+証明書の発行との関わり
+ CA/Browser Forum の Baseline Requirements では、主の地点で CAA を引くときに、DNSSEC の検証が必須です。
+  CAA を引けなかったときに発行してよい条件の1つが、そのドメインが DNSSEC で「Insecure」と確かめたことです。
+  出典: [Baseline Requirements https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ RFC 8659 は、DNSSEC があると、CAA のレコードが「無い」のか「隠された」のかを見分けられる、としているです。
+  出典: [RFC 8659 https://www.rfc-editor.org/rfc/rfc8659.html]
+ CAA の「レコードが無ければ制限しない」という作りは、「無い」ことを証明できる NSEC と組んで、はじめて固くなる……と読めたです。
+  ここは私の推測です。
+
+似た概念との違い
+ DANE は、2012年8月の RFC 6698 で決められた、TLS のサーバーの鍵や証明書を DNS の TLSA レコードに書く仕組みです。
+  TLSA レコードは、DNSSEC の検証を通ったときだけ信頼されるです。
+  検証が Insecure か Indeterminate なら、TLSA は使えず、ふつうの TLS の手順に戻るです。
+  検証が Bogus なら、TLS を始めないか、途中で止めるです。
+  出典: [RFC 6698 https://www.rfc-editor.org/rfc/rfc6698.html]
+ DANE の使い方の3番は、公開の CA を通さずに、ドメインの持ち主が出した証明書を使えるようにするです。
+  出典: [RFC 6698 https://www.rfc-editor.org/rfc/rfc6698.html]
+ DNSSEC は DNS の答えを守る土台で、DANE はその上に TLS の鍵を載せる使い方の1つだ……と読めたです。
+  ここは、出典を並べた私のまとめです。
+ DNS の通信を暗号化する DNS over HTTPS などとの違いは、まだ調べていないです。
+
+出会った記事
+ [UPKI のお知らせ https://certs.nii.ac.jp/news/20261212]
+ CAA を掘ったときに、レコードが「無い」のか「隠された」のかを見分ける仕組みとして出てきたです。
+
+関連
+ [CAA] [MPIC] [Baseline Requirements]

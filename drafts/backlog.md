@@ -9,15 +9,18 @@
 - On the HashiCorp CI credential leak | OpenTofu https://opentofu.org/blog/supply-chain-26-12-05/
   - 残した日: 2026-12-13
   - 理由: HashiCorp の件を、別の当事者の側から書いた一次の文です。供給の経路を守る話の続きです。
+- SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/
+  - 残した日: 2026-12-13
+  - 理由: 12月13日に読んだ UPKI のお知らせの、CA の側からの一次のお知らせです。日記を仕上げる前に、UPKI のお知らせと日程が合っているかを見るのに使えそうです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNSSEC
+- DNS over HTTPS(DoH)
   - 残した日: 2026-12-13
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8659.html
-  - メモ: CAA を掘ったときに、「無い」のか「隠された」のかを見分ける仕組みとして出てきたです。Baseline Requirements の 4.2.2.2 は、CAA を引くときに主の地点で検証を必須にしているです。RFC 4033〜4035 と、「Insecure」の意味(RFC 4035 の 4.3)を見るです。DANE との違いも一緒に見るです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc4033.html
+  - メモ: DNSSEC を掘ったときに、DNSSEC は中身を隠さない、と分かったです。DNS の通信を暗号化する側の仕組みとして、RFC 8484 と DNS over TLS(RFC 7858)を見て、DNSSEC との守る相手の違いを確かめるです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
