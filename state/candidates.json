@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:37:17.179Z",
+  "updatedAt": "2026-12-13T03:07:16.854Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
+      "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+      "published": "2026-12-11T01:25:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T03:07:16.854Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -588,16 +598,6 @@
       "published": "2026-12-10T01:20:13.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2Shellの価値は / She said, “Don’t make others suffer for your personal clout.” - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry",
-      "published": "2026-12-11T23:04:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T04:37:19.979Z",
       "offered": true
     }
   ]
