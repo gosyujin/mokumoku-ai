@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:07:16.854Z",
+  "updatedAt": "2026-12-13T03:37:21.227Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ソースネクスト、パスワードはなぜ平文で流出したのか 会員情報約2252万件の漏えいで最終報告",
+      "url": "https://japan.cnet.com/article/35256269/",
+      "published": "2026-12-13T00:02:23.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T03:37:21.227Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
+      "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
+      "published": "2026-12-13T01:12:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T03:37:21.227Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル在籍14年のエンジニアが退職 「無謀なAI開発ペース」に警鐘",
+      "url": "https://japan.cnet.com/article/35256219/",
+      "published": "2026-12-11T07:54:04.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-13T03:37:21.227Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
       "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
       "published": "2026-12-11T01:25:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T03:07:16.854Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -568,36 +598,6 @@
       "published": "2026-12-12T02:09:08.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T06:07:16.029Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
-      "url": "https://ascii.jp/elem/000/004/460/4460024/",
-      "published": "2026-12-11T02:14:21.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今日から始める AI×bot - Qiita",
-      "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
-      "published": "2026-12-12T03:45:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T05:37:15.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "On the HashiCorp CI credential leak | OpenTofu",
-      "url": "https://opentofu.org/blog/supply-chain-26-12-05/",
-      "published": "2026-12-10T01:20:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T05:37:15.047Z",
       "offered": true
     }
   ]
