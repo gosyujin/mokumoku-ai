@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:37:16.244Z",
+  "updatedAt": "2026-12-13T12:07:15.879Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年の買い物 - Magnolia Tech",
+      "url": "https://blog.magnolia.tech/entry/2026/12/13/113500",
+      "published": "2026-12-13T04:09:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T12:07:15.879Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "酔っ払いながら何も考えずにコンビニでSDカード買ったらレジでびびった…店頭表示変えてくれ〜「約三倍、えぐすぎる」「コレは駄目だと思う」",
+      "url": "https://togetter.com/li/2782552",
+      "published": "2026-12-13T02:01:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T12:07:15.879Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-12T10:07:16.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-12T13:07:15.666Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今、セキュリティチームに必要なこと",
-      "url": "https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b",
-      "published": "2026-12-11T08:50:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T13:07:15.666Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代の最低限セキュリティ - Qiita",
-      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
-      "published": "2026-12-11T15:46:24.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T12:37:15.700Z",
       "offered": true
     }
   ]

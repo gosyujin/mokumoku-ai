@@ -49,6 +49,7 @@ DNS over HTTPS
 DNSSEC
 eBPF
 Ed25519
+EDNS(0)
 eKYC
 Elicitation
 environment (GitHub Actions)
