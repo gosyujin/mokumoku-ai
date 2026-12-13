@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:07:22.312Z",
+  "updatedAt": "2026-12-13T11:37:16.244Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
+      "url": "https://togetter.com/li/2782845",
+      "published": "2026-12-13T10:48:36.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-13T11:37:16.244Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
+      "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
+      "published": "2026-12-13T05:51:26.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-13T11:37:16.244Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インシデントコマンダーを引き受けるときに考えていること - Timee Product Team Blog",
+      "url": "https://tech.timee.co.jp/entry/2026/12/12/100000",
+      "published": "2026-12-12T14:48:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T11:37:16.244Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
       "published": "2026-12-12T06:56:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T11:07:22.312Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +58,7 @@
       "published": "2026-12-12T23:19:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-13T11:07:22.312Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -568,36 +598,6 @@
       "published": "2026-12-11T15:46:24.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T12:37:15.700Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "published": "2026-12-11T14:55:18.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T12:37:15.700Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス",
-      "url": "https://certs.nii.ac.jp/news/20261212",
-      "published": "2026-12-12T03:14:31.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-12T12:07:15.492Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト",
-      "url": "https://www.sourcenext.com/support/i/2026/1211_info/",
-      "published": "2026-12-12T10:00:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T12:07:15.492Z",
       "offered": true
     }
   ]
