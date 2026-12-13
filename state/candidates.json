@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:07:15.889Z",
+  "updatedAt": "2026-12-13T09:37:26.734Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "28卒から始まる、ホワイトカラーの就職氷河期 ― AIが消した「新人の仕事」｜久松剛",
+      "url": "https://comemo.nikkei.com/n/ne8180f317e4a",
+      "published": "2026-12-13T05:58:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T09:37:26.734Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「絶対IHで生成しただろこれ」あまりの綺麗さにAI生成を疑われるほどの卵焼きがこちら",
       "url": "https://togetter.com/li/2782695",
       "published": "2026-12-13T08:07:18.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-13T09:07:15.889Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +38,7 @@
       "published": "2026-11-24T09:13:09.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T09:07:15.889Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "url": "https://developers.gmo.jp/technology/89786/",
       "published": "2026-12-11T22:08:35.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-12T08:37:20.499Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2164272.html",
-      "published": "2026-12-11T14:25:05.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-12T08:37:20.499Z",
       "offered": true
     }
