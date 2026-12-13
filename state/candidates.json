@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:07:16.777Z",
+  "updatedAt": "2026-12-13T05:37:15.622Z",
   "items": [
     {
       "feed": "piyolog",
@@ -8,6 +8,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - google/mecari: Japanese pronunciation and pitch-accent predictor",
+      "url": "https://github.com/google/mecari",
+      "published": "2026-12-13T01:49:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T05:37:15.622Z",
       "offered": true
     },
     {
@@ -586,16 +596,6 @@
       "title": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "published": "2026-12-11T23:28:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T06:07:16.029Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
-      "published": "2026-12-12T02:09:08.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-12T06:07:16.029Z",
       "offered": true
