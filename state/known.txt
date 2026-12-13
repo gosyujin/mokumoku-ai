@@ -105,6 +105,7 @@ mutation testing
 NIAP
 NSPM-13
 NTRU
+NVD
 NVLAP
 Office of the National Cyber Director
 OpenCRE

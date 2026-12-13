@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:07:18.932Z",
+  "updatedAt": "2026-12-13T13:37:17.842Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
+      "url": "https://posfie.com/@Elif87995911/p/2L8a7jS",
+      "published": "2026-12-13T05:42:10.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-13T13:37:17.842Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "もともとは技術者の空気の読めなさなどが苦手だったけど、ちょっとずつ技術の話が分かってくると無責任なことを言う営業のことが無理になってきた",
+      "url": "https://togetter.com/li/2782731",
+      "published": "2026-12-13T08:43:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T13:37:17.842Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
+      "published": "2026-12-12T23:04:26.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-13T13:37:17.842Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/109690",
+      "published": "2026-12-13T06:08:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T13:37:17.842Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
       "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
       "published": "2026-12-12T15:04:55.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T13:07:18.932Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +68,7 @@
       "published": "2026-12-13T01:11:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-13T13:07:18.932Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,46 +598,6 @@
       "published": "2026-12-12T08:10:48.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
-      "published": "2026-12-12T00:51:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
-      "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
-      "published": "2026-12-12T02:20:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T14:07:15.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ラーメン山岡家、カメラ映像の確認「4時間→30分」にして生まれた“現場改善の芽” 業務どう変わった？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news054.html",
-      "published": "2026-12-11T02:35:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-12T14:07:15.467Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年に技術横断チームで起きた変化",
-      "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
-      "published": "2026-12-11T07:34:12.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T14:07:15.467Z",
       "offered": true
     }
   ]
