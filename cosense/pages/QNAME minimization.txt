@@ -1,0 +1,83 @@
+定義
+ QNAME minimization は、リゾルバーが、上の階層のサーバーに問い合わせの名前を全部は送らない工夫です。
+  RFC では、英国のつづりで「QNAME minimisation」と書かれているです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ ルートや TLD のサーバーには、次の委任先を知るのに要るラベルだけを送るです。
+  元の名前と元の QTYPE を送るのは、その記録を持つ権威サーバーにだけです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ リゾルバーの側だけの変更で、DNS の手順そのものは変えないです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+
+登場背景
+ キャッシュが空のリゾルバーは、www.example.com の AAAA を、そのままルートにも聞いていたです。
+  ルートに要るのは、com の委任先を返すことだけです。
+  RFC 7816 は、名前を全部送るのは手順の要件ではなく「慣習」だ、と書いているです。
+  出典: [RFC 7816 https://www.rfc-editor.org/rfc/rfc7816.html]
+ 最初の RFC 7816 は、2016年3月の Experimental の文書で、AFNIC の Stephane Bortzmeyer さんが書いたです。
+  出典: [RFC 7816 https://www.rfc-editor.org/rfc/rfc7816.html]
+ 2021年11月の RFC 9156 が RFC 7816 を置き換え、Standards Track になったです。
+  書いたのは、Bortzmeyer さん、NLnet Labs の R. Dolmans さん、ICANN の P. Hoffman さんです。
+  RFC 7816 の考えが広く使われ、実装で分かったことを入れた版だ、と書かれているです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ 考え方の元は、送るデータが少ないほどプライバシーの問題も少ない、という RFC 6973 の原則です。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+
+仕組み
+ リゾルバーは、キャッシュにあるいちばん近い委任から始めて、ラベルを1つずつ足して問い合わせるです。
+  委任の答え(referral)をキャッシュしながら、元の名前に届くまで続けるです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ 途中の問い合わせの QTYPE は、RFC 7816 では NS が勧められていたです。
+  NS に REFUSED を返す壊れたサーバーがあれば、A に切り替えてよい、とも書かれていたです。
+  出典: [RFC 7816 https://www.rfc-editor.org/rfc/rfc7816.html]
+ RFC 9156 は、途中の QTYPE に A か AAAA を勧めているです。
+  間の機器を壊しにくく、ほかの通信に紛れやすいからだ、と書かれているです。
+  NS も使ってよいが、得るものは無い、とされているです。
+  DS、NSEC、NSEC3、ANY などは、途中の QTYPE に使わないです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ ラベルの多い名前で問い合わせが増えすぎないように、2つの値で回数を抑えるです。
+  MAX_MINIMISE_COUNT は、繰り返しの上限で、勧められる値は10です。
+  MINIMISE_ONE_LAB は、ラベルを1つずつ足す最初の回数で、勧められる値は4です。
+  残りのラベルは、残りの回に分けて足すです(18ラベルなら、1,1,1,1,2,2,2,2,3,3)。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ 途中で NXDOMAIN が返ったとき、RFC 8020 に対応したリゾルバーは、その下も無いと判断して止めてよいです。
+  対応していないリゾルバーは、手順を続けるです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+
+困ったこと
+ 子の名前だけがある「空の中間の名前」に、NODATA でなく NXDOMAIN を返すサーバーがあるです。
+  名前を全部送るときには起きず、少しずつ聞くときに当たる問題です。
+  NXDOMAIN なら全部の名前で聞き直す回避策は、動くが、守れるものが減る、と書かれているです。
+  出典: [RFC 7816 https://www.rfc-editor.org/rfc/rfc7816.html]
+ RFC 9156 が引く調査では、DNS の問い合わせが最大26%、失敗が最大5%増えたです。
+  キャッシュが温まると、差は小さくなるです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+
+守るものと守らないもの
+ 減るのは、ルートや TLD のような上の階層の権威サーバーに見える量です。
+  委任の境目までのラベルは、それぞれのサーバーに送られたままです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ 端末から再帰リゾルバーへの問い合わせは、全部の名前のままで、リゾルバーからは何も隠さないです。
+  通り道の盗み見を防ぐには暗号化のほうが強い、とも書かれているです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+ DNS over HTTPS は端末とリゾルバーの間の通り道を隠し、QNAME minimization はリゾルバーより先に送る名前を削る……守る区間が違う2つだ、と読めたです。
+  ここは、RFC 9156 と RFC 8484 を読んだ私のまとめです。
+  出典: [RFC 9156 https://www.rfc-editor.org/rfc/rfc9156.html]
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+
+似た概念との違い
+ ECS(EDNS Client Subnet)は、逆に、端末のアドレスの一部を権威サーバーへ渡す仕組みです。
+  2016年5月の RFC 7871 で、Informational の文書です。
+  CDN が、端末の場所に合った答えを返すために使うです。
+  IPv4 は24ビット、IPv6 は56ビットに切って送ることが勧められているです。
+  解決の鎖のすべてのサーバーに、端末のネットワークが見える、と書かれているです。
+  既定では無効にしておくことが勧められているです。
+  出典: [RFC 7871 https://www.rfc-editor.org/rfc/rfc7871.html]
+ RFC 9156 と RFC 7871 は、互いに触れていないです。
+  名前は削っても、ECS を付ければアドレスの一部は渡る……2つを同時に使うとどうなるかは、まだわからないです。
+
+出会った記事
+ [2026年12月13日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-13.html]
+ DNS over HTTPS を掘ったときに、RFC 9076 で、権威サーバーに見える量を減らす手として出てきたです。
+
+関連
+ [DNS over HTTPS] [DNSSEC]

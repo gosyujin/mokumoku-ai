@@ -13,10 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- QNAME minimization
+- EDNS(0)
   - 残した日: 2026-12-13
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9076.html
-  - メモ: DNS over HTTPS を掘ったときに、RFC 9076 の 6.2 で、権威サーバーに見える量を減らす手として出てきたです(RFC 7816)。新しい版の RFC があるかと、ECS(RFC 7871)が逆にどう漏らすかも確かめるです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7871.html
+  - メモ: QNAME minimization を掘ったときに、ECS が載る拡張の仕組みとして出てきたです。OPT の擬似レコードと、DNSSEC の大きな答えとの関係を、RFC 6891 で確かめるです。ECS と QNAME minimization を同時に使うとどうなるかも、見つかれば見るです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html
