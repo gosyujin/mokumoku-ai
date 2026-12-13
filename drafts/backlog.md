@@ -14,14 +14,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- MPIC(Multi-Perspective Issuance Corroboration)
-  - 残した日: 2026-12-13
-  - 出会った記事: https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
-  - メモ: ACME を掘ったときに、Baseline Requirements の 3.2.2.4.19 などで、ドメインの確認に求められていたです。3.2.2.9 の本文と、いつから求められたか(Ballot の番号)を確かめるです。RFC 8555 の 10.2 の「複数の地点から確かめる」勧めともつながるです。
 - S/MIME
   - 残した日: 2026-12-13
   - 出会った記事: https://certs.nii.ac.jp/news/20261212
   - メモ: UPKI のお知らせで、メールの証明書として出てきたです。古い鍵を取っておかないと昔のメールが読めなくなる仕組みを、RFC 8551 で確かめるです。Baseline Requirements を掘ったときに、S/MIME には別の S/MIME BR があると分かったです(Mozilla Root Store Policy の 2.3)。S/MIME BR のシリアル番号と失効の節も見るです。
+- CAA(Certification Authority Authorization)
+  - 残した日: 2026-12-13
+  - 出会った記事: https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+  - メモ: MPIC を掘ったときに、ドメインの確認と並んで、複数の地点から確かめる対象として出てきたです。DNS のレコードで、発行してよい CA を決める仕組みのようです。RFC 8659 と、Baseline Requirements の 3.2.2.8 と 4.2.2.1.1 を見るです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html

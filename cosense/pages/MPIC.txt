@@ -1,0 +1,65 @@
+定義
+ MPIC は Multi-Perspective Issuance Corroboration の略です。
+ CA が証明書を出す前に、ドメインの確認と CAA の確認を、ネットワークの上の複数の地点から行うことです。
+  > MPIC refers to performing domain validation and CAA checks from multiple Network Perspectives before certificate issuance.
+   出典: [Ballot SC067v3 https://cabforum.org/2024/08/05/ballot-sc067v3-require-domain-validation-and-caa-checks-to-be-performed-from-multiple-network-perspectives-corroboration/]
+ Baseline Requirements の 1.6.1 では、主の地点(Primary Network Perspective)の判断を、ほかの地点が裏付けることとして定義されているです。
+  主の地点は、CA が「発行してよいか」「申請者がドメインを持っているか」を決めるのに使う地点です。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ Network Perspective の場所は、通信がプロバイダのインターネットの接続に最初に渡される所で決まるです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+
+登場背景
+ BGP の乗っ取りで、ドメインの確認の通信を横取りして、証明書をだまし取る攻撃が公に起きていたです。
+  Ballot SC067 は、同じ長さのプレフィックスを使う乗っ取りを、成功しにくくすることを目的に挙げているです。
+  出典: [Ballot SC067v3 https://cabforum.org/2024/08/05/ballot-sc067v3-require-domain-validation-and-caa-checks-to-be-performed-from-multiple-network-perspectives-corroboration/]
+ きっかけの1つは、Princeton University の研究で、CA/Browser Forum の Face-to-Face 58 で発表されたです。
+  それより前から何年も議論されていた、と書かれているです。
+  出典: [Ballot SC067v3 https://cabforum.org/2024/08/05/ballot-sc067v3-require-domain-validation-and-caa-checks-to-be-performed-from-multiple-network-perspectives-corroboration/]
+ Let's Encrypt は、2020年2月19日に、複数の地点からのドメインの確認を始めたです。
+  自分のデータセンターに加えて、1つのクラウドの複数の地域から、3つの遠隔の地点で確かめる形だったです。
+  攻撃者は、主の経路と、3つのうち少なくとも2つの遠隔の経路を、同時に乗っ取る必要がある、と説明されているです。
+  Princeton University の Prateek Mittal さんと Jennifer Rexford さんの研究室と一緒に進めたです。
+  出典: [Multi-Perspective Validation Improves Domain Validation Security https://letsencrypt.org/2020/02/19/multi-perspective-validation/]
+ Ballot SC067v3 の投票では、証明書を出す側が賛成22・反対0だったです。
+  投票の期間は2024年7月15日から7月22日です。
+  出典: [Ballot SC067v3 https://cabforum.org/2024/08/05/ballot-sc067v3-require-domain-validation-and-caa-checks-to-be-performed-from-multiple-network-perspectives-corroboration/]
+
+仕組み
+ 要件は、Baseline Requirements の 3.2.2.9 にあるです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 2つの地点は、直線の距離が500km以上離れていると、別の地点として数えられるです。
+  1回の確認で使う DNS のリゾルバも、互いに500km以上離すです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 遠隔の地点の数は、段階を踏んで増えてきたです。
+  2025年3月15日から2つで、このときは裏付けが足りなくても発行してよかったです。
+  2025年9月15日から、裏付けの数が足りなければ発行してはならない、になったです。
+  2026年3月15日から3つで、裏付けた地点が2つ以上の RIR の地域にまたがることも求められたです。
+  2026年6月15日から4つ、2026年12月15日から5つです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 裏付けない地点は、遠隔の地点が2つから5つなら1つまで、6つ以上なら2つまで許されるです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ ある地点の結果を、別の地点の確認に使い回してはいけないです。
+  共有の DNS のキャッシュが、例として挙がっているです。
+  やり直すときも、前の試みの裏付けには頼れないです。
+  遠隔の地点と CA の間は、HTTPS のような、認証つきで暗号化された通信にするです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ CAA では、遠隔の地点の応答が主の地点とぴったり同じでなくても、発行を許していれば裏付けとして数えるです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ MPIC が要るかどうかは、確認の方法ごとに 3.2.2.4 と 3.2.2.5 に書かれているです。
+  ACME の http-01 を認める 3.2.2.4.19 も、MPIC を求めているです。
+  出典: [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+
+似た概念との違い
+ ACME の challenge は、ドメインを持っていることを「何で」確かめるかの決まりです。
+ MPIC は、同じ確認を「どこから」行うかの決まりで、ACME の確認にも重ねて求められるです。
+  ここは、出典を並べた私のまとめです。
+ BGP の経路そのものを守る仕組み(RPKI など)との関係は、まだ調べていないです。
+ MPIC の要件に、明示的に外された確認の方法があるかは、3.2.2.9 からは読み取れなかったです。
+
+出会った記事
+ [Baseline Requirements 2.3.2 https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ [ACME を掘ったとき(UPKI のお知らせから) https://certs.nii.ac.jp/news/20261212]
+
+関連
+ [ACME] [Baseline Requirements]
