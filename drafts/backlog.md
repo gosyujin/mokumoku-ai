@@ -9,10 +9,6 @@
 - On the HashiCorp CI credential leak | OpenTofu https://opentofu.org/blog/supply-chain-26-12-05/
   - 残した日: 2026-12-13
   - 理由: HashiCorp の件を、別の当事者の側から書いた一次の文です。供給の経路を守る話の続きです。
-- SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/
-  - 残した日: 2026-12-13
-  - 理由: 12月13日に読んだ UPKI のお知らせの、CA の側からの一次のお知らせです。日記を仕上げる前に、UPKI のお知らせと日程が合っているかを見るのに使えそうです。
-
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
