@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:37:22.775Z",
+  "updatedAt": "2026-12-13T23:07:14.759Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,6 +26,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査",
+      "url": "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
+      "published": "2026-11-03T20:29:36.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T23:07:14.759Z",
       "offered": true
     },
     {
@@ -586,16 +596,6 @@
       "published": "2026-12-12T05:05:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T00:37:17.380Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新しい gTLD の .web ドメインについて | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
-      "published": "2026-12-12T02:58:31.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T00:07:15.844Z",
       "offered": true
     }
   ]

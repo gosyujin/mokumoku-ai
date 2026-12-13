@@ -108,22 +108,23 @@
     "hatebu": {
       "seen": [
         "https://togetter.com/li/2782845",
+        "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
         "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
         "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
         "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-        "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-        "https://note.com/clever_toucan166/n/nabf0bf954881",
         "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+        "https://note.com/clever_toucan166/n/nabf0bf954881",
         "https://blog.masahiko.info/entry/2026/11/23/113000",
+        "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
         "https://gihyo.jp/book/2026/978-4-297-16001-2",
         "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
         "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
         "https://posfie.com/@Elif87995911/p/2L8a7jS",
         "https://note.com/katobungen/n/nece0bd45bee5",
-        "https://togetter.com/li/2782731",
         "https://comemo.nikkei.com/n/ne8180f317e4a",
-        "https://forbesjapan.com/articles/detail/109690",
         "https://zenn.dev/layerx/articles/65b4828efcaee2",
+        "https://togetter.com/li/2782731",
+        "https://forbesjapan.com/articles/detail/109690",
         "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
         "https://togetter.com/li/2781629",
         "https://japan.cnet.com/article/35256282/",
@@ -134,9 +135,9 @@
         "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
         "https://www.cnn.co.jp/tech/35256274.html",
         "https://togetter.com/li/2782552",
+        "https://github.com/nyosegawa/irodori-cpu",
         "https://blog.magnolia.tech/entry/2026/12/13/113500",
         "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "https://github.com/nyosegawa/irodori-cpu",
         "https://togetter.com/li/2782695",
         "https://note.com/renovia/n/nee1cfee53f07",
         "https://goryugo.com/20261211/obsidian-linter/",
@@ -605,8 +606,7 @@
         "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
         "https://www.watch.impress.co.jp/docs/review/review/2162522.html",
         "https://posfie.com/@nirvana_oppai/p/3Ol2hHw",
-        "https://note.com/shibats/n/n9306b5ced394",
-        "https://www.yomiuri.co.jp/economy/20261208-GYT1T00006/"
+        "https://note.com/shibats/n/n9306b5ced394"
       ]
     }
   }
