@@ -1,0 +1,54 @@
+定義
+ NVD (National Vulnerability Database) は、米国政府が持つ、標準の形で書いた脆弱性管理のデータの置き場です。
+  脆弱性管理の自動化、セキュリティの測定、FISMA のようなコンプライアンスに使うため、と説明されているです。
+  出典: [national vulnerability database - CSRC Glossary https://csrc.nist.gov/glossary/term/national_vulnerability_database]
+ データは SCAP (Security Content Automation Protocol) の形で表されている、と NISTIR 7511 Rev. 4 の定義に書かれているです。
+  出典: [national vulnerability database - CSRC Glossary https://csrc.nist.gov/glossary/term/national_vulnerability_database]
+ 中身は、セキュリティのチェックリスト、ソフトウェアの欠陥、設定の誤り、製品名、影響の指標のデータベースです。
+  出典: [National Vulnerability Database (NVD) - NIST https://www.nist.gov/programs-projects/national-vulnerability-database-nvd]
+ 運営しているのは、NIST の Information Technology Laboratory の Computer Security Division です。
+  出典: [National Vulnerability Database (NVD) - NIST https://www.nist.gov/programs-projects/national-vulnerability-database-nvd]
+
+CVE との関係
+ NVD は、CVE Program の情報を下流で受け取って使う側として、CWE の FAQ に書かれているです。
+  NVD は CVE の記録に、自分で CWE (CWE-1003 のビュー) を付け、CVSS と CPE の情報も足してきたです。
+  その CWE の対応づけは、CWE の側ではなく、NVD が足したデータです。
+  出典: [CWE - Frequently Asked Questions https://cwe.mitre.org/about/faq.html]
+ CVE が番号と記録を決め、NVD がそこに重さや対象の製品を足す……という分担だと読めたです。
+  これは私のまとめです。
+
+enrichment と積み残し
+ NIST は、CVE に深刻度のスコアや製品の一覧を足すことを、enrichment と呼んでいるです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ 2024年のはじめから、enrichment されない CVE の積み残しが大きくなったです。
+  CVE の登録は、2020年から2025年で263%増えたです。
+  2026年の最初の3か月の登録は、2025年の同じ時期より3分の1近く多かったです。
+  2025年に enrichment した CVE は42,000件近くで、それまでのどの年より45%多かったですが、追いつかなかったです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+
+2026年4月15日からの優先づけ
+ NIST は、2026年4月15日から、enrichment する CVE に優先の順を付けたです。
+  優先されるのは、CISA の KEV に載った CVE、連邦政府で使うソフトウェアの CVE、EO 14028 の重要なソフトウェアの CVE です。
+  KEV に載った CVE は、受け取ってから1営業日のうちの enrichment を目標にしているです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ ほかの CVE も NVD には入るですが、「Lowest Priority - not scheduled for immediate enrichment」の印が付くです。
+  利用者がメールで頼めば、余力に応じて enrichment する、と書かれているです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ NVD の公開日が2026年3月1日より前の積み残しは、「Not Scheduled」に移ったです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ CNA がすでに深刻度のスコアを付けているときは、NIST は自分のスコアを決まって足すことはしなくなったです。
+  変更された CVE も、enrichment のデータに大きく効く変更のときだけ、分析し直すことになったです。
+  出典: [NIST Updates NVD Operations to Address Record CVE Growth https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ CVSS や CPE を NVD に頼って脆弱性の重さを並べていると、多くの CVE で、その値が来なくなる……ということだと思うです。
+  これは私の推測です。
+
+わからないこと
+ NVD がいつ始まったか、前身があったかは、一次の出典で確かめられなかったです。
+  nvd.nist.gov のページは、取得しても本文が取れなかったです。
+ enrichment の中身が CVSS・CWE・CPE のどれを指すかは、2026年4月の発表には名前が無かったので、わからないです。
+
+出会った記事
+ [CWE - Frequently Asked Questions https://cwe.mitre.org/about/faq.html]
+
+関連
+ [CWE] [KEV] [SSVC] [OSV]
