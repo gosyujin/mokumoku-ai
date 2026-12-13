@@ -18,7 +18,8 @@
   POST では、問い合わせをそのまま本文に入れるです。
   GET のほうが HTTP のキャッシュに載りやすく、POST の答えはふつうキャッシュされないです。
   出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
- 問い合わせ先は、URI Template(例: https://dnsserver.example.net/dns-query{?dns})で、前もって設定しておくです。
+ 問い合わせ先は、URI Template の形で、前もって設定しておくです。
+  RFC 8484 の例は、dns-query というパスに、dns という変数を付けた形です。
   設定の外で見つけた URI を使ってはならない、と書かれているです。
   出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
  同じ問い合わせをキャッシュでまとめられるように、DNS の ID は 0 にすることが勧められているです(SHOULD)。
