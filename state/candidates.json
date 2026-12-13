@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:37:17.842Z",
+  "updatedAt": "2026-12-13T14:07:17.095Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "published": "2026-12-13T12:50:32.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T14:07:17.095Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
       "published": "2026-12-12T07:30:37.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-12T22:07:16.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
-      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
-      "published": "2026-12-12T08:10:48.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-12T22:07:16.797Z",
       "offered": true
     }
