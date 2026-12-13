@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:37:15.622Z",
+  "updatedAt": "2026-12-13T06:07:16.760Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "結婚式の二次会のゲームでiPadが当選、知らない女性が突然近づいてきて「自分の景品と交換してほしい」と依頼、周りからも「交換したれや！」の声…なぜ交換？理解できない",
+      "url": "https://togetter.com/li/2782542",
+      "published": "2026-12-13T01:01:21.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-13T06:07:16.760Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI 時代の「暗号化」の危機と、急がれる PQC 移行 | blog.jxck.io",
+      "url": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
+      "published": "2026-12-11T01:25:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T06:07:16.760Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-11T00:02:46.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-12T07:07:15.387Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "モダンなターミナル「Rex」を使ってみた | noguchy.me",
-      "url": "https://noguchy.me/posts/rex-terminal-with-claude-code/",
-      "published": "2026-12-06T10:25:39.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T06:37:15.642Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "published": "2026-12-11T23:28:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T06:07:16.029Z",
       "offered": true
     }
   ]
