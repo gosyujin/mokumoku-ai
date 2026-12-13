@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:07:14.759Z",
+  "updatedAt": "2026-12-13T23:37:17.768Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+      "published": "2026-12-13T22:31:50.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-13T23:37:17.768Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った - Qiita",
+      "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+      "published": "2026-12-13T15:09:04.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T23:37:17.768Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "published": "2026-12-11T13:43:50.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-13T00:37:17.380Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html",
-      "published": "2026-12-12T15:19:54.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T00:37:17.380Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全員がプロダクトエンジニア。でも割合は人それぞれかなぁ - Mitsuyuki.Shiiba",
-      "url": "https://bufferings.hatenablog.com/entry/2026/12/12/120534",
-      "published": "2026-12-12T05:05:16.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-13T00:37:17.380Z",
       "offered": true
     }
