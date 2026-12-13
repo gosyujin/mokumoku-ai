@@ -13,10 +13,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNS over HTTPS(DoH)
+- QNAME minimization
   - 残した日: 2026-12-13
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc4033.html
-  - メモ: DNSSEC を掘ったときに、DNSSEC は中身を隠さない、と分かったです。DNS の通信を暗号化する側の仕組みとして、RFC 8484 と DNS over TLS(RFC 7858)を見て、DNSSEC との守る相手の違いを確かめるです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9076.html
+  - メモ: DNS over HTTPS を掘ったときに、RFC 9076 の 6.2 で、権威サーバーに見える量を減らす手として出てきたです(RFC 7816)。新しい版の RFC があるかと、ECS(RFC 7871)が逆にどう漏らすかも確かめるです。
 - NVD(National Vulnerability Database)
   - 残した日: 2026-12-11
   - 出会った記事: https://cwe.mitre.org/about/faq.html

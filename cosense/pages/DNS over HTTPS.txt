@@ -1,0 +1,78 @@
+定義
+ DNS over HTTPS(DoH)は、DNS の問い合わせと答えを、HTTPS の上でやり取りする手順です。
+  2018年10月の RFC 8484 で決められた、Standards Track の文書です。
+  書いたのは、ICANN の Paul Hoffman さんと、Mozilla の Patrick McManus さんです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ > This document defines a protocol for sending DNS queries and getting DNS responses over HTTPS.
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ 1つの問い合わせと答えの組が、1回の HTTP のやり取りに対応するです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+
+仕組み
+ 中身は、ふつうの DNS の電文の形のまま、application/dns-message という型で運ぶです。
+  電文は65535バイトまでです。
+  DNS over TLS と違い、先頭に長さの2バイトを付けないです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ サーバーは、GET と POST の両方を実装しなければならないです。
+  GET では、問い合わせを base64url にして、dns という変数に入れるです。
+  POST では、問い合わせをそのまま本文に入れるです。
+  GET のほうが HTTP のキャッシュに載りやすく、POST の答えはふつうキャッシュされないです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ 問い合わせ先は、URI Template(例: https://dnsserver.example.net/dns-query{?dns})で、前もって設定しておくです。
+  設定の外で見つけた URI を使ってはならない、と書かれているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ 同じ問い合わせをキャッシュでまとめられるように、DNS の ID は 0 にすることが勧められているです(SHOULD)。
+  HTTP のキャッシュの寿命は、答えの中のいちばん短い TTL を超えてはならないです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ HTTP/2 が、勧められる最低の版です。
+  古い版でも動くが、とても遅くなりうる、と書かれているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+
+守るものと守らないもの
+ DoH は、通り道での盗み見と、偽のサーバーへのすり替えを防ぐです。
+  443番のポートを使い、ほかの HTTPS の通信に混ざるので、通り道での妨害や通信の分析もしにくくなる、と書かれているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ DoH は、問い合わせを受けるサーバー自身からは、何も隠さないです。
+  IP アドレス、TLS のセッションの再開、HTTP の cookie、ヘッダーの癖から、問い合わせを結び付けられうる、と書かれているです。
+  cookie は、要る理由が無ければ受け取るべきでない(SHOULD NOT)、とされているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ RFC 9076 は、暗号化しても、リゾルバーが持つデータは減らない、と書いているです。
+  通り道から見える量は減るですが、見えるものはリゾルバーの運営者に集まる……と読めたです。
+  ここは、出典を読んだ私のまとめです。
+  出典: [RFC 9076 https://www.rfc-editor.org/rfc/rfc9076.html]
+ RFC 9076 は、アプリが OS のリゾルバーを通らずに、決まったリゾルバーを既定で使う流れにも触れているです。
+  利用者に分かるように知らせること、いつでも OS のリゾルバーを使える選択肢を持つことを、利用者に要る機能として挙げているです。
+  出典: [RFC 9076 https://www.rfc-editor.org/rfc/rfc9076.html]
+
+似た概念との違い
+ DNSSEC は、答えの出どころと改ざんの無さを確かめるもので、中身は隠さないです。
+  DoH は、通り道を暗号化するもので、答えそのものが正しいかは保証しないです。
+  RFC 8484 は、HTTPS は DNSSEC のような答えの完全性を与えない、と書いているです。
+  2つは、別の問題を解く、独立して両立する手順だ、とされているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ DoH の利用者は、自分で DNSSEC を検証するか、DoH のサーバーの検証を信じて AD ビットを見るか、のどちらかです。
+  DNSSEC が無ければ、DoH のサーバーは正しくない答えを返せる、と書かれているです。
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ DNS over TLS(DoT)は、2016年5月の RFC 7858 で決められた、TCP の853番で TLS をかける手順です。
+  主な対象は、端末の stub リゾルバーから再帰リゾルバーまでの間です。
+  RFC 7858 も、DNSSEC とは別の問題を解く、両立する手順だ、と書いているです。
+  出典: [RFC 7858 https://www.rfc-editor.org/rfc/rfc7858.html]
+ DoT には、2018年3月の RFC 8310 で、Strict と Opportunistic の2つの使い方が決められたです。
+  Strict は、認証できるサーバーが無ければ、名前の解決をしないです。
+  Opportunistic は、暗号化や認証ができなくても、解決を続けるです。
+  出典: [RFC 8310 https://www.rfc-editor.org/rfc/rfc8310.html]
+ DoT は専用の853番なので、ポートで見分けて止められるです(RFC 9076 にも、853番を止める話があるです)。
+  DoH は443番でほかの HTTPS に混ざるので、見分けにくいです。
+  出典: [RFC 9076 https://www.rfc-editor.org/rfc/rfc9076.html]
+  出典: [RFC 8484 https://www.rfc-editor.org/rfc/rfc8484.html]
+ DNS over QUIC(DoQ)は、2022年5月の RFC 9250 で決められた、UDP の853番で QUIC を使う手順です。
+  stub から再帰リゾルバー、再帰リゾルバーから権威サーバー、ゾーン転送の3つを対象にしているです。
+  出典: [RFC 9250 https://www.rfc-editor.org/rfc/rfc9250.html]
+ ブラウザが DoH を既定で有効にした経緯は、一次の出典を当たっていないので、わからないです。
+
+出会った記事
+ [2026年12月13日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-13.html]
+ DNSSEC を掘ったときに、DNSSEC は中身を隠さない、と分かって、通信を暗号化する側として残した語です。
+
+関連
+ [DNSSEC] [CAA]
