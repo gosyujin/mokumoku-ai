@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:37:19.547Z",
+  "updatedAt": "2026-12-13T07:07:17.531Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "データセンターの存在を感じに行く - 層の狭間で",
+      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/13/100000",
+      "published": "2026-12-13T01:36:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T07:07:17.531Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
       "published": "2026-12-12T05:47:00.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-12T07:07:15.387Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いま、あえて手でコードを書いてみる",
-      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "published": "2026-12-11T00:02:46.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-12T07:07:15.387Z",
       "offered": true
     }

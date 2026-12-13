@@ -45,6 +45,7 @@ defend forward
 dependency-cruiser
 direct rationale
 DISM
+DNSSEC
 eBPF
 Ed25519
 eKYC
