@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:07:15.373Z",
+  "updatedAt": "2026-12-13T10:37:19.123Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
+      "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+      "published": "2026-12-13T01:28:06.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-13T10:37:19.123Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "年の瀬に振り返るインターネットにおけるいくつかの死 - YAMDAS現更新履歴",
+      "url": "https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet",
+      "published": "2026-12-07T04:39:26.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-13T10:37:19.123Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PQC Beta Program",
+      "url": "https://www.yubico.com/pqc-beta-program/",
+      "published": "2026-12-03T06:47:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T10:37:19.123Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか - Qiita",
+      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
+      "published": "2026-12-13T07:12:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-13T10:37:19.123Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【重要】不正アクセス検知に伴う予防的措置としての会員向けサービスの一時利用停止について",
       "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global",
       "published": "2026-12-12T23:16:09.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-13T10:07:15.373Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +68,7 @@
       "published": "2026-11-23T14:24:26.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T10:07:15.373Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -38,7 +78,7 @@
       "published": "2026-12-12T23:58:58.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T10:07:15.373Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,46 +598,6 @@
       "published": "2026-12-12T03:58:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-12T10:37:23.176Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "I turned old phones into a distributed NAS and gained 2TB of local storage",
-      "url": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
-      "published": "2026-12-12T04:48:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T10:07:10.812Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
-      "published": "2026-12-12T01:29:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T09:37:16.263Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90512",
-      "published": "2026-12-12T04:13:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T09:37:16.263Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "6 Windows settings that make your Wi-Fi drop out for no obvious reason",
-      "url": "https://www.makeuseof.com/windows-settings-causing-wifi-disconnections/",
-      "published": "2026-12-11T02:00:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-12T09:37:16.263Z",
       "offered": true
     }
   ]
