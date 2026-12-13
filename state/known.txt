@@ -95,6 +95,7 @@ ML-DSA
 ML-KEM
 Module-LWE
 Module-SIS
+MPIC
 multi-assurance evaluation
 mutation testing
 NIAP

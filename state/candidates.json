@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:37:17.314Z",
+  "updatedAt": "2026-12-13T02:07:19.696Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ダムフォン「INFOBAR ZERO」の予約が好調 誰が何を目的に買うのか？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html",
+      "published": "2026-12-12T04:25:21.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-13T02:07:19.696Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -588,16 +598,6 @@
       "published": "2026-12-11T07:39:28.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-12T03:37:16.138Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
-      "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
-      "published": "2026-12-11T23:16:52.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T02:37:16.550Z",
       "offered": true
     }
   ]
