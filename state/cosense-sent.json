@@ -173,6 +173,7 @@
     "CAPEC.txt": "3251db16215ef172ed84f78c821efe7ae81842ef0654d35cd7cfbb16206037f0",
     "Baseline Requirements.txt": "ea882f20f4b446c9ccd3d1167a826f0e42adef4a7581d050ce00ef5486b35b01",
     "ACME.txt": "639636f09fe57c99c0f886bf4bf6929aad1d8bee286a309c5b0cf78059c54f5a",
-    "MPIC.txt": "81465350512083a26fb31d1d2c8fd7f0c2fbad9b8671cb8b6ca203be43962994"
+    "MPIC.txt": "81465350512083a26fb31d1d2c8fd7f0c2fbad9b8671cb8b6ca203be43962994",
+    "SMIME.txt": "dae7384eb0e2106ee1cf31a85f402fbaa4606dc45fc700bec32d9cb54af6cee2"
   }
 }

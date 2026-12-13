@@ -1,0 +1,80 @@
+定義
+ S/MIME は、MIME のデータに署名と暗号化をかけて、安全に送り受けするための決まりです。
+  > This document defines Secure/Multipurpose Internet Mail Extensions (S/MIME) version 4.0.
+   出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+  今の版は 4.0 で、2019年4月の RFC 8551 が決めているです。
+   出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ 署名は、送り手の確かめ、中身が変わっていないこと、送ったことを否認できないこと、を与えるです。
+  暗号化は中身を秘密にし、圧縮もかけられるです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ メールのための仕組みですが、HTTP や SIP のような、MIME を運べるほかの経路でも使えるです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ ページ名は「/」がファイル名に使えないので、SMIME にしたです。
+
+仕組み
+ S/MIME は、PKCS #7 から来た CMS(Cryptographic Message Syntax)の形で、署名や暗号化をした本文を包むです。
+  包んだものは application/pkcs7-mime のメディアタイプで運ぶです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ 署名は SignedData、暗号化は EnvelopedData の形を使うです。
+  EnvelopedData では、本文を暗号化した鍵を、受け手ごとに暗号化して添えるです。
+  4.0 では、暗号化と改ざんの検出を一緒にする AuthEnvelopedData が足されたです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ 4.0 で必須の本文の暗号は、AES-128 GCM と AES-256 GCM です。
+  EdDSA と ChaCha20-Poly1305 が足され、SHA-1 や tripleDES は古いものの扱いになったです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+ 証明書の扱いは、同じ2019年4月の RFC 8550 が決めているです。
+  digitalSignature だけの鍵用途の証明書は、署名には使えるが、暗号化には使えない、と書かれているです(4.4.4)。
+  受け手の側は、CRL で失効を確かめられなければならないです(4.1)。
+  出典: [RFC 8550 https://www.rfc-editor.org/rfc/rfc8550.html]
+
+版の歩み
+ S/MIME v2 は RFC 2311 から 2315 で、いまは Historic の扱いです。
+  v3、v3.1、v3.2 と続き、v3.2 の RFC 5751 を、4.0 の RFC 8551 が置き換えたです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+
+S/MIME BR
+ 公開の場で信頼される S/MIME 証明書には、CA/Browser Forum の S/MIME Baseline Requirements があるです。
+  読んだ版は 1.0.17 で、日付は2026年11月20日です。
+  最初の版 1.0.0 は、2023年9月1日から実施されたです。
+  出典: [S/MIME Baseline Requirements https://cabforum.org/working-groups/smime/requirements/]
+ 対象は、拡張鍵用途に id-kp-emailProtection があり、subjectAltName にメールアドレスがある証明書です。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+ 証明書の種類は、主体の書き方で Mailbox、Organization、Sponsor、Individual の4つに分かれるです。
+  それぞれに Legacy、Multipurpose、Strict の3つの世代があるです。
+  Legacy での発行は、2025年7月15日からできなくなったです。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+ シリアル番号の要件は、TLS の Baseline Requirements と同じです。
+  連番でなく、0より大きく、CSPRNG の出力を64ビット以上入れる、と 7.1 に書かれているです。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+ 失効の期限は 4.9.1.1 にあり、「この要件に沿って発行されていなかった」は11番です。
+  24時間以内が SHOULD、5日以内が SHALL です。
+  TLS の Baseline Requirements では、同じ理由は12番だったです。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+ CA が、利用者の代わりに秘密鍵を作ってもよい、と 6.1.1.3 に書かれているです。
+  CA が利用者の秘密鍵を預かってもよい、と 4.12.1 に書かれているです。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+ 鍵用途は、署名だけ、鍵の受け渡しだけ、両方、の3通りの組み方が決められているです。
+  RSA の鍵の受け渡しは keyEncipherment、楕円曲線の鍵では keyAgreement の印を使うです。
+  出典: [SBR.md https://raw.githubusercontent.com/cabforum/smime/main/SBR.md]
+
+古い鍵を取っておくこと
+ 失効のあとも古い秘密鍵を取っておくのは、前に受け取った暗号化メールを開くためだ、と読めたです。
+  EnvelopedData では、本文の鍵が受け手の公開鍵で暗号化されているので、開くには対になる秘密鍵が要るです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+  失効は「この証明書を信頼しないで」という知らせで、手元の鍵を消すものではない……と考えたです。
+   ここは、出典を並べた私のまとめです。
+ RFC 8551 と RFC 8550 には、古い秘密鍵を取っておけ、とはっきり書いた所は見つからなかったです。
+  RFC 8550 にあるのは、相手の証明書や CRL を、あとで確かめるために取っておく話です。
+  出典: [RFC 8550 https://www.rfc-editor.org/rfc/rfc8550.html]
+
+似た概念との違い
+ Authenticode は、プログラムのファイルに署名する Microsoft の技術で、S/MIME はメールの本文に署名と暗号化をかけるです。
+  どちらも、CA が身元を確かめた X.509 証明書に頼るところは同じだ、と読めたです。
+  ここは私のまとめです。
+ OpenPGP との違いは、まだ調べていないので、わからないです。
+
+出会った記事
+ [【重要】証明書の失効と再発行のお願い(シリアル番号生成の不備について) https://certs.nii.ac.jp/news/20261212]
+
+関連
+ [Baseline Requirements] [Authenticode]

@@ -14,10 +14,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- S/MIME
-  - 残した日: 2026-12-13
-  - 出会った記事: https://certs.nii.ac.jp/news/20261212
-  - メモ: UPKI のお知らせで、メールの証明書として出てきたです。古い鍵を取っておかないと昔のメールが読めなくなる仕組みを、RFC 8551 で確かめるです。Baseline Requirements を掘ったときに、S/MIME には別の S/MIME BR があると分かったです(Mozilla Root Store Policy の 2.3)。S/MIME BR のシリアル番号と失効の節も見るです。
 - CAA(Certification Authority Authorization)
   - 残した日: 2026-12-13
   - 出会った記事: https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
@@ -138,3 +134,7 @@
   - 残した日: 2026-12-12
   - 出会った記事: https://capec.mitre.org/data/definitions/253.html
   - メモ: CAPEC を掘ったときに、CAPEC-253 の対応先として「WASC 05 Remote File Inclusion」が出てきたです。WASC が何の団体で、分類がいまも保たれているかを確かめるです。
+- CMS(Cryptographic Message Syntax)
+  - 残した日: 2026-12-13
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8551.html
+  - メモ: S/MIME を掘ったときに、署名や暗号化をした本文を包む形として出てきたです。PKCS #7 から来たもので、SignedData と EnvelopedData の作りを RFC 5652 で確かめるです。Authenticode の署名も PKCS #7 の形かを見るです。
