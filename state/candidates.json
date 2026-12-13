@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:07:15.844Z",
+  "updatedAt": "2026-12-13T00:37:17.380Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Binary Ninja - Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "published": "2026-12-11T13:43:50.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-13T00:37:17.380Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html",
+      "published": "2026-12-12T15:19:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-13T00:37:17.380Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全員がプロダクトエンジニア。でも割合は人それぞれかなぁ - Mitsuyuki.Shiiba",
+      "url": "https://bufferings.hatenablog.com/entry/2026/12/12/120534",
+      "published": "2026-12-12T05:05:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-13T00:37:17.380Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "新しい gTLD の .web ドメインについて | blog.jxck.io",
       "url": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
       "published": "2026-12-12T02:58:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T00:07:15.844Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +58,7 @@
       "published": "2026-12-12T03:12:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T00:07:15.844Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -568,36 +598,6 @@
       "published": "2026-12-11T21:19:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-12T01:37:17.257Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
-      "url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
-      "published": "2026-12-11T14:51:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-12T01:37:17.257Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/",
-      "published": "2026-12-11T23:28:07.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-12T00:37:22.287Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
-      "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
-      "published": "2026-12-11T09:44:18.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-11T23:37:17.630Z",
       "offered": true
     }
   ]
