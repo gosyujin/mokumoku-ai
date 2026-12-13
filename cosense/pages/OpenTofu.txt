@@ -1,0 +1,69 @@
+定義
+ OpenTofu は、クラウドとオンプレミスの資源を、コードで定義するための道具です。
+  いわゆる infrastructure as code の道具だ、と公式の文書に書かれているです。
+  出典: [OpenTofu の文書 https://opentofu.org/docs/intro/]
+ Linux Foundation は、OpenTofu を、MPLv2 のころの Terraform を継ぐオープンソースの後継として発表したです。
+  > OpenTofu is an open source successor to the MPLv2-licensed Terraform
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-opentofu]
+ 運営は「OpenTofu a Series of LF Projects, LLC」という名義で、Linux Foundation の枠組みの中にあるです。
+  出典: [OpenTofu の FAQ https://opentofu.org/faq/]
+
+登場背景
+ HashiCorp は、2023年8月10日に、製品のライセンスを MPL 2.0 から BSL(BUSL) v1.1 に変えると発表したです。
+  変わるのは、これから出る版だけです。
+  API や SDK、ほとんどのライブラリは、MPL 2.0 のままだと書かれているです。
+  出典: [HashiCorp の発表 https://www.hashicorp.com/en/blog/hashicorp-adopts-business-source-license]
+ これを受けて、Gruntwork、Spacelift、Harness、Env0、Scalr などが、Terraform を fork したです。
+  FAQ は、BUSL の条件があいまいで、自分の使い方が許されるのか分かりにくい、と理由を書いているです。
+  出典: [OpenTofu の FAQ https://opentofu.org/faq/]
+ 2023年8月25日に、OpenTofu は Terraform の fork を作ったと発表したです。
+  先に manifesto を出し、ライセンスを戻すよう求め、戻らなければ fork する……という2段の構えだったです。
+  出典: [OpenTofu のブログ https://opentofu.org/blog/opentofu-announces-fork-of-terraform/]
+ 2023年9月20日に、Linux Foundation のプロジェクトとして発表されたです。
+  それまでの名前は OpenTF だったです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-opentofu]
+ 2024年1月10日に、OpenTofu 1.6 で一般提供になったです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/opentofu-announces-general-availability]
+ どの版の Terraform から分かれたかは、取得したページにはっきり書かれていなかったです。
+  FAQ には、Terraform 1.5.x までで作られた state のファイルなら使える、と書かれているです。
+  出典: [OpenTofu の FAQ https://opentofu.org/faq/]
+
+仕組み
+ OpenTofu は、自分ではプロバイダーを出さず、今の Terraform のプロバイダーを使うです。
+  出典: [OpenTofu の FAQ https://opentofu.org/faq/]
+ プロバイダーの住所の hostname を省くと、registry.opentofu.org が使われるです。
+  hashicorp/aws と書けば、registry.opentofu.org/hashicorp/aws の意味になるです。
+  出典: [Provider Registry Protocol https://opentofu.org/docs/internals/provider-registry-protocol/]
+ レジストリの返す情報には、SHA256 のチェックサムの文書と、その文書への GPG の署名の URL が入るです。
+  署名は、返された signing_keys にある鍵のものでなければならない、と書かれているです。
+  出典: [Provider Registry Protocol https://opentofu.org/docs/internals/provider-registry-protocol/]
+ OpenTofu Registry の中身は GitHub のリポジトリで持ち、プロバイダーの追加は issue のフォームから申し込むです。
+  pull request で直接足さないように、と書かれているです。
+  出典: [opentofu/registry https://github.com/opentofu/registry]
+ 1.6 のときのレジストリは、コミュニティの RFC から作り直したもので、10倍速く、10倍安く動かせる、と発表されたです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/opentofu-announces-general-availability]
+ hashicorp の名前空間のプロバイダーは、OpenTofu が持つミラーを通して、OpenTofu Registry に出しているです。
+  そのプロバイダーは、GitHub のリリースには別に置かれていない、と書かれているです。
+  出典: [On the HashiCorp CI credential leak https://opentofu.org/blog/supply-chain-26-12-05/]
+ 2026年12月の HashiCorp の件では、ミラーの更新を止め、ミラーから引き継いだ actions を外したです。
+  出典: [On the HashiCorp CI credential leak https://opentofu.org/blog/supply-chain-26-12-05/]
+ ミラーの側で、OpenTofu の鍵で署名し直しているのかは……わからないです。
+
+似た概念との違い
+ Terraform との違いの1つに、state と plan のファイルを暗号化する機能があるです。
+  手元に置くときも、backend に置くときも暗号化できるです。
+  方式は AES-GCM だけで、鍵は PBKDF2 や AWS KMS、GCP KMS、OpenBao などから取るです。
+  鍵を持って tofu を動かす人や、データの消失からは守らない、と書かれているです。
+  出典: [State and Plan Encryption https://opentofu.org/docs/language/state/encryption/]
+ この暗号化は、2016年から Terraform に入れようとしてきた人の RFC から始まった、と書かれているです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/opentofu-announces-general-availability]
+ HCP Terraform は、HashiCorp が app.terraform.io で動かす、Terraform をチームで使うためのサービスです。
+  2024年4月22日に、Terraform Cloud から HCP Terraform に名前が変わったです。
+  run を管理された環境で動かし、remote state を置き、VCS につなぎ、ポリシーで縛れるです。
+  出典: [HCP Terraform の文書 https://developer.hashicorp.com/terraform/cloud-docs]
+ OpenTofu は CLI の側の fork で、HCP Terraform のようなホストされたサービスとは、置き場所が違うものだと読めたです。
+  これは私の読みです。
+ OpenTofu が CNCF のプロジェクトになったかは、確かめられず、わからないです。
+
+出会った記事
+ [2026年12月14日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-14.html]

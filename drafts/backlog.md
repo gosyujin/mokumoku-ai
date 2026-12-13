@@ -17,11 +17,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- OpenTofu
-  - 残した日: 2026-12-14
-  - 出会った記事: https://opentofu.org/blog/supply-chain-26-12-05/
-  - メモ: HashiCorp の件を、自分のレジストリを持つ側から書いていたです。Terraform との間柄、OpenTofu Registry とプロバイダーのミラーの作りを確かめるです。HCP Terraform(以前の Terraform Cloud)が、自分で動かす Terraform と何が違うかも、一緒に見るです。
-
 - CNA(CVE Numbering Authority)
   - 残した日: 2026-12-13
   - 出会った記事: https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth
