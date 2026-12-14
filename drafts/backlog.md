@@ -29,14 +29,14 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- Package URL(purl)
-  - 残した日: 2026-12-14
-  - 出会った記事: https://github.com/package-url/purl-spec
-  - メモ: CSAF を掘ったときに、product_identification_helper に CPE と並んで入れられる名前として出てきたです。形は pkg:type/namespace/name@version?qualifiers#subpath で、ECMA-427 です。CPE との違いを比べた一次の文書と、vers(版の範囲の書き方)を当たるです。OSV が purl を使うかも確かめるです。
 - CVRF(Common Vulnerability Reporting Framework)
   - 残した日: 2026-12-14
   - 出会った記事: https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html
   - メモ: CSAF を掘ったときに、CSAF 2.0 が置き換えた XML の形(CVRF 1.2)として出てきたです。いつ、どこ(ICASI か)で作られたかは、取得したページに無かったです。
+- VERS(版の範囲の書き方)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://www.packageurl.org/docs/vers/introduction
+  - メモ: Package URL を掘ったときに、同じ人たちが作る版の範囲の書き方として出てきたです。TC54 で承認され、2026年12月の Ecma の総会の承認待ちと書かれていたです。構文と例は https://www.packageurl.org/docs/vers/specification にあるらしいです(まだ取得していないです)。OSV の ranges や CVE Record の versions との違いも見るです。
 - Bleichenbacher の攻撃
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html

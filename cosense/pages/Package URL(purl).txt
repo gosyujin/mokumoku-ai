@@ -1,0 +1,66 @@
+定義
+ ソフトウェアのパッケージを、どのエコシステムや配り方のものでも、1つの URL の形で指し示すための名前の付け方です。
+  形は pkg:type/namespace/name@version?qualifiers#subpath です。
+  出典: [package-url/purl-spec https://github.com/package-url/purl-spec]
+ scheme は、いつも pkg です。
+  type、name は必須で、namespace、version、qualifiers、subpath は省けるです。
+  type は maven、npm、nuget、gem、pypi のような、パッケージの種類やプロトコルです。
+  namespace は、Maven の groupid や GitHub のユーザーのような、type ごとの前置きです。
+  出典: [package-url/purl-spec https://github.com/package-url/purl-spec]
+ README の例は pkg:npm/%40angular/animation@12.3.1 です。
+  出典: [package-url/purl-spec https://github.com/package-url/purl-spec]
+ ECMA-427 は、全体の構文と、type を定める形だけを決め、maven や pypi のような個別の type は中に入れていないです。
+  出典: [ECMA-427 https://ecma-international.org/publications-and-standards/standards/ecma-427/]
+
+規格になるまで
+ ECMA-427 は、Ecma の TC54 が受け持つ「Package-URL (PURL) specification」です。
+  出典: [ECMA-427 https://ecma-international.org/publications-and-standards/standards/ecma-427/]
+ 1st edition は、2025年12月10日に Ecma の総会で承認されたです。
+  purl-spec の最初のリリース v1.0.0 は、2025年12月18日です。
+  出典: [PURL Introduction https://www.packageurl.org/docs/purl/introduction]
+ Ecma のページには「2nd edition, December 2026」と出ているです。
+  出典: [ECMA-427 https://ecma-international.org/publications-and-standards/standards/ecma-427/]
+  packageurl.org の説明では、2nd edition は2026年12月の総会の承認を待っている、と書かれているです。
+  出典: [PURL Introduction https://www.packageurl.org/docs/purl/introduction]
+  2つの書き方の、どちらが今の状態かは、わからないです。
+ ISO の規格にもなる途中で、DIS の番号は 27056 です。
+  出典: [ECMA-427 https://ecma-international.org/publications-and-standards/standards/ecma-427/]
+ 誰が、いつ考え始めたかは、取得した一次のページに書かれていなくて、わからないです。
+
+使われている所
+ README は、CycloneDX と SPDX、OSV、Sonatype OSS Index、VulnerableCode、Crates.io と Packagist を、使っている所として並べているです。
+  出典: [package-url/purl-spec https://github.com/package-url/purl-spec]
+ OSV の形では、affected[].package に、必須の ecosystem と name のほかに、省ける purl の欄があるです。
+  省けるけれど、入れることを勧める、と書かれているです。
+  この purl には、@version を付けないです。
+  出典: [OSV Schema https://ossf.github.io/osv-schema/]
+ CVE Record の形(5.2.0)にも、product の中に packageURL の欄があるです。
+  こちらも、版を含めてはいけない(MUST NOT)、と書かれているです。
+  出典: [CVE_Record_Format.json https://raw.githubusercontent.com/CVEProject/cve-schema/main/schema/CVE_Record_Format.json]
+ OSV も CVE Record も、purl では「どのパッケージか」だけを指し、影響のある版は別の欄で書く……という分け方になっているです。
+  ここは、2つの形を並べた私の読みです。
+
+vers(版の範囲)
+ 同じ Package-URL の人たちが、版の範囲を書くための VERS という書き方も作っているです。
+  VERS の version-scheme は、purl の type ごとに決められるです。
+  purl の qualifiers に vers という鍵を置いて、版の範囲を添えることもできるです。
+  出典: [VERS Introduction https://www.packageurl.org/docs/vers/introduction]
+ VERS の 1st Edition は、TC54 で承認され、2026年12月の Ecma の総会の承認を待っている、と書かれているです。
+  出典: [VERS Introduction https://www.packageurl.org/docs/vers/introduction]
+ VERS の構文と例は、取得したページに無く、まだわからないです。
+
+似た概念との違い
+ CPE は、製品の「種類」に、vendor や product の欄で名前を付ける NIST の仕組みです。
+  purl は、パッケージを配っている所(npm、pypi など)の名前の付け方に、そのまま乗っているです。
+  オープンソースのパッケージには purl、市販の製品や OS には CPE が合う……と読めるですが、これは私の読みです。
+  2つを比べた一次の文書は、まだ読めていないです。
+  CISA の2023年10月の資料は、検索の結果で比べていると出たですが、PDF の文字が取り出せず、中身はわからないです。
+   [Software Identification Ecosystem Option Analysis https://www.cisa.gov/sites/default/files/2023-10/Software-Identification-Ecosystem-Option-Analysis-508c.pdf]
+ CSAF の product_identification_helper には、CPE も purl も入れられるです。
+  出典: [CSAF 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+
+出会った記事
+ [package-url/purl-spec https://github.com/package-url/purl-spec]
+
+関連
+ [CPE(Common Platform Enumeration)] [CSAF(Common Security Advisory Framework)] [OSV] [CycloneDX] [SPDX]
