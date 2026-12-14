@@ -1,0 +1,77 @@
+定義
+ QROM は、量子の攻撃者が、ランダムオラクルに重ね合わせの入力で問い合わせられる、と考える安全性の証明の場です。
+  オラクルは |x⟩|y⟩ を |x⟩|y⊕O(x)⟩ に移す、と書かれているです。
+  正直な利用者は、これまでどおり古典のビット列でだけオラクルを使う、とされているです。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+ 名前の元は、Boneh さん、Dagdelen さん、Fischlin さん、Lehmann さん、Schaffner さん、Zhandry さんの論文です。
+  ASIACRYPT 2011 の41から69ページに載り、arXiv の v1 は2010年8月5日です。
+  出典: [arXiv 1008.0931 https://arxiv.org/abs/1008.0931]
+
+登場背景
+ ランダムオラクルは、最後には具体的なハッシュ関数に置き換えられるです。
+  ハッシュ関数はコードなので、量子の攻撃者は、それを量子の状態の上で動かせる、と論文は書いているです。
+  だから、古典の問い合わせで安全と示しても、量子の攻撃者への安全は保証されない、という理由です。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+ 同じ論文は、古典のランダムオラクルモデルでは安全で、量子の攻撃者には安全でない識別の方式を作って見せたです。
+  方式は、先にハッシュのほぼ衝突を約2^(ℓ/3)回の評価で探させる段を置いたものです。
+  古典では誕生日の限界で約2^(ℓ/2)回要るですが、量子の衝突探索なら約2^(ℓ/3)回で通れる……という分かれ目を使っているです。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+
+仕組み
+ 古典の証明でよく使う手が、QROM ではそのまま使えない、と論文の1節に並べられているです。
+  問い合わせが、指数個の状態の重ね合わせに隠れていて、取り出しにくいです。
+  攻撃者が、最初から全部の値について何かを知りうるので、あとから答えを差し替える(プログラムする)のが難しいです。
+  巻き戻しの証明は、ハッシュの値を変える必要があるですが、気づかれずに変えられないかもしれない、と書かれているです。
+  論文は、これらが越えられないとは言っていない、とも断っているです。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+ 論文の答えの1つは、history-free な帰着です。
+  前の問い合わせへの答えや、何回目かに関係なく、今の入力だけで答えを決める帰着のことです。
+  そういう帰着があり、量子からも安全な疑似ランダム関数があれば、QROM でも安全になる(定理4.2)、と書かれているです。
+  GPV の FDH 型の署名(格子の署名を含む)や、Katz-Wang の署名が、この形で示されたです。
+  Σ プロトコルからの Fiat-Shamir の署名は、そのときは未解決として残されたです。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+ Zhandry さんは、CRYPTO 2019 で、問い合わせを記録できないことを「recording barrier」と呼んだです。
+  それを越える道具として、compressed oracle を出したです。
+  ランダムオラクルを、その場で効率よく真似しながら、問い合わせの情報を残せる形です。
+  これで、Merkle-Damgård の量子の indifferentiability と、余分なハッシュの無い Fujisaki-Okamoto 変換の証明を示した、と書かれているです。
+  出典: [How to Record Quantum Queries, and Applications to Quantum Indifferentiability https://par.nsf.gov/biblio/10164789]
+ Don さん、Fehr さん、Majenz さん、Schaffner さんは、CRYPTO 2019 で、Fiat-Shamir 変換の QROM での安全を示したです。
+  QROM で Fiat-Shamir を破る量子の攻撃者から、元の Σ プロトコルを破る攻撃者を作れる、という一般の帰着です。
+  知識の証明の Σ プロトコルからの Fiat-Shamir の署名は、条件つきで QROM でも安全だ、と結論しているです。
+  それまでの文献の主張のいくつかが正しくない、とも書かれているです。
+  出典: [Security of the Fiat-Shamir Transformation in the Quantum Random-Oracle Model https://arxiv.org/abs/1902.07556]
+
+Dilithium(ML-DSA)との関わり
+ Dilithium の安全性は、MLWE、MSIS、SelfTargetMSIS の3つの問題に頼っている、と書かれているです。
+  SelfTargetMSIS は、古典では MSIS と同じ難しさですが、量子での難しさははっきりしない、とされているです。
+  Jackson さん、Miller さん、Wang さんの2023年12月の arXiv のプレプリントは、QROM で MLWE から SelfTargetMSIS への帰着を示したです。
+  その証明は、量子の reprogramming と巻き戻しを使い、MSIS から作ったハッシュ関数が collapsing だと示すことを含む、と書かれているです。
+  同じ安全の水準で、Kiltz さんたちの EUROCRYPT 2018 の証明より、公開鍵は約2.9倍、署名は約1.3倍大きくなる、と書かれているです。
+  このプレプリントが査読を経たかは、取得したページからはわからないです。
+  出典: [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model https://arxiv.org/abs/2312.16619]
+
+collapsing について
+ collapsing なハッシュ関数は、Unruh さんが Eurocrypt 2016 の論文で出した考え方として、検索の結果に出てきたです。
+  取得した著者のページの要旨で確かめられたのは、collapse-binding という束縛の定義が、巻き戻しの証明とよく合う、ということだけです。
+  ランダムオラクルで collapse-binding な約束を簡単に作れて、SHA-3 のようなハッシュで実現できそうだ、とも書かれているです。
+  出典: [Computationally binding quantum commitments https://kodu.ut.ee/~unruh/publications/collapse.html]
+ collapsing の定義そのものと、衝突困難性だけでは足りない理由は、本文を読めていないので、わからないです。
+
+似た概念との違い
+ 古典のランダムオラクルモデルとの違いは、攻撃者の問い合わせが重ね合わせでよい、という1点です。
+  その1点で、問い合わせを「見て」「覚えて」「差し替える」古典の手が、どれも素直には使えなくなる……と読めたです。
+  これは私の読みです。
+ 量子の攻撃者に、古典の問い合わせだけを許す場は、論文の分け方では QROM とは別の場です。
+  分離の例の方式は、その場でもハッシュを具体的にすると安全にできない、と書かれているです。
+  出典: [Random Oracles in a Quantum World https://ar5iv.arxiv.org/html/1008.0931]
+
+わからないこと
+ Kiltz さん、Lyubashevsky さん、Schaffner さんの EUROCRYPT 2018 の論文そのものは、読めていないです。
+ FIPS 204 が、QROM での安全をどう書いているかは、まだ確かめていないです。
+
+出会った記事
+ [Evaluating the security of CRYSTALS-Dilithium in the quantum random oracle model https://arxiv.org/abs/2312.16619]
+  12月4日に Module-SIS を掘ったとき、Dilithium の安全性の証明の場として出てきたです。
+
+関連
+ [ML-DSA] [Module-SIS] [Module-LWE] [Fiat-Shamir with Aborts] [SUF-CMA] [IND-CCA2]

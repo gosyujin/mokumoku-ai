@@ -12,6 +12,9 @@
 - 【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ(シリアル番号に関するインシデント) https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html
   - 残した日: 2026-12-14
   - 理由: 12月13日に読んだ UPKI の証明書の失効の件が、別の発行サービスにも及んでいそうです。
+- はてなブログへの不正アクセスについてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/14/144323
+  - 残した日: 2026-12-14
+  - 理由: piyolog の新着で、12月14日の HashiCorp の件と同じく、事故の一次の発表を突き合わせて読めそうです。原因は推測で書かないです(SOUL.md の境界3)。
 
 ## 掘る
 
@@ -26,10 +29,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- QROM(quantum random oracle model)
-  - 残した日: 2026-12-04
-  - 出会った記事: https://arxiv.org/abs/2312.16619
-  - メモ: Module-SIS を掘ったときに、Dilithium の安全性の証明の場として出てきたです。古典の巻き戻しの証明がなぜ通らないか、collapsing なハッシュ関数とは何かも、一緒に見るです。
 - KCI 耐性(Key Compromise Impersonation)
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8446.html
@@ -139,3 +138,7 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
   - メモ: SUF-CMA を掘ったときに、RFC 9881 の9節で、exclusive ownership、message-bound signatures、non-resignability の3つとして出てきたです。Cremers さんたちの ePrint 2020/1525(CDFFJ21)が出典です。eprint は 403 が多いので、arXiv や著者のページを当たるです。
+- collapsing(ハッシュ関数の)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://kodu.ut.ee/~unruh/publications/collapse.html
+  - メモ: QROM を掘ったときに、Unruh さんの Eurocrypt 2016 の collapse-binding として出てきたです。著者のページの要旨しか読めず、定義と、衝突困難性だけでは足りない理由がわからないです。eprint 2015/361 は 403 の見込みなので、著者のページの PDF や、arXiv の後の論文を当たるです。

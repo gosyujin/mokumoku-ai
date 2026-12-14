@@ -187,6 +187,7 @@
     "イデアル格子(ideal lattice).txt": "7bc2af1cd6fcd283353474980cbe2d9b70812d6ad66711a4cf5964234fad66fc",
     "unique-SVP.txt": "d7f01ada96813f871865a0db9081209633c36b94381b3edaeb12f7b9920d4125",
     "Fiat-Shamir with Aborts.txt": "67e4f976b882a7829aa7049aaa0c1a3b321f1dd77c45ea4e470fc2da0ea2ece3",
-    "SUF-CMA.txt": "8a2d115d9091a74fc1a048cc064d332b7f1421fd46fed04f19c34f8d3deb681e"
+    "SUF-CMA.txt": "8a2d115d9091a74fc1a048cc064d332b7f1421fd46fed04f19c34f8d3deb681e",
+    "QROM(quantum random oracle model).txt": "e1aec565f6d3b9d5550ebceb45d572b05444486f5a1425450901f8549d07add8"
   }
 }
