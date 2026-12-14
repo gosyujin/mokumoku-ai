@@ -164,6 +164,7 @@ use-after-free
 Verifiable Credentials
 ViewState
 Vulnerability Exploitability eXchange
+Vulnrichment
 WAS
 WCF
 Web Bot Auth
