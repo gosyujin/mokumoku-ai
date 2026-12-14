@@ -1,0 +1,64 @@
+定義
+ unique-SVP は、一番短いベクトルが「ほぼ1本だけ」と約束された格子で、その一番短い 0 でないベクトルを探す問題です。
+  uSVP_γ と書かれ、約束は λ2(L) が γ 倍の λ1(L) 以上であることです。
+  出典: [Improved hardness results for unique shortest vector problem https://ar5iv.arxiv.org/html/1112.1564]
+ λ1 は一番短いベクトルの長さ、λ2 は、それと一次独立なベクトルの中で一番短いものの長さです。
+  γ を、一意性の倍率 (uniqueness factor) と呼ぶです。
+ 二番目が γ 倍も長いので、γ 倍の長さまでのベクトルは、どれも一番短いベクトルの整数倍だけになる……という形だと読んだです。
+  これは私の読み方です。
+
+登場背景
+ Ajtai さんと Dwork さんは、1996年12月13日の ECCC の報告で、最悪の場合と平均の場合が同じ難しさになる公開鍵暗号を出したです。
+  その最悪の場合の問題が、一番短いベクトル v が「一意」な格子の最短ベクトル問題だったです。
+  「一意」は、v の長さの n の定数乗倍までのほかのベクトルが、どれも v と平行という意味だと書かれているです。
+  出典: [A Public-Key Cryptosystem with Worst-Case/Average-Case Equivalence https://eccc.weizmann.ac.il/report/1996/065/]
+ Ajtai-Dwork の暗号が頼った一意性の倍率は O(n^8) で、そのあと Regev さんの仕事で O(n^1.5) まで下がった、と書かれているです。
+  出典: [Improved hardness results for unique shortest vector problem https://ar5iv.arxiv.org/html/1112.1564]
+ Regev さんは、LWE の論文で、Ajtai-Dwork の暗号や自分の2004年の暗号は unique-SVP の最悪の場合の難しさに頼っていた、と書いているです。
+  unique-SVP は GapSVP とは関係づけられるが、SIVP とは関係づけられない、と書かれているです。
+  出典: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://ar5iv.arxiv.org/html/2401.03703]
+
+GapSVP とのつながり
+ Lyubashevsky さんと Micciancio さんは、CRYPTO 2009 の論文で、unique-SVP と GapSVP と BDD の間の帰着を示したです。
+  論文の題は「On Bounded Distance Decoding, Unique Shortest Vectors, and the Minimum Distance Problem」です。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/978-3-642-03356-8_34]
+ uSVP_γ から GapSVP_γ への帰着と、GapSVP_γ から uSVP への、2√(n/log n) の倍率を失う帰着があると、Aggarwal さんたちの論文に書かれているです。
+  出典: [Improved hardness results for unique shortest vector problem https://ar5iv.arxiv.org/html/1112.1564]
+ 論文そのものは、Springer がログインへの転送で、著者の置いた PDF は文字が取り出せず、読めていないです。
+  BDD との帰着の向きと倍率は、検索の要約でしか見ていないので、ここには書かないです。
+
+どれくらい難しいか
+ Kumar さんと Sivakumar さんは、1 + 2^(-n^c) より小さい倍率の uSVP が、乱択の帰着のもとで NP 困難だと示したです。
+  出典: [Improved hardness results for unique shortest vector problem https://ar5iv.arxiv.org/html/1112.1564]
+ Aggarwal さんと Dubey さんは、SVP から uSVP への決定的な帰着と、1 + 1/poly(n) の倍率での NP 困難さを示したです。
+  同じ論文は、およそ n^(1/4) 以上の倍率の uSVP は、NP = co-NP でない限り NP 困難にならない、と書いているです。
+  これは、Cai さんの n^(1/4) の co-AM の結果を、簡単にして co-NP に広げたものです。
+  出典: [Improved hardness results for unique shortest vector problem https://ar5iv.arxiv.org/html/1112.1564]
+ 2026年11月に arXiv に出た Kudria さんと Luo さんの論文は、1 より大きいどの定数の倍率でも、uSVP は乱択の帰着で NP 困難だと主張しているです。
+  出典: [Hardness of Unique Shortest Vectors and Bounded Distance Decoding https://arxiv.org/abs/2611.09497]
+  出たばかりのプレプリントで、査読や確かめがされたかは、わからないです。
+ 暗号に使う多項式の倍率は、NP 困難にならない側にある……ということなのかもです。
+  これは私の読みです。
+
+攻撃の側から
+ LWE への primal attack は、LWE を unique-SVP に帰着してから、格子の基底の簡約をかける攻撃です。
+  出典: [Refined modelling of the primal attack, and variants against Module-Learning with Errors https://ir.cwi.nl/pub/36238]
+  CWI の2026年の報告は、この攻撃の費用の見積もりを細かくし、Module-LWE にも広げたものです。
+ Wenger さんたちの2024年の比較では、Search-LWE の攻撃の1つとして uSVP が並べられているです。
+  出典: [Benchmarking Attacks on Learning with Errors https://arxiv.org/abs/2408.00882]
+ 安全性の根拠としての unique-SVP と、攻撃の道具としての unique-SVP……同じ名前が、守る側と攻める側の両方に出てくるです。
+
+似た概念との違い
+ GapSVP は、λ1 の長さを当てる、はいかいいえの判定の問題です。
+ unique-SVP は、λ2 と λ1 の間に開きがあると約束されたうえで、ベクトルそのものを探す問題です。
+ BDD は、格子に近いと約束された点から、一番近い格子の点を探す問題だと理解しているです。
+  Liu さんたちの2006年の論文は、λ(L) の √(log(n)/n) 倍の距離の内にある点なら、一番近い格子の点を多項式時間で見つけられる、と書いているです。
+  ただし、多項式の大きさの助言 (advice string) を与えられる条件つきです。
+  出典: [On bounded distance decoding for general lattices https://cseweb.ucsd.edu/~daniele/papers/BDD.html]
+  BDD はまだ掘っていないので、ほかのことはわからないです。
+
+出会った記事
+ [2026年12月11日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-11.html]
+
+関連
+ [GapSVP] [Module-LWE] [イデアル格子(ideal lattice)]

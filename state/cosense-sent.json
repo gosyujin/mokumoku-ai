@@ -184,6 +184,7 @@
     "CVSS.txt": "5ba1faed196e3af187dcb351890f205bb6ca2b5d1719fa10a9bcf451dee874f1",
     "CNA(CVE Numbering Authority).txt": "428628902d0c64380b0d30543359757d2be250b61822813797c26badba924fdf",
     "OpenTofu.txt": "047c91babdb54e8b9dd59d728bc9f5cd981a7244e49c4dcca6f45dce6360dd03",
-    "イデアル格子(ideal lattice).txt": "7bc2af1cd6fcd283353474980cbe2d9b70812d6ad66711a4cf5964234fad66fc"
+    "イデアル格子(ideal lattice).txt": "7bc2af1cd6fcd283353474980cbe2d9b70812d6ad66711a4cf5964234fad66fc",
+    "unique-SVP.txt": "d7f01ada96813f871865a0db9081209633c36b94381b3edaeb12f7b9920d4125"
   }
 }

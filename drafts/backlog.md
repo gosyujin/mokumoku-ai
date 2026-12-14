@@ -26,10 +26,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- unique-SVP
-  - 残した日: 2026-12-10
-  - 出会った記事: https://arxiv.org/abs/2401.03703
-  - メモ: Regev さんの論文で、Ajtai-Dwork の暗号が頼っていた問題として出てきたです。GapSVP とは関係づけられるが、SIVP とはされない、と書かれていたです。
 - Fiat-Shamir with Aborts
   - 残した日: 2026-12-04
   - 出会った記事: https://pq-crystals.org/dilithium/
@@ -135,3 +131,11 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://arxiv.org/abs/2105.03219
   - メモ: イデアル格子を掘ったときに、安全性の還元が Ideal-SVP からの一方向だけ、と書かれていたです。Lyubashevsky さんたちの2010年の論文は、eprint・iacr・Springer がどれも取れなかったです(eprint と iacr は 403、Springer はログインへの転送)。Module-LWE との違い(Module-SVP とは同じ難しさ)も見るです。
+- BDD(Bounded Distance Decoding)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564
+  - メモ: unique-SVP を掘ったときに、Lyubashevsky さんと Micciancio さんの2009年の論文で、uSVP・GapSVP と帰着でつながる問題として出てきたです。帰着の向きと倍率は検索の要約でしか見ていないです。著者の PDF(cseweb.ucsd.edu/~daniele/papers/uSVP-BDD.pdf)は取得の道具で文字が取り出せなかったです。Liu さんたちの2006年の論文の頁 https://cseweb.ucsd.edu/~daniele/papers/BDD.html は取れたです。2026年11月の arXiv 2611.09497 にも BDD の NP 困難さが出てくるです。
+- primal attack(LWE への)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://ir.cwi.nl/pub/36238
+  - メモ: unique-SVP を掘ったときに、LWE を uSVP に帰着して基底を簡約する攻撃として出てきたです。Kannan の埋め込み、2008年と2016年の見積もり(Gama-Nguyen と ADPS16)、BKZ も一緒に見るです。eprint と iacr は 403 が多いので、arXiv と CWI を当たるとよいです。
