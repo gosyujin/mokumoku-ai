@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:37:15.077Z",
+  "updatedAt": "2026-12-14T23:07:16.142Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,10 +40,58 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "セコムトラストシステムズのサーバー証明書の失効についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637",
+      "published": "2026-12-14T22:46:37.000Z",
+      "foundAt": "2026-12-14T23:07:16.142Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "NTT西日本の「証明書発行サービス」への不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
+      "published": "2026-12-14T22:42:22.000Z",
+      "foundAt": "2026-12-14T23:07:16.142Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "はてなブログへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "published": "2026-12-14T21:56:55.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-14T23:07:16.142Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164692.html",
+      "published": "2026-12-14T21:44:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T23:07:16.142Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "UEFIから起動する「LLM専用OS」がRTX 3090を直接制御、35B級モデルを動かす | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5996.html",
+      "published": "2026-12-14T11:53:40.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
     },
     {
@@ -54,7 +102,7 @@
       "published": "2026-12-14T14:57:31.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T22:37:15.077Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -544,56 +592,6 @@
       "published": "2026-12-14T06:42:10.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-14T08:37:18.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164497.html",
-      "published": "2026-12-14T04:08:17.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-14T08:07:16.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プルリクエストの影響度判定を Decisions API に置き換えて費用を約 600 分の 1 にした - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/14/140141",
-      "published": "2026-12-14T07:33:42.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-14T08:07:16.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5999.html",
-      "published": "2026-12-14T05:42:34.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-14T08:07:16.100Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
-      "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
-      "published": "2026-12-14T04:33:33.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T07:37:18.950Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インターネットFM",
-      "url": "https://internet-fm.app/",
-      "published": "2026-12-14T05:18:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T07:37:18.950Z",
       "offered": true
     }
   ]
