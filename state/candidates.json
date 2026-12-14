@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:37:24.967Z",
+  "updatedAt": "2026-12-14T01:07:18.359Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "電気街だけが秋葉原じゃない。昭和通りにある「もうひとつの秋葉原」",
+      "url": "https://ascii.jp/elem/000/004/459/4459864/",
+      "published": "2026-12-12T14:03:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T01:07:18.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "会社をつくりました！！",
+      "url": "https://nyosegawa.com/posts/simulacra/",
+      "published": "2026-12-13T13:32:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T01:07:18.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで速くなった実装をリリースにつなげるため、「書き方」のレビューを仕組みに任せ始めた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/review-bottleneck-ai-coding",
+      "published": "2026-12-13T04:20:29.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T01:07:18.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 セコムトラストシステムズでも同様の問題。12月19日0時までに対応を",
       "url": "https://internet.watch.impress.co.jp/docs/news/2164370.html",
       "published": "2026-12-13T20:56:40.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-14T00:37:24.967Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +76,7 @@
       "published": "2026-12-12T02:33:09.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-14T00:37:24.967Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-11T01:25:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T03:07:16.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "published": "2026-12-12T23:01:59.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T02:37:17.179Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解 - Impress Watch",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164298.html",
-      "published": "2026-12-12T12:06:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T02:37:17.179Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ダムフォン「INFOBAR ZERO」の予約が好調 誰が何を目的に買うのか？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html",
-      "published": "2026-12-12T04:25:21.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-13T02:07:19.696Z",
       "offered": true
     }
   ]
