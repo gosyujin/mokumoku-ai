@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:07:16.100Z",
+  "updatedAt": "2026-12-14T08:37:18.987Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
+      "url": "https://25ch.jp/thread/6163",
+      "published": "2026-12-14T07:35:36.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-14T08:37:18.987Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164603.html",
+      "published": "2026-12-14T06:42:10.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T08:37:18.987Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
       "published": "2026-12-11T23:41:54.000Z",
       "bookmarks": 19,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本で使える住所正規化ツールまとめ（OSS／公的データ／商用） - 一色政彦の技術ノート",
-      "url": "https://blog.masahiko.info/entry/2026/11/23/113000",
-      "published": "2026-11-24T09:01:01.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
-      "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
-      "published": "2026-12-13T09:19:49.000Z",
-      "bookmarks": 32,
       "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }

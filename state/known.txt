@@ -84,6 +84,7 @@ JWA
 JWK
 JWS と JWE
 JWT
+KCI 耐性(Key Compromise Impersonation)
 Kestrel
 KEV
 Knip
