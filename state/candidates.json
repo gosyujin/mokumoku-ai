@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:37:18.950Z",
+  "updatedAt": "2026-12-14T08:07:16.100Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164497.html",
+      "published": "2026-12-14T04:08:17.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-14T08:07:16.100Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プルリクエストの影響度判定を Decisions API に置き換えて費用を約 600 分の 1 にした - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/14/140141",
+      "published": "2026-12-14T07:33:42.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-14T08:07:16.100Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5999.html",
+      "published": "2026-12-14T05:42:34.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-14T08:07:16.100Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
       "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
       "published": "2026-12-14T04:33:33.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-14T07:37:18.950Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +85,7 @@
       "published": "2026-12-14T05:18:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T07:37:18.950Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
       "published": "2026-12-13T09:19:49.000Z",
       "bookmarks": 32,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
-      "url": "https://note.com/katobungen/n/nece0bd45bee5",
-      "published": "2026-12-13T11:03:03.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
-      "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
-      "published": "2026-12-13T12:41:30.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用 | Amazon Web Services",
-      "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
-      "published": "2026-12-04T05:32:40.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }
