@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-14T14:07:18.686Z",
+  "updatedAt": "2026-12-14T22:07:17.995Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "published": "2026-12-14T15:32:13.000Z",
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
+      "published": "2026-12-14T15:29:38.000Z",
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -29,12 +47,163 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
-      "published": "2026-12-11T16:21:55.000Z",
-      "foundAt": "2026-12-11T22:07:17.787Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国際サイバー攻撃集団「AKIRA」壊滅へ 日欧警察タッグ、作戦名は「ディストピア」",
+      "url": "https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/",
+      "published": "2026-12-14T15:06:40.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Paco: コピペがもっと楽になるMacのクリップボード管理アプリ",
+      "url": "https://paco.tools/ja",
+      "published": "2026-12-14T14:08:12.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "デンマーク発オープンソースSNS「Theta」、わずか3日間で9万8000人が登録",
+      "url": "https://japan.zdnet.com/article/35256298/",
+      "published": "2026-12-14T02:32:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソフトバンク、「真の5G」でドコモを引き離す 「なんちゃって5G」が奏功か (1/5)",
+      "url": "https://ascii.jp/elem/000/004/460/4460154/",
+      "published": "2026-12-14T01:44:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い | さくらインターネット",
+      "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/",
+      "published": "2026-12-14T13:19:54.000Z",
+      "bookmarks": 28,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "published": "2026-12-13T12:00:10.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleドライブ、保存したHTMLファイルを「Webサイト」として公開可能に",
+      "url": "https://japan.cnet.com/article/35256329/",
+      "published": "2026-12-14T12:03:07.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Orca使ってないやつおるか？",
+      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+      "published": "2026-12-02T06:51:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164249.html",
+      "published": "2026-12-14T08:42:14.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ヨドバシカメラ 客のメールアドレス約1000万件流出 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91274",
+      "published": "2026-12-14T06:58:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
+      "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+      "published": "2026-12-14T04:46:23.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - igor-alexandrov/tabletist: A fast, native database client for PostgreSQL, MySQL and SQLite. Written in Rust with egui; runs on Linux, macOS and Windows.",
+      "url": "https://github.com/igor-alexandrov/tabletist",
+      "published": "2026-11-10T05:58:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
+      "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
+      "published": "2026-12-14T12:06:08.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年はスマホの形が変わる? AI時代に最適な新しい形状とは(山根康広) | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/6001.html",
+      "published": "2026-12-14T07:56:11.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で - 窓の杜",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164391.html",
+      "published": "2026-12-14T03:12:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T22:07:17.995Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164383.html",
+      "published": "2026-12-14T08:34:14.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     },
     {
@@ -45,7 +214,7 @@
       "published": "2026-12-14T12:20:07.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T14:07:18.686Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +224,7 @@
       "published": "2026-12-14T11:20:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T14:07:18.686Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -425,176 +594,6 @@
       "published": "2026-12-14T01:02:54.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T07:07:16.217Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今年の漢字は「嵐」に決定 TOP10も発表【1995年～2025年の漢字 紹介＆解説】",
-      "url": "https://www.oricon.co.jp/news/2499146/full/",
-      "published": "2026-12-14T05:21:19.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T07:07:16.217Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Microsoft 365」（Office）アプリが勝手にサインアウトする問題が発生、2027年1月に修正へ／日本マイクロソフトが暫定回避策を案内",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164496.html",
-      "published": "2026-12-14T04:14:07.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T06:37:19.546Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ADD（artifact-driven development）：成果物で AI の仕事を区切り、承認してから次へ進む",
-      "url": "https://blog.asial.co.jp/7213/",
-      "published": "2026-12-14T01:29:19.000Z",
-      "bookmarks": 3,
-      "foundAt": "2026-12-14T06:37:19.546Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JPRSのサーバー証明書が11月5日以前の発行分が12月19日に失効、セコムの発行システムに不備 国内で約14万の証明書に入れ替えが必要 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5997.html",
-      "published": "2026-12-14T03:45:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T06:07:16.399Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ | ヨドバシカメラ グループ企業公式サイト ｜ FIND YOUR BEST",
-      "url": "https://global.yodobashi/announcement/2382/",
-      "published": "2026-12-14T05:40:54.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T06:07:16.399Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いつもの相棒は誰？ AIギャルの「中の人」を覗いてみた - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/13",
-      "published": "2026-12-13T03:13:58.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-14T06:07:16.399Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-      "published": "2026-12-14T03:01:59.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-14T05:37:21.415Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "文字入力が効率的に！？「小型キーボード」の魅力を紹介します！！ | オモコロ",
-      "url": "https://omocoro.jp/kiji/596896/",
-      "published": "2026-12-14T04:01:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T05:37:21.415Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003995/",
-      "published": "2026-12-14T03:44:55.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-14T05:07:22.356Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
-      "published": "2026-12-14T04:37:06.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T05:07:22.356Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/",
-      "published": "2026-12-13T17:37:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T05:07:22.356Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Red Team推奨セキュリティ構成",
-      "url": "https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja",
-      "published": "2026-12-14T01:41:10.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-14T04:37:29.142Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
-      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
-      "published": "2026-12-14T03:07:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T04:07:15.258Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々",
-      "url": "https://ascii.jp/elem/000/004/460/4460479/",
-      "published": "2026-12-14T01:45:38.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T04:07:15.258Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Seagateの2027年分のHDDが早くも完売、値上げを繰り返しても需要は衰えず",
-      "url": "https://gigazine.net/news/20261214-seagate-hdd-run-out/",
-      "published": "2026-12-14T03:04:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T04:07:15.258Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIっぽいWebデザイン",
-      "url": "https://blog.lai.so/llm-ui-smells/",
-      "published": "2026-12-13T06:35:42.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T04:07:15.258Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Amazonファミリー」が日本で開始、プライム特典を同居家族1人と無料で共有できる Prime Videoや写真保存も対象 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5995.html",
-      "published": "2026-12-14T02:50:31.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-14T03:37:16.342Z",
       "offered": true
     }
   ]
