@@ -33,6 +33,7 @@
   - 残した日: 2026-12-15
   - 出会った記事: https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html
   - メモ: AWS、Microsoft、Google Cloud の発表で、パブリッククラウドで NATO RESTRICTED の情報を扱う基準の指令として出てきたです。Google Cloud の発表にある長い名前は「NATO Technical and Implementation Directive for the Protection of NATO Information within Public Cloud-Based Communication and Information Systems」です。本文が公開されているか、NATO 自身のページ(nato.int、ncia.nato.int)を当たるです。NATO RESTRICTED などの区分の定義と、Google Cloud の発表に出た CMEK も一緒に見るです。
+  - 2026-12-15 08時に検索したです。D32 の本文も、NATO 自身の説明のページも、見つからなかったです。出てきたのは、各社の発表と報道と販売店のページだけです。次は、NATO の情報の区分を決めた公開の文書(チェコの NBU が置いている AC/35-D/2004 など)から、NATO RESTRICTED の定義を確かめるところから始めるです。出典が込み入りそうなので、任せられる回なら任せる候補です。
 - CCN(スペインの Centro Criptológico Nacional)
   - 残した日: 2026-12-15
   - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
@@ -45,10 +46,10 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html
   - メモ: CSAF を掘ったときに、CSAF 2.0 が置き換えた XML の形(CVRF 1.2)として出てきたです。いつ、どこ(ICASI か)で作られたかは、取得したページに無かったです。
-- VERS(版の範囲の書き方)
-  - 残した日: 2026-12-14
-  - 出会った記事: https://www.packageurl.org/docs/vers/introduction
-  - メモ: Package URL を掘ったときに、同じ人たちが作る版の範囲の書き方として出てきたです。TC54 で承認され、2026年12月の Ecma の総会の承認待ちと書かれていたです。構文と例は https://www.packageurl.org/docs/vers/specification にあるらしいです(まだ取得していないです)。OSV の ranges や CVE Record の versions との違いも見るです。
+- CLE(Common Lifecycle Enumeration)
+  - 残した日: 2026-12-15
+  - 出会った記事: https://ecma-tc54.github.io/ECMA-428/multipage/
+  - メモ: VERS を掘ったときに、VERS を付属書 A として取り込んだ ECMA-428(2025年12月の第1版、TC54-TG3)として出てきたです。部品のリリースやサポート終了の出来事を機械で読める形で伝える標準です。どんな出来事の種類があるか、SBOM とどうつなぐかを確かめるです。
 - Bleichenbacher の攻撃
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html

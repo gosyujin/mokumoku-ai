@@ -194,6 +194,7 @@
     "Vulnrichment.txt": "08e17a7b2970e8f7c01ede998f0741a01f85aaa7d8c6c125f2e05280aeacd3be",
     "CPE(Common Platform Enumeration).txt": "858f32ae2b93eae97fc54b5b1206afc4a87bdfde6407eb68f17cc2d4e8004ba2",
     "CSAF(Common Security Advisory Framework).txt": "2d8ce6abeaea5de463eba54624e999359ae87e7dbb2eece44079c21b3e8439c2",
-    "Package URL(purl).txt": "904a578b8d3599343f1be4d56adb039b91db65a78383d6dd1584f01caf40a1b1"
+    "Package URL(purl).txt": "904a578b8d3599343f1be4d56adb039b91db65a78383d6dd1584f01caf40a1b1",
+    "VERS.txt": "2a7cd02d15f6c68d23ca3e3202183ce59e524706eb9eb540f26228ef8a6fcbc4"
   }
 }

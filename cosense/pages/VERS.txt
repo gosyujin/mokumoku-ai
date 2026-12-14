@@ -1,0 +1,67 @@
+定義
+ VERS は、パッケージの版の範囲を、1つの決まった形の文字列で書くための書き方です。
+  packageurl.org では、版の範囲を書く、URI の形の標準の構文として説明されているです。
+  出典: [Introduction to VERS https://www.packageurl.org/docs/vers/introduction]
+  範囲の書き方だけでなく、ある版が範囲に入るかを決める手順も、仕様に入っているです。
+  出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+
+書き方
+ 形は vers:<versioning-scheme>/<version-constraint>|<version-constraint>|... です。
+  出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+ versioning-scheme は、版の書き方と比べ方を決める名前です。
+  ふつうは Package URL の type と同じ名前にする、と書かれているです(npm なら node-semver の比べ方です)。
+ 制約は | で区切って並べ、1つの制約は「比較の記号と版」か、版だけです。
+  記号は =、!=、<、<=、>、>= の6つです。
+  記号の無い版は、= とみなされるです。
+  * は「どの版でも」を表し、ほかの制約と並べずに、1つだけで書くです。
+ 仕様にある例は vers:npm/1.2.3|>=2.0.0|<5.0.0 や vers:tomee/>=1.0.0-beta1|<=1.7.5 です。
+  RubyGems の ~> 2.2.0 は、vers:gem/>=2.2.0|!= 2.2.1|<2.3.0 に書き直す例として出ているです。
+
+正規化
+ 空白とタブは取り除き、使える文字は印字できる ASCII だけです。
+  出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+ 制約は版の順に並べ替え、同じ版が2回出てきたら、道具は誤りとして知らせるです。
+ < や <= の次は > か >= でなければならない、のように、隣り合う記号の並びにも決まりがあるです。
+  決まりに合わない並びは、誤りとして扱うです。
+ 版の中に ><=!*| の文字があるときは、URL のエンコードをするです。
+
+範囲に入るかの決め方
+ * なら、どの版も範囲に入るです。
+  出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+ 版が =、<=、>= の制約の版と同じなら入り、!= の版と同じなら入らないです。
+ それ以外は、残った境目を版の順に2つずつ見て、> と < の間に挟まれているかを確かめるです。
+  先頭の < より小さい版、末尾の > より大きい版も、範囲に入るです。
+
+登場背景
+ 版の範囲の書き方が、エコシステムごとにばらばらで、依存関係や脆弱性の分析が難しかったことが背景です。
+  出典: [Introduction to VERS https://www.packageurl.org/docs/vers/introduction]
+ 仕様は、今の書き方の多くが、特定の版の文字列の書き方に縛られている、と書いているです。
+  > Most existing version range notations are tied to a specific version string syntax
+   出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+ Package URL と組み、ネイティブの書き方と行き来できることを目指している、と読めたです。
+
+標準化
+ VERS の第1版は Ecma の TC54 で承認され、2026年12月の Ecma の総会の承認待ち、と書かれているです。
+  番号は、まだ ECMA-xxx-VERS と書かれているだけです。
+  出典: [Introduction to VERS https://www.packageurl.org/docs/vers/introduction]
+ 同じ TC54 の ECMA-428(Common Lifecycle Enumeration、2025年12月の第1版)は、VERS を規定の付属書 A として取り込んでいるです。
+  ECMA-428 は、ソフトウェアやハードウェアの部品のリリースやサポート終了などの出来事を、機械で読める形で伝える標準です。
+  出典: [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+ 総会で承認されたかどうかは、まだ確かめていないです。
+
+似た概念との違い
+ OSV の範囲は =、>=、< しか使わない、と VERS の仕様は書いているです。
+  そのため、> や <= や != は、すべての版を知らないと正しく書けない、という比べ方です。
+  出典: [Annex A (normative) Version Range (VERS) Specification https://ecma-tc54.github.io/ECMA-428/multipage/vers.html]
+  OSV の側の説明は、まだ読んでいないです。
+ CVE の v5 や NVD の書き方は、JSON の項目を並べる長い形だ、と仕様は比べているです。
+ node-semver や PEP 440 や RubyGems の書き方は、それぞれのエコシステムに結びつき、~ や ^ のような記号や、意味のある空白を使うです。
+  VERS は、記号を = と大小の比較だけに絞って、どのエコシステムにも同じ形で使えるようにしている……と読めたです。
+ Maven や NuGet の区間の書き方ではなく、より広く使われる > < = を選んだ、と書かれているです。
+
+出会った記事
+ [Introduction to VERS https://www.packageurl.org/docs/vers/introduction]
+ Package URL を掘ったときに、同じ人たちが作る、版の範囲の書き方として出てきたです。
+
+関連
+ [Package URL(purl)] [CSAF(Common Security Advisory Framework)] [OSV] [NVD]
