@@ -1,0 +1,55 @@
+定義
+ Fiat-Shamir with Aborts は、格子の署名で、秘密鍵が漏れそうな応答を捨てて、やり直す手法です。
+  Lyubashevsky さんの手法として、Dilithium の公式のページに書かれているです。
+  出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+ 棄却サンプリングを使って、格子の Fiat-Shamir の署名を小さく、安全にするもの、と説明されているです。
+  出典: [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+ 名前の元の論文は、Lyubashevsky さんの ASIACRYPT 2009 の論文です。
+  題は「Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures」で、LNCS の598から616ページです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/978-3-642-10366-7_35]
+  論文の本文は、iacr.org の置き場が 403 で、読めていないです。
+
+仕組み
+ 格子の識別の手順では、証明する側の応答が秘密鍵に依存するです。
+  そのまま送ると、応答の分布から秘密鍵の情報が漏れる、と説明されているです。
+  出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ 証明する側は、漏れそうな応答を送らずに、手順を打ち切って、やり直せるです。
+  > the prover can decide that sending the usual response would leak information and instead abort the protocol
+   出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ Fiat-Shamir で検証する側の問いをハッシュに置き換えると、署名する人は、漏れない署名が出るまで一人でやり直せるです。
+  対話の相手がいないので、打ち切っても誰にも見えない……というのが、この手法の要だと読めたです。
+  出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ 棄却サンプリングで、出てくるベクトルの分布を、秘密鍵と無関係にするです。
+  出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ 平均で何回やり直すかは、一次の出典で確かめられず、わからないです。
+  FIPS 204 の PDF は、取得の道具で文字が取り出せなかったです。
+
+使われている所
+ 2020年9月のサーベイは、NIST の募集の Dilithium と qTESLA が、この署名の方式に基づく、と書いているです。
+  qTESLA は Ring-LWE、Dilithium は Module-LWE の上に作られている、とされているです。
+  出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ 2026年7月の arXiv のプレプリントは、hint を省いた Dilithium 風の Fiat-Shamir with Aborts の上に、取り下げのできる署名を作っているです。
+  ML-DSA は hint を使うので、そちらに合わせると、小さな誤差の項が足される、と書かれているです。
+  出典: [arXiv 2607.05831 https://arxiv.org/abs/2607.05831]
+  出たばかりのプレプリントで、確かめられたかはわからないです。
+
+安全性の証明
+ 2023年8月の CRYPTO 2023 に、この手法の安全性の証明を見直す論文が、2本並んで載ったです。
+  Devevey さんたちの「A Detailed Analysis of Fiat-Shamir with Aborts」です。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/978-3-031-38554-4_11]
+  Barbosa さんたちの「Fixing and Mechanizing the Security Proof of Fiat-Shamir with Aborts and Dilithium」です。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/978-3-031-38554-4_12]
+ 2本が、それまでの証明のどこを、どう直したのかは、eprint が 403 で読めず、わからないです。
+  題に「Fixing」とあるので、直す所があったことまでは読めるです。
+
+似た概念との違い
+ ふつうの Fiat-Shamir は、識別の手順の問いをハッシュに置き換えて、署名にする変換です。
+  出典: [Signing Information in the Quantum Era https://ar5iv.arxiv.org/html/2009.12118]
+ Fiat-Shamir with Aborts は、その変換に、漏れそうな応答を捨てる段を足したものです。
+ 格子の署名の、もう1つの作り方の hash-and-sign とどう違うかは、まだ調べていないです。
+
+出会った記事
+ [CRYSTALS-Dilithium https://pq-crystals.org/dilithium/]
+
+関連
+ [ML-DSA] [Module-LWE] [Module-SIS] [イデアル格子(ideal lattice)]

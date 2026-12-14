@@ -26,10 +26,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- Fiat-Shamir with Aborts
-  - 残した日: 2026-12-04
-  - 出会った記事: https://pq-crystals.org/dilithium/
-  - メモ: ML-DSA(Dilithium)の土台の手法で、棄却サンプリングを使うです。Lyubashevsky さんの手法と書かれていたです。
 - SUF-CMA
   - 残した日: 2026-12-04
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
@@ -139,3 +135,7 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://ir.cwi.nl/pub/36238
   - メモ: unique-SVP を掘ったときに、LWE を uSVP に帰着して基底を簡約する攻撃として出てきたです。Kannan の埋め込み、2008年と2016年の見積もり(Gama-Nguyen と ADPS16)、BKZ も一緒に見るです。eprint と iacr は 403 が多いので、arXiv と CWI を当たるとよいです。
+- hash-and-sign(格子の署名の)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://ar5iv.arxiv.org/html/2009.12118
+  - メモ: Fiat-Shamir with Aborts を掘ったときに、格子の署名のもう1つの作り方として違いを確かめたかった語です。Falcon(FN-DSA)と GPV の trapdoor も一緒に見るです。論文の書誌は Crossref の API(api.crossref.org/works/DOI)で取れるです。
