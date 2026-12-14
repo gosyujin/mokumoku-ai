@@ -181,6 +181,8 @@
     "QNAME minimization.txt": "e62f2d038cf3346b069b87116605bca970d857568894ba04f459dbc618e474f7",
     "EDNS(0).txt": "5a628bd5f40cea211b232d6ad7e8141efbc81851bb8ef1f46f238479e58b1220",
     "NVD.txt": "77313468b5bde85d93795017ac48142251d16030b80c8e5c6b6c19f7b028bdeb",
-    "CVSS.txt": "5ba1faed196e3af187dcb351890f205bb6ca2b5d1719fa10a9bcf451dee874f1"
+    "CVSS.txt": "5ba1faed196e3af187dcb351890f205bb6ca2b5d1719fa10a9bcf451dee874f1",
+    "CNA(CVE Numbering Authority).txt": "428628902d0c64380b0d30543359757d2be250b61822813797c26badba924fdf",
+    "OpenTofu.txt": "047c91babdb54e8b9dd59d728bc9f5cd981a7244e49c4dcca6f45dce6360dd03"
   }
 }

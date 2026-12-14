@@ -17,10 +17,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CNA(CVE Numbering Authority)
-  - 残した日: 2026-12-13
-  - 出会った記事: https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth
-  - メモ: NVD を掘ったときに、深刻度のスコアを先に付ける側として出てきたです。cve.org は本文が取れなかったので、別の一次の置き場を探すです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
@@ -61,6 +57,7 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/
   - メモ: CISA が2024年5月から、ADP として CVE の記録に SSVC の値を足している取り組みです。ADP も一緒に見るです。
+  - 2026-12-14 に CNA を掘ったとき、ADP の定義は cve-website の glossaryEntries.json で取れたです。cve.org が取れないときは、GitHub の CVEProject/cve-website の src/assets/data を当たるとよいです。
 - CPE(Common Platform Enumeration)
   - 残した日: 2026-12-05
   - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1

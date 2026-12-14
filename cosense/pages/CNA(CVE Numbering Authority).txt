@@ -1,0 +1,59 @@
+定義
+ CNA は、決められた範囲の中で、CVE ID を付ける役目を持つと認められた組織です。
+  CVE Program の用語集は、CVE ID を付けて、対応する CVE Record を公開する役だと書いているです。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+ CNA になるのは、ベンダー、研究者、オープンソース、CERT、ホストされたサービス、バグ報奨金の運営者、団体などです。
+  参加の条件は少なく、お金も契約も要らない、と書かれているです。
+  出典: [cve-website の CNAs のページの元 https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/views/ProgramOrganization/CNAs.vue]
+ CNA が持つ範囲は Scope と呼ばれ、権限と責任を持つ製品や脆弱性の集まりとして決められるです。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+
+仕組み
+ CNA は、上に立つ Root に、集められ、教えられ、治められる形になっているです。
+  Root も、決められた範囲の中で、CNA や CNA-LR やほかの Root を集めて治める組織です。
+  いちばん上の Root は Top-Level Root と呼ばれるです。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+ CNA-LR(CNA of Last Resort)は、ほかのどの CNA の範囲にも入らない脆弱性に、番号を付ける CNA です。
+  Root に認められ、その Root の範囲の中で動くです。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+ どの組織が Top-Level Root なのかは、取得したページに書かれておらず……わからないです。
+ Secretariat は、CVE Program の仕組み(基盤)を作り、置き、保つ役です。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+
+運用のルール
+ CNA の運用のルールは CNA Operational Rules で、取得した版は 4.2.1 です。
+  版の日付は2026年10月20日で、承認は2026年10月14日と書かれているです。
+  出典: [cve-website の CNA Rules のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/cnaRules.json]
+ CNA は、自分の範囲の外の脆弱性に CVE ID を付けてはならない(MUST NOT)、と書かれているです(4.2.16.1)。
+  出典: [cve-website の CNA Rules のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/cnaRules.json]
+ 別々に直せる脆弱性には、別々の CVE ID を付けなければならない(MUST)、と書かれているです(4.2.11)。
+  別々に直せるか迷うときは、1つの CVE ID にするのがよい(SHOULD)、とされているです(4.2.12)。
+  出典: [cve-website の CNA Rules のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/cnaRules.json]
+ CVE ID を公に出したら、24時間以内に CVE Record を公開するのがよく、72時間以内には公開しなければならないです(4.5.1.3、4.5.1.4)。
+  出典: [cve-website の CNA Rules のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/cnaRules.json]
+ 2020年3月5日に効力を持った 3.0 の版では、いまの Root の上に「Program Root CNA」という役が置かれていたです。
+  この版は、古いものとして cve.org に残されているです。
+  出典: [CNA Rules 3.0 の写し https://www.cve.org/Resources/Media/Archives/OldWebsite/cve/cna/rules.html]
+
+似た概念との違い
+ ADP(Authorized Data Publisher)は、CNA が書いた CVE Record に、あとから中身を足す役です。
+  リスクのスコア、参照先、訳などを足す、と書かれているです。
+  番号を付ける CNA と、中身を足す ADP は、別の役として分けられているです。
+  出典: [cve-website の用語集のデータ https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+ NVD は CNA ではなく、CVE の記録を下流で使い、深刻度のスコアなどを足してきた側です。
+  NIST は2026年4月に、CNA がすでに深刻度のスコアを付けた CVE には、別のスコアをいつもは付けないことにしたです。
+  出典: [NIST の NVD の運用の発表 https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+ 番号を付ける側がスコアまで持つようになると、下流の NVD は重ねて付けなくてよくなる……という流れに読めたです。
+  これは私の読みです。
+
+調べられなかったこと
+ cve.org のページは、取得の道具では本文が取れなかったです。
+  そのため、サイトの元になっている GitHub の CVEProject/cve-website のデータを読んだです。
+ CNA の数と国の数は、ページの元では差し込みの欄になっていて、値はわからないです。
+ CNA Rules の PDF は、取得の道具で文字を取り出せなかったです。
+
+出会った記事
+ [NIST の NVD の運用の発表 https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth]
+
+関連
+ [NVD] [CVSS] [CWE] [KEV] [SSVC] [OSV]

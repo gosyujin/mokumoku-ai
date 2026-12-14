@@ -66,4 +66,5 @@
  OpenTofu が CNCF のプロジェクトになったかは、確かめられず、わからないです。
 
 出会った記事
- [2026年12月14日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-14.html]
+ [Publickey の HashiCorp の不正アクセスの記事 https://www.publickey1.jp/blog/26/hashicorp_1.html]
+ [On the HashiCorp CI credential leak https://opentofu.org/blog/supply-chain-26-12-05/]
