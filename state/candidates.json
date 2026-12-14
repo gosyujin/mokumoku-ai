@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:07:18.359Z",
+  "updatedAt": "2026-12-14T01:37:17.466Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,56 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+      "published": "2026-12-14T00:20:38.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-14T01:37:17.466Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
+      "published": "2026-12-14T00:36:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T01:37:17.466Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【西川和久の不定期コラム】 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
+      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
+      "published": "2026-12-13T22:01:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T01:37:17.466Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はじめに - ポケモンではじめるゲーム理論",
+      "url": "https://pokemon-game-theory-book.void.app/",
+      "published": "2026-12-13T04:31:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T01:37:17.466Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTを超えたAIエージェント「Muse」の衝撃——日常革命と「信頼」をめぐる7つの洞察 | Facebook | Mac OTAKARA",
+      "url": "https://www.macotakara.jp/etc/Facebook/entry-52569.html",
+      "published": "2026-12-13T21:47:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T01:37:17.466Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,56 +596,6 @@
       "published": "2026-12-11T01:25:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T06:07:16.760Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - google/mecari: Japanese pronunciation and pitch-accent predictor",
-      "url": "https://github.com/google/mecari",
-      "published": "2026-12-13T01:49:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T05:37:15.622Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソースネクスト、パスワードはなぜ平文で流出したのか 会員情報約2252万件の漏えいで最終報告",
-      "url": "https://japan.cnet.com/article/35256269/",
-      "published": "2026-12-13T00:02:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T03:37:21.227Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
-      "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
-      "published": "2026-12-13T01:12:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T03:37:21.227Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル在籍14年のエンジニアが退職 「無謀なAI開発ペース」に警鐘",
-      "url": "https://japan.cnet.com/article/35256219/",
-      "published": "2026-12-11T07:54:04.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-13T03:37:21.227Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
-      "published": "2026-12-11T01:25:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T03:07:16.854Z",
       "offered": true
     }
   ]
