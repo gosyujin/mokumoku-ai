@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:07:16.142Z",
+  "updatedAt": "2026-12-14T23:37:15.537Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "権力、腐敗、そして虚偽――創業者をクビにできる会社、できない会社",
+      "url": "https://wirelesswire.jp/2026/12/95069/",
+      "published": "2026-12-14T21:56:17.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T23:37:15.537Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解／Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164385.html",
+      "published": "2026-12-14T06:14:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T23:37:15.537Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
+      "url": "https://gigazine.net/news/20261214-yogurt/",
+      "published": "2026-12-14T14:02:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T23:37:15.537Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-13T18:52:35.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-14T09:37:19.153Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年の「今年の漢字®」｜「今年の漢字®」ゆく年、くる年、伝える一字｜公益財団法人 日本漢字能力検定",
-      "url": "https://www.kanken.or.jp/kotoshinokanji/former/2026.html",
-      "published": "2026-12-14T05:11:09.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T09:07:22.480Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
-      "url": "https://25ch.jp/thread/6163",
-      "published": "2026-12-14T07:35:36.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-14T08:37:18.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164603.html",
-      "published": "2026-12-14T06:42:10.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T08:37:18.987Z",
       "offered": true
     }
   ]

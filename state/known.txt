@@ -165,6 +165,7 @@ TTPs
 unique-SVP
 use-after-free
 Verifiable Credentials
+VERS
 ViewState
 Vulnerability Exploitability eXchange
 Vulnrichment
