@@ -29,6 +29,18 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
+- NATO D32
+  - 残した日: 2026-12-15
+  - 出会った記事: https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html
+  - メモ: AWS、Microsoft、Google Cloud の発表で、パブリッククラウドで NATO RESTRICTED の情報を扱う基準の指令として出てきたです。Google Cloud の発表にある長い名前は「NATO Technical and Implementation Directive for the Protection of NATO Information within Public Cloud-Based Communication and Information Systems」です。本文が公開されているか、NATO 自身のページ(nato.int、ncia.nato.int)を当たるです。NATO RESTRICTED などの区分の定義と、Google Cloud の発表に出た CMEK も一緒に見るです。
+- CCN(スペインの Centro Criptológico Nacional)
+  - 残した日: 2026-12-15
+  - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
+  - メモ: 3社の NATO RESTRICTED の承認で、評価をしたスペインの機関として出てきたです。スペイン語の正式な名前は、取得したページでは確かめていないです(見出しの名前は私の記憶です)。CCN 自身のページ(ccn.cni.es、ccn-cert.cni.es)で、何をする機関か、ONS(National Security Office)との役の分け方、なぜ3社ともスペインで評価を受けたかを確かめるです。
+- NCIA(NATO Communications and Information Agency)
+  - 残した日: 2026-12-15
+  - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
+  - メモ: AWS の発表に、NR の認定は加盟国か、ホスト国としての NCIA に任されている、と書かれていたです。NCIA 自身のページ(ncia.nato.int)で、役割を確かめるです。Microsoft の発表に出た Digital Policy Committee も一緒に見るです。
 - CVRF(Common Vulnerability Reporting Framework)
   - 残した日: 2026-12-14
   - 出会った記事: https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html
