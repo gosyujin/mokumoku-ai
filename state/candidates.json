@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:37:17.466Z",
+  "updatedAt": "2026-12-14T02:07:16.047Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+      "published": "2026-12-14T00:36:21.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T02:07:16.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜 - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/14/",
+      "published": "2026-12-14T01:40:45.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T02:07:16.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "20261212_脆弱性が倍増する時代のセキュリティ",
+      "url": "https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1",
+      "published": "2026-12-13T14:58:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T02:07:16.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
       "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
       "published": "2026-12-14T00:20:38.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +76,7 @@
       "published": "2026-12-14T00:36:48.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -56,7 +86,7 @@
       "published": "2026-12-13T22:01:31.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -66,7 +96,7 @@
       "published": "2026-12-13T04:31:39.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -76,7 +106,7 @@
       "published": "2026-12-13T21:47:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-12T10:11:14.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T08:07:21.658Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データセンターの存在を感じに行く - 層の狭間で",
-      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/13/100000",
-      "published": "2026-12-13T01:36:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T07:07:17.531Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "結婚式の二次会のゲームでiPadが当選、知らない女性が突然近づいてきて「自分の景品と交換してほしい」と依頼、周りからも「交換したれや！」の声…なぜ交換？理解できない",
-      "url": "https://togetter.com/li/2782542",
-      "published": "2026-12-13T01:01:21.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-13T06:07:16.760Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 時代の「暗号化」の危機と、急がれる PQC 移行 | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
-      "published": "2026-12-11T01:25:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T06:07:16.760Z",
       "offered": true
     }
   ]
