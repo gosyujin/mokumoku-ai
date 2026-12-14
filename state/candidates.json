@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:37:19.153Z",
+  "updatedAt": "2026-12-14T10:00:11.675Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "情シスが入社者の業務アカウント発行などの受入業務アプリを内製した話 - LayerX エンジニアブログ",
+      "url": "https://tech.layerx.co.jp/entry/2026/12/14/095401",
+      "published": "2026-12-14T01:20:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T10:00:11.675Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -585,16 +595,6 @@
       "published": "2026-12-13T15:09:04.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-13T23:37:17.768Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査",
-      "url": "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
-      "published": "2026-11-03T20:29:36.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T23:07:14.759Z",
       "offered": true
     }
   ]
