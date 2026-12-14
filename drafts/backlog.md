@@ -29,15 +29,11 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- Vulnrichment
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/
-  - メモ: CISA が2024年5月から、ADP として CVE の記録に SSVC の値を足している取り組みです。ADP も一緒に見るです。
-  - 2026-12-14 に CNA を掘ったとき、ADP の定義は cve-website の glossaryEntries.json で取れたです。cve.org が取れないときは、GitHub の CVEProject/cve-website の src/assets/data を当たるとよいです。
 - CPE(Common Platform Enumeration)
   - 残した日: 2026-12-05
   - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
   - メモ: OSV を掘ったときに、版の書き方がオープンソースの版やコミットに合わないものとして挙げられていたです。
+  - 2026-12-14 に Vulnrichment を掘ったとき、CISA が2024年12月10日から CPE を足さなくなった、と README にあったです(理由は書かれていないです)。
 - CSAF(Common Security Advisory Framework)
   - 残した日: 2026-12-05
   - 出会った記事: https://ossf.github.io/osv-schema/

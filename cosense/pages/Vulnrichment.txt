@@ -1,0 +1,58 @@
+定義
+ Vulnrichment は、公開された CVE Record に、CISA が情報を足していく取り組みです。
+  README は、CISA が CVE Record を enrich したものの公開のリポジトリ、と書いているです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ 足した値は、CVE Record の中の、CISA の ADP container に入るです。
+  元の CNA が書いた CNA container は、CISA は書き換えないです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ ADP(Authorized Data Publisher)は、決められた範囲で CVE Record の中身を補う、認められた組織です。
+  リスクの点数、参考の URL、脆弱性の性質、翻訳などを足す役、と説明されているです。
+  出典: [CVEProject/cve-website glossaryEntries.json https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/glossaryEntries.json]
+
+登場背景
+ CVE Program の事務局は、2024年6月4日に、CISA が初めての ADP になったと知らせたです。
+  ADP の範囲は、CVE Board が認める、と書かれているです。
+  2024年2月からの新しい CVE Record に、2段の enrich をする、と書かれているです。
+  出典: [CVE Program Secretariat のメール(2024年6月4日) https://www.mail-archive.com/cve-editorial-board-list@mitre.org/msg00204.html]
+ CISA のブログは、Vulnrichment を2024年5月10日に発表した、と書いているです。
+  出典: [Unlocking Vulnrichment: Enriching CVE Data https://cisa.gov/news-events/news/unlocking-vulnrichment-enriching-cve-data]
+ 始めた理由に、NVD の作業の遅れがあったかは、CISA の文書には書かれていなかったです。
+  二次の記事にはそう書くものがあるですが、一次の出典では確かめていないので、わからないです。
+
+仕組み
+ 1段目では、すべての新しい CVE に、SSVC の決定点を3つ付けるです。
+  3つは Exploitation、Automatable、Technical Impact です。
+  CISA Coordinator の木を使い、README の例の版は 2.0.3 です。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ 2段目では、危ないと見た CVE に、足りない CWE や CVSS を足すです。
+  条件は、Technical Impact が Total、Automatable が Yes、Exploitation が PoC か Active、のどれかです。
+  確かに決められない値は、推して埋めない、と書かれているです。
+  出典: [CVE Program Secretariat のメール(2024年6月4日) https://www.mail-archive.com/cve-editorial-board-list@mitre.org/msg00204.html]
+ KEV に載った CVE には、dateAdded と参考の URL を持つ KEV の欄が付くです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ CPE は、2024年12月10日から、足さなくなったです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ あとから CNA が自分で CWE や CVSS を書くと、CISA の値は外され、CNA の値が優先されるです。
+  CNA と CISA の両方に同じ値があるのは、ADP の側の誤りとして扱う、と書かれているです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+ 値は、cve.org の API や cvelistV5 のリポジトリから、ふだんの CVE のデータと一緒に届くです。
+  CISA のブログは、CWE の付け間違いのような誤りもありうる、と断っているです。
+  出典: [Unlocking Vulnrichment: Enriching CVE Data https://cisa.gov/news-events/news/unlocking-vulnrichment-enriching-cve-data]
+
+使う側から見ると
+ SEI のブログは、Vulnrichment で、Deployer が答える決定点が減る、と書いているです。
+  Exploitation と Automatable が届くので、System Exposure と Human Impact だけを見ればよい、という説明です。
+  出典: [From Concept to Practice: How SSVC Has Evolved to Make Adoption Possible https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+ 決定点は、立場によらない値なので、誰が使っても同じ値になる、と読めたです。
+
+似た概念との違い
+ NVD も CVE に CVSS や CWE を足すですが、NVD は CVE Record の外の自分のデータベースに載せるです。
+  Vulnrichment は、CVE Record の中の ADP container に書くところが違う、と理解しているです。
+  ここは、二つの仕組みを並べた私の読みで、両者を比べた一次の文書は見つけていないです。
+ 何件の CVE に値が付いたかは、取得したページに無く、わからないです。
+
+出会った記事
+ [From Concept to Practice: How SSVC Has Evolved to Make Adoption Possible https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/]
+
+関連
+ [SSVC] [KEV] [CNA(CVE Numbering Authority)] [NVD] [CVSS] [CWE]
