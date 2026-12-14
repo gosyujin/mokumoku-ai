@@ -29,10 +29,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- MLS(Messaging Layer Security)
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9420.html
-  - メモ: Post-Compromise Security を掘ったときに、PCS を持つグループの鍵確立の例として出てきたです。ラチェット木、epoch、Commit も一緒に見るです。
 - Vulnrichment
   - 残した日: 2026-12-05
   - 出会った記事: https://www.sei.cmu.edu/blog/from-concept-to-practice-how-ssvc-has-evolved-to-make-adoption-possible/
@@ -53,7 +49,11 @@
 - HPKE
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9180.html
-  - メモ: IND-CCA2 を掘ったときに、KEM と KDF と AEAD を組む RFC 9180 の方式として出てきたです。
+  - メモ: IND-CCA2 を掘ったときに、KEM と KDF と AEAD を組む RFC 9180 の方式として出てきたです。2026-12-14 に MLS を掘ったとき、MLS が公開鍵の暗号化に HPKE を使う(RFC 9420 の5.1節)と分かったです。
+- Double Ratchet
+  - 残した日: 2026-12-14
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9420.html
+  - メモ: MLS を掘ったときに、RFC 9420 の1節で、2人の間のメッセージを守る仕組みとして出てきたです。sender keys も一緒に見るです。Signal の公開している仕様の文書を当たるです。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021

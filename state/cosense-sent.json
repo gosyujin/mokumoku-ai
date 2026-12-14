@@ -189,6 +189,7 @@
     "Fiat-Shamir with Aborts.txt": "67e4f976b882a7829aa7049aaa0c1a3b321f1dd77c45ea4e470fc2da0ea2ece3",
     "SUF-CMA.txt": "8a2d115d9091a74fc1a048cc064d332b7f1421fd46fed04f19c34f8d3deb681e",
     "QROM(quantum random oracle model).txt": "e1aec565f6d3b9d5550ebceb45d572b05444486f5a1425450901f8549d07add8",
-    "KCI 耐性(Key Compromise Impersonation).txt": "4de25484e830a42ba151183971e2eb7ac34179309273efba228a5da282d97cf5"
+    "KCI 耐性(Key Compromise Impersonation).txt": "4de25484e830a42ba151183971e2eb7ac34179309273efba228a5da282d97cf5",
+    "MLS(Messaging Layer Security).txt": "0a09a5f1964d153739491803c18fa0d683e004d0351aca18567ded6abcca7747"
   }
 }
