@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:07:16.047Z",
+  "updatedAt": "2026-12-14T02:37:17.396Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,46 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び｜[2026/12/14]｜ドメイン取るならお名前.com",
+      "url": "https://www.onamae.com/news/article/11706/",
+      "published": "2026-12-13T23:44:02.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T02:37:17.396Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "改めて、AI時代はシャカリキに働かされる時代だなと思った",
+      "url": "https://blog.tinect.jp/?p=91668",
+      "published": "2026-12-13T23:23:49.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T02:37:17.396Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS Greenlight でどう変わる？ 業務マニュアルから AI エージェントのルールを作る - Taste of Tech Topics",
+      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/14/070000",
+      "published": "2026-12-14T00:39:17.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T02:37:17.396Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった 情報流出件数は2251万9986件",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164335.html",
+      "published": "2026-12-13T20:57:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T02:37:17.396Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,46 +596,6 @@
       "published": "2026-12-13T05:58:56.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-13T09:37:26.734Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「絶対IHで生成しただろこれ」あまりの綺麗さにAI生成を疑われるほどの卵焼きがこちら",
-      "url": "https://togetter.com/li/2782695",
-      "published": "2026-12-13T08:07:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T09:07:15.889Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "バッチアプリケーション設計の原則 | 技術評論社",
-      "url": "https://gihyo.jp/book/2026/978-4-297-16001-2",
-      "published": "2026-11-24T09:13:09.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-13T09:07:15.889Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
-      "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
-      "published": "2026-12-13T06:29:27.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-13T08:07:21.658Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "published": "2026-12-12T10:11:14.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T08:07:21.658Z",
       "offered": true
     }
   ]

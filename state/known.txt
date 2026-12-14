@@ -154,6 +154,7 @@ test oracle
 TOCTOU
 TPM
 TTPs
+unique-SVP
 use-after-free
 Verifiable Credentials
 ViewState
