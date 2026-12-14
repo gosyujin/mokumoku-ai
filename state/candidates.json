@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:07:15.258Z",
+  "updatedAt": "2026-12-14T04:37:29.142Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Red Team推奨セキュリティ構成",
+      "url": "https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja",
+      "published": "2026-12-14T01:41:10.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T04:37:29.142Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -585,16 +595,6 @@
       "url": "https://togetter.com/li/2782845",
       "published": "2026-12-13T10:48:36.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-13T11:37:16.244Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
-      "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
-      "published": "2026-12-13T05:51:26.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-13T11:37:16.244Z",
       "offered": true
     }

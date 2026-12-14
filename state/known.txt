@@ -59,6 +59,7 @@ ESC1
 Evaluation Assurance Level
 exact conformance
 Executive Order 14412
+Fiat-Shamir with Aborts
 FIPS 140
 FIPS 199
 forward secrecy
