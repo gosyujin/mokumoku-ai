@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:37:29.142Z",
+  "updatedAt": "2026-12-14T05:07:22.356Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003995/",
+      "published": "2026-12-14T03:44:55.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-14T05:07:22.356Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "published": "2026-12-14T04:37:06.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T05:07:22.356Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/",
+      "published": "2026-12-13T17:37:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T05:07:22.356Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Red Team推奨セキュリティ構成",
       "url": "https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja",
       "published": "2026-12-14T01:41:10.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-14T04:37:29.142Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-12T10:17:12.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T12:37:25.445Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年の買い物 - Magnolia Tech",
-      "url": "https://blog.magnolia.tech/entry/2026/12/13/113500",
-      "published": "2026-12-13T04:09:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T12:07:15.879Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "酔っ払いながら何も考えずにコンビニでSDカード買ったらレジでびびった…店頭表示変えてくれ〜「約三倍、えぐすぎる」「コレは駄目だと思う」",
-      "url": "https://togetter.com/li/2782552",
-      "published": "2026-12-13T02:01:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T12:07:15.879Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
-      "url": "https://togetter.com/li/2782845",
-      "published": "2026-12-13T10:48:36.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-13T11:37:16.244Z",
       "offered": true
     }
   ]
