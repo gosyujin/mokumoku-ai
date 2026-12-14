@@ -1,0 +1,69 @@
+定義
+ CSAF は、セキュリティのアドバイザリを、機械が読める形で作って、やり取りするための OASIS の仕様です。
+  CSAF 2.0 は、2022年11月18日に OASIS Standard になったです。
+  文書は JSON で書き、JSON Schema(draft 2020-12)で確かめる、と書かれているです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ 前の形は CVRF 1.2 で、こちらは XML だったです。
+  CSAF 2.0 は、CVRF 1.2 に置き換わるもの、と書かれているです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ CVRF が、いつ、どこで作られたかは、取得したページに無く、わからないです。
+
+仕組み
+ 文書の形は、profile で分けられていて、2.0 には5つあるです。
+  CSAF Base、Security incident response、Informational Advisory、Security Advisory、VEX です。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ VEX の profile では、製品ごとに、fixed、known_affected、known_not_affected、under_investigation のどれかを書くです。
+  known_not_affected の製品には、なぜ悪用できないかを、flags か threats の impact で添える決まりです。
+  known_affected の製品には、remediations で、何をすればよいかを書く決まりです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ どの製品の話かは、product_tree に、branches と full_product_names で書くです。
+  product_identification_helper には、cpe、purl、hashes、sbom_urls、model_numbers、serial_numbers、skus などを入れられるです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ ファイル名は、/document/tracking/id を小文字にし、a-z、0-9、+、- 以外の並びを _ 1つに置き換え、.json を付けるです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+
+配り方
+ 形だけでなく、配り方と見つけ方まで決めているのが、CSAF 2.0 の特徴です。
+  OASIS の CSAF TC のページは、機械が読める JSON のアドバイザリより多くのものを持ち込む、と書いているです。
+  出典: [OASIS Common Security Advisory Framework (CSAF) TC https://oasis-open.org/committees/csaf]
+ 出す側は、provider-metadata.json を /.well-known/csaf/ の下に、HTTPS で置くです。
+  csaf.data.security.domain.tld の名前で、そのファイルを返すサーバーに届く、という置き方も決められているです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ 役は、publisher、provider、trusted provider、lister、aggregator の5つで、満たす要件の番号で分けられているです。
+  trusted provider は、ハッシュ、OpenPGP の署名、公開鍵の要件まで満たす provider です。
+  aggregator は、互いに別の、少なくとも2つの出し手を、自分のドメインに写すです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+ ハッシュには、SHA-512 や SHA-3 のような安全なものを1つ以上使い、MD5 と SHA-1 は使わないほうがよい、とされているです。
+  出典: [Common Security Advisory Framework Version 2.0 https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html]
+
+CSAF 2.1
+ OASIS の CSAF TC は、2026年11月18日に、CSAF 2.1 を Committee Specification 01 として承認した、と書いているです。
+  公開は2026年11月19日、と書かれているです。
+  出典: [OASIS Common Security Advisory Framework (CSAF) TC https://oasis-open.org/committees/csaf]
+ 文書そのものの日付は、2026年11月9日になっているです。
+  TC のページの承認の日と、なぜずれているかは、わからないです。
+  OASIS Standard になったかは、確かめていないです。
+  出典: [Common Security Advisory Framework Version 2.1 https://docs.oasis-open.org/csaf/csaf/v2.1/csaf-v2.1.html]
+ 2.1 では、profile が9つに増えたです。
+  Deprecated Security Advisory、Withdrawn、Superseded、Vulnerability Report が足されたです。
+  CVSS v4.0、SSVC、EPSS についての検査も、目次に並んでいるです。
+  出典: [Common Security Advisory Framework Version 2.1 https://docs.oasis-open.org/csaf/csaf/v2.1/csaf-v2.1.html]
+ 検索の結果には、CSAF 2.0 が ISO/IEC の規格にもなった、とあったです。
+  ISO のページは 403 で取れず、番号も日付も確かめていないので、わからないです。
+
+似た概念との違い
+ CPE と Package URL は、どちらも CSAF の product_identification_helper に入れられる、製品の名前の付け方です。
+  Package URL は、pkg:type/namespace/name@version?qualifiers#subpath の形で、ソフトウェアのパッケージを指すです。
+  ECMA-427 として Ecma の規格になっている、と書かれているです。
+  出典: [package-url/purl-spec https://github.com/package-url/purl-spec]
+  CPE は、NIST の仕様で、製品の種類に cpe:2.3: で始まる名前を付けるです。
+  出典: [CPE https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe]
+ CPE は売り手と製品で、Package URL は npm や PyPI のような配る所で名前を立てる、と私は読んだです。
+  二つを並べて比べた一次の文書は見つけていないので、ここは私の読みです。
+ OSV との互換は、OSV を掘ったときに検索の結果で見ただけで、一次の出典で確かめていないので、わからないです。
+
+出会った記事
+ [OSV Schema https://ossf.github.io/osv-schema/]
+
+関連
+ [Vulnerability Exploitability eXchange] [OSV] [CPE(Common Platform Enumeration)] [SSVC] [CVSS] [SPDX]
