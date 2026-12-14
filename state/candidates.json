@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:07:22.480Z",
+  "updatedAt": "2026-12-14T09:37:19.153Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,16 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自宅サーバ用のバックアップ用途にBackblaze B2を契約した - Lambdaカクテル",
+      "url": "https://blog.3qe.us/entry/2026/12/13/225558",
+      "published": "2026-12-13T18:52:35.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T09:37:19.153Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -585,16 +595,6 @@
       "published": "2026-11-03T20:29:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-13T23:07:14.759Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "published": "2026-12-13T13:20:11.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }
   ]

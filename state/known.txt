@@ -101,6 +101,7 @@ microVM
 MITRE ATT&CK
 ML-DSA
 ML-KEM
+MLS(Messaging Layer Security)
 Module-LWE
 Module-SIS
 MPIC
