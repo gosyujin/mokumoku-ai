@@ -121,6 +121,7 @@ OSINT
 OSV
 oxlint
 P-256
+Package URL(purl)
 persistent engagement
 personal access token
 PITR

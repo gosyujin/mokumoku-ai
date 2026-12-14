@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:37:16.713Z",
+  "updatedAt": "2026-12-14T14:07:18.686Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「速く正しく作る」から「速く届ける」へ ─ AI 駆動開発の組織が直面した、2 つの問題と打ち手 ─",
+      "url": "https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he",
+      "published": "2026-12-14T12:20:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T14:07:18.686Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Coding Agent 時代こそ “Frontend Ops”",
+      "url": "https://speakerdeck.com/ypresto/coding-agent-and-frontend-ops",
+      "published": "2026-12-14T11:20:31.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T14:07:18.686Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://www.techno-edge.net/article/2026/12/14/5995.html",
       "published": "2026-12-14T02:50:31.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261213",
-      "published": "2026-12-14T02:59:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261212",
-      "published": "2026-12-14T02:58:53.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-14T03:37:16.342Z",
       "offered": true
     }
