@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:37:16.342Z",
+  "updatedAt": "2026-12-14T04:07:15.258Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+      "published": "2026-12-14T03:07:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T04:07:15.258Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々",
+      "url": "https://ascii.jp/elem/000/004/460/4460479/",
+      "published": "2026-12-14T01:45:38.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T04:07:15.258Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Seagateの2027年分のHDDが早くも完売、値上げを繰り返しても需要は衰えず",
+      "url": "https://gigazine.net/news/20261214-seagate-hdd-run-out/",
+      "published": "2026-12-14T03:04:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T04:07:15.258Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIっぽいWebデザイン",
+      "url": "https://blog.lai.so/llm-ui-smells/",
+      "published": "2026-12-13T06:35:42.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T04:07:15.258Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Amazonファミリー」が日本で開始、プライム特典を同居家族1人と無料で共有できる Prime Videoや写真保存も対象 | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/14/5995.html",
       "published": "2026-12-14T02:50:31.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +86,7 @@
       "published": "2026-12-14T02:59:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -56,7 +96,7 @@
       "published": "2026-12-14T02:58:53.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -66,7 +106,7 @@
       "published": "2026-12-11T11:14:41.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -76,7 +116,7 @@
       "published": "2026-12-13T22:56:29.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -86,7 +126,7 @@
       "published": "2026-12-14T00:42:06.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -556,46 +596,6 @@
       "published": "2026-12-13T05:51:26.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-13T11:37:16.244Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インシデントコマンダーを引き受けるときに考えていること - Timee Product Team Blog",
-      "url": "https://tech.timee.co.jp/entry/2026/12/12/100000",
-      "published": "2026-12-12T14:48:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T11:37:16.244Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-      "published": "2026-12-12T06:56:35.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T11:07:22.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "作曲はAI、配信数ギネス世界記録 名張出身の鳩山さん | 【伊賀タウン情報 YOU】",
-      "url": "https://www.iga-younet.co.jp/2026/12/12/122579/",
-      "published": "2026-12-12T23:19:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T11:07:22.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
-      "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
-      "published": "2026-12-13T01:28:06.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-13T10:37:19.123Z",
       "offered": true
     }
   ]
