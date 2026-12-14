@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:37:21.415Z",
+  "updatedAt": "2026-12-14T06:07:16.399Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,10 +22,49 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "はてなブログへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
+      "published": "2026-12-14T05:43:23.000Z",
+      "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JPRSのサーバー証明書が11月5日以前の発行分が12月19日に失効、セコムの発行システムに不備 国内で約14万の証明書に入れ替えが必要 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5997.html",
+      "published": "2026-12-14T03:45:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ | ヨドバシカメラ グループ企業公式サイト ｜ FIND YOUR BEST",
+      "url": "https://global.yodobashi/announcement/2382/",
+      "published": "2026-12-14T05:40:54.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "いつもの相棒は誰？ AIギャルの「中の人」を覗いてみた - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/13",
+      "published": "2026-12-13T03:13:58.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
     },
     {
@@ -36,7 +75,7 @@
       "published": "2026-12-14T03:01:59.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-14T05:37:21.415Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +85,7 @@
       "published": "2026-12-14T04:01:32.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T05:37:21.415Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -556,46 +595,6 @@
       "published": "2026-12-13T05:42:10.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-13T13:37:17.842Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "もともとは技術者の空気の読めなさなどが苦手だったけど、ちょっとずつ技術の話が分かってくると無責任なことを言う営業のことが無理になってきた",
-      "url": "https://togetter.com/li/2782731",
-      "published": "2026-12-13T08:43:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T13:37:17.842Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
-      "published": "2026-12-12T23:04:26.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-13T13:37:17.842Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-      "url": "https://forbesjapan.com/articles/detail/109690",
-      "published": "2026-12-13T06:08:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T13:37:17.842Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
-      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
-      "published": "2026-12-12T15:04:55.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T13:07:18.932Z",
       "offered": true
     }
   ]
