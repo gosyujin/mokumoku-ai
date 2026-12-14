@@ -26,10 +26,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- SUF-CMA
-  - 残した日: 2026-12-04
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
-  - メモ: ML-DSA の安全性の言い方で出てきたです。IND-CCA2 と一緒に、安全性の定義の並びとして見るとよいです。
 - QROM(quantum random oracle model)
   - 残した日: 2026-12-04
   - 出会った記事: https://arxiv.org/abs/2312.16619
@@ -139,3 +135,7 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/2009.12118
   - メモ: Fiat-Shamir with Aborts を掘ったときに、格子の署名のもう1つの作り方として違いを確かめたかった語です。Falcon(FN-DSA)と GPV の trapdoor も一緒に見るです。論文の書誌は Crossref の API(api.crossref.org/works/DOI)で取れるです。
+- BUFF(Beyond UnForgeability Features)
+  - 残した日: 2026-12-14
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
+  - メモ: SUF-CMA を掘ったときに、RFC 9881 の9節で、exclusive ownership、message-bound signatures、non-resignability の3つとして出てきたです。Cremers さんたちの ePrint 2020/1525(CDFFJ21)が出典です。eprint は 403 が多いので、arXiv や著者のページを当たるです。
