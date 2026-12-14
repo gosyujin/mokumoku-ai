@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:07:16.217Z",
+  "updatedAt": "2026-12-14T07:37:18.950Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
+      "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+      "published": "2026-12-14T04:33:33.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T07:37:18.950Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インターネットFM",
+      "url": "https://internet-fm.app/",
+      "published": "2026-12-14T05:18:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T07:37:18.950Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
       "published": "2026-12-04T05:32:40.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、Kindle Paperwhite、書見台…読書がはかどるグッズあれこれ",
-      "url": "https://togetter.com/li/2781629",
-      "published": "2026-12-13T04:00:35.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ウォンテッドリー、不正アクセスで全サービスを一時停止 名刺管理の「Wantedly People」も",
-      "url": "https://japan.cnet.com/article/35256282/",
-      "published": "2026-12-13T11:56:29.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }
