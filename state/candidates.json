@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:07:17.797Z",
+  "updatedAt": "2026-12-14T12:37:16.131Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "published": "2026-12-14T10:22:07.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-14T12:37:16.131Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
+      "published": "2026-12-14T02:46:30.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T12:37:16.131Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
+      "url": "https://gigazine.net/news/20261214-forge-cyber-1/",
+      "published": "2026-12-14T03:46:04.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T12:37:16.131Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164456.html",
+      "published": "2026-12-14T03:33:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T12:37:16.131Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」",
       "url": "https://gigazine.net/news/20261214-evangelion-ui/",
       "published": "2026-12-14T10:04:33.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +95,7 @@
       "published": "2026-12-14T03:39:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +105,7 @@
       "published": "2026-12-14T04:25:23.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -75,7 +115,7 @@
       "published": "2026-12-14T08:15:52.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -85,7 +125,7 @@
       "published": "2026-12-14T06:59:20.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -95,7 +135,7 @@
       "published": "2026-12-14T08:38:07.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -555,46 +595,6 @@
       "published": "2026-12-13T23:23:49.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-14T02:37:17.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS Greenlight でどう変わる？ 業務マニュアルから AI エージェントのルールを作る - Taste of Tech Topics",
-      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/14/070000",
-      "published": "2026-12-14T00:39:17.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T02:37:17.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった 情報流出件数は2251万9986件",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2164335.html",
-      "published": "2026-12-13T20:57:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T02:37:17.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
-      "published": "2026-12-14T00:36:21.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T02:07:16.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜 - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/14/",
-      "published": "2026-12-14T01:40:45.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-14T02:07:16.047Z",
       "offered": true
     }
   ]
