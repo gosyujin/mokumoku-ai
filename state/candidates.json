@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:37:18.987Z",
+  "updatedAt": "2026-12-14T09:07:22.480Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "2026年の「今年の漢字®」｜「今年の漢字®」ゆく年、くる年、伝える一字｜公益財団法人 日本漢字能力検定",
+      "url": "https://www.kanken.or.jp/kotoshinokanji/former/2026.html",
+      "published": "2026-12-14T05:11:09.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T09:07:22.480Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
       "url": "https://25ch.jp/thread/6163",
       "published": "2026-12-14T07:35:36.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-14T08:37:18.987Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +65,7 @@
       "published": "2026-12-14T06:42:10.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-14T08:37:18.987Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
       "published": "2026-12-13T13:20:11.000Z",
       "bookmarks": 15,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "還暦が見えてきたエンジニアの現実",
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "published": "2026-12-11T23:41:54.000Z",
-      "bookmarks": 19,
       "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }
