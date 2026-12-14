@@ -125,6 +125,7 @@ PP-Configuration
 prompt injection
 property-based testing
 QNAME minimization
+QROM(quantum random oracle model)
 Quantum-resistant Root Store
 ransomware-as-a-service
 ReDoS

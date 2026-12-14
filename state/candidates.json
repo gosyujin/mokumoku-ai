@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:07:16.399Z",
+  "updatedAt": "2026-12-14T06:37:19.546Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Microsoft 365」（Office）アプリが勝手にサインアウトする問題が発生、2027年1月に修正へ／日本マイクロソフトが暫定回避策を案内",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164496.html",
+      "published": "2026-12-14T04:14:07.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-14T06:37:19.546Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ADD（artifact-driven development）：成果物で AI の仕事を区切り、承認してから次へ進む",
+      "url": "https://blog.asial.co.jp/7213/",
+      "published": "2026-12-14T01:29:19.000Z",
+      "bookmarks": 3,
+      "foundAt": "2026-12-14T06:37:19.546Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "published": "2026-12-13T03:35:49.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "published": "2026-12-13T12:50:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T14:07:17.095Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
-      "url": "https://posfie.com/@Elif87995911/p/2L8a7jS",
-      "published": "2026-12-13T05:42:10.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-13T13:37:17.842Z",
       "offered": true
     }
   ]
