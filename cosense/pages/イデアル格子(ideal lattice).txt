@@ -1,0 +1,50 @@
+定義
+ イデアル格子は、数体の整数環のイデアルを、標準埋め込みで実数の空間に置いたときにできる格子です。
+  Porter さんたちの2021年の論文は、標準埋め込みの下でイデアルは格子になり、そうして作った格子をイデアル格子と呼ぶ、と定義しているです。
+  出典: [Subfield Algorithms for Ideal- and Module-SVP Based on the Decomposition Group https://ar5iv.arxiv.org/html/2105.03219]
+ ふつうの格子とちがって、環のかけ算で閉じている、という代数の構造を持つ格子です。
+  この構造のおかげで、鍵を小さくでき、計算も速くできるです。
+  2の冪の円分環では、環の計算を N 次元の FFT で手軽にできる、と書かれているです。
+  出典: [Subfield Algorithms for Ideal- and Module-SVP Based on the Decomposition Group https://ar5iv.arxiv.org/html/2105.03219]
+
+登場背景
+ 前の形は、Micciancio さんが2004年に ECCC で出した、巡回格子(cyclic lattices)の報告です。
+  一般化したコンパクトなナップサック問題の平均の場合が、巡回格子の上の近似問題の最悪の場合と同じくらい難しい、と示したです。
+  それまで同じ保証を持つ作り方は、鍵の大きさと計算時間が2乗だったのに対し、ほぼ線形にできた、と書かれているです。
+  出典: [ECCC TR04-095 https://eccc.weizmann.ac.il/report/2004/095/]
+ Ring-LWE の安全性は、イデアル格子の上の格子簡約の難しさに強く頼っているです。
+  Ring-LWE の安全性の還元は、最悪の場合の Ideal-SVP から平均の場合の Ring-LWE への一方向だけだ、と書かれているです。
+  出典: [arXiv:2105.03219 https://arxiv.org/abs/2105.03219]
+  だから、Ideal-SVP が易しいと分かっても、それだけでは Ring-LWE が破れたことにはならない……と読めたです。
+
+構造が弱点になるか
+ Cramer さん、Ducas さん、Wesolowski さんは、円分環のイデアル格子で、やや短いベクトルを量子の多項式時間で見つける算法を示したです。
+  いくつかのもっともらしい数論の仮定の下での結果です。
+  近似の因子は exp(Õ(√m)) で、一般の格子で多項式時間の算法が届く exp(Õ(m)) より良い、とされているです。
+  論文は、構造を持つ格子と一般の格子のあいだの「an unexpected hardness gap」と書いているです。
+  出典: [Mildly short vectors in cyclotomic ideal lattices in quantum polynomial time https://ir.cwi.nl/pub/30736]
+  Journal of the ACM の68巻2号、2021年の論文です。
+ Porter さんたちは、円分環の分解群を使って、SVP を解くのに要る格子の次元を減らせる、と示したです。
+  SVP が易しくなるイデアルを生む素数が、たくさんあるとも書いているです。
+  出典: [arXiv:2105.03219 https://arxiv.org/abs/2105.03219]
+ 構造で速くした分、その構造が攻撃の手がかりにもなる……という両面がある、と思うです。
+  これは私の読みです。
+
+似た概念との違い
+ 加群格子(module lattice)は、ふつうの格子とイデアル格子のあいだの折り合いとして説明されているです。
+  出典: [Subfield Algorithms for Ideal- and Module-SVP Based on the Decomposition Group https://ar5iv.arxiv.org/html/2105.03219]
+ Module-SVP と Module-LWE は、多項式の意味で同じ難しさだと知られているです。
+  Ideal-SVP と Ring-LWE は、そうではない、と書かれているです。
+  出典: [Subfield Algorithms for Ideal- and Module-SVP Based on the Decomposition Group https://ar5iv.arxiv.org/html/2105.03219]
+ 暗号の方式が、イデアルではなく加群の問題を選ぶ理由が、この差とつながるのかは……まだ分からないです。
+
+わからないこと
+ Lyubashevsky さん、Peikert さん、Regev さんの2010年の論文そのものは、置き場がどれも取れず、読めていないです。
+  そのため、元の論文の定義と定理の言い回しは、確かめていないです。
+ 巡回格子からイデアル格子へ、名前と形がいつ移ったのかは、わからないです。
+
+出会った記事
+ [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography https://arxiv.org/abs/2401.03703]
+
+関連
+ [GapSVP] [Module-LWE] [Module-SIS]

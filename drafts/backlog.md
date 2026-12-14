@@ -25,10 +25,7 @@
   - 取れたのは NIST CSRC の用語集 https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified だけです(CNSSI 4009-2022 の定義で、NSA/CSS Policy 3-14 を元にしたものです)。
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
-- イデアル格子(ideal lattice)
-  - 残した日: 2026-12-10
-  - 出会った記事: https://arxiv.org/abs/2401.03703
-  - メモ: GapSVP を掘ったときに、Ring-LWE の根拠になる、特別な格子に限った GapSVP / SIVP として残したです。加群格子も一緒に見るです。出典の候補は https://eprint.iacr.org/2012/230 と https://eprint.iacr.org/2012/090 です。
+  - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
 - unique-SVP
   - 残した日: 2026-12-10
   - 出会った記事: https://arxiv.org/abs/2401.03703
@@ -134,3 +131,7 @@
   - 残した日: 2026-12-13
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc6891.html
   - メモ: EDNS(0) を掘ったときに、OPT に乗るほかの OPTION-CODE として、まだ調べていない語です。DNS Flag Day 2020 の偽の断片の話と、送り元を偽る攻撃への備えとして、RFC 7873 で確かめるです。
+- Ring-LWE
+  - 残した日: 2026-12-14
+  - 出会った記事: https://arxiv.org/abs/2105.03219
+  - メモ: イデアル格子を掘ったときに、安全性の還元が Ideal-SVP からの一方向だけ、と書かれていたです。Lyubashevsky さんたちの2010年の論文は、eprint・iacr・Springer がどれも取れなかったです(eprint と iacr は 403、Springer はログインへの転送)。Module-LWE との違い(Module-SVP とは同じ難しさ)も見るです。
