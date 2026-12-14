@@ -1,0 +1,58 @@
+定義
+ CPE は、アプリケーション、OS、ハードウェアの「種類」に、決まった形の名前を付けるための仕組みです。
+  NIST のページは、入っている1台ごとの実体ではなく、製品の種類に名前を付ける、と書いているです。
+  名前がそろうと、資産や脆弱性や設定の管理を、道具で自動にしやすくなる、という説明です。
+  出典: [CPE - NIST CSRC https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe]
+ いま使われているのは CPE 2.3 で、命名、照合、辞書、適用性の言語の、4つの仕様が重なってできているです。
+  出典: [CPE - NIST CSRC https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe]
+
+名前の形
+ 命名の仕様は NISTIR 7695 で、2011年8月に出たです。
+  名前の論理の形を Well-formed Name (WFN) として決め、URI の形と、文字列の形への変換も決めているです。
+  出典: [NISTIR 7695 https://csrc.nist.gov/pubs/ir/7695/final]
+  出典: [CPE Naming - NIST CSRC https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe/naming]
+ 2.3 の文字列の形は、cpe:2.3: で始まり、コロンで区切った11の欄が続くです。
+  最初の欄は part で、a(アプリケーション)、o(OS)、h(ハードウェア)か、* か - が入るです。
+  そのあとに5つの欄、言語の欄、さらに4つの欄が続くです。
+  出典: [cpe-naming_2.3.xsd https://csrc.nist.gov/schema/cpe/2.3/cpe-naming_2.3.xsd]
+ 古い 2.2 の形は、cpe:/ で始まる URI で、part のあとに欄が6つまで続くです。
+  出典: [cpe-naming_2.3.xsd https://csrc.nist.gov/schema/cpe/2.3/cpe-naming_2.3.xsd]
+ 5つの欄と4つの欄の、それぞれの名前は、本文の PDF が取得の道具で読めず、確かめていないです。
+  vendor、product、version などと呼ばれることが多いですが、一次の文書では見ていないので、わからないとしておくです。
+
+辞書
+ 辞書の仕様は NISTIR 7697 で、同じ2011年8月に出たです。
+  CPE の辞書は、製品の名前を集めた置き場で、1つの名前が1つの製品の種類を指す、と書かれているです。
+  出典: [NISTIR 7697 https://csrc.nist.gov/pubs/ir/7697/final]
+ NIST の NVD が公式の辞書を置いているとよく言われるですが、NVD のページは取得しても本文が空で、確かめていないです。
+
+CVE の記録との関係
+ CVE Record の形には、affected の中の cpes と、cpeApplicability の2つの欄があるです。
+  cpes には、2.2 と 2.3 のどちらの形も書けるです。
+  cpes の説明には、新しい cpeApplicability を使うよう勧める一文があるです。
+  CNA の container にも、ADP の container にも書けるです。
+  出典: [CVE_Record_Format.json https://raw.githubusercontent.com/CVEProject/cve-schema/main/schema/CVE_Record_Format.json]
+ CISA の Vulnrichment は、2024年12月10日から、CVE Record に CPE を足すのをやめたです。
+  README に、やめた理由は書かれていないです。
+  出典: [cisagov/vulnrichment https://github.com/cisagov/vulnrichment]
+
+これから
+ NIST は、次の CPE 3.0 を作り始めたばかりで、仕様の文はまだ無い、と書いているです。
+  3.0 は CPE 2.3 を変えたり退かせたりはしない、とあるです。
+  ハードウェアの表し方が、見直す点の1つに挙がっているです。
+  2026年6月22日に、ハードウェアの CPE と CVSS の更新についてのワークショップが予定されていたです。
+  出典: [CPE - NIST CSRC https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe]
+
+似た概念との違い
+ OSV を作った Google のブログは、CPE のような既存の規格の版の書き方が、オープンソースの版のタグやコミットに合わない、と書いているです。
+  その食い違いで、下流の利用者が脆弱性を見落とす、という主張です。
+  出典: [Launching OSV - Google Security Blog https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1]
+ CPE は製品の種類を名前で指し、OSV はパッケージの版の範囲で指す……という違いだと、私は読んでいるです。
+  これは私の読みで、比べた一次の文書は見つけていないです。
+ Package URL との違いは、まだ分からないです。
+
+出会った記事
+ [Launching OSV - Google Security Blog https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1]
+
+関連
+ [OSV] [NVD] [Vulnrichment] [CNA(CVE Numbering Authority)] [CVSS]

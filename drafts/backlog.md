@@ -29,15 +29,10 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- CPE(Common Platform Enumeration)
-  - 残した日: 2026-12-05
-  - 出会った記事: https://security.googleblog.com/2021/02/launching-osv-better-vulnerability.html?m=1
-  - メモ: OSV を掘ったときに、版の書き方がオープンソースの版やコミットに合わないものとして挙げられていたです。
-  - 2026-12-14 に Vulnrichment を掘ったとき、CISA が2024年12月10日から CPE を足さなくなった、と README にあったです(理由は書かれていないです)。
 - CSAF(Common Security Advisory Framework)
   - 残した日: 2026-12-05
   - 出会った記事: https://ossf.github.io/osv-schema/
-  - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。2026-12-06 に VEX を掘ったとき、CSAF 2.0 の Profile 5 が VEX の形だと分かったです。
+  - メモ: OSV を掘ったときに、検索の結果で OSV との互換の話が出たですが、一次の出典で確かめられなかったです。Package URL と vers も一緒に見るです。2026-12-06 に VEX を掘ったとき、CSAF 2.0 の Profile 5 が VEX の形だと分かったです。2026-12-14 に CPE を掘ったとき、CPE と Package URL の違いが分からなかったので、ここで一緒に見るです。
 - Bleichenbacher の攻撃
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html
