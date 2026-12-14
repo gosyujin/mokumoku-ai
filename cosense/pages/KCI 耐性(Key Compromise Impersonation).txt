@@ -1,0 +1,60 @@
+定義
+ KCI 耐性は、自分の長く使う秘密が漏れても、その接続で相手を確かめることは壊れない、という鍵交換の性質です。
+  KCI は Key Compromise Impersonation の略です。
+  攻撃の側から見ると、Alice の秘密を盗んだ攻撃者が、Alice に向かって Bob になりすます……という形です。
+   Alice と Bob の例えは、私が付けたものです。
+  RFC 8446 の付録 E.1 は、証明書で互いを確かめる接続の性質として、これを挙げているです。
+  > compromising the long-term secret of one actor should not break that actor's authentication of their peer in the given connection.
+   出典: [RFC 8446 Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+ ふつうのなりすましは、Bob の秘密を盗んで Bob になりすますです。
+  KCI では、盗まれるのは、なりすまされる側ではなく、だまされる側の秘密です。
+  ここは、上の RFC 8446 の文から、私が言い換えたものです。
+
+似た概念との違い
+ RFC 8446 の付録 E.1.5 は、Post-Compromise Security と KCI 耐性を、どちらの秘密が漏れたかで書き分けているです。
+  Post-Compromise Security は、相手の長く使う秘密が漏れたあとの handshake の安全で、TLS 1.3 は持たないと書かれているです。
+  KCI 耐性は、自分の長く使う秘密が漏れたあとの保証だ、と書かれているです。
+  出典: [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+ forward secrecy は、漏れたあとに、過去の通信が読めるかの話です。
+  KCI 耐性は、漏れたあとに、なりすましを見抜けるかの話で……守るものが違うと思うです。
+   これは私の読みです。
+
+仕組み
+ Noise Protocol Framework の Revision 34(2018-07-11)は、送り手の確かめ方を、KCI に弱いものと強いものに分けているです。
+  static-static の DH ("ss") だけに頼る確かめは、KCI に弱いと書かれているです。
+   受け手の長く使う秘密が漏れると、この確かめは偽れる、と書かれているです。
+  送り手の static と受け手の ephemeral の DH ("es" か "se") に頼る確かめは、KCI に強いと書かれているです。
+  出典: [The Noise Protocol Framework 7.7 https://noiseprotocol.org/noise.html]
+ 理由は、static-static の DH の値は、どちらか片方の秘密があれば計算できるからだと読めたです。
+  受け手の秘密を持つ攻撃者は、送り手の秘密なしで、同じ値を作れるです。
+  ここは私の読みで、Noise の仕様にこの言い回しで書かれているわけではないです。
+ IK の1通目 (-> e, es, s, ss) の中身は、表で Source 1、つまり KCI に弱い確かめになっているです。
+  出典: [The Noise Protocol Framework 7.7 https://noiseprotocol.org/noise.html]
+
+具体例
+ Hlauschek さんたちは、USENIX WOOT 2015 で、TLS への KCI の攻撃を発表したです。
+  題は「Prying Open Pandora's Box: KCI Attacks against TLS」です。
+  弱いのは、ephemeral でない Diffie-Hellman と、fixed Diffie-Hellman のクライアント認証の組み合わせだ、と書かれているです。
+  Mac OS X の Safari への MitM の攻撃に成功した、と要旨にあるです。
+  この組み合わせを、TLS のクライアントで止め、先の版から外すように勧めていたです。
+  出典: [USENIX WOOT 15 の発表の頁 https://www.usenix.org/conference/woot15/workshop-program/presentation/hlauschek]
+  論文の PDF は、取得の道具で文字が取り出せず、本文は読めていないです。
+ TLS 1.3 (RFC 8446、2018年8月) では、static RSA と Diffie-Hellman の cipher suite が外されたです。
+  出典: [RFC 8446 Section 1.2 https://www.rfc-editor.org/rfc/rfc8446.html]
+  WOOT 2015 の勧めと、この削除が、どこまで結び付いているかは、わからないです。
+
+登場背景
+ Chalkias さんたちの SECRYPT 2007 の論文は、MQV や HMQV のような一方向 (one-pass) の鍵確立が、KCI に弱いことを調べているです。
+  署名とタイムスタンプで一部は防げるが、防ぎ方がはっきりしない形もある、と要旨に書かれているです。
+  出典: [On the Key-Compromise Impersonation Vulnerability of One-Pass Key Establishment Protocols https://www.scitepress.org/Papers/2007/21257/]
+ KCI の考えを最初に出したのがどこかは、わからないです。
+  Blake-Wilson さん、Johnson さん、Menezes さんの1997年の論文が、よく引かれているです。
+   出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/bfb0024447]
+  ただ、本文は読めておらず、そこで定義されたかは確かめていないです。
+
+出会った記事
+ [RFC 8446 Appendix E.1.5 https://www.rfc-editor.org/rfc/rfc8446.html]
+ Post-Compromise Security を掘ったときに、書き分けられていた語です。
+
+関連
+ [Post-Compromise Security] [forward secrecy]
