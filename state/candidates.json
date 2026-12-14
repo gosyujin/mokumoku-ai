@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:07:18.989Z",
+  "updatedAt": "2026-12-14T03:37:16.342Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,66 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Amazonファミリー」が日本で開始、プライム特典を同居家族1人と無料で共有できる Prime Videoや写真保存も対象 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5995.html",
+      "published": "2026-12-14T02:50:31.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261213",
+      "published": "2026-12-14T02:59:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261212",
+      "published": "2026-12-14T02:58:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Jotaiで複雑なフロントエンドを構築する実践テクニック - ICS MEDIA",
+      "url": "https://ics.media/entry/261210/",
+      "published": "2026-12-11T11:14:41.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "published": "2026-12-13T22:56:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "食べログAndroidアプリの Android17（APIレベル37）への対応について - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261214",
+      "published": "2026-12-14T00:42:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T03:37:16.342Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -536,66 +596,6 @@
       "published": "2026-12-13T01:28:06.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T10:37:19.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "年の瀬に振り返るインターネットにおけるいくつかの死 - YAMDAS現更新履歴",
-      "url": "https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet",
-      "published": "2026-12-07T04:39:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T10:37:19.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PQC Beta Program",
-      "url": "https://www.yubico.com/pqc-beta-program/",
-      "published": "2026-12-03T06:47:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T10:37:19.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか - Qiita",
-      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
-      "published": "2026-12-13T07:12:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-13T10:37:19.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】不正アクセス検知に伴う予防的措置としての会員向けサービスの一時利用停止について",
-      "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global",
-      "published": "2026-12-12T23:16:09.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T10:07:15.373Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する - Qiita",
-      "url": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
-      "published": "2026-11-23T14:24:26.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T10:07:15.373Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - nyosegawa/irodori-cpu: CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
-      "url": "https://github.com/nyosegawa/irodori-cpu",
-      "published": "2026-12-12T23:58:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T10:07:15.373Z",
       "offered": true
     }
   ]
