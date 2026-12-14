@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:37:15.123Z",
+  "updatedAt": "2026-12-14T12:07:17.797Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,66 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」",
+      "url": "https://gigazine.net/news/20261214-evangelion-ui/",
+      "published": "2026-12-14T10:04:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
+      "url": "https://gigazine.net/news/20261214-meta-psival/",
+      "published": "2026-12-14T03:39:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIモデルの仕組み「分かっていない」 アンソロピックCEOが警告",
+      "url": "https://www.afpbb.com/articles/-/3667216",
+      "published": "2026-12-14T04:25:23.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
+      "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+      "published": "2026-12-14T08:15:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164608.html",
+      "published": "2026-12-14T06:59:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "published": "2026-12-14T08:38:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T12:07:17.797Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -535,66 +595,6 @@
       "published": "2026-12-14T01:40:45.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-14T02:07:16.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "20261212_脆弱性が倍増する時代のセキュリティ",
-      "url": "https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1",
-      "published": "2026-12-13T14:58:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T02:07:16.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
-      "published": "2026-12-14T00:20:38.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
-      "published": "2026-12-14T00:36:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【西川和久の不定期コラム】 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
-      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
-      "published": "2026-12-13T22:01:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "はじめに - ポケモンではじめるゲーム理論",
-      "url": "https://pokemon-game-theory-book.void.app/",
-      "published": "2026-12-13T04:31:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T01:37:17.466Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTを超えたAIエージェント「Muse」の衝撃——日常革命と「信頼」をめぐる7つの洞察 | Facebook | Mac OTAKARA",
-      "url": "https://www.macotakara.jp/etc/Facebook/entry-52569.html",
-      "published": "2026-12-13T21:47:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T01:37:17.466Z",
       "offered": true
     }
   ]

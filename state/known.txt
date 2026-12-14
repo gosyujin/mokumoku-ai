@@ -32,6 +32,7 @@ composed evaluation
 composite evaluation
 cookieless セッション
 coverage-guided fuzzing
+CPE(Common Platform Enumeration)
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
