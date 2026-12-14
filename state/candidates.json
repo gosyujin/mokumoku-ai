@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:37:16.131Z",
+  "updatedAt": "2026-12-14T13:07:32.234Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,36 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI がコードを書く時代フロントエンドの専門性はどこに宿るか",
+      "url": "https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460",
+      "published": "2026-12-14T11:20:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T13:07:32.234Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが電力網の効率化のためのAI「CANOS-PST」と「CANOS-Switch」を発表",
+      "url": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
+      "published": "2026-12-14T03:38:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-14T13:07:32.234Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
+      "url": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
+      "published": "2026-12-14T04:24:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T13:07:32.234Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "published": "2026-12-14T00:42:06.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T03:37:16.342Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ビジネス職の内定から未経験でエンジニアへ。「できない」側に飛び込んで見えた3つの境界線 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/from-business-to-engineer",
-      "published": "2026-12-14T02:41:34.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-14T03:07:18.989Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び｜[2026/12/14]｜ドメイン取るならお名前.com",
-      "url": "https://www.onamae.com/news/article/11706/",
-      "published": "2026-12-13T23:44:02.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T02:37:17.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "改めて、AI時代はシャカリキに働かされる時代だなと思った",
-      "url": "https://blog.tinect.jp/?p=91668",
-      "published": "2026-12-13T23:23:49.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T02:37:17.396Z",
       "offered": true
     }
   ]

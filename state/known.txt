@@ -36,6 +36,7 @@ CPE(Common Platform Enumeration)
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
+CSAF(Common Security Advisory Framework)
 CVSS
 CWE
 Cyber Kill Chain
