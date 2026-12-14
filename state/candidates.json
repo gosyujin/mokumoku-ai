@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:07:16.180Z",
+  "updatedAt": "2026-12-14T00:37:24.967Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,26 @@
       "published": "2026-12-11T16:21:55.000Z",
       "foundAt": "2026-12-11T22:07:17.787Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 セコムトラストシステムズでも同様の問題。12月19日0時までに対応を",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164370.html",
+      "published": "2026-12-13T20:56:40.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-14T00:37:24.967Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに聞く前に自分で考えるべきこと — Speee内定者インターンで得た3つの学び - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/think-before-asking-ai",
+      "published": "2026-12-12T02:33:09.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-14T00:37:24.967Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,26 +596,6 @@
       "published": "2026-12-12T04:25:21.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-13T02:07:19.696Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO系レンタルサーバーで情報漏えい メール本文も流出、パスワード変更呼びかけ",
-      "url": "https://japan.cnet.com/article/35256247/",
-      "published": "2026-12-12T00:11:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-13T01:37:17.314Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」",
-      "url": "https://goryugo.com/20261211/obsidian-linter/",
-      "published": "2026-12-12T07:08:54.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-13T01:37:17.314Z",
       "offered": true
     }
   ]

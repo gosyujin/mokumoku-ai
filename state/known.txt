@@ -21,6 +21,7 @@ Certificate Transparency
 China Chopper
 CIRG
 claude -p
+CNA(CVE Numbering Authority)
 CNSSP 11
 CNSSP 15
 Cobalt Strike
@@ -110,6 +111,7 @@ NVD
 NVLAP
 Office of the National Cyber Director
 OpenCRE
+OpenTofu
 OSINT
 OSV
 oxlint
