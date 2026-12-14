@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:37:19.546Z",
+  "updatedAt": "2026-12-14T07:07:16.217Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "仕様の表現とAIが変えた生産性 〜形式手法ガチでやってみた〜 - 若くない何かの悩み",
+      "url": "https://blog.kuniwak.com/entry/2026/12/14/100222",
+      "published": "2026-12-14T01:02:54.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-14T07:07:16.217Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今年の漢字は「嵐」に決定 TOP10も発表【1995年～2025年の漢字 紹介＆解説】",
+      "url": "https://www.oricon.co.jp/news/2499146/full/",
+      "published": "2026-12-14T05:21:19.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-14T07:07:16.217Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Microsoft 365」（Office）アプリが勝手にサインアウトする問題が発生、2027年1月に修正へ／日本マイクロソフトが暫定回避策を案内",
       "url": "https://forest.watch.impress.co.jp/docs/news/2164496.html",
       "published": "2026-12-14T04:14:07.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-14T06:37:19.546Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +75,7 @@
       "published": "2026-12-14T01:29:19.000Z",
       "bookmarks": 3,
       "foundAt": "2026-12-14T06:37:19.546Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://japan.cnet.com/article/35256282/",
       "published": "2026-12-13T11:56:29.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国税庁のWebサイトが約3日ぶりに復旧 e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
-      "published": "2026-12-13T07:12:18.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-13T22:07:18.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国系ハッカーが米政府機関のシステムに侵入 数時間で80サイト以上",
-      "url": "https://www.cnn.co.jp/tech/35256274.html",
-      "published": "2026-12-13T03:35:49.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-13T22:07:18.047Z",
       "offered": true
     }
