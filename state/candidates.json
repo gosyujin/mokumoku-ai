@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:07:17.995Z",
+  "updatedAt": "2026-12-14T22:37:15.077Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GPT-6.3 Astraに「絶対シュトゥーカ」を解説してもらう。｜ミトKeY(MeatKey)",
+      "url": "https://note.com/mi6242/n/n3e2077f09036",
+      "published": "2026-12-14T14:57:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-14T22:37:15.077Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-14T05:18:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T07:37:18.950Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕様の表現とAIが変えた生産性 〜形式手法ガチでやってみた〜 - 若くない何かの悩み",
-      "url": "https://blog.kuniwak.com/entry/2026/12/14/100222",
-      "published": "2026-12-14T01:02:54.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T07:07:16.217Z",
       "offered": true
     }
   ]
