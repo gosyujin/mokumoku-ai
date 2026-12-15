@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:37:17.271Z",
+  "updatedAt": "2026-12-15T04:07:28.323Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Windows 11のエクスプローラーに代わる高速ファイル管理アプリ、10万ファイルを0.7秒で表示",
+      "url": "https://news.mynavi.jp/techplus/article/20261214-5524644/",
+      "published": "2026-12-14T10:34:46.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-15T04:07:28.323Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+      "published": "2026-12-15T01:48:10.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-15T04:07:28.323Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
       "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
       "published": "2026-12-14T22:41:00.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-15T03:37:17.271Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T04:24:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T13:07:32.234Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "published": "2026-12-14T10:22:07.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-14T12:37:16.131Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
-      "published": "2026-12-14T02:46:30.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T12:37:16.131Z",
       "offered": true
     }
   ]
