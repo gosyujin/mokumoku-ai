@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:37:25.514Z",
+  "updatedAt": "2026-12-15T09:07:20.974Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
+      "url": "https://japan.cnet.com/article/35256377/",
+      "published": "2026-12-15T08:35:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T09:07:20.974Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SuicaとPASMO、27年3月13日に「新しい改札システム」に移行 サーバー型",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164934.html",
+      "published": "2026-12-15T07:20:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T09:07:20.974Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164852.html",
+      "published": "2026-12-15T05:54:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T09:07:20.974Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ナレッジグラフで Claude の作業時間 21% 短く、費用 24% 安く",
       "url": "https://www.creationline.com/tech-blog/chatgpt-ai/ai/87714",
       "published": "2026-12-14T23:49:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T08:37:25.514Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
       "published": "2026-12-02T06:51:35.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164249.html",
-      "published": "2026-12-14T08:42:14.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヨドバシカメラ 客のメールアドレス約1000万件流出 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91274",
-      "published": "2026-12-14T06:58:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
-      "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
-      "published": "2026-12-14T04:46:23.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     }
