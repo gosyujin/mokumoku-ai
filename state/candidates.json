@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:37:16.630Z",
+  "updatedAt": "2026-12-15T23:07:19.420Z",
   "items": [
     {
       "feed": "publickey",
@@ -98,6 +98,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Go Contributions in the LLM Era - The Go Programming Language",
+      "url": "https://go.dev/blog/llm-era",
+      "published": "2026-12-15T12:12:38.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T23:07:19.420Z",
       "offered": true
     },
     {
@@ -578,16 +588,6 @@
       "published": "2026-12-15T03:16:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-15T06:37:25.709Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
-      "published": "2026-12-15T03:03:14.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-15T06:07:19.733Z",
       "offered": true
     }
   ]
