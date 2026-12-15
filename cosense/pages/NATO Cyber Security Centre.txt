@@ -1,0 +1,49 @@
+定義
+ NATO 自身のネットワークを守る、NCIA の中の部門です。
+  略して NCSC と書かれるです。
+  ベルギーのモンスにある、欧州連合軍最高司令部(SHAPE)に置かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ NATO のネットワークに、まとめて、昼も夜も途切れないサイバー防衛の支えを出す所だと説明されているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ NCIA は、この NCSC を通じて、NATO の全体の技術のサイバーセキュリティのサービスを受け持つです。
+  NATO に関わるサイバーのインシデントに応えるとき、NCSC が鍵になる役だと書かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+
+登場背景
+ 前の名前は NATO Computer Incident Response Capability(NCIRC)です。
+  nato.int のページに「now known as the NATO Cyber Security Centre」と書かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+  NCIRC がいつ作られ、いつ今の名前になったかは、取得したページに無く、わからないです。
+ 2012年のシカゴの首脳会議で、NATO のすべてのネットワークを、まとめた守りの下に置くと決めたです。
+  同じ2012年7月に、NCIA ができたです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ 2016年2月に、NATO と EU は、サイバー防衛の Technical Arrangement を結んだです。
+  NCIRC と CERT-EU の間で、情報や、よいやり方を分け合う枠組みです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ 2026年8月6日の ENISA の発表で、NCIA が、ENISA の Root の下の CNA として CVE Program に加わったです。
+  出典: [ENISA scales up its role in the CVE Program https://www.enisa.europa.eu/news/enisa-scales-up-its-role-in-the-cve-program]
+  ENISA の発表には NCIA の名前だけで、NCSC の名前は無いです。
+  CVE の番号を実際に振るのが NCSC だというのは、報道と検索の要約でしか見ていないです……一次の出典では確かめていないです。
+
+似た概念との違い
+ 同じモンスに、Cyberspace Operations Centre という別の所があるです。
+  2018年のブリュッセルの首脳会議で、作ると決めたものです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+  NCSC は NATO 自身のネットワークを守る所で、Cyberspace Operations Centre は軍の作戦の側の所……と読んだです。
+   ここは私の読みで、2つの受け持ちの境目を書いた一次の文書は、まだ読んでいないです。
+ NATO Cyber Rapid Reaction Teams は、北大西洋理事会が認めたときに、求めに応じて出る班だと書かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+  NCSC とどうつながるのかは、わからないです。
+ Digital Policy Committee の下の Capability Panel との関係も、わからないです。
+
+わからないこと
+ NCIA 自身のサイト(ncia.nato.int)は、どのページも 403 で読めなかったです。
+ 職員の数、今の長、扱うネットワークの数は、取得したページに無かったです。
+ クラウドの3社の NATO RESTRICTED の承認に、NCSC が関わったのかは、わからないです。
+
+出会った記事
+ [NATO の NCI Agency のページ https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+ [2026年12月15日に読んだ Publickey の記事 https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html]
+
+関連
+ [NCIA(NATO Communications and Information Agency)] [Digital Policy Committee(NATO)] [CNA(CVE Numbering Authority)] [NATO D32]
