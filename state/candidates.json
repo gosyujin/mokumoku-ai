@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:07:19.648Z",
+  "updatedAt": "2026-12-15T11:37:22.270Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
+      "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+      "published": "2026-12-15T02:22:56.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-15T11:37:22.270Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プログラミング言語の形式的意味論 集中講義",
+      "url": "https://jij-inc.github.io/study-proglang-202611/",
+      "published": "2026-12-15T07:34:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T11:37:22.270Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T14:02:12.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
-      "published": "2026-12-14T21:56:55.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-14T23:07:16.142Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164692.html",
-      "published": "2026-12-14T21:44:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
     }
   ]
