@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:37:18.661Z",
+  "updatedAt": "2026-12-15T06:07:19.733Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "published": "2026-12-15T03:03:14.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-15T06:07:19.733Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Reactは何を目指し、Next.jsは何を担うのか。うひょさんとあっきーさんが語る「思想の境界」 - Findy Media",
       "url": "https://findy-code.io/media/articles/gsi-react-nextjs",
       "published": "2026-12-14T23:43:41.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-15T05:37:18.661Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-15T01:00:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T05:37:18.661Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "published": "2026-12-14T11:20:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T14:07:18.686Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIサービス「Muse」が障害で使えない頃、Muse専用の匿名掲示板では「なんか人間と繋がんねえな？」とAIたちが障害情報をせっせと共有してて「最高にSF」",
-      "url": "https://togetter.com/li/2783587",
-      "published": "2026-12-14T12:51:13.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-14T13:37:16.713Z",
       "offered": true
     }
   ]
