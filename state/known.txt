@@ -3,6 +3,7 @@ ACME
 ALC_FLR
 ALC_TAT
 ALC_TDA
+ARI(ACME Renewal Information)
 Artifactory
 ASPXSpy
 ASVS

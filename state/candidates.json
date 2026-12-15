@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:07:19.420Z",
+  "updatedAt": "2026-12-15T23:37:26.122Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,46 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+      "published": "2026-12-15T17:46:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T23:37:26.122Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "published": "2026-12-15T05:33:00.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T23:37:26.122Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Pull request artifacts are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "published": "2026-12-15T16:43:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T23:37:26.122Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「チームを守る」つもりが、成長の蓋をしていた 〜EM1年目で気づいた、チームをスケールさせるということ〜 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/from-protecting-to-stretching-team",
+      "published": "2026-12-14T03:21:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T23:37:26.122Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -548,46 +588,6 @@
       "published": "2026-12-15T01:16:49.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-15T07:37:16.658Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers' Blog",
-      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/15/093000",
-      "published": "2026-12-15T04:55:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T07:37:16.658Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読",
-      "url": "https://gigazine.net/news/20261215-claude-mystery-language/",
-      "published": "2026-12-14T22:09:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T07:07:14.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Siri AIで試すべき10のこと",
-      "url": "https://www.apple.com/jp/newsroom/2026/12/things-to-try-with-siri-ai/",
-      "published": "2026-12-14T22:45:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T07:07:14.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "12カ国が協力した「ディストピア作戦」で世界最大級のランサムウェア集団「Akira」が摘発され300以上のサーバーとドメイン押収・停止",
-      "url": "https://gigazine.net/news/20261215-akira-ransomware-group-crackdown-operation-dystopia/",
-      "published": "2026-12-15T03:16:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-15T06:37:25.709Z",
       "offered": true
     }
   ]
