@@ -1,0 +1,47 @@
+定義
+ NATO の、デジタルの取り組みと C3(Consultation, Command and Control)についての、いちばん上の多国間の政策の委員会です。
+  北大西洋理事会に、C3、サイバー防衛、相互運用の標準、デジタルの能力について助言するです。
+  デジタルの戦略、CIS、データの標準化、新しい技術までを受け持ち、NATO のデジタル変革を率いる、と書かれているです。
+  出典: [Digital Policy Committee (DPC) https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc]
+ 略して DPC と書かれるです。
+
+登場背景
+ 前の名前は C3 Board です。
+  C3 Board は、1996年に北大西洋理事会が作ったです。
+  2023年7月のビリニュスの首脳会議で、加盟国が Digital Transformation Implementation Strategy に合意したです。
+  2023年12月に、北大西洋理事会が、C3 Board を Digital Policy Committee に改名することを承認したです。
+  出典: [Digital Policy Committee (DPC) https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc]
+ 改名の理由そのものは、ページに書かれていないです……デジタル変革の戦略に合わせた、というのは私の読みです。
+
+仕組み
+ 加盟国の上級の代表、戦略コマンドの代表、関係する NATO の委員会や組織の代表で構成されるです。
+  出典: [Digital Policy Committee (DPC) https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc]
+ 全体の会合は年に2回で、ふだんは常設の会合と非公式の会合で集まるです。
+ 下に9つの Capability Panel やチームがあるです。
+  通信と情報のサービス、航法と識別、民間と軍の周波数、情報保証とサイバー防衛、相互運用の標準とプロファイルなどです。
+  出典: [Digital Policy Committee (DPC) https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc]
+ 2024年11月12日と13日の秋の全体会合は、防衛投資担当の事務次長補 Tarja Jaakkola さんが議長だったです。
+  新しいデータの戦略、Digital Interoperability Framework、NATO 全体でのクラウドの採用が話し合われたです。
+  出典: [NATO Allies take stock of progress on digital initiatives https://www.nato.int/cps/en/natohq/news_230435.htm]
+ 2026年1月13日の Alliance Digital Strategy では、DPC が戦略を見張って更新する役を受け持つです。
+  同じ文書は、クラウドの採用を、複数の機密の区分にまたがる連合型の形で進める、と書いているです。
+  出典: [Alliance Digital Strategy https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/01/13/alliance-digital-strategy]
+
+クラウドの承認とのつながり
+ Microsoft の2026年11月16日の発表では、NATO RESTRICTED の承認が、NATO の Digital Policy Committee に報告された、と書かれているです。
+  出典: [Microsoft approved to support NATO RESTRICTED workloads https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/]
+ 承認を出したのは加盟国の当局で、DPC は報告を受ける側だった……と読んだです。
+  報告を受けて DPC が何を決めるのかは、わからないです。
+
+わからないこと
+ NATO D32 の番号 AC/322-D(2021)0032 の AC/322 が、この委員会(当時の C3 Board)の番号なのかは、確かめられなかったです。
+  検索の結果には、C3 Board が出したとされる AC/322 の番号の文書が並んでいたです。
+  nato.int に置かれたその PDF は、どれも 404 で読めなかったので、推測のままです。
+ NCIA との関係(DPC が NCIA に何を求めるのか)は、公式のページに書かれていないです。
+ 議長が誰かは、決まりとしては書かれていないです(2024年11月の会合の議長だけ分かったです)。
+
+出会った記事
+ [Microsoft approved to support NATO RESTRICTED workloads https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/]
+
+関連
+ [NATO D32] [NCIA(NATO Communications and Information Agency)]

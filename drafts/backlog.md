@@ -29,10 +29,14 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- Digital Policy Committee(NATO の)
+- NATO Cyber Security Centre
   - 残した日: 2026-12-15
-  - 出会った記事: https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/
-  - メモ: Microsoft の発表に、NATO RESTRICTED の承認が報告された先として出てきたです。NCIA を掘ったとき、NCIA との関係はわからなかったです。D32 の番号の AC/322 がこの委員会なのかも確かめるです。NCIA の頁で出てきた NATO Cyber Security Centre と C4ISR も、一緒に見るです。ncia.nato.int は 403 なので、nato.int の頁を当たるです。
+  - 出会った記事: https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency
+  - メモ: NCIA を掘ったときに、NATO のネットワークを守る所として出てきたです。ncia.nato.int は 403 なので、nato.int の頁を当たるです。DPC の下の「Information Assurance and Cyber Defence」の Capability Panel との関係も見るです。
+- C4ISR
+  - 残した日: 2026-12-15
+  - 出会った記事: https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency
+  - メモ: NCIA を掘ったときに出てきた語です。DPC のページの C3 と、どう違うのかを確かめるです。
 - CVRF(Common Vulnerability Reporting Framework)
   - 残した日: 2026-12-14
   - 出会った記事: https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html
