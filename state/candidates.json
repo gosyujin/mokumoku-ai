@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:37:16.658Z",
+  "updatedAt": "2026-12-15T08:07:26.592Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+      "published": "2026-12-15T01:46:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T08:07:26.592Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "プログラミングを勉強してみて思ったこと",
       "url": "https://anond.hatelabo.jp/20261215101609",
       "published": "2026-12-15T01:16:49.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-15T07:37:16.658Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +92,7 @@
       "published": "2026-12-15T04:55:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T07:37:16.658Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://github.com/igor-alexandrov/tabletist",
       "published": "2026-11-10T05:58:47.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
-      "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
-      "published": "2026-12-14T12:06:08.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     }
