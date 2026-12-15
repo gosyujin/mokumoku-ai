@@ -1,0 +1,55 @@
+定義
+ ONS は、スペインの情報機関 CNI の中にある、機密の情報を守るための事務の機関です。
+  正式には Oficina Nacional de Seguridad para la Protección de la Información Clasificada と書かれているです。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+ ONS は、国の機密の保護の当局 (Autoridad Nacional) の「órgano de trabajo」、つまり手足として働く機関と定められているです。
+  当局の役目を受け持ち、当局の決めたことを実行する、と書かれているです。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+ 当局そのものは、CNI の長官 (Secretario de Estado Director) が務めるです。
+  スペインが加わる国際機関から預かった機密の情報を、きちんと守らせる役です。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+
+根拠の法令
+ CNI の法律 Ley 11/2002 は、第4条 f で、機密の情報の保護の規範が守られるよう見張ることを、CNI の役目にしているです。
+  出典: [Ley 11/2002 https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628]
+ ただ、Ley 11/2002 の本文には、ONS という名前は出てこないです。
+  出典: [Ley 11/2002 https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628]
+ 国の当局は、1982年6月25日の閣議の決定 (Acuerdo del Consejo de Ministros) で作られた、と書かれているです。
+  NATO の加盟国の情報のための当局として作られたです。
+  出典: [Orden PRE/2130/2009 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-13030]
+ ONS がいつ、どの決まりで置かれたのかは、わからないです。
+
+していること
+ 機密の契約では、入札する会社の、会社と施設の保安の資格 (habilitación) を、いつも ONS が証明するです。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+ Google Cloud は、NATO RESTRICTED と Difusión Limitada の承認を、ONS と CCN から得たと発表しているです。
+  出典: [Google Cloud の発表 https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ スペインの報道は、AWS も、Difusión Limitada の承認を CCN と ONS から得ていた、と書いているです。
+  出典: [Escudo Digital https://www.escudodigital.com/empresas/aws-logra-en-espana-la-aprobacion-para-operar-con-informacion-nato-restricted-y-difusion-limitada.html]
+ 情報システムの認定 (acreditación) で、ONS がどこまで手を動かすのかは、法令の HTML では確かめられなかったです。
+  国防省の手続きの資料は PDF で、取得の道具で文字が取り出せなかったです。
+
+Difusión Limitada
+ スペインの機密の区分は、secreto、reservado、confidencial、difusión limitada の4つです。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+ difusión limitada は、許しなく漏れると、国や行政の利益に悪い影響がありうる情報の区分です。
+  4つのうち、いちばん下の区分です。
+ Google Cloud の発表は、D32 の対象に、NATO RESTRICTED と Difusión Limitada を並べているです。
+  2つの区分の正式な対応表は、まだ見ていないです。
+  出典: [Google Cloud の発表 https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ 1968年の秘密の法律 (Ley 9/1968) には、上の2つしか無かったです。
+  confidencial と difusión limitada は、国の当局の規範が足したもの、と書かれているです。
+  出典: [Orden IET/2377/2015 https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-12153]
+
+似た概念との違い
+ CCN も CNI の中の機関ですが、CCN は暗号と IT セキュリティ、ONS は機密の情報の保護の事務、と受け持ちが分かれているです。
+  CCN は Real Decreto 421/2004 という自分の王令を持つですが、ONS の王令は見つけられなかったです。
+  出典: [Real Decreto 421/2004 https://www.boe.es/eli/es/rd/2004/03/12/421/con]
+ 国の当局 (Autoridad Nacional) は人の役で、ONS は、その役を支える事務の機関です。
+  「当局」と「事務局」の関係だと読んだです……ここは私の読みです。
+
+出会った記事
+ [Google Cloud の NATO RESTRICTED の承認の発表 https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+
+関連
+ [CCN(Centro Criptológico Nacional)] [NATO D32] [ENS(Esquema Nacional de Seguridad)] [NCIA(NATO Communications and Information Agency)]
