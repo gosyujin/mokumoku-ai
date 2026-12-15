@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:07:19.561Z",
+  "updatedAt": "2026-12-15T03:37:17.271Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "published": "2026-12-14T22:41:00.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-15T03:37:17.271Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
       "published": "2026-12-14T02:46:30.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-14T12:37:16.131Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
-      "url": "https://gigazine.net/news/20261214-forge-cyber-1/",
-      "published": "2026-12-14T03:46:04.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-14T12:37:16.131Z",
       "offered": true
     }

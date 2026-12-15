@@ -57,6 +57,7 @@ Ed25519
 EDNS(0)
 eKYC
 Elicitation
+ENS(Esquema Nacional de Seguridad)
 environment (GitHub Actions)
 ESC1
 Evaluation Assurance Level
