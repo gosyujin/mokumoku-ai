@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:37:22.270Z",
+  "updatedAt": "2026-12-15T12:07:18.045Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "[石川温の「スマホ業界 Watch」] アップル初のスマートディスプレイ「HomeView」が日本語対応、他社AI開放で見えた新たな可能性",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2164130.html",
+      "published": "2026-12-15T02:45:31.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T12:07:18.045Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PC用のXBOXアプリがRustで書き直されて爆速化、2秒以内に起動できてメモリ使用量も70％削減",
+      "url": "https://gigazine.net/news/20261215-xbox-pc-app/",
+      "published": "2026-12-15T05:53:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T12:07:18.045Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
       "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
       "published": "2026-12-15T02:22:56.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-15T11:37:22.270Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +102,7 @@
       "published": "2026-12-15T07:34:48.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-15T11:37:22.270Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "url": "https://wirelesswire.jp/2026/12/95069/",
       "published": "2026-12-14T21:56:17.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解／Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164385.html",
-      "published": "2026-12-14T06:14:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
-      "url": "https://gigazine.net/news/20261214-yogurt/",
-      "published": "2026-12-14T14:02:12.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-14T23:37:15.537Z",
       "offered": true
     }
