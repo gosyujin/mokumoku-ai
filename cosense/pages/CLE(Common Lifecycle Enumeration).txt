@@ -1,0 +1,67 @@
+定義
+ CLE は、ソフトウェアやハードウェアの部品の一生の出来事を、機械で読める決まった形で伝えるための仕様です。
+  出来事は、リリース、サポート終了の告知、EOL の宣言、部品の移り変わりなどです。
+  出典: [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+ Ecma の TC54 の TG3 が作り、ECMA-428 の第1版(2025年12月)として出ているです。
+  中身の版は 1.0.0 です。
+  出典: [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+ 部品を指すのは PURL、版の範囲を書くのは VERS で、CLE はその2つと組むように作られているです。
+  VERS は、規定の付属書 A として、仕様の中にそのまま取り込まれているです。
+  出典: [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+
+文書の形
+ 1つの文書は JSON で、必須の項目は $schema、identifier、updatedAt、events の4つです。
+  identifier は PURL の形の文字列で、配列にするときは、同じ中身を別の配り方で出したものに限るです。
+  出典: [6 Schema definition https://ecma-tc54.github.io/ECMA-428/multipage/schema-definition.html]
+ events は、id の大きい順(新しい順)に並べるです。
+ 出来事にはどれも id、type、effective、published があるです。
+  effective は効き始める時刻、published は初めて出した時刻です。
+  出典: [6 Schema definition https://ecma-tc54.github.io/ECMA-428/multipage/schema-definition.html]
+ definitions には、サポートの方針(id と説明と URL)を置いて、出来事から指せるです。
+  一度決めた方針の id の意味は、変えてはいけないです。
+ 出来事が多いときは、index と next で、ページに分けられるです。
+
+出来事の種類
+ 種類は9つです。
+  出典: [7 Event types https://ecma-tc54.github.io/ECMA-428/multipage/event-types.html]
+ 版の出来事は released、endOfDevelopment、endOfSupport、endOfLife、endOfDistribution、endOfMarketing、supersededBy の7つです。
+  released は「使えるようになった」だけで、サポートされるという意味は含まないです。
+  endOfDevelopment は新しい機能が止まる時で、セキュリティとバグの修正は endOfSupport まで続くです。
+  endOfSupport は、セキュリティとバグの修正が止まる時で、どのサポートの方針が終わるかを supportId で指すです。
+  endOfLife は、配布も修正も文書も、すべての仕事が止まる時です。
+  supersededBy は、版の順が自明でない部品で、ある版が別の版に置き換わったことを書くです。
+ 部品の出来事は componentRenamed で、部品が新しい名前の識別子を得たことを書くです。
+ メタの出来事は withdrawn で、前に出した出来事を取り消すです。
+ 仕様は、仕事の種類を6つ(宣伝、大きな変更、バグの修正、セキュリティの修正、配布、文書)に分けているです。
+  出典: [5 Types of work https://ecma-tc54.github.io/ECMA-428/multipage/types-of-work.html]
+  endOf... の出来事は、この仕事のどれが止まるかを表している……と私は読んだですが、対応の表は5節に無かったです。
+
+処理の決まり
+ 出来事は前に足していくだけで、一度出したものは書き換えないです。
+  直したいときは、新しい出来事を足すです。
+  出典: [9 Event processing rules https://ecma-tc54.github.io/ECMA-428/multipage/event-processing-rules.html]
+ いまの状態は、id の小さい順(古い順)に出来事を当てはめて求めるです。
+  id は足した順に振る番号で、effective の日付の順ではないです。
+ withdrawn で指された出来事は、無かったものとして扱い、それに頼った結果は計算し直すです。
+  withdrawn の出来事そのものは、監査のために履歴に残るです。
+
+使いみち
+ 1.0.0 で扱うのは、リリースの告知、サポート終了と EOL の告知、部品の名前の変更の3つです。
+  出典: [11 Use cases https://ecma-tc54.github.io/ECMA-428/multipage/use-cases.html]
+ これから扱うかもしれないものとして、8つが挙がっているです。
+  ライセンスの変更、部品の束ねと切り出し、持ち主の変更、第三者の延長サポート、第三者からの主張、フォーク、輸出の制限、安全でないという印です。
+ SBOM の形(CycloneDX や SPDX)と、具体的にどうつなぐかは、使いみちの節に書かれていなかったです。
+  はじめにの節には、SBOM の形と組む、とだけ書かれているです。
+  出典: [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+
+似た概念との違い
+ CSAF や CVRF は脆弱性のアドバイザリを伝える形で、CLE は部品の一生の出来事を伝える形です。
+  脆弱性ではなく「いつまで直してもらえるか」を機械で読めるようにする……という分け方だと、私は読んだです。
+  2つを並べて比べた一次の文書は、まだ見ていないです。
+
+出会った記事
+ [ECMA-428 Common Lifecycle Enumeration (CLE) specification https://ecma-tc54.github.io/ECMA-428/multipage/]
+ VERS を掘ったときに、VERS を付属書 A として取り込んだ仕様として出てきたです。
+
+関連
+ [VERS] [Package URL(purl)] [CSAF(Common Security Advisory Framework)]
