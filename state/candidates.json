@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-15T14:07:16.152Z",
+  "updatedAt": "2026-12-15T22:07:19.392Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "published": "2026-12-15T15:09:37.000Z",
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+      "published": "2026-12-15T15:08:15.000Z",
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -40,6 +58,24 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "ランサムギャングAkiraに対する国際共同摘発についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232754",
+      "published": "2026-12-15T14:27:54.000Z",
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
+      "published": "2026-12-15T14:25:07.000Z",
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "セコムトラストシステムズのサーバー証明書の失効についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637",
       "published": "2026-12-14T22:46:37.000Z",
@@ -62,6 +98,136 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
+      "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+      "published": "2026-12-15T15:39:32.000Z",
+      "bookmarks": 60,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
+      "url": "https://ashunar0.dev/posts/rex-terminal/",
+      "published": "2026-12-15T14:03:45.000Z",
+      "bookmarks": 51,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "リクルートのプロダクト開発を支える​ Agentic AI基盤​",
+      "url": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
+      "published": "2026-12-02T10:38:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「脆弱性対策は凡事徹底」を PHPer ウィンター Meetup! で発表しました - Shin x Blog",
+      "url": "https://blog.shin1x1.com/entry/vulnerability-phperwintermeetup2026",
+      "published": "2026-12-15T14:33:13.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazonで林士平プロデュースの新連載マンガ11作品配信",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164886.html",
+      "published": "2026-12-15T07:08:59.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話",
+      "url": "https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi",
+      "published": "2026-12-15T14:57:38.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitLab、各ページにこっそり「AIエージェント向け隠し指示文」 自社CLIを“必須ツール”と記述 無効化もできず（生成AIクローズアップ） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/15/6017.html",
+      "published": "2026-12-15T02:04:22.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165089.html",
+      "published": "2026-12-15T12:55:21.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "磁気式「QUOカード」、2月販売終了へ 後継はバーコード式、有効期限5年に",
+      "url": "https://japan.cnet.com/article/35256378/",
+      "published": "2026-12-15T07:09:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "良いクリスマスソングの歌詞は、わりと暗い。",
+      "url": "https://blog.tinect.jp/?p=91675",
+      "published": "2026-12-15T03:10:16.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Apple、Siri AIの機能を強化しSafariの縦タブやMacアプリからのライブアクティビティ表示に対応し、260件以上の脆弱性を修正した「macOS 27.3 Golden Gate」を正式にリリース。",
+      "url": "https://applech2.com/archives/20261215-macos-27-3-golden-gate-now-available.html",
+      "published": "2026-12-14T22:38:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google「Gemini」に無料の自律型AIエージェント 米テック6社で縄張り争い - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN14BDU0U6A211C2000000/",
+      "published": "2026-12-15T06:15:11.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/",
+      "published": "2026-12-15T03:04:17.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     },
     {
@@ -422,176 +588,6 @@
       "published": "2026-12-15T03:03:14.000Z",
       "bookmarks": 15,
       "foundAt": "2026-12-15T06:07:19.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Reactは何を目指し、Next.jsは何を担うのか。うひょさんとあっきーさんが語る「思想の境界」 - Findy Media",
-      "url": "https://findy-code.io/media/articles/gsi-react-nextjs",
-      "published": "2026-12-14T23:43:41.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-15T05:37:18.661Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
-      "url": "https://github.com/facebookresearch/code-proof",
-      "published": "2026-12-15T01:00:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T05:37:18.661Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「オリンピック」が消える ドンキ系「ロビン・フッド」にならざるを得ない事情",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2163745.html",
-      "published": "2026-12-14T23:29:08.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-15T04:37:13.419Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
-      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
-      "published": "2026-12-15T02:58:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-15T04:37:13.419Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
-      "url": "https://gigazine.net/news/20261215-claude-widget/",
-      "published": "2026-12-15T02:47:12.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-15T04:37:13.419Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11のエクスプローラーに代わる高速ファイル管理アプリ、10万ファイルを0.7秒で表示",
-      "url": "https://news.mynavi.jp/techplus/article/20261214-5524644/",
-      "published": "2026-12-14T10:34:46.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-15T04:07:28.323Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
-      "published": "2026-12-15T01:48:10.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-15T04:07:28.323Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-      "published": "2026-12-14T22:41:00.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-15T03:37:17.271Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/rethink-the-question",
-      "published": "2026-12-15T02:31:49.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-15T03:07:19.561Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11、ついにレガシーBIOS対応終了 古いPCは注意",
-      "url": "https://ascii.jp/elem/000/004/460/4460858/",
-      "published": "2026-12-15T01:25:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T03:07:19.561Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【福田昭のセミコン業界最前線】 SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増",
-      "url": "https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html",
-      "published": "2026-12-14T21:18:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIと証明の時代にこそGoでプロパティベーステストを書こう - YAMAGUCHI::weblog",
-      "url": "https://ymotongpoo.hatenablog.com/entry/2026/12/15/090000",
-      "published": "2026-12-15T00:20:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果",
-      "url": "https://gigazine.net/news/20261214-ai-search-smuggling/",
-      "published": "2026-12-14T11:04:32.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261215",
-      "published": "2026-12-15T00:56:22.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-15T02:07:23.600Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
-      "published": "2026-12-15T01:49:39.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-15T02:07:23.600Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "やっぱり近年のAIバブルはIT業界の中だけで起きていて、その他の業界で流行っている気がしない。医療、銀行、役所の事務作業がAIに置き換わる未来が1ミリも感じられないし、変えたいとも思ってないと思う。銀行は経営が苦しいから少しは考えるかも。→「割とリアルなやり取りやな。」",
-      "url": "https://posfie.com/@mumimushunyu/p/MQq8S0N",
-      "published": "2026-12-14T20:02:59.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-15T02:07:23.600Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ブラウザ上でAndroidを実行できる「wasmdroid」",
-      "url": "https://gigazine.net/news/20261215-wasmdroid/",
-      "published": "2026-12-14T21:04:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T02:07:23.600Z",
       "offered": true
     }
   ]

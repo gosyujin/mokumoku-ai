@@ -23,6 +23,7 @@ Certificate Transparency
 China Chopper
 CIRG
 claude -p
+CLE(Common Lifecycle Enumeration)
 CNA(CVE Numbering Authority)
 CNSSP 11
 CNSSP 15
