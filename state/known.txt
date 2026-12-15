@@ -109,6 +109,7 @@ Module-SIS
 MPIC
 multi-assurance evaluation
 mutation testing
+NATO D32
 NIAP
 NSPM-13
 NTRU
