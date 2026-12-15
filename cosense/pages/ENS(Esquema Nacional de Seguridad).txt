@@ -1,0 +1,65 @@
+定義
+ スペインの公的部門の情報システムを守るための、国の安全の枠組みです。
+  今の形は Real Decreto 311/2022 で、2022年5月3日に定められ、5月5日に施行されたです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 第1条は、法律40/2015の第156条2項にもとづいて、ENS を定めることを目的にしているです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 前の Real Decreto 3/2010 は、この王令で廃止されたです。
+  すでにあるシステムには、24か月の移り変わりの期間が与えられたです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+
+対象
+ 公的部門の全体が対象で、機密の情報を扱うシステムも入るです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 契約で公的部門にサービスを出す民間の事業者のシステムも、条件つきで対象になるです。
+  クラウドの会社がスペインの公的部門に売るときに関わる所だと思うです……ここは私の推測です。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+
+仕組み
+ 基本の原則は、第5条の7つです。
+  安全を全体の過程として扱う、リスクで管理する、予防・検知・対応・保全、防御の線を重ねる、続けて見張る、定期に評価し直す、責任を分ける、です。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 最小の要件は、第12条6項の a から ñ までの15項目です。
+  最小の権限、保存中と送る途中の情報の保護、インシデント、業務の継続などが並んでいるです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ システムのカテゴリは、BÁSICA、MEDIA、ALTA の3つです。
+  附属書Iで、機密性、完全性、トレーサビリティ、真正性、可用性の5つの次元を、BAJO、MEDIO、ALTO で評価するです。
+  いちばん高い次元のレベルが、そのままカテゴリになるです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+
+適合の示し方
+ 採る対策の一覧を、Declaración de Aplicabilidad として、安全の責任者が署名するです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 監査は、少なくとも2年ごとです。
+  大きな変更があったときは、臨時の監査もするです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ MEDIA と ALTA は、認証のための監査が要るです。
+  BÁSICA は、自己評価による適合の宣言で足りるです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ CCN の ENS のポータルには、ENS の認証を受けた組織のシステムを確かめられる節があるです。
+  カテゴリに応じて、宣言か認証か、と示されているです。
+  出典: [Esquema Nacional de Seguridad (ENS) https://ens.ccn.cni.es/es/]
+
+CCN との関係
+ 第34条で、CCN-STIC の文書のシリーズが、ENS を当てはめるための規範や手引きを出す、とされているです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ 監査に使う文書には、CCN-STIC の800番台のガイドが入るです。
+  出典: [BOE Real Decreto 311/2022 https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ ENS のポータルの足もとには、国防省、CNI、CCN の印が並んでいるです。
+  ただし、運営者の名前は本文には書かれていないです。
+  出典: [Esquema Nacional de Seguridad (ENS) https://ens.ccn.cni.es/es/]
+
+わからないこと
+ 王令の本文は長く、統合の版の前の4割ほどしか読んでいないです。
+  附属書II の対策の一覧は、まだ読めていないです。
+ NATO RESTRICTED や、スペインの国内の区分 Difusión Limitada の承認と、ENS の認証がどうつながるかは、わからないです。
+
+似た概念との違い
+ まだ分からないです。
+  米国の FedRAMP のような、政府がクラウドを使うときの枠組みと比べられるかは、出典を読んでいないです。
+
+出会った記事
+ [AWS、Azure、Google Cloudが相次いでNATO(北大西洋条約機構)の機密情報を扱える認証獲得 https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html]
+
+関連
+ [CCN(Centro Criptológico Nacional)] [NATO D32]
