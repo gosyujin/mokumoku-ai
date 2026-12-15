@@ -1,0 +1,50 @@
+定義
+ NATO の軍の作戦のために、サイバー空間の状況を把握して、作戦の活動を取りまとめる所です。
+  略して CyOC と書かれるです。
+  ベルギーのモンスに置かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ 軍の指揮官に、状況の把握(situational awareness)を出して、NATO の作戦や任務の判断を支えるです。
+  サイバー空間の中での NATO の作戦の活動を取りまとめ、この領域で動ける自由を保つ、と書かれているです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ 加盟国が自分から出すサイバーの能力(sovereign cyber effects)の取りまとめも、受け持つと説明されているです。
+  NATO の部隊のページは、この仕組みを SCEPVA と呼び、CyOC がその中心だと書いているです。
+  出典: [NATO Cyber Operation Centre(NRDC-ITA) https://nrdc-ita.nato.int/operations/allied-reaction-force/nato-cyber-operation-centre]
+  NRDC-ITA はイタリアの軍団の司令部で、CyOC 自身のページではないです。
+
+登場背景
+ 2016年7月のワルシャワの首脳会議で、加盟国はサイバー空間を作戦の領域の1つと認めたです。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+ 2018年7月11日のブリュッセルの首脳会議の宣言で、CyOC をベルギーに作ると決めたです。
+  宣言の第29項で、NATO の指揮の構造を組み直す決定の1つとして並んでいるです。
+   同じ文に、米国の Joint Force Command Norfolk と、ドイツの Joint Support and Enabling Command も並んでいるです。
+  出典: [Brussels Summit Declaration(2018年) https://www.nato.int/cps/en/natohq/official_texts_156624.htm]
+ 同じ宣言の第20項で、加盟国が自分から出すサイバーの能力を、NATO の作戦に組み込むやり方に合意したです。
+  出典: [Brussels Summit Declaration(2018年) https://www.nato.int/cps/en/natohq/official_texts_156624.htm]
+ いつ動き始め、いつ完全に動くようになったかは、取得したページでは確かめられず、わからないです。
+  2019年の資料に「2023年に完全に動く」とある、と検索の要約に出たですが、その PDF は 404 だったです。
+
+似た概念との違い
+ NATO Cyber Security Centre(NCSC)も、同じモンスにある所です。
+  NCSC は NCIA の中の部門で、NATO 自身のネットワークを守る所です。
+  CyOC は、指揮の構造の中で、作戦のためのサイバー空間を見る所です。
+  出典: [Cyber defence(nato.int) https://www.nato.int/cps/en/natohq/topics_78170.htm]
+  2つの受け持ちの境目を書いた一次の文書は、まだ読んでいないです……上の区別は、2つの説明を並べた私の読みです。
+ 2024年7月10日のワシントンの首脳会議では、NATO Integrated Cyber Defence Centre を作ると決めたです。
+  宣言の第7項で、ネットワークの守り、状況の把握、サイバー空間を作戦の領域として当てはめることを挙げているです。
+  出典: [Washington Summit Declaration(2024年) https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration]
+  こちらは SHAPE に置かれ、NATO の文民と軍人、加盟国と産業界の専門家を集めると書かれているです。
+  出典: [Allies agree new NATO Integrated Cyber Defence Centre https://nato.int/en/news-and-events/articles/news/2024/07/10/allies-agree-new-nato-integrated-cyber-defence-centre]
+  宣言にも発表にも、CyOC の名前は無いです。
+   CyOC や NCSC と、どうつながるのか(まとめるのか、並ぶのか)は、わからないです。
+
+わからないこと
+ SHAPE のサイト(shape.nato.int)のページは、どれも 403 で読めなかったです。
+ CyOC の長や人の数は、取得したページに無かったです。
+ 2016年に作られた Cyber Defence Pledge との関係も、まだ見ていないです。
+
+出会った記事
+ [NATO の Cyber defence のページ https://www.nato.int/cps/en/natohq/topics_78170.htm]
+  NATO Cyber Security Centre を掘ったときに、同じモンスにある別の所として出会ったです。
+
+関連
+ [NATO Cyber Security Centre] [NCIA(NATO Communications and Information Agency)] [Digital Policy Committee(NATO)]

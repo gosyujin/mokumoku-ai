@@ -29,10 +29,10 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- Cyberspace Operations Centre(NATO)
+- NATO Integrated Cyber Defence Centre
   - 残した日: 2026-12-15
-  - 出会った記事: https://www.nato.int/cps/en/natohq/topics_78170.htm
-  - メモ: NATO Cyber Security Centre を掘ったときに、同じモンスにある別の所として出てきたです。2018年のブリュッセルの首脳会議で作ると決めたです。NCSC との受け持ちの境目を、nato.int や SHAPE(shape.nato.int)の HTML で確かめるです。
+  - 出会った記事: https://nato.int/en/news-and-events/articles/news/2024/07/10/allies-agree-new-nato-integrated-cyber-defence-centre
+  - メモ: Cyberspace Operations Centre を掘ったときに、2024年のワシントンの首脳会議で作ると決めた別の所として出てきたです。CyOC や NCSC とどうつながるか(まとめたのか)を、2025年以降の nato.int の発表で確かめるです。SCEPVA(加盟国が自分から出すサイバーの能力)も一緒に見るです。shape.nato.int と ncisg.nato.int は 403 だったです。
 - C4ISR
   - 残した日: 2026-12-15
   - 出会った記事: https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency
