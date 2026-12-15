@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:37:22.458Z",
+  "updatedAt": "2026-12-15T11:07:19.648Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
+      "url": "https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org",
+      "published": "2026-12-15T07:27:37.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-15T11:07:19.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人間につながらねえな？――Metaがダウン、「Muse」たちが「2.5ちゃんねる」で情報交換／『観測だけお願いします』『うちの観測も置いていくね』【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164939.html",
+      "published": "2026-12-15T08:28:16.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T11:07:19.648Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Linuxを支え続けて30年、Greg Kroah-Hartmanが語るAIコーディング時代のメンテナーとコミュニティ | gihyo.jp",
       "url": "https://gihyo.jp/article/2026/12/greg-kh-interview",
       "published": "2026-12-15T06:35:55.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T10:37:22.458Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +102,7 @@
       "published": "2026-12-15T06:50:09.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-15T10:37:22.458Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T21:44:35.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-14T23:07:16.142Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "UEFIから起動する「LLM専用OS」がRTX 3090を直接制御、35B級モデルを動かす | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5996.html",
-      "published": "2026-12-14T11:53:40.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T23:07:16.142Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GPT-6.3 Astraに「絶対シュトゥーカ」を解説してもらう。｜ミトKeY(MeatKey)",
-      "url": "https://note.com/mi6242/n/n3e2077f09036",
-      "published": "2026-12-14T14:57:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T22:37:15.077Z",
       "offered": true
     }
   ]
