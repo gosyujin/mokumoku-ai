@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:37:26.216Z",
+  "updatedAt": "2026-12-15T02:07:23.600Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261215",
+      "published": "2026-12-15T00:56:22.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-15T02:07:23.600Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+      "published": "2026-12-15T01:49:39.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-15T02:07:23.600Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "やっぱり近年のAIバブルはIT業界の中だけで起きていて、その他の業界で流行っている気がしない。医療、銀行、役所の事務作業がAIに置き換わる未来が1ミリも感じられないし、変えたいとも思ってないと思う。銀行は経営が苦しいから少しは考えるかも。→「割とリアルなやり取りやな。」",
+      "url": "https://posfie.com/@mumimushunyu/p/MQq8S0N",
+      "published": "2026-12-14T20:02:59.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-15T02:07:23.600Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ブラウザ上でAndroidを実行できる「wasmdroid」",
+      "url": "https://gigazine.net/news/20261215-wasmdroid/",
+      "published": "2026-12-14T21:04:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T02:07:23.600Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Zed」エディターのUIフレームワーク「GPUI」が独立、高速な「Rust」アプリを開発可能／Windows/macOS/Linux/Webで動作、ライセンスは「Apache 2.0」",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163853.html",
+      "published": "2026-12-14T23:05:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T02:07:23.600Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱 - Qiita",
       "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8",
       "published": "2026-12-15T01:10:45.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +132,7 @@
       "published": "2026-12-14T14:36:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +142,7 @@
       "published": "2026-12-14T19:28:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "published": "2026-12-14T08:15:52.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164608.html",
-      "published": "2026-12-14T06:59:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
-      "published": "2026-12-14T08:38:07.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
-      "url": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-      "published": "2026-12-14T04:12:07.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に",
-      "url": "https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/",
-      "published": "2026-12-14T01:58:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが日本語の発音予測ツール「Mecari」＆点字変換ツール「Tenji」をオープンソースで公開",
-      "url": "https://gigazine.net/news/20261214-mecari-tenji-japanese-pronunciation-google/",
-      "published": "2026-12-14T05:02:21.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-14T11:37:15.123Z",
       "offered": true
     }
   ]
