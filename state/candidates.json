@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:07:15.977Z",
+  "updatedAt": "2026-12-15T01:37:26.216Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱 - Qiita",
+      "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8",
+      "published": "2026-12-15T01:10:45.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-15T01:37:26.216Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "入社したばかりなのに、見送られたNAT Gatewayを再提案した話",
+      "url": "https://zenn.dev/oimo555/articles/nat-gateway-second-proposal",
+      "published": "2026-12-14T14:36:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T01:37:26.216Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NEC、AIだけの無人部署17体→1000体へ 増殖見据え人の統制も強化 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC109T20Q6A211C2000000/",
+      "published": "2026-12-14T19:28:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T01:37:26.216Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://gigazine.net/news/20261214-mecari-tenji-japanese-pronunciation-google/",
       "published": "2026-12-14T05:02:21.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フォントの向こう側にある仕事。 ウェブデザイナー後藤健人×タイプディレクター松尾大樹 | AXIS Web | デザインの視点で、人間の可能性や創造性を伝えるメディア",
-      "url": "https://www.axismag.jp/posts/2026/12/730910.html",
-      "published": "2026-12-09T06:05:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AppleはiPhone20周年を迎える2027年に過去最大の製品発表を計画している",
-      "url": "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/",
-      "published": "2026-12-14T02:33:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
-      "url": "https://gigazine.net/news/20261214-ai-hulud/",
-      "published": "2026-12-14T09:31:33.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-14T11:37:15.123Z",
       "offered": true
     }
