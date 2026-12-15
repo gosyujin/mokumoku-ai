@@ -1,0 +1,87 @@
+定義
+ NATO D32 は、パブリッククラウドの上の通信と情報のシステムで、NATO の情報を守るための要件を決めた、NATO の指令です。
+  Google Cloud の発表は、長い名前を次のように書いていて、Directive 32 または D32 と呼んでいるです。
+  > NATO Technical and Implementation Directive for the Protection of NATO Information within Public Cloud-Based Communication and Information Systems
+   出典: [Google Cloud の発表 (2026年12月2日) https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ 対象の区分は、NATO Unclassified (NU) と NATO Restricted (NR) です。
+  Google Cloud の発表は、D32 が、NU と NR を支えるパブリッククラウドのサービスの、土台になる要件を決めている、と書いているです。
+  同じ文に、スペインの国内の同じ段の区分 Difusión Limitada (DL) も並んでいるです。
+  出典: [Google Cloud の発表 (2026年12月2日) https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ AWS の発表は、D32 を、NR の情報を扱うための要件を決めた technical directive だと書いているです。
+  出典: [AWS の発表 (2026年9月22日) https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ D32 の本文は、見つけられず、読んでいないです。
+  このページに書いたことは、クラウドの会社と、道具を作る会社の説明から分かった範囲です。
+  NATO 自身が D32 を説明しているページも、見つけられなかったです。
+
+文書の番号
+ 文書の番号は、AC/322-D(2021)0032 だと、Cisco の資料に書かれているです。
+  Cisco の資料は、D32 を「NATO Cloud Directive」とも呼んでいるです。
+  出典: [Cisco SSE + NATO Cloud Directive Solution Brief https://www.cisco.com/c/en/us/solutions/collateral/security-service-edge-sse/sse-nato-cloud-directive-sb.html]
+ Prowler の登録簿は、番号を AC/322-D(2021)0032-REV1 と書いているです。
+  REV1 という改訂が、いつ出たのかは、わからないです。
+  出典: [NATO D32 - Prowler Registry https://registry.prowler.com/bundles/203b5737-ed6d-445c-9650-622080b71cad]
+ 「D32」という呼び名は、番号の末尾の 0032 から来ているのだと思うです……ここは私の推測です。
+  呼び名の由来を書いた出典は、見つけていないです。
+ AC/322 が NATO のどの委員会の番号なのかは、取得できたページには書かれておらず、わからないです。
+
+中身について分かったこと
+ Cisco の資料は、D32 の control domain を、番号と名前で7つ挙げているです。
+  CD4 は Change Control and Configuration Management です。
+  CD5 は Cryptography, Encryption, and Key Management です。
+  CD6 は Data Center Security です。
+  CD7 は Data Security and Privacy Lifecycle Management です。
+  CD10 は Identity and Access Management です。
+  CD13 は Logging and Monitoring です。
+  CD14 は Security Incident Management, E-Discovery, and Cloud Forensics です。
+  出典: [Cisco SSE + NATO Cloud Directive Solution Brief https://www.cisco.com/c/en/us/solutions/collateral/security-service-edge-sse/sse-nato-cloud-directive-sb.html]
+ 番号が14まであるので、control domain は14個以上あるはずですが、全部の一覧は、わからないです。
+  Cisco の資料に出ているのは、Cisco の製品に当てはまる分だけだと読んだです (私の読みです)。
+ Prowler は、D32 の「NATO Restricted baseline」を、AWS、Azure、GCP の設定の検査に対応づけた束を配っているです。
+  baseline という言い方から、区分ごとに要件の組が分かれているのだと読んだです (私の読みです)。
+  束の中身は、申し込んだ組織にだけ渡す形で、公開されていないです。
+  出典: [NATO D32 - Prowler Registry https://registry.prowler.com/bundles/203b5737-ed6d-445c-9650-622080b71cad]
+
+承認の仕組み
+ NR の認定について、NATO は手続きを、加盟国か、ホスト国としての NCIA に任せている、と AWS の発表に書かれているです。
+  AWS は、D32 への適合を文書にまとめ、スペインの CCN の評価を受けた、と書いているです。
+  出典: [AWS の発表 (2026年9月22日) https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ Google Cloud の承認は、スペインの ONS と CCN が出した、と書かれているです。
+  出典: [Google Cloud の発表 (2026年12月2日) https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ Microsoft の承認は、スペインの国の保安当局が出し、NATO の Digital Policy Committee に報告された、と書かれているです。
+  Microsoft は、承認を「前もって評価された土台」と呼び、使う組織は別に認定を受ける必要がある、と書いているです。
+  出典: [Microsoft の発表 (2026年11月16日) https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/]
+ AWS も、今回の承認は、加盟国が自分の国で AWS を認定するのを早める助けになる、と書いているです。
+  クラウドの側が D32 に合っていることと、その上に作るシステムの認定は、別の段だと読んだです (私の読みです)。
+  出典: [AWS の発表 (2026年9月22日) https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ 3社とも、なぜスペインの機関だったのかは、どの発表にも書かれておらず、わからないです。
+
+登場背景
+ 文書の番号の年は2021ですが、D32 がいつ、なぜ作られたかを書いた NATO の出典は、見つけていないです。
+ Microsoft は、2024年には、Azure の設定が D32 に合うかを確かめる policy initiative を作っていたです。
+  2024年のリリースの計画には、NATO と一緒に、対象を NATO-restricted の情報に広げている、と書かれているです。
+  出典: [Expand Sovereign policy portfolio - Microsoft Learn https://learn.microsoft.com/en-us/industry/release-plan/2024wave1/cloud-sovereignty/expand-sovereign-policy-portfolio]
+  2024年10月29日のブログには、NU の要件の分はプレビューで、NR の要件の分は作っている途中だ、と書かれているです。
+  出典: [Accelerate cloud adoption with Microsoft Cloud for Sovereignty https://www.microsoft.com/en-us/industry/blog/?p=118914]
+ NU の要件が先に道具になり、NR の承認が2026年に3社続いた……という順だと読んだです (私の読みです)。
+
+確かめられなかったこと
+ NATO RESTRICTED の定義は、NATO の文書では確かめられなかったです。
+  NATO の保安の方針 C-M(2002)49 と、指令 AC/35-D/2002、AC/35-D/2004 の写しは、加盟国の機関のサイトに置かれているです。
+  どれも PDF で、取得の道具で文字が取り出せず、読めなかったです。
+ 英国の国防省の通知 (ISN 2024/06) と、チェコの NBU が置いている AC/35-D/2004-REV4 に、D32 への言及がありそうです。
+  検索の結果の抜き出しで見ただけで、本文は読めていないので、中身はここに書かないです。
+ AC/322-D(2019)0032 という、番号の似た別の指令がある、という話も、検索の結果でしか見ていないです。
+  D32 と同じものか、別のものかは、わからないです。
+
+似た概念との違い
+ 米国の CNSSP 11 は、国家安全保障システムに入れる市販の製品を、どう評価して選ぶかを決める方針です。
+  D32 は、製品ではなく、パブリッククラウドのサービスと、その上のシステムに求める要件を決めているです。
+  どちらも、「評価の済んだ土台」と「使う側のシステムの認定」が別の段になっている所が似ている、と読んだです (私の読みです)。
+ 米国の FedRAMP や DoD の Impact Level との対応は、調べておらず、まだ分からないです。
+
+出会った記事
+ [AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得 https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html]
+  2026年12月15日に読んだ記事で、3社の発表が、満たすべき基準として D32 を挙げていたです。
+
+関連
+ [CNSSP 11]
