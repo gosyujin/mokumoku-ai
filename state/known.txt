@@ -111,6 +111,7 @@ MPIC
 multi-assurance evaluation
 mutation testing
 NATO D32
+NCIA(NATO Communications and Information Agency)
 NIAP
 NSPM-13
 NTRU

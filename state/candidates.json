@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:07:23.600Z",
+  "updatedAt": "2026-12-15T02:37:16.075Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【福田昭のセミコン業界最前線】 SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増",
+      "url": "https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html",
+      "published": "2026-12-14T21:18:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T02:37:16.075Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIと証明の時代にこそGoでプロパティベーステストを書こう - YAMAGUCHI::weblog",
+      "url": "https://ymotongpoo.hatenablog.com/entry/2026/12/15/090000",
+      "published": "2026-12-15T00:20:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T02:37:16.075Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果",
+      "url": "https://gigazine.net/news/20261214-ai-search-smuggling/",
+      "published": "2026-12-14T11:04:32.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T02:37:16.075Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "url": "https://gigazine.net/news/20261214-evangelion-ui/",
       "published": "2026-12-14T10:04:33.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
-      "url": "https://gigazine.net/news/20261214-meta-psival/",
-      "published": "2026-12-14T03:39:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIモデルの仕組み「分かっていない」 アンソロピックCEOが警告",
-      "url": "https://www.afpbb.com/articles/-/3667216",
-      "published": "2026-12-14T04:25:23.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T12:07:17.797Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
-      "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
-      "published": "2026-12-14T08:15:52.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-14T12:07:17.797Z",
       "offered": true
     }
