@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:07:14.727Z",
+  "updatedAt": "2026-12-15T07:37:16.658Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プログラミングを勉強してみて思ったこと",
+      "url": "https://anond.hatelabo.jp/20261215101609",
+      "published": "2026-12-15T01:16:49.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-15T07:37:16.658Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers' Blog",
+      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/15/093000",
+      "published": "2026-12-15T04:55:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T07:37:16.658Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
       "published": "2026-12-14T12:06:08.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2027年はスマホの形が変わる? AI時代に最適な新しい形状とは(山根康広) | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/6001.html",
-      "published": "2026-12-14T07:56:11.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で - 窓の杜",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164391.html",
-      "published": "2026-12-14T03:12:44.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     }
