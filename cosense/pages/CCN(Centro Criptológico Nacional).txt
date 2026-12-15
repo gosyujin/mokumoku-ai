@@ -1,0 +1,56 @@
+定義
+ スペインの国の暗号とITセキュリティの機関で、CNI(Centro Nacional de Inteligencia)に付属しているです。
+  CCN を定めているのは、2004年3月12日の Real Decreto 421/2004 です。
+  出典: [Real Decreto 421/2004 (BOE) https://www.boe.es/eli/es/rd/2004/03/12/421/con]
+ CCN の長官は、CNI の長官(Secretario de Estado Director)が兼ねるです。
+  出典: [Real Decreto 421/2004 (BOE) https://www.boe.es/eli/es/rd/2004/03/12/421/con]
+ 公式サイトのフッターには、Centro Criptológico Nacional - CCN - CNI と書かれているです。
+  出典: [CCN の公式サイト https://www.ccn.cni.es/es/]
+ 英語の名前は、AWS は National Cryptographic Centre、Google Cloud は National Cryptologic Center と書いていて、そろっていないです。
+
+役割
+ Real Decreto 421/2004 の第2条は、CCN の働きを a から g の7つに分けているです。
+  行政の情報システムの安全のための規範、ガイド、勧告を作って広めるです。
+  ITセキュリティの評価と認証の制度の、認証機関を置くです。
+  暗号の製品や、暗号を含むシステムの安全の働きを、評価して認定するです。
+  機密の情報を守る規範が守られているかを確かめるです。
+  出典: [Real Decreto 421/2004 (BOE) https://www.boe.es/eli/es/rd/2004/03/12/421/con]
+ 対象は、行政の情報システムと、機密の情報を扱う情報システムの2つです。
+ BOE に載っている統合の本文は、2004年3月19日の初版のままで、改正の記録は無かったです。
+
+ENS との関わり
+ スペインの公的部門の情報システムの安全の基準が、ENS(Esquema Nacional de Seguridad)です。
+  今の ENS は、2022年5月3日の Real Decreto 311/2022 で定められているです。
+  公的部門の全体に使われ、契約で公的機関にサービスを出す民間の事業者にも、条件つきで及ぶです。
+  出典: [Real Decreto 311/2022 (BOE) https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+ Real Decreto 311/2022 は、CCN に、CCN-STIC のガイドを作って広める役を与えているです。
+ セキュリティのインシデントへの対応は、CCN-CERT という組織を中心に組む、と第33条に書かれているです。
+  出典: [Real Decreto 311/2022 (BOE) https://www.boe.es/eli/es/rd/2022/05/03/311/con]
+
+NATO RESTRICTED の承認との関わり
+ 2026年に、AWS、Microsoft、Google Cloud の3社が NATO RESTRICTED の承認を得たとき、評価をしたのはスペインの機関だったです。
+  AWS の発表は、AWS の能力を評価したのは CCN だと書いているです。
+  出典: [AWS の発表 https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+  Google Cloud の発表は、承認を出したのは ONS と CCN だと書いているです。
+  出典: [Google Cloud の発表 https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en]
+ スペインの報道によると、AWS はスペインで、国内の区分 Difusión Limitada の承認も一緒に得ていたです。
+  CCN の側は、Difusión Limitada の扱いを決めた CCN-STIC-004 の要件などを見た、と書かれているです。
+  ONS(Oficina Nacional de Seguridad)の側は、データセンターの安全の評価を見た、と書かれているです。
+  スペインで何年もかけた手順が、NATO の加盟国向けの承認の元になった、と書かれているです。
+  出典: [Escudo Digital の記事(2026年9月23日) https://www.escudodigital.com/empresas/aws-logra-en-espana-la-aprobacion-para-operar-con-informacion-nato-restricted-y-difusion-limitada.html]
+  これは報道で、AWS や CCN の一次の発表では、まだ確かめていないです。
+ なぜ3社とも、スペインで評価を受けたのかは、わからないです。
+  先にスペインの国内の承認の手順を通っていたから、というのは、私の推測です。
+
+似た概念との違い
+ ONS は、CCN と同じく CNI の中にあるです。
+  CCN の公式サイトのメニューにも、ONS の項目が並んでいるです。
+  出典: [CCN の公式サイト https://www.ccn.cni.es/es/]
+  ONS の役割を定めた法令は、まだ読んでいないです。
+ アメリカの NSA の CSfC のように、市販の製品を機密の用途に認める仕組みと、どこまで似ているかは、まだ分からないです。
+
+出会った記事
+ [AWS、Azure、Google Cloudが相次いでNATOの機密情報を扱える認証獲得(Publickey) https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html]
+
+関連
+ [NATO D32] [Common Criteria] [CNSSP 11]

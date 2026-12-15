@@ -29,11 +29,14 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- CCN(スペインの Centro Criptológico Nacional)
+- ONS(スペインの Oficina Nacional de Seguridad)
   - 残した日: 2026-12-15
-  - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
-  - メモ: 3社の NATO RESTRICTED の承認で、評価をしたスペインの機関として出てきたです。スペイン語の正式な名前は、取得したページでは確かめていないです(見出しの名前は私の記憶です)。CCN 自身のページ(ccn.cni.es、ccn-cert.cni.es)で、何をする機関か、ONS(National Security Office)との役の分け方、なぜ3社ともスペインで評価を受けたかを確かめるです。
-  - 2026-12-15 09時に NATO D32 を掘ったとき、Google Cloud の発表に、スペインの国内の区分 Difusión Limitada(DL)が、NATO Restricted と並んで出てきたです。CCN を掘るときに、DL と、スペインの ENS も一緒に見るです。NATO の文書の PDF(nbu.gov.cz、uvns.hr、dksi.bg、assets.publishing.service.gov.uk)は、取得の道具で文字が取り出せないので、HTML のページを当たるです。
+  - 出会った記事: https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services?hl=en
+  - メモ: CCN を掘ったとき、CCN と同じく CNI の中にあり、NATO RESTRICTED と Difusión Limitada の承認を CCN と一緒に出した機関として出てきたです。役割を定めた法令(BOE)を探すです。国防省の資料では、CIS の認定の手続きを ONS に申し出る、と検索の要約に出たです(未確認)。Difusión Limitada の定義も一緒に見るです。PDF は取得の道具で読めないことが多いので、BOE の HTML を当たるです。
+- ENS(スペインの Esquema Nacional de Seguridad)
+  - 残した日: 2026-12-15
+  - 出会った記事: https://www.boe.es/eli/es/rd/2022/05/03/311/con
+  - メモ: CCN を掘ったとき、スペインの公的部門の安全の基準として出てきたです。今は Real Decreto 311/2022 です。BOE の統合の本文は長く、100000字までしか読んでいないです(WebFetch の offset で続きが読めるです)。カテゴリの分け方と、CCN-STIC との関係を確かめるです。
 - NCIA(NATO Communications and Information Agency)
   - 残した日: 2026-12-15
   - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
