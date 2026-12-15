@@ -1,0 +1,57 @@
+定義
+ NCIA は、NATO の通信と情報のシステムを受け持つ機関です。
+  NATO のページは、加盟国が、より効率よく連絡し、一緒に働けるように助ける機関として説明しているです。
+  出典: [NATO Communications and Information Agency (NCI Agency) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+ NATO のページは NCI Agency と書き、クラウドの会社の発表は NCIA と書いているです。
+  出典: [AWS の発表 https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ NCIA は、NCIO(NATO Communications and Information Organisation)の実行の部分です。
+  NCIO は、加盟国ごとに1人の代表が入る Agency Supervisory Board(ASB)が治めるです。
+  ASB は、北大西洋理事会に報告するです。
+  方針、財務、組織についての大事な決定には、全加盟国の一致が要るです。
+  長は General Manager で、NCIO の Board が、NATO の事務総長と相談したうえで任命するです。
+  出典: [NATO Communications and Information Agency (NCI Agency) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+
+登場背景
+ 2010年のリスボンの首脳会議で、7つの加盟国にあった14の NATO の機関を組み直すと決めたです。
+  その組み直しの中で、2012年7月1日に NCIA ができたです。
+  元になったのは、NATO C3 Organisation、NCSA、NC3A、NACMA、NATO 本部の ICT のサービスの5つです。
+  出典: [NATO の旧い URL のページ https://www.nato.int/cps/en/natohq/topics_69332.htm]
+ 本部はブリュッセルで、ハーグ、モンス、オエイラスにも拠点があるです。
+  出典: [NATO Communications and Information Agency (NCI Agency) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+ NATO のページの更新日は2022年4月4日で、少し古い説明です。
+  職員の数は、このページには書かれていないです。
+
+仕事
+ C4ISR の技術を、同盟の意思決定者に届けることが、仕事の中心として書かれているです。
+  技術の調達、実験、相互運用、システムの設計、試験、技術の支えが入るです。
+  演習、任務、作戦のための通信と情報のシステム(CIS)のサービスも出すです。
+  NATO の航空の指揮統制(Air C2)のシステムの計画と構成の管理も受け持つです。
+ NATO Cyber Security Centre を通じて、NATO のネットワークを24時間、週7日守っている、と書かれているです。
+  出典: [NATO Communications and Information Agency (NCI Agency) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+
+クラウドの承認での役
+ AWS の発表は、NATO RESTRICTED(NR)の認定を、NATO が加盟国か、ホスト国としての NCIA に任せる、と書いているです。
+  出典: [AWS の発表 https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ 2026年の3社の承認では、評価して承認を出したのはスペインの機関だったです。
+  NCIA が、その承認で何をしたのかは、わからないです。
+  Microsoft の発表は、承認が NATO の Digital Policy Committee に報告された、と書いているです。
+  出典: [Microsoft の発表 https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/]
+ AWS と Microsoft の発表には、NCIA の General Manager の Dylan Browne さんの、同じ言葉の談話が載っているです。
+  商用の製品が NATO の安全の要件を満たすと、同盟が選べる技術が広がる、という中身です。
+  Google Cloud の発表には、NCIA の名前は出てこないです。
+
+わからないこと
+ NCIA 自身のサイト(ncia.nato.int)は、どのページも 403 で読めなかったです。
+ NCIO の憲章の PDF は、取得の道具で文字が取り出せなかったです。
+ 職員の数、NCIA が NR のクラウドを自分で認定した例があるかは、わからないです。
+
+似た概念との違い
+ CCN(Centro Criptológico Nacional) は1つの加盟国の機関で、NCIA は NATO 全体の機関です。
+  どちらも、NR のクラウドの評価の話に出てくるです。
+
+出会った記事
+ [AWS の発表 https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads]
+ [Publickey の記事 https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html]
+
+関連
+ [NATO D32] [CCN(Centro Criptológico Nacional)]

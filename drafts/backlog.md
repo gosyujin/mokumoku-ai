@@ -37,10 +37,10 @@
   - 残した日: 2026-12-15
   - 出会った記事: https://www.boe.es/eli/es/rd/2022/05/03/311/con
   - メモ: CCN を掘ったとき、スペインの公的部門の安全の基準として出てきたです。今は Real Decreto 311/2022 です。BOE の統合の本文は長く、100000字までしか読んでいないです(WebFetch の offset で続きが読めるです)。カテゴリの分け方と、CCN-STIC との関係を確かめるです。
-- NCIA(NATO Communications and Information Agency)
+- Digital Policy Committee(NATO の)
   - 残した日: 2026-12-15
-  - 出会った記事: https://www.aboutamazon.com/news/aws/aws-first-cloud-provider-nato-restricted-workloads
-  - メモ: AWS の発表に、NR の認定は加盟国か、ホスト国としての NCIA に任されている、と書かれていたです。NCIA 自身のページ(ncia.nato.int)で、役割を確かめるです。Microsoft の発表に出た Digital Policy Committee も一緒に見るです。
+  - 出会った記事: https://news.microsoft.com/source/emea/features/microsoft-approved-to-support-nato-restricted-workloads-across-cloud-and-ai-infrastructure-and-productivity-services/
+  - メモ: Microsoft の発表に、NATO RESTRICTED の承認が報告された先として出てきたです。NCIA を掘ったとき、NCIA との関係はわからなかったです。D32 の番号の AC/322 がこの委員会なのかも確かめるです。NCIA の頁で出てきた NATO Cyber Security Centre と C4ISR も、一緒に見るです。ncia.nato.int は 403 なので、nato.int の頁を当たるです。
 - CVRF(Common Vulnerability Reporting Framework)
   - 残した日: 2026-12-14
   - 出会った記事: https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html
