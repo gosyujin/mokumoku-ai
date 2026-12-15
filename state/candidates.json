@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:37:16.075Z",
+  "updatedAt": "2026-12-15T03:07:19.561Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/rethink-the-question",
+      "published": "2026-12-15T02:31:49.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-15T03:07:19.561Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows 11、ついにレガシーBIOS対応終了 古いPCは注意",
+      "url": "https://ascii.jp/elem/000/004/460/4460858/",
+      "published": "2026-12-15T01:25:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T03:07:19.561Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【福田昭のセミコン業界最前線】 SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増",
       "url": "https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html",
       "published": "2026-12-14T21:18:06.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +102,7 @@
       "published": "2026-12-15T00:20:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +112,7 @@
       "published": "2026-12-14T11:04:32.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-15T02:37:16.075Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T03:46:04.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-14T12:37:16.131Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2164456.html",
-      "published": "2026-12-14T03:33:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T12:37:16.131Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」",
-      "url": "https://gigazine.net/news/20261214-evangelion-ui/",
-      "published": "2026-12-14T10:04:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-14T12:07:17.797Z",
       "offered": true
     }
   ]
