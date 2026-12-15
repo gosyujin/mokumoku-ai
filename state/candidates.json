@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:07:26.592Z",
+  "updatedAt": "2026-12-15T08:37:25.514Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ナレッジグラフで Claude の作業時間 21% 短く、費用 24% 安く",
+      "url": "https://www.creationline.com/tech-blog/chatgpt-ai/ai/87714",
+      "published": "2026-12-14T23:49:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T08:37:25.514Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
       "published": "2026-12-14T04:46:23.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - igor-alexandrov/tabletist: A fast, native database client for PostgreSQL, MySQL and SQLite. Written in Rust with egui; runs on Linux, macOS and Windows.",
-      "url": "https://github.com/igor-alexandrov/tabletist",
-      "published": "2026-11-10T05:58:47.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     }

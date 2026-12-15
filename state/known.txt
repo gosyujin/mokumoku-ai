@@ -41,6 +41,7 @@ CSAF(Common Security Advisory Framework)
 CVSS
 CWE
 Cyber Kill Chain
+Cyberspace Operations Centre(NATO)
 Cyberspace Solarium Commission
 CycloneDX
 CycloneDX Attestations
