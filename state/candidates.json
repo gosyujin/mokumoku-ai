@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:37:16.075Z",
+  "updatedAt": "2026-12-15T14:07:16.152Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ソフトバンク、iPhoneの画面左上に「イベント名」を表示 第1弾はSpotifyのライブ",
+      "url": "https://japan.cnet.com/article/35256371/",
+      "published": "2026-12-15T05:51:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T14:07:16.152Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "published": "2026-12-15T09:21:53.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T14:07:16.152Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine",
+      "url": "https://qiita.com/official-columns/event/202612-ruby-procon-2026/",
+      "published": "2026-12-15T05:59:45.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-15T14:07:16.152Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
       "url": "https://naigaitimes.com/society/589868/",
       "published": "2026-12-15T06:38:03.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-15T13:37:16.075Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +112,7 @@
       "published": "2026-12-15T11:38:56.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-15T13:37:16.075Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-14T21:04:17.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-15T02:07:23.600Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Zed」エディターのUIフレームワーク「GPUI」が独立、高速な「Rust」アプリを開発可能／Windows/macOS/Linux/Webで動作、ライセンスは「Apache 2.0」",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163853.html",
-      "published": "2026-12-14T23:05:07.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T02:07:23.600Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱 - Qiita",
-      "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8",
-      "published": "2026-12-15T01:10:45.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "入社したばかりなのに、見送られたNAT Gatewayを再提案した話",
-      "url": "https://zenn.dev/oimo555/articles/nat-gateway-second-proposal",
-      "published": "2026-12-14T14:36:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T01:37:26.216Z",
       "offered": true
     }
   ]
