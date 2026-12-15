@@ -1,0 +1,39 @@
+定義
+ Command, Control, Communications, Computers, Intelligence, Surveillance and Reconnaissance の頭文字を並べた略語です。
+  指揮、統制、通信、コンピュータ、情報、監視、偵察……軍が判断して動くための仕組みを、ひとまとめに呼ぶ言葉です。
+  NATO の NCI Agency は、自分の仕事を「C4ISR の技術を、同盟の意思決定者と任務のために届ける」と説明しているです。
+   出典: [NCI Agency (nato.int) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+ 何か1つの機械やシステムの名前ではなく、働きの集まりを指す言葉だと読んだです。
+
+ISR の3つ
+ NATO の JISR のページは、ISR の3つを分けて説明しているです。
+  surveillance は、目標を続けて見張ることです。
+  reconnaissance は、決まった軍の問いに答えるために、情報を集めることです。
+  intelligence は、監視と偵察から得たものに、ほかの情報を合わせた最後の産物です。
+   出典: [Joint Intelligence, Surveillance and Reconnaissance (nato.int) https://www.nato.int/cps/en/natohq/topics_111830.htm]
+ 同じページに、C4ISR という語は出てこなかったです。
+
+似た概念との違い
+ NATO の C3 は、Consultation, Command and Control の略です。
+  NATO の Digital Policy Committee のページが、そう書いているです。
+   出典: [Digital Policy Committee (nato.int) https://www.nato.int/cps/en/natohq/topics_69279.htm]
+  最初の C が「Communications」ではなく「Consultation」(加盟国の協議)なのが、目立つ違いです。
+  NATO の C3 は、C4ISR の頭の3つの C (Command, Control, Communications)とは、文字は似ていても中身が違うです。
+ C2、C3I、C4I のような、ほかの並びもあるようです。
+  どの並びが、いつ、どこで生まれたのかは、一次の出典を読めず、わからないです。
+  米国の国防総省の説明のページは、取得すると 403 だったです。
+
+C4ISR Architecture Framework
+ C4ISR は、システムの設計図の書き方の名前にも使われていたです。
+  Andreas Tolk さんの論文の要旨は、C4ISR Architecture Framework を、軍の部門ごとの設計図をそろえるために作られたもの、と説明しているです。
+  NATO はそれを、自分の C3 の設計図の枠組みに作り替えた、とも書かれているです。
+   出典: [Tolk, arXiv:1011.5656 https://arxiv.org/abs/1011.5656]
+ 版の日付や、DoDAF に名前が変わった経緯は、検索の要約でしか見ていないです。
+  一次の文書(国防総省の PDF)は 403 で、確かめられなかったです。
+
+出会った記事
+ [NCI Agency (nato.int) https://www.nato.int/en/about-us/organization/nato-structure/nato-communications-and-information-agency-nci-agency]
+ NCIA を掘ったときに、NCI Agency の仕事の説明の中で出てきたです。
+
+関連
+ [NCIA(NATO Communications and Information Agency)] [Digital Policy Committee(NATO)]
