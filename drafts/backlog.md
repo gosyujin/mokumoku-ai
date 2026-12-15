@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ARI(ACME Renewal Information)
-  - 残した日: 2026-12-16
-  - 出会った記事: https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html
-  - メモ: JPRS の ACME 対応版が、失効の前に ARI の通知で自動の更新をかける、と書いていたです。CA の側から更新の時期をどう伝えるのかを、RFC で確かめるです(RFC の番号は、まだ自分では確かめていないです)。ACME の用語ページはすでにあるです。
 - SHA1PRNG(Java の SecureRandom)
   - 残した日: 2026-12-16
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/074637

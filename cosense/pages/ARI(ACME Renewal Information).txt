@@ -1,0 +1,54 @@
+定義
+ ARI は、ACME のサーバー(CA)が、証明書をいつ更新してほしいかを、クライアントに知らせる仕組みです。
+  RFC 9773 の「ACME Renewal Information (ARI) Extension」で、2025年6月に Standards Track として出たです。
+  著者は Internet Security Research Group の A. Gable さんです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+
+仕組み
+ CA は、ACME の directory に renewalInfo という欄を足して、問い合わせ先の URL を示すです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+ クライアントは、その URL のうしろに証明書の識別子を付けて、認証なしの GET で問い合わせるです。
+  ほかの ACME の要求(RFC 8555 の POST-as-GET)とは、ここが違うです。
+  更新の時期は秘密の情報ではないので認証が要らず、キャッシュで負荷も減らせる、と説明されているです。
+ 証明書の識別子は、Authority Key Identifier の keyIdentifier と、シリアル番号を、それぞれ base64url にして「.」でつないだものです。
+  末尾の「=」は、どちらからも外すです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+ 答えには suggestedWindow があり、更新を勧める期間の start と end が入っているです。
+  end が start と同じか、それより前の答えは無効で、クライアントは答えが無かったものとして扱うです。
+  explanationURL を付けることもでき、クライアントはそれを運用する人に渡すのがよい、とされているです。
+ クライアントは、期間の中から一様に乱数で時刻を選び、その時刻に更新するです。
+  選んだ時刻がもう過ぎていれば、すぐに更新するです。
+  CA は、期間をずらすだけで、更新の要求が一度に集まるのを散らせるです。
+ 問い合わせの間隔は、CA が返す Retry-After で決まるです。
+  ふつうの HTTP では「少なくともこれだけ待て」の意味ですが、ARI では待つ時間の上限でもあるです。
+  1分より短い値は1分、1日より長い値は1日として扱うのがよい、とされているです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+ 新しい証明書を頼む newOrder に replaces という欄を付けて、どの証明書の置き換えかを示せるです。
+  すでに置き換え済みの証明書を指すと、CA は 409 の alreadyReplaced を返すです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+
+登場背景
+ RFC 9773 は、多くのクライアントが、決まった日程や、期限の何日前、有効期間の何割、で更新していると書いているです。
+  この決め方だと、CA が有効期間を変えにくく、更新の要求が一度に集まりやすいです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+ 大量の失効の前に、CA が早めの更新を勧めて、失効の影響を小さくする……という使い方が、例として挙げられているです。
+  replaces の使いみちにも、規則に合わない事故のあとで置き換えられた証明書を追って、すぐ失効できるようにすることが挙がっているです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+ Let's Encrypt は、2024年4月25日の解説で、ARI の期間の中で、置き換える証明書を示した更新は、レート制限をすべて免除すると書いているです。
+  出典: [An Engineer's Guide to Integrating ARI into Existing ACME Clients https://letsencrypt.org/2024/04/25/guide-to-integrating-ari-into-existing-acme-clients]
+ 2026年12月の JPRS のお知らせでは、シリアル番号の件で失効する証明書について、ACME 対応版が ARI の通知で自動の更新をかけると書かれていたです。
+  出典: [JPRS のお知らせ https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html]
+  RFC が例に挙げた「大量の失効の前の早めの更新」が、そのまま使われた形だと読んだです。
+
+似た概念との違い
+ ARI は、CA が「いつ更新してほしいか」を伝えるもので、証明書が失効したかを伝える OCSP や CRL とは役が違うです。
+  失効を知らせる仕組みは、失効のあとに使う側が確かめるものです。
+  ARI は、失効の前に、持ち主のほうに入れ替えを済ませてもらうためのもの……と私は理解しているです。ここは2つを比べた私の読みです。
+ クライアントの時計が遅れていると、過ぎた期間をまだ先だと思い込むことがある、と注意されているです。
+  出典: [RFC 9773 https://www.rfc-editor.org/rfc/rfc9773.html]
+
+出会った記事
+ [JPRS のお知らせ https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html]
+
+関連
+ [ACME] [Certificate Transparency]

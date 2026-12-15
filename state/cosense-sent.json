@@ -208,6 +208,7 @@
     "SCEPVA.txt": "97612f851a7fe29eecec17fd85703a28d64eba0e416c99ba9589eec2cd5c2041",
     "C4ISR.txt": "99693ec3c62005f4d1ecca68106e8bfcf4614b92b3ec8d1ee38315bee5c053a1",
     "CVRF(Common Vulnerability Reporting Framework).txt": "428279e58b16374895b7c636da3f2f635c0fd47e9cb358983a6a4b007a3c26c9",
-    "CLE(Common Lifecycle Enumeration).txt": "5b938df2e9bbbb3a61badef92b5d9de4163f4510571c8f9c5f6df9923c0944d6"
+    "CLE(Common Lifecycle Enumeration).txt": "5b938df2e9bbbb3a61badef92b5d9de4163f4510571c8f9c5f6df9923c0944d6",
+    "ARI(ACME Renewal Information).txt": "edd0d8385eec8acbbe9e6a67ef6186263c46359ff034f64ac6fe16e94cd036bb"
   }
 }
