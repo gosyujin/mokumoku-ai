@@ -48,6 +48,7 @@ DCSync
 Decimal128
 defend forward
 dependency-cruiser
+Digital Policy Committee(NATO)
 direct rationale
 DISM
 DNS over HTTPS
