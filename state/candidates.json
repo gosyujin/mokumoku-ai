@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:37:15.537Z",
+  "updatedAt": "2026-12-15T00:07:16.503Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "published": "2026-12-14T19:24:41.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-15T00:07:16.503Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今までの「フォト」アプリは「フォト ビューアー」に、新しい「フォト」とも共存？／ちょっとややこしいですね【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164516.html",
+      "published": "2026-12-14T23:08:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T00:07:16.503Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "権力、腐敗、そして虚偽――創業者をクビにできる会社、できない会社",
       "url": "https://wirelesswire.jp/2026/12/95069/",
       "published": "2026-12-14T21:56:17.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +102,7 @@
       "published": "2026-12-14T06:14:24.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -92,7 +112,7 @@
       "published": "2026-12-14T14:02:12.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T23:37:15.537Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T03:06:15.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T10:37:16.087Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情シスが入社者の業務アカウント発行などの受入業務アプリを内製した話 - LayerX エンジニアブログ",
-      "url": "https://tech.layerx.co.jp/entry/2026/12/14/095401",
-      "published": "2026-12-14T01:20:38.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T10:00:11.675Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自宅サーバ用のバックアップ用途にBackblaze B2を契約した - Lambdaカクテル",
-      "url": "https://blog.3qe.us/entry/2026/12/13/225558",
-      "published": "2026-12-13T18:52:35.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-14T09:37:19.153Z",
       "offered": true
     }
   ]
