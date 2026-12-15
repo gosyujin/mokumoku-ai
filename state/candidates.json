@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:07:19.733Z",
+  "updatedAt": "2026-12-15T06:37:25.709Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "12カ国が協力した「ディストピア作戦」で世界最大級のランサムウェア集団「Akira」が摘発され300以上のサーバーとドメイン押収・停止",
+      "url": "https://gigazine.net/news/20261215-akira-ransomware-group-crackdown-operation-dystopia/",
+      "published": "2026-12-15T03:16:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T06:37:25.709Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "url": "https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he",
       "published": "2026-12-14T12:20:07.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-14T14:07:18.686Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Coding Agent 時代こそ “Frontend Ops”",
-      "url": "https://speakerdeck.com/ypresto/coding-agent-and-frontend-ops",
-      "published": "2026-12-14T11:20:31.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-14T14:07:18.686Z",
       "offered": true
     }
