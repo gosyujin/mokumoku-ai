@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:37:16.927Z",
+  "updatedAt": "2026-12-15T01:07:15.977Z",
   "items": [
     {
       "feed": "publickey",
@@ -62,6 +62,46 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/",
+      "published": "2026-12-14T21:43:24.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T01:07:15.977Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html",
+      "published": "2026-12-14T21:42:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T01:07:15.977Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMOアリーナさいたま 社会的信用失墜なら「契約解除」と埼玉知事：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDG25R3VDGUTNB00JM.html",
+      "published": "2026-12-14T13:40:46.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T01:07:15.977Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サイバー攻撃してくるAIを「ゲームにハマらせる」防衛策が研究される。ハッキングそっちのけで夢中、意外にも効果あり - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261214-484880/",
+      "published": "2026-12-14T08:48:09.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-15T01:07:15.977Z",
       "offered": true
     },
     {
@@ -552,46 +592,6 @@
       "published": "2026-12-14T09:31:33.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
-      "url": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
-      "published": "2026-12-14T01:19:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T11:37:15.123Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO - BBCニュース",
-      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
-      "published": "2026-12-14T08:39:43.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-14T10:37:16.087Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/3b5e0aee47c2bc96b347349a863a772d68c714e1",
-      "published": "2026-12-14T06:03:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T10:37:16.087Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "著作権侵害で閉鎖された海賊版サイトのURLを再利用し、正規サービスに誘導する試みが開始【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164429.html",
-      "published": "2026-12-14T03:06:15.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T10:37:16.087Z",
       "offered": true
     }
   ]
