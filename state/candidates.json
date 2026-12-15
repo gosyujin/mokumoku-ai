@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:37:25.709Z",
+  "updatedAt": "2026-12-15T07:07:14.727Z",
   "items": [
     {
       "feed": "publickey",
@@ -67,12 +67,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読",
+      "url": "https://gigazine.net/news/20261215-claude-mystery-language/",
+      "published": "2026-12-14T22:09:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T07:07:14.727Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Siri AIで試すべき10のこと",
+      "url": "https://www.apple.com/jp/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "published": "2026-12-14T22:45:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-15T07:07:14.727Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "12カ国が協力した「ディストピア作戦」で世界最大級のランサムウェア集団「Akira」が摘発され300以上のサーバーとドメイン押収・停止",
       "url": "https://gigazine.net/news/20261215-akira-ransomware-group-crackdown-operation-dystopia/",
       "published": "2026-12-15T03:16:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-15T06:37:25.709Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T03:12:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2164383.html",
-      "published": "2026-12-14T08:34:14.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「速く正しく作る」から「速く届ける」へ ─ AI 駆動開発の組織が直面した、2 つの問題と打ち手 ─",
-      "url": "https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he",
-      "published": "2026-12-14T12:20:07.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T14:07:18.686Z",
       "offered": true
     }
   ]
