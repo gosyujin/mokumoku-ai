@@ -119,6 +119,7 @@ NTRU
 NVD
 NVLAP
 Office of the National Cyber Director
+ONS(Oficina Nacional de Seguridad)
 OpenCRE
 OpenTofu
 OSINT

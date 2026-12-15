@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:07:28.323Z",
+  "updatedAt": "2026-12-15T04:37:13.419Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「オリンピック」が消える ドンキ系「ロビン・フッド」にならざるを得ない事情",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2163745.html",
+      "published": "2026-12-14T23:29:08.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-15T04:37:13.419Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
+      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
+      "published": "2026-12-15T02:58:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-15T04:37:13.419Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
+      "url": "https://gigazine.net/news/20261215-claude-widget/",
+      "published": "2026-12-15T02:47:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T04:37:13.419Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-14T10:32:12.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T13:37:16.713Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI がコードを書く時代フロントエンドの専門性はどこに宿るか",
-      "url": "https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460",
-      "published": "2026-12-14T11:20:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-14T13:07:32.234Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが電力網の効率化のためのAI「CANOS-PST」と「CANOS-Switch」を発表",
-      "url": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
-      "published": "2026-12-14T03:38:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-14T13:07:32.234Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
-      "url": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
-      "published": "2026-12-14T04:24:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T13:07:32.234Z",
       "offered": true
     }
   ]
