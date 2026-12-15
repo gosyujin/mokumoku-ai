@@ -1,0 +1,43 @@
+定義
+ SCEPVA は、Sovereign Cyber Effects Provided Voluntarily by Allies の略です。
+  加盟国が、自分の国のサイバーの効果を、自分から NATO の作戦や任務に出す仕組みです。
+  出典: [NATO C2COE の shortread(2026年5月20日) https://c2coe.org/shortread-on-sovereign-cyber-effects-provided-voluntarily-by-allies-scepva-shortread/]
+ NATO の指揮官が求めた効果を、出すかどうかは、国が1件ごとに決めるです。
+  能力も部隊も指揮の権限も、NATO の指揮官には移らないです。
+  計画と実行は、出した国が最後まで握るです。
+  出典: [NATO C2COE の shortread https://c2coe.org/shortread-on-sovereign-cyber-effects-provided-voluntarily-by-allies-scepva-shortread/]
+ C2COE は、この形を、攻めのサイバーの効果を作戦に組み込む「pragmatic」な枠組み、と呼んでいるです。
+  出典: [NATO C2COE の shortread https://c2coe.org/shortread-on-sovereign-cyber-effects-provided-voluntarily-by-allies-scepva-shortread/]
+
+登場背景
+ 2018年7月11日のブリュッセルの首脳会議の宣言の第20項に、組み込み方に合意した、と書かれているです。
+  宣言は、主権のサイバーの効果を「provided voluntarily by Allies」と書いているです。
+  出典: [Brussels Summit Declaration(2018年7月11日) https://www.nato.int/cps/en/natohq/official_texts_156624.htm]
+ NATO 自身のサイバーの構えは、守りだけです。
+  攻めのサイバーの作戦が要るときは、加盟国が SCEPVA で能力を出す、と Michael N. Schmitt さんが説明しているです。
+  北大西洋理事会が承認した作戦だけで、出す国は自分で制限を付けられる、とも書いているです。
+  出典: [Lieber Institute の記事(2020年8月27日) https://lieber.westpoint.edu/nato-release-international-cyber-law-positions-part-i/]
+ 決めた文書の名前と日付は、英国の公開した AJP-3.20 の PDF に載っている、と検索の要約に出たです。
+  PDF は、取得の道具で文字が取り出せず、確かめられなかったです……だから、文書の名前はわからないです。
+
+仕組み
+ 取りまとめの中心は、モンスの Cyberspace Operations Centre です。
+  加盟国が自分から出すサイバーの能力と効果を、作戦の中で取りまとめる、とイタリアの軍団の司令部のページに書かれているです。
+  出典: [NRDC-ITA の NATO Cyber Operation Centre のページ https://nrdc-ita.nato.int/operations/allied-reaction-force/nato-cyber-operation-centre]
+ 求めてから組み込むまでの手順は、読んだページには無く、わからないです。
+
+似た概念との違い
+ NATO Cyber Security Centre は、NATO 自身のネットワークを守る所で、加盟国から効果を借りる仕組みではないです。
+  ここは、2つの説明を並べた私の読みです。
+ 中立の国を通って攻撃を送ってよいかは、SCEPVA で効果を出す国が、それぞれ解釈する、と AJP-3.20 が書いている、と Schmitt さんの記事にあるです。
+  出典: [Lieber Institute の記事 https://lieber.westpoint.edu/nato-release-international-cyber-law-positions-part-i/]
+
+わからないこと
+ C2COE の shortread の PDF の本文(「Command Without Control in SCEPVA」)は、読んでいないです。
+ 2024年に作ると決めた NATO Integrated Cyber Defence Centre が、SCEPVA の取りまとめを受け継ぐのかは、わからないです。
+
+出会った記事
+ [NRDC-ITA の NATO Cyber Operation Centre のページ https://nrdc-ita.nato.int/operations/allied-reaction-force/nato-cyber-operation-centre]
+
+関連
+ [Cyberspace Operations Centre(NATO)] [NATO Integrated Cyber Defence Centre] [NATO Cyber Security Centre]
