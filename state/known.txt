@@ -145,6 +145,7 @@ ransomware-as-a-service
 ReDoS
 RFI
 RLO
+SCEPVA
 SCVS
 SEP
 shadow traffic

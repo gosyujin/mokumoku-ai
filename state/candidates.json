@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:07:29.988Z",
+  "updatedAt": "2026-12-15T10:37:22.458Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Linuxを支え続けて30年、Greg Kroah-Hartmanが語るAIコーディング時代のメンテナーとコミュニティ | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/greg-kh-interview",
+      "published": "2026-12-15T06:35:55.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-15T10:37:22.458Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「PHP2Shell」で相談を受けた企業の77％で、OSとPHPが「二重のEOL」状態―サイバートラスト発表",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164935.html",
+      "published": "2026-12-15T06:50:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-15T10:37:22.458Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T14:57:31.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-14T22:37:15.077Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国際サイバー攻撃集団「AKIRA」壊滅へ 日欧警察タッグ、作戦名は「ディストピア」",
-      "url": "https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/",
-      "published": "2026-12-14T15:06:40.000Z",
-      "bookmarks": 21,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Paco: コピペがもっと楽になるMacのクリップボード管理アプリ",
-      "url": "https://paco.tools/ja",
-      "published": "2026-12-14T14:08:12.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     }
   ]
