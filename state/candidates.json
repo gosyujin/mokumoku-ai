@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:07:20.974Z",
+  "updatedAt": "2026-12-15T09:37:25.197Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
+      "url": "https://anond.hatelabo.jp/20261215161418",
+      "published": "2026-12-15T07:31:25.000Z",
+      "bookmarks": 25,
+      "foundAt": "2026-12-15T09:37:25.197Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+      "published": "2026-12-15T08:56:15.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-15T09:37:25.197Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -570,26 +590,6 @@
       "title": "GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust",
       "url": "https://github.com/rokartur/rscode",
       "published": "2026-12-13T12:00:10.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleドライブ、保存したHTMLファイルを「Webサイト」として公開可能に",
-      "url": "https://japan.cnet.com/article/35256329/",
-      "published": "2026-12-14T12:03:07.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Orca使ってないやつおるか？",
-      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
-      "published": "2026-12-02T06:51:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
