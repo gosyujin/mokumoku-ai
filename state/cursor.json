@@ -1,14 +1,9 @@
 {
-  "lastBeat": "2026-12-15T22:07:19.392Z",
-  "elapsedMinutes": 480,
+  "lastBeat": "2026-12-15T22:37:16.630Z",
+  "elapsedMinutes": 29,
   "trigger": "dispatch",
-  "act": true,
-  "reasons": [
-    {
-      "kind": "feed",
-      "detail": "Publickey 新着2、piyolog 新着2、はてブ 新着13"
-    }
-  ],
+  "act": false,
+  "reasons": [],
   "llm": {
     "date": "2026-12-16",
     "count": 1,
