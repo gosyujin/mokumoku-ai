@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:07:18.188Z",
+  "updatedAt": "2026-12-15T13:37:16.075Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
+      "url": "https://naigaitimes.com/society/589868/",
+      "published": "2026-12-15T06:38:03.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-15T13:37:16.075Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化",
+      "url": "https://japan.cnet.com/article/35256400/",
+      "published": "2026-12-15T11:38:56.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-15T13:37:16.075Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-14T14:36:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NEC、AIだけの無人部署17体→1000体へ 増殖見据え人の統制も強化 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC109T20Q6A211C2000000/",
-      "published": "2026-12-14T19:28:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T01:37:26.216Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/",
-      "published": "2026-12-14T21:43:24.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-15T01:07:15.977Z",
       "offered": true
     }
   ]

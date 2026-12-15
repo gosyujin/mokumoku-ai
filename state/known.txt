@@ -39,6 +39,7 @@ Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
 CSAF(Common Security Advisory Framework)
+CVRF(Common Vulnerability Reporting Framework)
 CVSS
 CWE
 Cyber Kill Chain
