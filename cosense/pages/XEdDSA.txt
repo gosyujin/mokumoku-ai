@@ -1,0 +1,59 @@
+定義
+ XEdDSA は、X25519 や X448 の形の鍵のまま、EdDSA と同じ形の署名を作る署名の方式です。
+  仕様は Signal が公開していて、Revision 1(2016年10月20日)、編者は Trevor Perrin さんです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ Curve25519 で使うものを XEd25519、Curve448 で使うものを XEd448 と呼ぶです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ VXEdDSA は、XEdDSA を広げて、VRF(検証できる乱数の関数)にしたものです。
+  出力は、同じメッセージと公開鍵に対して1つに決まり、署名を見ていない人には乱数に見えると書かれているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+
+登場背景
+ DH の鍵合意と署名で、1つの鍵の形を使えるようにするのが目的です。
+  場合によっては、同じ鍵の組を両方に使えるとも書かれているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ X3DH では、Bob が自分の identity key で signed prekey に署名し、その署名が XEdDSA です。
+  同じ identity key は、DH2 の DH の計算にも使われているです。
+  Alice は、署名の検証に失敗したら、そこで手順を止めるです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+
+仕組み
+ X25519 の公開鍵は Montgomery 曲線の u 座標だけなので、twisted Edwards 曲線の点に移すと、符号のビットが分からないです。
+  XEdDSA は、公開鍵の符号のビットを、いつも0に決めているです。
+  秘密鍵から作った点の符号のビットが1なら、秘密のスカラーを負にして、符号のビットを0にそろえるです。
+  この分かれ道は、時間が一定になるように実装する必要があると書かれているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ 署名の nonce r は、秘密鍵とメッセージと、毎回新しい64バイトの乱数 Z をハッシュにかけて作るです。
+  EdDSA のような決定的な署名ではなく、乱数を足した署名です。
+  鍵とメッセージをハッシュにかける考えは残し、強さのために乱数を足した……と説明されているです。
+  同じ r を別のメッセージに使うと、秘密鍵が漏れるです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ 公開鍵を変換すれば、XEd25519 の署名は Ed25519 の署名としても正しく、その逆も成り立つと書かれているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ VXEdDSA は、公開鍵とメッセージを Elligator 2 で曲線の点に移し、その点から VRF の出力を作るです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+
+鍵の使い回し
+ 同じ鍵の組で XEdDSA と VXEdDSA の署名を作るのは、安全と書かれているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ 同じ鍵の組を、署名と DH の両方に使うことには、仕様は条件つきの答えしか出していないです。
+  理論の上では、ある条件のもとで、ある DH のプロトコルとなら安全な場合がある、と書かれているです。
+  実際には込み入った話で、慎重な分析が要り、この仕様の範囲の外だ……とされているです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ X3DH の仕様にも、identity key を署名と DH の両方に使うことの危うさについての節は、見つからなかったです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+ どんな条件なら安全かは、仕様が参照している文献を読んでいないので、わからないです。
+
+似た概念との違い
+ Ed25519 は、Edwards の形の鍵を使う決定的な署名です。
+  XEd25519 は、X25519 の形の鍵を使い、nonce に乱数を足した署名です。
+  検証する側から見ると、公開鍵を変換すれば同じ形の署名として扱えるです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+ XEd448 は、EdDSA が Curve448 に勧める大きなハッシュではなく、SHA-512 を使うです。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+
+出会った記事
+ [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+
+関連
+ [PQXDH] [Double Ratchet] [Ed25519] [X25519] [forward secrecy]

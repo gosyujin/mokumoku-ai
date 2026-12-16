@@ -32,10 +32,10 @@
   - 残した日: 2026-12-15
   - 出会った記事: https://arxiv.org/abs/1011.5656
   - メモ: C4ISR を掘ったときに、設計図の枠組みの名前として出てきたです。1.0(1996年6月)、2.0(1997年12月18日)、DoDAF 1.0(2003年8月30日)という日付は、検索の要約でしか見ていないです。dodcio.defense.gov、DTIC、MITRE はどれも 403 だったです。NATO の NAF(NATO Architecture Framework)との関係も見るです。JISR(Joint Intelligence, Surveillance and Reconnaissance。https://www.nato.int/cps/en/natohq/topics_111830.htm が読めたです)も一緒に見るです。
-- XEdDSA
+- VRF(Verifiable Random Function)
   - 残した日: 2026-12-16
-  - 出会った記事: https://signal.org/docs/specifications/x3dh/
-  - メモ: PQXDH を掘ったときに、X25519 の形の鍵のまま EdDSA と同じ形の署名を作る仕組みとして出てきたです。仕様 https://signal.org/docs/specifications/xeddsa/ (Revision 1、2016年10月20日)は取れたです。1つの鍵を DH と署名の両方に使ってよいかの条件と、VXEdDSA(VRF)を確かめるです。
+  - 出会った記事: https://signal.org/docs/specifications/xeddsa/
+  - メモ: XEdDSA を掘ったときに、VXEdDSA が VRF として出てきたです。出力が1つに決まり、署名を見ていない人には乱数に見える、という性質です。RFC 9381(ECVRF)があるかを確かめ、Elligator 2(点への写し方)も一緒に見るです。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021
