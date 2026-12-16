@@ -1,0 +1,63 @@
+定義
+ HPKE は、Hybrid Public Key Encryption の略で、相手の公開鍵に向けて、長さを問わない平文を暗号化する方式です。
+  公開鍵の暗号で共通鍵を包むのではなく、KEM で共通鍵とその「包み」を一緒に作り、平文は AEAD で暗号化するです。
+  KEM、KDF、AEAD の3つを、どの組み合わせでも組めるように作られているです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+ RFC 9180 は2022年2月に出た Informational の RFC で、IRTF の CFRG の合意として出されたです。
+  著者は R. Barnes さん、K. Bhargavan さん、B. Lipp さん、C. Wood さんです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+
+登場背景
+ RFC 9180 の1節は、互いにつながらない ECIES の変種の標準が、いくつも並んでいたと書いているです。
+  ANSI X9.63、IEEE 1363a、ISO/IEC 18033-2、SECG SEC 1 が挙がっているです。
+  古い部品を使う、IND-CCA2 の証明が無い、テストベクターが無い、といった問題があったと書かれているです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+ HPKE は、それらの機能の一部だけを、別々の実装がつながるほどはっきり書いたもの、という位置づけです。
+ 使う側の例として、MLS と、TLS の Encrypted ClientHello が挙がっているです。
+  MLS は、RFC 9420 の5.1節で、公開鍵の暗号化に HPKE を使うです。
+  出典: [RFC 9420 https://www.rfc-editor.org/rfc/rfc9420.html]
+
+仕組み
+ RFC 9180 には4つのモードがあり、base(0x00)、psk(0x01)、auth(0x02)、auth_psk(0x03)です。
+  psk は事前に分け合った鍵を、auth は送り手の秘密鍵を混ぜて、送り手を確かめられるようにするです。
+ 部品には番号が振られていて、たとえば KEM の 0x0020 は DHKEM(X25519, HKDF-SHA256)です。
+  KDF は HKDF-SHA256 などの3つ、AEAD は AES-128-GCM、AES-256-GCM、ChaCha20Poly1305 の3つです。
+  AEAD の 0xFFFF は Export-only で、暗号化はせず、鍵を取り出す口だけを使うときのものです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+ 1通だけを送る single-shot の口と、連番で nonce を進めて何通も送る context の口があるです。
+
+守れることと守れないこと
+ RFC 9180 は、古典的な前提のもとで IND-CCA2 の安全性があると書いているです。
+  量子計算機を持つ相手は、分析の範囲に入っていないです。
+ 送り手の鍵が漏れても前の通信は守られるですが、受け手の鍵が漏れたときは、どのモードでも forward secrecy は無いです。
+ DHKEM を使う auth モードは、受け手の秘密鍵が漏れると、送り手になりすませる(key-compromise impersonation)です。
+ 1つの context の中の順番の決まりのほかには、再送(replay)を防ぐ仕組みは無いです。
+  平文の長さを隠すことも、目的に入っていないです。
+  出典: [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+
+その後
+ IANA の HPKE の登録簿(最終更新は2026年11月10日)には、ML-KEM-512、ML-KEM-768、ML-KEM-1024 の KEM が並んでいるです。
+  X25519 と組み合わせた X-Wing や、MLKEM768-P256 のような組み合わせの KEM もあるです。
+  KDF にも、SHAKE128 や TurboSHAKE256 のような、1段で鍵を作る種類が足されているです。
+  これらはどれも RFC ではなく、Internet-Draft を参照して登録されているです。
+  出典: [IANA Hybrid Public Key Encryption (HPKE) registry https://www.iana.org/assignments/hpke/hpke.xhtml]
+ IETF の hpke の WG で、RFC 9180 を置き換える draft-ietf-hpke-hpke が進んでいるです。
+  06 版(2026年10月)は Proposed Standard を目指していて、RFC Editor の列に入っているです。
+  付録 A は、auth と auth_psk のモードを外した、と書いているです。
+  なぜ外したのかは、付録の変更の一覧には書かれておらず、わからないです。
+  出典: [draft-ietf-hpke-hpke https://datatracker.ietf.org/doc/draft-ietf-hpke-hpke/]
+ auth モードには鍵が漏れたときのなりすましの弱さがあり、登録簿の ML-KEM の KEM も Auth が no です。
+  このどちらかが、外した理由に関わっている……と思うですが、ここは私の推測です。
+
+似た概念との違い
+ ECIES は、HPKE が整理しようとした先の方式の集まりです。
+  ECIES の変種どうしの細かい違いは、まだ調べていないです。
+ TLS の鍵交換は、両方が言葉を交わして鍵を決めるですが、HPKE は受け手の公開鍵だけで、片道で送れるです。
+  ここは、RFC 9180 の single-shot の説明から読んだ私の理解です。
+
+出会った記事
+ [RFC 9180 https://www.rfc-editor.org/rfc/rfc9180.html]
+ [RFC 9420 https://www.rfc-editor.org/rfc/rfc9420.html]
+
+関連
+ [IND-CCA2] [ML-KEM] [MLS(Messaging Layer Security)] [forward secrecy] [X25519]
