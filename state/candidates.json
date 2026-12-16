@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:07:20.344Z",
+  "updatedAt": "2026-12-16T08:37:16.852Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,56 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今すぐLeanを使ってください - Qiita",
+      "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
+      "published": "2026-12-16T07:09:56.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-16T08:37:16.852Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多 AIが下請け構造変える - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+      "published": "2026-12-16T01:00:51.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T08:37:16.852Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【エキスパート座談会 #5】技術広報として、セキュリティにどう向き合い、どう発信するか / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/89970/",
+      "published": "2026-12-16T01:13:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T08:37:16.852Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "3万円台で買える認定クラウド録画の第1号、ピクセラPoiTele 「XIT-3000WP」【小寺信良の週刊 Electric Zooma!】",
+      "url": "https://av.watch.impress.co.jp/docs/series/zooma/2165050.html",
+      "published": "2026-12-16T00:36:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T08:37:16.852Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - tenderlove/zruby: A Ruby implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "published": "2026-12-15T18:29:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T08:37:16.852Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -537,56 +587,6 @@
       "published": "2026-12-15T03:01:07.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T01:07:16.842Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/meta-code-proof",
-      "published": "2026-12-15T18:48:24.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T00:37:25.163Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Vitest 5.2 の Seeded Tests で乱数を使ったテストを再現する",
-      "url": "https://azukiazusa.dev/blog/vitest-5-2-seeded-tests",
-      "published": "2026-12-15T14:33:49.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T00:37:25.163Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Sonnetで成果を出す設計と実践",
-      "url": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
-      "published": "2026-12-15T08:16:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T00:37:25.163Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "L.トーバルズ氏が開発者にアドバイス--「少なくとも冬休みはLLMを無視しよう」",
-      "url": "https://japan.zdnet.com/article/35256352/",
-      "published": "2026-12-15T02:12:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T00:37:25.163Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
-      "published": "2026-12-15T17:46:17.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-15T23:37:26.122Z",
       "offered": true
     }
   ]
