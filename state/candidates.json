@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:37:15.880Z",
+  "updatedAt": "2026-12-16T23:07:22.358Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+      "published": "2026-12-16T03:25:53.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-16T23:07:22.358Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "published": "2026-12-16T19:25:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T23:07:22.358Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
+      "url": "https://togetter.com/li/2784857",
+      "published": "2026-12-16T20:09:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T23:07:22.358Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Redefining the IDE: Intelligence, Delivered Everywhere - The JetBrains Blog",
+      "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+      "published": "2026-12-16T11:50:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T23:07:22.358Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI4Sの盲点 専門性と評価権限の非対称性からくる専門性の軽視への問題提起｜akane kino",
+      "url": "https://note.com/0ctahedral/n/n5a278bf57ce2",
+      "published": "2026-12-16T13:54:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T23:07:22.358Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum",
       "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10",
       "published": "2026-12-16T03:28:56.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T22:37:15.880Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +213,7 @@
       "published": "2026-12-16T03:57:50.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-16T22:37:15.880Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -533,56 +583,6 @@
       "published": "2026-12-16T04:35:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T10:07:17.889Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Aratako/Irodori-TTS-v5-Small · Hugging Face",
-      "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
-      "published": "2026-12-08T07:26:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T10:07:17.889Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11のデータ消去（サニタイズ）機能が強化、PCを廃棄・譲渡する前の安全なデータ消去に／「クラウド リビルド」へ統合、さらにコマンドラインツール「DataSanitization.exe」も提供",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165123.html",
-      "published": "2026-12-16T02:56:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T10:07:17.889Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
-      "url": "https://japan.cnet.com/article/35256459/",
-      "published": "2026-12-16T07:20:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T09:37:18.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-      "published": "2026-12-16T03:02:28.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T09:37:18.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Google ドライブ」上のHTMLを直接プレビュー、「Google サイト」で編集・公開が可能に／",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165327.html",
-      "published": "2026-12-16T07:25:01.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T09:07:28.755Z",
       "offered": true
     }
   ]
