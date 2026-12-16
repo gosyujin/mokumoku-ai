@@ -152,6 +152,7 @@ RLO
 SCEPVA
 SCVS
 SEP
+SHA1PRNG
 shadow traffic
 Signore
 sitecustomize.py
