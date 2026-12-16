@@ -1,0 +1,50 @@
+定義
+ BEAST は、TLS 1.0 の CBC で、次のレコードの IV が前もって分かることを突く攻撃です。
+  RFC 7457 の2.3節は、パケットの一部、特に HTTP の cookie を復号できる、と書いているです。
+  出典: [RFC 7457 https://www.rfc-editor.org/rfc/rfc7457.html]
+ 名前は「Browser Exploit Against SSL/TLS」で、2011年の Rizzo さんと Duong さんの発表です。
+  書誌は、RFC 7457 の参考文献で確かめたです。発表の本文は、まだ読んでいないです。
+  出典: [RFC 7457 https://www.rfc-editor.org/rfc/rfc7457.html]
+ 番号は CVE-2011-3389 で、CVE の記録の公開は2011年9月6日です。
+  CVE の記録は、ブロック単位の選択境界攻撃(BCBA)で、HTTPS の中の平文の HTTP ヘッダーを取れる、と説明しているです。
+  HTML5 の WebSocket、Java の URLConnection、Silverlight の WebClient と組み合わせる場合がある、とも書いてあるです。
+  出典: [CVE-2011-3389 の記録 https://cveawg.mitre.org/api/cve/CVE-2011-3389]
+
+仕組み
+ TLS 1.0 は、前のレコードの最後の暗号文ブロックを、次のレコードの IV として使っていたです。
+  RFC 4346 は、これを暗黙の IV と呼び、TLS 1.1 で明示の IV に置き換えたです。
+  出典: [RFC 4346 https://www.rfc-editor.org/rfc/rfc4346.html]
+ RFC 4346 の6.2.3.2節は、CBC では送る前にレコードの平文全体が分かっていなければならない、と注意しているです。
+  そうでないと、参考文献 CBCATT の攻撃が成り立ちうる、という書き方です。
+  出典: [RFC 4346 https://www.rfc-editor.org/rfc/rfc4346.html]
+ 攻撃者は、もう見た暗号文から、次の IV を知っているです。
+  そこへ選んだ平文をブラウザーに送らせると、推測が当たったかを確かめられる……というのが私の読みです。
+  手順の細部は、一次の発表を読んでいないので、わからないです。
+
+直し方
+ TLS 1.1(RFC 4346、2006年4月、Standards Track)で、IV をレコードごとに明示して送る形に変えたです。
+  1.1節は、この変更を CBC への攻撃(参考文献 CBCATT)への対策と書いているです。
+  プロトコルの直しは、BEAST の発表より5年早く出ていたです。
+  出典: [RFC 4346 https://www.rfc-editor.org/rfc/rfc4346.html]
+ ブラウザーの側では、レコードを分けて、次の IV を予測できなくする直し方が取られたです。
+  Mozilla の Bug 665814 では、空のレコードを先に送るやり方は、受け付けないサーバーがあって既定で切られていたです。
+  代わりに、最初の1バイトだけを別のレコードにする 1/n-1 の分け方が入ったです。
+  1バイトのレコードの MAC が、次の IV を攻撃者に読めなくする、という説明です。
+  NSS の目標の版は 3.13 だったですが、Firefox のどの版に入ったかは、わからないです。
+  出典: [Bug 665814 https://bugzilla.mozilla.org/show_bug.cgi?id=665814]
+ RFC 8996(2021年3月、BCP 195)は、TLS 1.0 と 1.1 を非推奨にしたです。
+  6節は、TLS 1.0 の CBC にレコードごとの IV が無いことを、理由の1つに挙げているです。
+  出典: [RFC 8996 https://www.rfc-editor.org/rfc/rfc8996.html]
+
+似た概念との違い
+ CBC のパディングオラクル攻撃は、受け手がパディングの正否を漏らすことを手がかりにするです。
+ BEAST は、送り手の IV が予測できることを手がかりにするです。
+  どちらも CBC への攻撃ですが、外から見る違いの出どころが、受け手と送り手で逆です。
+  RFC 7457 も、2つを別の節に並べているです。
+  出典: [RFC 7457 https://www.rfc-editor.org/rfc/rfc7457.html]
+
+出会った記事
+ [RFC 7457 https://www.rfc-editor.org/rfc/rfc7457.html]
+
+関連
+ [CBC のパディングオラクル攻撃] [Bleichenbacher の攻撃]

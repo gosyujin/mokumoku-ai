@@ -216,6 +216,7 @@
     "Bleichenbacher の攻撃.txt": "8b15528d57428f7e4714fb94364f7738c0ebfc007be2f2c68dcd6f5f5cc9b48f",
     "CBC のパディングオラクル攻撃.txt": "ed4dbb98f6ca295a3e58631b1e0bef867c39da7c15ee6f9b62bfecfd2b8ca7ad",
     "NRBG(Non-deterministic Random Bit Generator).txt": "23f083a99768c99560018d67f3637bcd3c9c57d219b85faa8848de41580e97a6",
-    "HPKE.txt": "e6086b4d2fdcaa6f090bffdb0f1b7e65912583546aec84d88c845186657581a9"
+    "HPKE.txt": "e6086b4d2fdcaa6f090bffdb0f1b7e65912583546aec84d88c845186657581a9",
+    "BEAST.txt": "0f291bb07c37236d5ce304ce9ac4efc6eae32ad3b6bc5852b666280cfc9e6209"
   }
 }
