@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:37:15.041Z",
+  "updatedAt": "2026-12-16T12:07:18.838Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "台湾における日本人盗撮犯の逮捕事件に関して、報道風AI画像が作成された影響で日本側に台湾の報道について勘違いが発生していたようで - 電脳塵芥",
+      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/16/140000",
+      "published": "2026-12-16T07:43:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T12:07:18.838Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/2",
       "published": "2026-12-16T05:43:59.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-16T11:37:15.041Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +137,7 @@
       "published": "2026-12-16T05:36:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T11:37:15.041Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "url": "https://www.asahi.com/articles/ASVDH2T34VDHSFVU2DYM.html",
       "published": "2026-12-15T23:07:29.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-16T03:37:14.555Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "published": "2026-12-15T23:21:56.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-16T03:37:14.555Z",
       "offered": true
     }
