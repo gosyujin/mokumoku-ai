@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:37:24.602Z",
+  "updatedAt": "2026-12-16T07:07:16.403Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり、高給取りを目指して大勢の人が大金を払った→技術の発展で今や過去の話に",
+      "url": "https://togetter.com/li/2784546",
+      "published": "2026-12-16T04:54:05.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-16T07:07:16.403Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも",
+      "url": "https://togetter.com/li/2784581",
+      "published": "2026-12-16T05:56:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T07:07:16.403Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "削除されています",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html",
       "published": "2026-12-15T22:26:09.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-16T06:37:24.602Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +147,7 @@
       "published": "2026-12-16T03:57:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T06:37:24.602Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "url": "https://www.cannorin.net/blog/2026-12-16-lean",
       "published": "2026-12-15T15:39:32.000Z",
       "bookmarks": 60,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
-      "url": "https://ashunar0.dev/posts/rex-terminal/",
-      "published": "2026-12-15T14:03:45.000Z",
-      "bookmarks": 51,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "リクルートのプロダクト開発を支える​ Agentic AI基盤​",
-      "url": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
-      "published": "2026-12-02T10:38:56.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     }
