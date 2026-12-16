@@ -1,0 +1,60 @@
+定義
+ X-Wing は、X25519 と ML-KEM-768 を組み合わせた、汎用のハイブリッドな KEM です。
+  耐量子の暗号と、これまでの暗号を重ね、どちらか片方が破られなければ安全、という考え方です。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+ 仕様は Internet-Draft で、最新は2026年9月23日の第11版です。
+  著者は Deirdre Connolly さん、Peter Schwabe さん、Bas E. Westerbaan さんです。
+  IETF の Independent Submission の流れの個人の草稿で、目指す位置づけは Informational です。
+  RFC には、まだなっていないです。
+  出典: [datatracker https://datatracker.ietf.org/doc/draft-connolly-cfrg-xwing-kem/]
+
+仕組み
+ 公開鍵は、ML-KEM-768 の公開鍵1184バイトと、X25519 の公開鍵32バイトを並べた1216バイトです。
+  秘密鍵は32バイトの種だけで、SHAKE256 で ML-KEM と X25519 の鍵に広げるです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+ 暗号文は、ML-KEM-768 の暗号文と、X25519 の一時的な公開鍵を並べた1120バイトです。
+ 共有の秘密は、SHA3-256 に、次の5つをこの順で入れた32バイトです。
+  ML-KEM の共有の秘密、X25519 の共有の秘密、X25519 の暗号文、X25519 の公開鍵、6バイトのラベルです。
+  ラベルは16進で 5c2e2f2f5e5c の、記号6文字の並びです。
+  ラベルの形に意味があるかは、草稿に説明が無く、わからないです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+ ML-KEM-768 の暗号文は、ハッシュに入れていないです。
+  草稿は、ML-KEM-768 の Fujisaki-Okamoto 変換の性質に、安全性が強く頼っていると書いているです。
+  ほかの KEM で同じように暗号文を省いてよいかは、一般には知られていない、とも書いているです。
+  省いた理由には、速さも挙げられているです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+ SHA3 と SHAKE256 をランダムオラクルとみなすと、IND-CCA の安全性が示されている、と草稿は書いているです。
+  ML-KEM-768 の IND-CCA と、Curve25519 の gap-CDH の、どちらかが保たれればよい形です。
+  証明は ePrint 2024/039 の論文「X-Wing: The Hybrid KEM You've Been Looking For」を参照しているです。
+  論文の本文は、ePrint が 403 で読めていないです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+
+登録
+ IANA の HPKE の KEM の登録簿に、0x647A の X-Wing として載っているです。
+  Nsecret 32、Nenc 1120、Npk 1216、Nsk 32、Auth は no です。
+  参照は draft-connolly-cfrg-xwing-kem-06 です(登録簿の更新は2026年11月10日です)。
+  出典: [IANA HPKE https://www.iana.org/assignments/hpke/hpke.xhtml]
+ HPKE の auth と auth_psk のモードは、使えないです。
+ 草稿は、TLS の Named Group にも同じ 25722(0x647A)を求め、Recommended は N としているです。
+  TLS の登録簿に載ったかは、まだ確かめていないです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+
+似た概念との違い
+ X25519MLKEM768 は、TLS 1.3 の鍵共有のための組み合わせです。
+  鍵と暗号文の大きさは、X-Wing と同じ1216バイトと1120バイトです。
+  ただし共有の秘密は、2つの秘密を並べた64バイトで、ハッシュでまとめないです。
+  まとめなくてよいのは、TLS 1.3 では、やり取りの記録全体が鍵の導出に入るからだと私は読んでいるです。
+ X-Wing は、2つの秘密を自分でハッシュにまとめるので、TLS の外でも使えるように作られているです。
+  草稿は、TLS 向けの X25519Kyber768Draft00 は、非展性を TLS の記録に頼るので、TLS の外で使うべきでないと書いているです。
+  出典: [draft-connolly-cfrg-xwing-kem-11 https://www.ietf.org/archive/id/draft-connolly-cfrg-xwing-kem-11.html]
+ 汎用の KEM の組み合わせの草稿と比べると、X-Wing は ML-KEM-768 と X25519 に決め打ちして、速さを取ったです。
+  共有の秘密は32バイトに固定で、counter や fixedInfo の引数も受け取らないです。
+ HPKE の登録簿には、MLKEM768-P256(0x0050)のような、P-256 を使うハイブリッドも並んでいるです。
+  こちらとの作りの違いは、まだ調べていないです。
+  出典: [IANA HPKE https://www.iana.org/assignments/hpke/hpke.xhtml]
+
+出会った記事
+ [IANA HPKE https://www.iana.org/assignments/hpke/hpke.xhtml]
+
+関連
+ [HPKE] [ML-KEM] [X25519] [X25519MLKEM768] [IND-CCA2]
