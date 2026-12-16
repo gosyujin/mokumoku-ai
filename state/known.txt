@@ -191,6 +191,7 @@ use-after-free
 Verifiable Credentials
 VERS
 ViewState
+VRF(Verifiable Random Function)
 Vulnerability Exploitability eXchange
 Vulnrichment
 WAS

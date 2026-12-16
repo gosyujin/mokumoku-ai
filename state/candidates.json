@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:07:17.483Z",
+  "updatedAt": "2026-12-16T14:29:45.855Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NHK世論調査 回答者の偏りが拡大しても補正しない方針 番組内で理由を説明（楊井人文） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca",
+      "published": "2026-12-15T11:35:53.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T14:29:45.855Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "url": "https://www.watch.impress.co.jp/docs/news/2165233.html",
       "published": "2026-12-16T03:54:09.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-16T06:07:15.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
-      "published": "2026-12-16T02:34:28.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-16T06:07:15.549Z",
       "offered": true
     }
