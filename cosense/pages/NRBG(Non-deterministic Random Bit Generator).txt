@@ -1,0 +1,46 @@
+定義
+ NRBG は、エントロピーの源にいつでも触れられて、full entropy の出力を出す乱数の生成器です。
+  NIST の用語集は、SP 800-90A Rev. 1 と SP 800-90B の2つの定義を並べているです。
+  出典: [NIST CSRC Glossary: non-deterministic random bit generator https://csrc.nist.gov/glossary/term/non_deterministic_random_bit_generator]
+ 真の乱数の生成器(True Random Number Generator)と呼ばれることも多い、と書かれているです。
+  対になる語は DRBG(決定的な乱数の生成器)です。
+  出典: [NIST CSRC Glossary: deterministic random bit generator https://csrc.nist.gov/glossary/term/deterministic_random_bit_generator]
+
+full entropy
+ full entropy の出力は、同じ長さの理想の乱数の、実用の上での近似だと説明されているです。
+  出典: [NIST CSRC Glossary: full entropy https://csrc.nist.gov/glossary/term/full_entropy]
+ SP 800-90 の並びでは、1ビットあたりのエントロピーが 1-ε 以上なら full entropy とみなすです。
+  ε は 2^-32 以下で、その値の選び方は NIST IR 8427(2023年4月)が論じているです。
+  出典: [NIST IR 8427 https://csrc.nist.gov/pubs/ir/8427/final]
+  完全な乱数は作るのも確かめるのも難しいので、ほんの少しの差を許す……という決め方だと読んだです。
+
+SP 800-90 の3つの文書
+ SP 800-90A は DRBG の仕組み、SP 800-90B はエントロピーの源、SP 800-90C はその組み合わせ方を決めているです。
+  SP 800-90B は2018年1月の最終版で、エントロピーの源の設計と、確かめるための試験を決めているです。
+  出典: [NIST SP 800-90B https://csrc.nist.gov/pubs/sp/800/90/b/final]
+ SP 800-90C の最終版は2025年9月25日に出て、SP 800-90 の並びの最後の文書だと発表されたです。
+  最初の下書きは2012年9月で、最終版まで13年ほどかかったです。
+  出典: [NIST Publishes SP 800-90C https://csrc.nist.gov/news/2025/nist-publishes-sp-800-90c]
+  出典: [NIST SP 800-90C 4th Public Draft https://csrc.nist.gov/pubs/sp/800/90/c/4pd]
+
+RBG3
+ SP 800-90C は、乱数の生成器の作りを RBG1、RBG2、RBG3、RBGC の4つに分けているです。
+  RBG1 は外の生成器から種をもらい、RBG2 は求めればエントロピーの源に触れられるです。
+  RBG3 は、エントロピーの源に続けて触れ、full entropy の出力を出すです。
+  出典: [NIST Publishes SP 800-90C https://csrc.nist.gov/news/2025/nist-publishes-sp-800-90c]
+ RBG3 の説明は、用語集の NRBG の定義と、ほとんど同じ形をしているです。
+  発表のページと第4版の下書きのページには、NRBG の語は見当たらなかったです。
+  SP 800-90C の本文で NRBG が RBG3 に置き換えられたのかは、PDF の文字が取り出せず、わからないです。
+
+似た概念との違い
+ DRBG は、種が決まれば出力が決まる生成器で、出力の当てにくさは種の当てにくさに頼るです。
+  NRBG は、出力のたびにエントロピーの源に頼るので、種を当てても先の出力は決まらない……と私は読んだです。
+  ここは、2つの定義を比べた私の読みで、NIST の文書の文ではないです。
+ CSPRNG は、暗号に使う擬似乱数の生成器の一般の呼び名で、NIST の言葉では DRBG の側に近いです。
+
+出会った記事
+ [NIST CSRC Glossary: deterministic random bit generator https://csrc.nist.gov/glossary/term/deterministic_random_bit_generator]
+ CSPRNG を掘ったときに、DRBG と対になる語として出てきたです。
+
+関連
+ [CSPRNG] [SHA1PRNG]

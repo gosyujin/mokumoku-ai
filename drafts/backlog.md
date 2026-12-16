@@ -19,11 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NRBG(Non-deterministic Random Bit Generator)
-  - 残した日: 2026-12-16
-  - 出会った記事: https://csrc.nist.gov/glossary/term/deterministic_random_bit_generator
-  - メモ: CSPRNG を掘ったときに、NIST が DRBG と対にして説明していた語です。物理の雑音から作る乱数で、SP 800-90B(エントロピーの源)と SP 800-90C(組み合わせ方)を当たるです。NIST SP 800-90A Rev. 1 の PDF は、取得の道具で文字が取り出せなかったです。
-
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
