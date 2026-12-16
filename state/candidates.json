@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:07:14.902Z",
+  "updatedAt": "2026-12-16T02:37:16.864Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,56 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_994/",
+      "published": "2026-12-16T01:41:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T02:37:16.864Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新品のスマホなのに「中古メモリー搭載」急拡大か 約20台に1台の見通し 2027年予測",
+      "url": "https://japan.cnet.com/article/35256384/",
+      "published": "2026-12-15T21:04:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T02:37:16.864Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "published": "2026-12-16T02:01:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T02:37:16.864Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル、個人向けの「Geminiエージェント」 タスクを先回り作業",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164838.html",
+      "published": "2026-12-15T07:12:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T02:37:16.864Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "デザインシステムをそのまま実装で使う、Panda CSSの生かし方 - ドワンゴ教育サービス開発者ブログ",
+      "url": "https://blog.nnn.dev/entry/2026/12/16/110000",
+      "published": "2026-12-16T02:06:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T02:37:16.864Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -537,56 +587,6 @@
       "published": "2026-12-15T02:22:56.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-15T11:37:22.270Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プログラミング言語の形式的意味論 集中講義",
-      "url": "https://jij-inc.github.io/study-proglang-202611/",
-      "published": "2026-12-15T07:34:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-15T11:37:22.270Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
-      "url": "https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org",
-      "published": "2026-12-15T07:27:37.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-15T11:07:19.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人間につながらねえな？――Metaがダウン、「Muse」たちが「2.5ちゃんねる」で情報交換／『観測だけお願いします』『うちの観測も置いていくね』【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164939.html",
-      "published": "2026-12-15T08:28:16.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T11:07:19.648Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Linuxを支え続けて30年、Greg Kroah-Hartmanが語るAIコーディング時代のメンテナーとコミュニティ | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/greg-kh-interview",
-      "published": "2026-12-15T06:35:55.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T10:37:22.458Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「PHP2Shell」で相談を受けた企業の77％で、OSとPHPが「二重のEOL」状態―サイバートラスト発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2164935.html",
-      "published": "2026-12-15T06:50:09.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-15T10:37:22.458Z",
       "offered": true
     }
   ]
