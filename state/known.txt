@@ -19,6 +19,7 @@ C4ISR
 CAA
 Calculus of Constructions
 CAPEC
+CBC のパディングオラクル攻撃
 CCADB
 CCN(Centro Criptológico Nacional)
 Certificate Transparency
@@ -125,6 +126,7 @@ NATO D32
 NATO Integrated Cyber Defence Centre
 NCIA(NATO Communications and Information Agency)
 NIAP
+NRBG(Non-deterministic Random Bit Generator)
 NSPM-13
 NTRU
 NVD

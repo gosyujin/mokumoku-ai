@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:07:26.782Z",
+  "updatedAt": "2026-12-16T05:37:15.818Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165056.html",
+      "published": "2026-12-15T22:56:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T05:37:15.818Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『一人スクラム開発』のすゝめ�──要件定義からテストまでAIとソロで完走した実践記",
+      "url": "https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026",
+      "published": "2026-12-15T05:12:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T05:37:15.818Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "url": "https://internet.watch.impress.co.jp/docs/news/2165089.html",
       "published": "2026-12-15T12:55:21.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "磁気式「QUOカード」、2月販売終了へ 後継はバーコード式、有効期限5年に",
-      "url": "https://japan.cnet.com/article/35256378/",
-      "published": "2026-12-15T07:09:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "良いクリスマスソングの歌詞は、わりと暗い。",
-      "url": "https://blog.tinect.jp/?p=91675",
-      "published": "2026-12-15T03:10:16.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     }
