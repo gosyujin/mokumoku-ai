@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:07:20.702Z",
+  "updatedAt": "2026-12-16T04:37:20.275Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,56 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+      "published": "2026-12-15T22:50:44.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-16T04:37:20.275Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
+      "published": "2026-12-15T22:01:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T04:37:20.275Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人情報漏えいの「タイムズカー」、再発防止策を発表 2027年2月に専用相談窓口を設置、実害補償も表明",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/15/news084.html",
+      "published": "2026-12-15T09:26:03.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T04:37:20.275Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
+      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
+      "published": "2026-12-16T03:02:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T04:37:20.275Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "トランプ氏、AIの国際的な規制枠組みを「全面的に拒否」 G20首脳会議",
+      "url": "https://www.afpbb.com/articles/-/3667519",
+      "published": "2026-12-15T23:05:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T04:37:20.275Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -537,56 +587,6 @@
       "published": "2026-12-15T03:04:17.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソフトバンク、iPhoneの画面左上に「イベント名」を表示 第1弾はSpotifyのライブ",
-      "url": "https://japan.cnet.com/article/35256371/",
-      "published": "2026-12-15T05:51:51.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T14:07:16.152Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
-      "published": "2026-12-15T09:21:53.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-15T14:07:16.152Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine",
-      "url": "https://qiita.com/official-columns/event/202612-ruby-procon-2026/",
-      "published": "2026-12-15T05:59:45.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-15T14:07:16.152Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
-      "url": "https://naigaitimes.com/society/589868/",
-      "published": "2026-12-15T06:38:03.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-15T13:37:16.075Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化",
-      "url": "https://japan.cnet.com/article/35256400/",
-      "published": "2026-12-15T11:38:56.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-15T13:37:16.075Z",
       "offered": true
     }
   ]
