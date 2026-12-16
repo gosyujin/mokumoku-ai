@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:37:16.864Z",
+  "updatedAt": "2026-12-16T03:07:16.760Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+      "published": "2026-12-16T02:42:41.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-16T03:07:16.760Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+      "published": "2026-12-16T02:33:57.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-16T03:07:16.760Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由 - レバテックLAB",
       "url": "https://levtech.jp/media/detail_994/",
       "published": "2026-12-16T01:41:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +147,7 @@
       "published": "2026-12-15T21:04:59.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -137,7 +157,7 @@
       "published": "2026-12-16T02:01:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -147,7 +167,7 @@
       "published": "2026-12-15T07:12:01.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -157,7 +177,7 @@
       "published": "2026-12-16T02:06:51.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "published": "2026-12-15T02:45:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-15T12:07:18.045Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PC用のXBOXアプリがRustで書き直されて爆速化、2秒以内に起動できてメモリ使用量も70％削減",
-      "url": "https://gigazine.net/news/20261215-xbox-pc-app/",
-      "published": "2026-12-15T05:53:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T12:07:18.045Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
-      "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
-      "published": "2026-12-15T02:22:56.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-15T11:37:22.270Z",
       "offered": true
     }
   ]
