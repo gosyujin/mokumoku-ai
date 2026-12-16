@@ -213,6 +213,8 @@
     "SHA1PRNG.txt": "3cef254a807b9e324d2e6f0aba6b95bbf21a95a618469786ee6c25161b3df9f6",
     "EJBCA.txt": "7dc8e9a6dfd5db9f331ea342ae666ab21af06f539f80d83612b7d2d0bd6812c1",
     "CSPRNG.txt": "8df0aee9daf9ccddc2664ff5e816ddd9ab224b04308bd82ad16098366847814e",
-    "Bleichenbacher の攻撃.txt": "9a1dba897c7e37c7c2014027f7b701e1cea9826e0e27948d58430d2cd2cf25af"
+    "Bleichenbacher の攻撃.txt": "8b15528d57428f7e4714fb94364f7738c0ebfc007be2f2c68dcd6f5f5cc9b48f",
+    "CBC のパディングオラクル攻撃.txt": "ed4dbb98f6ca295a3e58631b1e0bef867c39da7c15ee6f9b62bfecfd2b8ca7ad",
+    "NRBG(Non-deterministic Random Bit Generator).txt": "23f083a99768c99560018d67f3637bcd3c9c57d219b85faa8848de41580e97a6"
   }
 }
