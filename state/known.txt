@@ -186,6 +186,7 @@ test oracle
 TOCTOU
 TPM
 TTPs
+UNC5174
 unique-SVP
 use-after-free
 Verifiable Credentials
