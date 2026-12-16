@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:07:18.838Z",
+  "updatedAt": "2026-12-16T12:37:20.251Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,46 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
+      "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
+      "published": "2026-12-16T09:31:20.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T12:37:20.251Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4",
+      "published": "2026-12-16T08:13:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T12:37:20.251Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Wikipediaのハードウェアコストがわずか1年で3倍に、AIデータセンターの急増による部品価格高騰が原因",
+      "url": "https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/",
+      "published": "2026-12-16T02:02:59.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T12:37:20.251Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「PostPet」来年1月に30周年、ティザーサイトでカウントダウン開始",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165401.html",
+      "published": "2026-12-16T08:35:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T12:37:20.251Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-16T00:40:38.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-16T04:07:20.702Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
-      "published": "2026-12-16T01:39:02.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T04:07:20.702Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165145.html",
-      "published": "2026-12-16T01:21:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T04:07:20.702Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "published": "2026-12-16T02:28:08.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-16T03:37:14.555Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ABC予想、AIの証明の正しさ確認 オープンAIは望月理論使わず：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDH2T34VDHSFVU2DYM.html",
-      "published": "2026-12-15T23:07:29.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-16T03:37:14.555Z",
       "offered": true
     }
   ]

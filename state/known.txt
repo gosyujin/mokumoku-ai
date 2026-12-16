@@ -148,6 +148,7 @@ personal access token
 PITR
 Post-Compromise Security
 PP-Configuration
+PQXDH
 prompt injection
 property-based testing
 QNAME minimization
