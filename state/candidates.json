@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:07:15.549Z",
+  "updatedAt": "2026-12-16T06:37:24.602Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "削除されています",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html",
+      "published": "2026-12-15T22:26:09.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-16T06:37:24.602Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+      "url": "https://japan.cnet.com/article/35256445/",
+      "published": "2026-12-16T03:57:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T06:37:24.602Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "url": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
       "published": "2026-12-02T10:38:56.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「脆弱性対策は凡事徹底」を PHPer ウィンター Meetup! で発表しました - Shin x Blog",
-      "url": "https://blog.shin1x1.com/entry/vulnerability-phperwintermeetup2026",
-      "published": "2026-12-15T14:33:13.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Amazonで林士平プロデュースの新連載マンガ11作品配信",
-      "url": "https://av.watch.impress.co.jp/docs/news/2164886.html",
-      "published": "2026-12-15T07:08:59.000Z",
-      "bookmarks": 18,
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     }
