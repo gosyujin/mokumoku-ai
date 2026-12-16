@@ -219,6 +219,7 @@
     "HPKE.txt": "e6086b4d2fdcaa6f090bffdb0f1b7e65912583546aec84d88c845186657581a9",
     "BEAST.txt": "0f291bb07c37236d5ce304ce9ac4efc6eae32ad3b6bc5852b666280cfc9e6209",
     "X-Wing(KEM).txt": "9aec75a6c36d380f3de08d4d201d2293f615b207aa4334e5a4926e615c2f61aa",
-    "Double Ratchet.txt": "06679433d6c17cf14ce8afd1b3b71c1d700b32170db4aa9f1bbcde130da748e8"
+    "Double Ratchet.txt": "06679433d6c17cf14ce8afd1b3b71c1d700b32170db4aa9f1bbcde130da748e8",
+    "PQXDH.txt": "ba0e37715c52b7820b38af92c3617568bfba73dd89825cd362dbe0ee56ebd33c"
   }
 }

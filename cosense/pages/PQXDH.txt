@@ -1,0 +1,67 @@
+定義
+ PQXDH は、相手がオフラインでも、公開鍵で互いを認証して共有の秘密を決める鍵合意のプロトコルです。
+  名前は Post-Quantum Extended Diffie-Hellman の略です。
+  Signal が仕様を公開していて、いまの版は Revision 3 です。著者は Ehren Kret さんと Rolfe Schmidt さんです。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+ PQXDH は、前からある X3DH に、量子計算機への備えとして KEM の共有の秘密を足したものです。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+
+X3DH
+ X3DH は、Extended Triple Diffie-Hellman の略で、PQXDH の元になった鍵合意です。
+  仕様は Revision 1(2016年11月4日)で、著者は Moxie Marlinspike さんと Trevor Perrin さんです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+ 受け手の Bob は、前もってサーバーに鍵の束を置いておくです。
+  長く使う身元の鍵 IK、ときどき替えて IK で署名した SPK、1回だけ使う OPK の3種類です。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+ 送り手の Alice は、その束と自分の使い捨ての鍵 EK から、DH を3つか4つ計算するです。
+  DH1 = DH(IKA, SPKB)、DH2 = DH(EKA, IKB)、DH3 = DH(EKA, SPKB)、OPK があれば DH4 = DH(EKA, OPKB) です。
+  DH1 と DH2 が互いの認証を、DH3 と DH4 が forward secrecy を受け持つと書かれているです。
+  SK は、これらをつないで HKDF にかけた32バイトです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+ 曲線は X25519 か X448 で、Montgomery の形の鍵で署名もできる XEdDSA を使う前提です。
+  XEdDSA の仕様は Revision 1(2016年10月20日)です。
+  出典: [The XEdDSA and VXEdDSA Signature Schemes https://signal.org/docs/specifications/xeddsa/]
+
+登場背景
+ Signal は2023年9月19日に、X3DH を PQXDH に上げると発表したです。
+  理由は、いま暗号文を集めておき、量子計算機ができてから解く……「Harvest Now, Decrypt Later」への備えです。
+  X25519 と CRYSTALS-Kyber の両方で秘密を作って合わせるので、両方を破らないと鍵は取れない、と書かれているです。
+  まず新しい版の同士で使い、時間を置いて、新しい会話では X3DH を止める計画と書かれていたです。
+  出典: [Quantum Resistance and the Signal Protocol https://signal.org/blog/pqxdh/]
+
+仕組み
+ PQXDH では、Bob は楕円曲線の鍵に加えて、署名つきの KEM の鍵も置いておくです。
+  1回だけ使う PQOPK と、それが尽きたときの予備の PQSPK です。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+ Alice は KEM の鍵に暗号化をかけて (CT, SS) を得て、SK = KDF(DH1 || DH2 || DH3 [|| DH4] || SS) とするです。
+  KEM は IND-CCA なものを選ぶ決まりで、例として CRYSTALS-Kyber-1024 が挙がっているです。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+ KEM が公開鍵を共有の秘密に結びつけない作りなら、その公開鍵も AD に足すように書かれているです。
+  漏れた鍵を使い回させる攻撃を防ぐためで、Kyber は公開鍵を取り込むので当たらない、と書かれているです。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+
+守れないこと
+ PQXDH が量子計算機に強いのは、あとから解かれることへの備え(forward secrecy)の側だけです。
+  仕様は、PQXDH の認証は量子計算機に対して安全ではない、とはっきり書いているです。
+  その場で量子計算機を持つ攻撃者は、相手になりすませる……ので、IK を別の道で見比べるよう勧めているです。
+  量子計算機に強く、否認もできる相互認証は、まだ解かれていない問題とされているです。
+  出典: [The PQXDH Key Agreement Protocol https://signal.org/docs/specifications/pqxdh/]
+ OPK を使わない最初のメッセージは、再送されうるです。
+  そのため、SK の上には Double Ratchet のようなラチェットを重ねるように書かれているです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+ 悪いサーバーは、OPK を配らない・使い切らせることで、forward secrecy を弱められるです。
+  出典: [The X3DH Key Agreement Protocol https://signal.org/docs/specifications/x3dh/]
+
+似た概念との違い
+ X3DH と PQXDH は、会話を始める最初の1回の鍵合意で、そのあとの鍵の更新は Double Ratchet の役目です。
+  Double Ratchet の仕様の Revision 4 は、始めの鍵合意として PQXDH を挙げていたです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ X-Wing も楕円曲線と ML-KEM を重ねるですが、X-Wing は汎用の KEM で、PQXDH は認証も含む鍵合意です。
+  ここは2つの仕様を並べた私の読みです。
+ 仕様が例に挙げるのは CRYSTALS-Kyber で、FIPS 203 の ML-KEM へ移ったかは、この仕様からはわからないです。
+
+出会った記事
+ [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+
+関連
+ [Double Ratchet] [forward secrecy] [ML-KEM] [X25519] [X-Wing(KEM)] [IND-CCA2] [Post-Compromise Security]
