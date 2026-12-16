@@ -1,0 +1,60 @@
+定義
+ Double Ratchet は、2人が共有の秘密の鍵から始めて、暗号化したメッセージをやり取りし続けるためのアルゴリズムです。
+  Signal が公開している仕様で、いまの版は Revision 4(2025年11月4日)です。
+  編者は Trevor Perrin さんで、Moxie Marlinspike さんと、Revision 3 からは Rolfe Schmidt さんが名を連ねているです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ 始めの共有の秘密 SK(32バイト)と、Bob のラチェットの公開鍵は、別の鍵合意で先に決めておくです。
+  仕様は、その鍵合意として PQXDH を挙げているです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+
+仕組み
+ 土台は KDF チェーンで、KDF の出力の一部を次の鍵として戻し、鍵を次々に作るです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ 対称鍵のラチェットは、送る・受け取るメッセージごとにチェーンを1歩進めて、1通ずつ違う鍵を作るです。
+  使った鍵は消せるですが、こちらだけでは、盗まれたあとに立ち直る性質は無いです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ Diffie-Hellman のラチェットは、メッセージのヘッダーに新しい DH の公開鍵を乗せて交互に出し合うです。
+  新しい DH の出力を根のチェーンに混ぜ、そこから送る側と受け取る側のチェーンの鍵を作り直すです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ 2つのラチェットを重ねているので、Double という名前なのだと私は読んでいるです。
+ 順が入れ替わったメッセージのために、ヘッダーには番号 N と、前のチェーンの長さ PN が入るです。
+  飛ばしたメッセージの鍵は、受け手が取っておいて、遅れて着いたときに使うです。
+  1つのチェーンで飛ばせる数の上限が MAX_SKIP で、悪意のある送り手に計算や保存をさせすぎないためです。
+  8.4節は、セッションごとの上限の例として1000を挙げているです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+
+守れること
+ forward secrecy: あとの鍵から前の鍵を出せないので、あとで鍵が漏れても、前のメッセージは守られるです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ break-in recovery: いまの鍵を盗まれても、新しい DH の出力が混ざったあとの鍵は、攻撃者に分からなくなるです。
+  Signal のブログは、同じ性質を post-compromise security(PCS)と呼んでいるです。
+  出典: [Signal Protocol and Post-Quantum Ratchets https://signal.org/blog/spqr/]
+ 推奨のアルゴリズムは、DH が X25519 か X448、KDF が HKDF と HMAC(SHA-256 か SHA-512)です。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+
+量子計算機への備え
+ Signal は2025年10月2日に、SPQR(Sparse Post Quantum Ratchet)を発表したです。
+  ハッシュの部分は量子の攻撃に強いですが、楕円曲線の DH の部分は強くない、とブログは書いているです。
+  SPQR は ML-KEM で鍵を合意し続けるラチェットで、Double Ratchet と並べて動かすです。
+  2つが作るメッセージごとの鍵を KDF でまとめたものを、Triple Ratchet と呼ぶです。
+  出典: [Signal Protocol and Post-Quantum Ratchets https://signal.org/blog/spqr/]
+ ML-KEM-768 の鍵と暗号文は1,000バイトを超え、ECDH の32バイトよりずっと大きいです。
+  そのため、鍵の材料をふだんのメッセージに小分けにして乗せて送るです。
+  出典: [Signal Protocol and Post-Quantum Ratchets https://signal.org/blog/spqr/]
+ Double Ratchet の仕様の Revision 4 にも、5節に SPQR、6節に Triple Ratchet が入っているです。
+  出典: [The Double Ratchet Algorithm https://signal.org/docs/specifications/doubleratchet/]
+ "Sparse" という名前の由来は、ブログには、はっきり書かれていないです。
+  仕様では、新しい秘密が出たときだけ根とチェーンの鍵を作り直して、通信量を減らすと書かれているので、そこから来ている……と私は推測しているです。
+
+似た概念との違い
+ RFC 9420(MLS)は、2人のあいだのメッセージの守り方として、Double Ratchet が広く使われていると書いているです。
+  3人以上では、sender keys を1対1の経路で配る方法がよく使われるですが、PCS を得にくい、とも書いているです。
+  MLS は木の形を使って、グループの大きさの対数で済むようにしたです。
+  出典: [RFC 9420 https://www.rfc-editor.org/rfc/rfc9420.html]
+ X3DH との関係は、今回読んだ Revision 4 の仕様には書かれておらず、まだ調べていないです。
+
+出会った記事
+ [RFC 9420 https://www.rfc-editor.org/rfc/rfc9420.html]
+
+関連
+ [MLS(Messaging Layer Security)] [forward secrecy] [Post-Compromise Security] [ML-KEM] [X25519]
