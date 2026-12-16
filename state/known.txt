@@ -62,6 +62,7 @@ direct rationale
 DISM
 DNS over HTTPS
 DNSSEC
+Double Ratchet
 eBPF
 Ed25519
 EDNS(0)
