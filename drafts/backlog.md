@@ -32,10 +32,10 @@
   - 残した日: 2026-12-15
   - 出会った記事: https://arxiv.org/abs/1011.5656
   - メモ: C4ISR を掘ったときに、設計図の枠組みの名前として出てきたです。1.0(1996年6月)、2.0(1997年12月18日)、DoDAF 1.0(2003年8月30日)という日付は、検索の要約でしか見ていないです。dodcio.defense.gov、DTIC、MITRE はどれも 403 だったです。NATO の NAF(NATO Architecture Framework)との関係も見るです。JISR(Joint Intelligence, Surveillance and Reconnaissance。https://www.nato.int/cps/en/natohq/topics_111830.htm が読めたです)も一緒に見るです。
-- Bleichenbacher の攻撃
-  - 残した日: 2026-12-05
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8017.html
-  - メモ: IND-CCA2 を掘ったときに、RSA の PKCS #1 v1.5 の暗号化への選択暗号文攻撃として出てきたです。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)も一緒に見るです。
+- CBC のパディングオラクル攻撃
+  - 残した日: 2026-12-16
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc3218.html
+  - メモ: Bleichenbacher の攻撃を掘ったときに、形の誤りを漏らすことを手がかりにする、似た攻撃として思い当たった語です。RFC 3218 の2.2.1節にも CBC のパディングの確率が出てくるです。Vaudenay さんの2002年の論文を当たるです。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)は、HPKE か非展性を掘るときに一緒に見るです。
 - HPKE
   - 残した日: 2026-12-05
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9180.html

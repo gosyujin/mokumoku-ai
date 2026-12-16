@@ -212,6 +212,7 @@
     "ARI(ACME Renewal Information).txt": "edd0d8385eec8acbbe9e6a67ef6186263c46359ff034f64ac6fe16e94cd036bb",
     "SHA1PRNG.txt": "3cef254a807b9e324d2e6f0aba6b95bbf21a95a618469786ee6c25161b3df9f6",
     "EJBCA.txt": "7dc8e9a6dfd5db9f331ea342ae666ab21af06f539f80d83612b7d2d0bd6812c1",
-    "CSPRNG.txt": "8df0aee9daf9ccddc2664ff5e816ddd9ab224b04308bd82ad16098366847814e"
+    "CSPRNG.txt": "8df0aee9daf9ccddc2664ff5e816ddd9ab224b04308bd82ad16098366847814e",
+    "Bleichenbacher の攻撃.txt": "9a1dba897c7e37c7c2014027f7b701e1cea9826e0e27948d58430d2cd2cf25af"
   }
 }
