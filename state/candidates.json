@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:37:18.254Z",
+  "updatedAt": "2026-12-16T10:07:17.889Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+      "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+      "published": "2026-12-16T09:47:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T10:07:17.889Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Devinを中心に構築するAI Botによるソフトウェアファクトリー | ドクセル",
+      "url": "https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631",
+      "published": "2026-12-16T04:35:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T10:07:17.889Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Aratako/Irodori-TTS-v5-Small · Hugging Face",
+      "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+      "published": "2026-12-08T07:26:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T10:07:17.889Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows 11のデータ消去（サニタイズ）機能が強化、PCを廃棄・譲渡する前の安全なデータ消去に／「クラウド リビルド」へ統合、さらにコマンドラインツール「DataSanitization.exe」も提供",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165123.html",
+      "published": "2026-12-16T02:56:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T10:07:17.889Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
       "url": "https://japan.cnet.com/article/35256459/",
       "published": "2026-12-16T07:20:03.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T09:37:18.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +167,7 @@
       "published": "2026-12-16T03:02:28.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T09:37:18.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-16T02:06:51.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「正しく作る」から「速く届ける」へ ─ アウトプットが増えたあとのリードタイム改善と、チームごとのAI活用｜AI Engineering Summit Tokyo 2026 Winter 登壇レポート - Findy Tech Blog",
-      "url": "https://tech.findy.co.jp/entry/2026/12/16/070000",
-      "published": "2026-12-16T00:46:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T02:07:14.902Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情シスと振り返る、今年の“ヤバかった”セキュリティ事件ビッグ5 1位は現場が大騒ぎだったあの騒動 (1/3)",
-      "url": "https://ascii.jp/elem/000/004/460/4460460/",
-      "published": "2026-12-15T07:12:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T02:07:14.902Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
-      "published": "2026-12-16T00:10:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T01:37:14.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/16",
-      "published": "2026-12-16T01:27:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T01:37:14.405Z",
       "offered": true
     }
   ]
