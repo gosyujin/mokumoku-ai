@@ -1,0 +1,52 @@
+定義
+ SHA1PRNG は、Java の SUN プロバイダーが持つ、SecureRandom の擬似乱数の生成器の名前です。
+  種の値に64ビットのカウンターをつないで SHA-1 にかけ、160ビットの出力のうち64ビットだけを使う、と書かれているです。
+  カウンターは、1回の操作ごとに1つずつ増えるです。
+  出典: [Java Security Standard Algorithm Names https://docs.oracle.com/en/java/javase/21/docs/specs/security/standard-names.html]
+ 最初の種は、システムの属性と、java.security に設定したエントロピーの収集の装置を組み合わせて作る、と書かれているです。
+  どの属性を使うかは、このページには書かれておらず、わからないです。
+  出典: [JDK Providers Documentation https://docs.oracle.com/en/java/javase/21/security/oracle-providers.html]
+
+種を自分で与えるとき
+ SecureRandom は、作られたばかりでは種を持たず、最初の nextBytes のときに、実装ごとの源から自分で種を取る、と書かれているです。
+  その前に setSeed を呼ぶと、この自分での種の取り込みは起きないです。
+  出典: [SecureRandom (Java SE 21) https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/security/SecureRandom.html]
+ setSeed の種は、今の種を置き換えずに足す、とされているです。
+  ただし、最初の nextBytes より前に呼んだときは、足す相手の種が、まだ無いです。
+  そのときは、出力の当てにくさは、与えた種だけで決まる……と私は読んだです。
+  出典: [Java Cryptography Architecture (JCA) Reference Guide https://docs.oracle.com/en/java/javase/21/security/java-cryptography-architecture-jca-reference-guide.html]
+ setSeed に渡す種は、十分なエントロピーを持つようにと、呼ぶ側に求めているです。
+  出典: [SecureRandom (Java SE 21) https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/security/SecureRandom.html]
+
+出会った事故
+ セコムトラストシステムズの証明書のシリアル番号は、SHA1PRNG に、起動の時刻のような当てられる種を与えて作られていたです。
+  2026年11月5日に、TLS と S/MIME の発行環境で、NativePRNG に置き換えられたです。
+  出典: [セコムトラストシステムズのサーバー証明書の失効についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/074637]
+ 2016年5月25日より前の EJBCA も、SHA1PRNG に起動のときの時刻(ミリ秒)などを種として与えていた、と報告にあるです。
+  出典: [Bug 2085752 https://bugzilla.mozilla.org/show_bug.cgi?id=2085752]
+ SHA-1 という作りの弱さではなく、種の与え方が問題だった……と私は読んだです。
+
+似た概念との違い
+ NativePRNG は、OS の乱数の源から値を取るです。
+  Linux では、nextBytes は /dev/urandom を、generateSeed は /dev/random を使うです。
+  NativePRNGBlocking は両方とも /dev/random、NativePRNGNonBlocking は両方とも /dev/urandom です。
+  出典: [JDK Providers Documentation https://docs.oracle.com/en/java/javase/21/security/oracle-providers.html]
+  NativePRNG で setSeed を呼んだときの動きは、Oracle のドキュメントには書かれておらず、わからないです。
+ DRBG は、NIST SP 800-90Ar1 の仕組みに沿った生成器です。
+  出典: [Java Security Standard Algorithm Names https://docs.oracle.com/en/java/javase/21/docs/specs/security/standard-names.html]
+ Linux の SUN プロバイダーの優先の順は、NativePRNG、DRBG、SHA1PRNG の順です。
+  ただし、エントロピーの収集の装置が /dev/urandom か /dev/random 以外に設定されていると、SHA1PRNG が先になるです。
+  Windows には NativePRNG が無く、DRBG、SHA1PRNG の順です。
+  出典: [JDK Providers Documentation https://docs.oracle.com/en/java/javase/21/security/oracle-providers.html]
+ 名前を指定せずに new SecureRandom() を呼ぶと、優先の高いプロバイダーの生成器が返るです。
+  どれも無ければ、SUN の SHA1PRNG になるです。
+  出典: [Java Cryptography Architecture (JCA) Reference Guide https://docs.oracle.com/en/java/javase/21/security/java-cryptography-architecture-jca-reference-guide.html]
+ CSPRNG(暗号論的に安全な擬似乱数の生成器)という語の、NIST の用語集の定義は、ページが見つからず、まだ確かめていないです。
+  SecureRandom の説明は、出力が RFC 4086 の意味で暗号として強く、FIPS 140-2 の4.9.1節の統計の検定を満たすこと、を求めているです。
+  出典: [SecureRandom (Java SE 21) https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/security/SecureRandom.html]
+
+出会った記事
+ [2026年12月13日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-13.html]
+
+関連
+ [ARI(ACME Renewal Information)] [Certificate Transparency]

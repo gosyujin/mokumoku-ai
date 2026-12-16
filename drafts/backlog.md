@@ -19,10 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SHA1PRNG(Java の SecureRandom)
-  - 残した日: 2026-12-16
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/074637
-  - メモ: セコムトラストシステムズのシリアル番号の件の原因です。種を自分で与えると何が起きるか、NativePRNG は何が違うかを、Oracle の Java の公式ドキュメント(SecureRandom、標準アルゴリズム名)で確かめるです。CSPRNG という語の定義も一緒に見るです。
 - EJBCA
   - 残した日: 2026-12-16
   - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752
@@ -31,6 +27,10 @@
   - 残した日: 2026-12-16
   - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752
   - メモ: Bug 2085752 で、研究者が CA の証明書の記録を取った所として出てきたです。だれが運営し、何が載るのかを ccadb.org で確かめるです。事前証明書(precertificate)も、Certificate Transparency の RFC で一緒に見るです。
+- CSPRNG
+  - 残した日: 2026-12-16
+  - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752
+  - メモ: SHA1PRNG を掘ったときに、定義を確かめられなかったです。NIST CSRC の用語集の URL(cryptographically_secure_pseudorandom_number_generator)は 404 だったです。NIST SP 800-90A の DRBG の定義や、RFC 4086 を当たるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
