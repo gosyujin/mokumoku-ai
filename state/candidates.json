@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:07:16.403Z",
+  "updatedAt": "2026-12-16T07:37:23.275Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Code Proof For Everybody",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "published": "2026-12-15T14:18:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T07:37:23.275Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AI時代における金融機関等のサイバーセキュリティ対策の高度化」の公表について",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html",
+      "published": "2026-12-15T12:35:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T07:37:23.275Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "published": "2026-12-14T03:21:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-15T23:37:26.122Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Go Contributions in the LLM Era - The Go Programming Language",
-      "url": "https://go.dev/blog/llm-era",
-      "published": "2026-12-15T12:12:38.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-15T23:07:19.420Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
-      "url": "https://www.cannorin.net/blog/2026-12-16-lean",
-      "published": "2026-12-15T15:39:32.000Z",
-      "bookmarks": 60,
-      "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     }
   ]
