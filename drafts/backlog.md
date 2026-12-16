@@ -32,10 +32,10 @@
   - 残した日: 2026-12-15
   - 出会った記事: https://arxiv.org/abs/1011.5656
   - メモ: C4ISR を掘ったときに、設計図の枠組みの名前として出てきたです。1.0(1996年6月)、2.0(1997年12月18日)、DoDAF 1.0(2003年8月30日)という日付は、検索の要約でしか見ていないです。dodcio.defense.gov、DTIC、MITRE はどれも 403 だったです。NATO の NAF(NATO Architecture Framework)との関係も見るです。JISR(Joint Intelligence, Surveillance and Reconnaissance。https://www.nato.int/cps/en/natohq/topics_111830.htm が読めたです)も一緒に見るです。
-- VRF(Verifiable Random Function)
+- Elligator 2
   - 残した日: 2026-12-16
-  - 出会った記事: https://signal.org/docs/specifications/xeddsa/
-  - メモ: XEdDSA を掘ったときに、VXEdDSA が VRF として出てきたです。出力が1つに決まり、署名を見ていない人には乱数に見える、という性質です。RFC 9381(ECVRF)があるかを確かめ、Elligator 2(点への写し方)も一緒に見るです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9381.html
+  - メモ: VRF を掘ったときに、ECVRF の ELL2 の方式の名前として出てきたです。中身は RFC 9380(hash-to-curve)にあるです。XEdDSA の仕様にも、点への写し方として出てきたです。TAI と違って、かかる時間が入力で変わらないように作れる、と RFC 9381 に書かれていたです。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021

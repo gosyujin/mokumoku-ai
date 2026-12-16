@@ -1,0 +1,86 @@
+定義
+ VRF は、鍵つきのハッシュを、公開鍵で確かめられるようにしたものです。
+  RFC 9381 は、VRF を「鍵つきの暗号学的ハッシュの、公開鍵版」と説明しているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ 秘密鍵を持つ人だけが、入力から出力と証明を作れるです。
+  公開鍵を持つ人は、だれでも、その証明で出力が正しいかを確かめられるです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ 手続きは3つで、VRF_prove が証明を作り、VRF_proof_to_hash が証明から出力を取り出し、VRF_verify が確かめるです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ 出力の長さは、使うハッシュの長さで、SHA-256 なら32オクテット、SHA-512 なら64オクテットです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+
+登場背景
+ 考え方の元は、Micali さん、Rabin さん、Vadhan さんの論文「Verifiable Random Functions」(FOCS '99、1999年10月)です。
+  書誌は、RFC 9381 の参考文献で確かめたです。論文の本文は読んでいないです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ RFC 9381 は2023年8月の Informational で、IRTF の CFRG から出たものです。
+  著者は Goldberg さん、Reyzin さん、Papadopoulos さん、Včelák さんです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ RFC が挙げるいちばんの使い道は、ハッシュを使ったデータの構造を、オフラインの辞書攻撃から守ることです。
+  答えを作れるのは秘密鍵を持つ側だけなので、手元で総当たりして中身を数え上げることができないです。
+  ほかに、Algorand や Ouroboros Praos の、合意のためのリーダー選びが挙がっているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+
+性質
+ RFC 9381 は、守る性質を、鍵が正しく作られた前提があるかないかで分けているです。
+  full uniqueness は、同じ鍵と入力から、違う出力になる正しい証明を2つ作れないことです。
+  full collision resistance は、同じ鍵で、違う入力から同じ出力を作れないことです。
+  trusted uniqueness と trusted collision resistance は、鍵が正しく作られたときだけ成り立つ、弱い形です。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ full pseudorandomness は、ほかの出力と証明を見たあとでも、狙った入力の出力が乱数と見分けられないことです。
+  selective pseudorandomness は、狙う入力を、公開鍵を見る前に決めなければならない、弱い形です。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ unpredictability under malicious key generation は、悪意のある鍵でも、入力に十分なエントロピーがあれば出力が乱数に見えることです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ 出力そのものは乱数に見えるですが、証明は入力を隠さないです。
+  公開鍵と証明があれば、入力をオフラインで探せる、と RFC は書いているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+
+RFC 9381 の方式
+ RSA を使う RSA-FDH-VRF が3つ(SHA-256、SHA-384、SHA-512)、楕円曲線を使う ECVRF が4つ、決められているです。
+  ECVRF は、P-256 と edwards25519 のそれぞれに、TAI と、RFC 9380 の hash-to-curve を使うもの(SSWU、ELL2)があるです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ RSA-FDH-VRF の証明は、入力への決定的な RSA 署名として作られるです。
+  RSA-FDH-VRF は trusted uniqueness と trusted collision resistance までで、悪意のある鍵への性質は持たないです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ ECVRF は、確かめる側が validate_key を TRUE にすると、full collision resistance と、悪意のある鍵への性質を持つです。
+  validate_key は、公開鍵に余因子を掛けて、単位元になる鍵をはじくです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ TAI(try-and-increment)は、点が見つかるまでハッシュをやり直すので、かかる時間が入力で変わるです。
+  入力を秘密にしたい使い方では避けるように、と書かれているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ ECVRF の安全は、nonce が一様で、攻撃者に分からないことに頼っているです。
+  nonce に偏りがあると、いくつかの証明から秘密の値を取り戻される……格子を使う攻撃が参考文献に挙がっているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+
+NSEC5
+ NSEC5 は、DNSSEC の「その名前は無い」という答えに VRF を使う案です。
+  NSEC はチェーンをたどるとゾーンの名前を全部数え上げられ、NSEC3 もオフラインの辞書攻撃で数え上げられる、と書かれているです。
+  NSEC5 は、NSEC3 の鍵の無いハッシュを VRF に置き換えるです。
+  出典: [draft-vcelak-nsec5-08 https://datatracker.ietf.org/doc/html/draft-vcelak-nsec5-08]
+ 権威サーバーが持つのは、ゾーンに署名する鍵ではなく、VRF の秘密鍵です。
+  サーバーが乗っ取られても、ゾーンの中身は偽れないです。
+  代わりに、VRF の秘密鍵が漏れると、オフラインで数え上げられるようになるです。
+  出典: [draft-vcelak-nsec5-08 https://datatracker.ietf.org/doc/html/draft-vcelak-nsec5-08]
+ 草稿は第8版(2018年12月29日)が最後で、2019年7月2日に期限切れになっているです。
+  出典: [draft-vcelak-nsec5 の datatracker https://datatracker.ietf.org/doc/draft-vcelak-nsec5/]
+
+似た概念との違い
+ 鍵つきのハッシュ(HMAC など)は、鍵を持たない人には、出力が正しいかを確かめられないです。
+  VRF は、確かめる手段を公開鍵で配れるところが違う、と私は読んでいるです。
+ 決定的な署名とは、作りが近いです。
+  RSA-FDH-VRF の証明は、決定的な RSA 署名そのものです。
+  ただ、VRF は、出力が1つに決まることと、乱数に見えることを、性質として決めているです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ Signal の XEdDSA の仕様には、VRF の性質を持つ VXEdDSA が載っているです。
+  出典: [XEdDSA and VXEdDSA https://signal.org/docs/specifications/xeddsa/]
+  VXEdDSA と RFC 9381 の ECVRF が、どこまで同じ作りかは、まだ確かめていないです。
+ Elligator 2 は、RFC 9381 では ELL2 の方式の名前に出てくるだけです。
+  中身は RFC 9380 の側にあり、まだ読んでいないので、わからないです。
+
+出会った記事
+ [XEdDSA and VXEdDSA https://signal.org/docs/specifications/xeddsa/]
+
+関連
+ [XEdDSA] [DNSSEC] [Ed25519] [CSPRNG]
