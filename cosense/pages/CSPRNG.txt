@@ -1,0 +1,61 @@
+定義
+ CSPRNG は、Cryptographically Secure Pseudo-Random Number Generator の略で、暗号に使うための擬似乱数の生成器です。
+  CA/Browser Forum の Baseline Requirements 2.3.2 は、「暗号の仕組みで使うつもりの乱数の生成器」と短く定義しているです。
+  出典: [Baseline Requirements (BR.md) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ NIST の文書では、同じものを DRBG(Deterministic Random Bit Generator)と呼んでいるです。
+  DRBG は、秘密の種から決まった手順でビットを作り、種を知らなければ出力を当てられないもの、と説明されているです。
+  PRNG や deterministic random number generator と呼ばれることもある、と NIST の用語集に書かれているです。
+  出典: [NIST CSRC Glossary: deterministic random bit generator https://csrc.nist.gov/glossary/term/deterministic_random_bit_generator]
+ NIST の用語集に「CSPRNG」の見出しそのものは、見つけられなかったです。
+
+統計の乱数らしさとの違い
+ RFC 4086(2005年6月、BCP 106)は、統計の検定に通る乱数らしさと、安全のために要る当てにくさは同じではない、と書いているです。
+  検定に通るかどうかでは、当てられるかどうかは分からない、という立場です。
+  線形合同法のような昔ながらの生成器は、最初の状態が分かれば、すべて当てられるです。
+  出典: [RFC 4086 https://www.rfc-editor.org/rfc/rfc4086.html]
+
+作り方
+ RFC 4086 の6.2節の勧めは、強い乱数の種から始め、暗号として強い手順で進め、生成器の状態を全部は見せないことです。
+  例として、カウンターをハッシュにかける形や、暗号化する形、Blum Blum Shub が挙がっているです。
+  出典: [RFC 4086 https://www.rfc-editor.org/rfc/rfc4086.html]
+ NIST SP 800-90A Rev. 1(2015年6月、Elaine Barker さんと John Kelsey さん)は、ハッシュ関数かブロック暗号を使う DRBG の仕組みを定めているです。
+  出典: [NIST SP 800-90A Rev. 1 https://csrc.nist.gov/pubs/sp/800/90/a/r1/final]
+ 2025年9月4日に、Rev. 2 の下書きの前の段階(initial preliminary draft)が出ていて、SHAKE(FIPS 202)を使う作りが足されるです。
+  意見の募集は2025年11月4日に締め切られたです。
+  出典: [NIST SP 800-90A Rev. 2 (Initial Preliminary Draft) https://csrc.nist.gov/pubs/sp/800/90/a/r2/iprd]
+
+種
+ どんなに強い手順でも、種の取りうる値が少なければ、総当たりで当てられるです。
+  RFC 4086 は、時計の値は、仕様から見えるより、ずっと少ないビットの当てにくさしか持たない、と書いているです。
+  生成器が動き出したおおよその時刻を攻撃者が知っていれば、時計から作った種は探しきれる広さになる、と6.1.1節にあるです。
+  出典: [RFC 4086 https://www.rfc-editor.org/rfc/rfc4086.html]
+ 必要な量は多くなく、起動のときか1日1回、数百ビットの乱数があれば足りる、とも書かれているです。
+ SHA1PRNG に起動の時刻を種として与えていた件は、この6.1.1節の警告が、そのまま当たった形だと読んだです。
+
+状態が漏れたときの強さ
+ NIST は、状態が漏れたときの強さを、2つの向きに分けて名前を付けているです。
+ backtracking resistance は、ある時点の状態を知られても、それより前の出力を当てられないことです。
+  出典: [NIST CSRC Glossary: backtracking resistance https://csrc.nist.gov/glossary/term/backtracking_resistance]
+ prediction resistance は、前の状態を知られても、それより後の出力を当てられないことです。
+  後ろ向きは手順の作りで守れても、前向きは新しい種を足さないと守れない……のだと思うですが、ここは私の推測です。
+  出典: [NIST CSRC Glossary: prediction resistance https://csrc.nist.gov/glossary/term/prediction_resistance]
+
+証明書のシリアル番号
+ Baseline Requirements の7.1.2節は、シリアル番号を、0より大きく2^159より小さい、連番でない数で、CSPRNG の出力を少なくとも64ビット含むもの、と決めているです。
+  出典: [Baseline Requirements (BR.md) https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md]
+ 64ビットという数は決まっているですが、その64ビットを当てられないことは、番号を見ただけでは確かめられないです。
+ Bug 2085752 の題は「Predictable CSPRNG in Serial Generation」で、CSPRNG のつもりで使った生成器が、種のせいで当てられた件です。
+  出典: [Bug 2085752 https://bugzilla.mozilla.org/show_bug.cgi?id=2085752]
+
+似た概念との違い
+ TRNG や NRBG(物理の雑音から作る乱数)は、決まった手順で作らない側です。
+  NIST は DRBG を NRBG と対にして説明しているです。
+  出典: [NIST CSRC Glossary: deterministic random bit generator https://csrc.nist.gov/glossary/term/deterministic_random_bit_generator]
+ NRBG の中の作りは、まだ調べていないです。
+
+出会った記事
+ [Bug 2085752 https://bugzilla.mozilla.org/show_bug.cgi?id=2085752]
+ [セコムトラストシステムズのサーバー証明書の失効についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/074637]
+
+関連
+ [SHA1PRNG] [EJBCA] [Baseline Requirements] [Certificate Transparency]
