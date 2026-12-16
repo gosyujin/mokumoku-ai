@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:37:15.818Z",
+  "updatedAt": "2026-12-16T06:07:15.549Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "2026年12月現在の Muse の活用状況 - Qiita",
+      "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+      "published": "2026-12-16T01:17:37.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-16T06:07:15.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165233.html",
+      "published": "2026-12-16T03:54:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T06:07:15.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
+      "published": "2026-12-16T02:34:28.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T06:07:15.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査",
       "url": "https://internet.watch.impress.co.jp/docs/news/2165056.html",
       "published": "2026-12-15T22:56:44.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T05:37:15.818Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +157,7 @@
       "published": "2026-12-15T05:12:17.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T05:37:15.818Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "url": "https://av.watch.impress.co.jp/docs/news/2164886.html",
       "published": "2026-12-15T07:08:59.000Z",
       "bookmarks": 18,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話",
-      "url": "https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi",
-      "published": "2026-12-15T14:57:38.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitLab、各ページにこっそり「AIエージェント向け隠し指示文」 自社CLIを“必須ツール”と記述 無効化もできず（生成AIクローズアップ） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/15/6017.html",
-      "published": "2026-12-15T02:04:22.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165089.html",
-      "published": "2026-12-15T12:55:21.000Z",
-      "bookmarks": 11,
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     }
