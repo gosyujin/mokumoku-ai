@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:07:16.842Z",
+  "updatedAt": "2026-12-16T01:37:14.405Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+      "published": "2026-12-16T00:10:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T01:37:14.405Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/16",
+      "published": "2026-12-16T01:27:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T01:37:14.405Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "published": "2026-12-15T22:42:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T01:37:14.405Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,36 +587,6 @@
       "published": "2026-12-14T16:29:19.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-15T10:07:29.988Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "チャームの出現でAIとデバイスの環境はどうかわるか？｜深津 貴之 (fladdict)",
-      "url": "https://note.com/fladdict/n/n5022f1fbfe3c",
-      "published": "2026-12-15T05:19:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-15T10:07:29.988Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
-      "url": "https://gigazine.net/news/20261215-openai-skydive/",
-      "published": "2026-12-15T02:47:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-15T10:07:29.988Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
-      "url": "https://anond.hatelabo.jp/20261215161418",
-      "published": "2026-12-15T07:31:25.000Z",
-      "bookmarks": 25,
-      "foundAt": "2026-12-15T09:37:25.197Z",
       "offered": true
     }
   ]

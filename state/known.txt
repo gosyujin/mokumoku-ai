@@ -61,6 +61,7 @@ DNSSEC
 eBPF
 Ed25519
 EDNS(0)
+EJBCA
 eKYC
 Elicitation
 ENS(Esquema Nacional de Seguridad)
