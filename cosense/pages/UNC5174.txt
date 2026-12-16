@@ -1,0 +1,64 @@
+定義
+ UNC5174 は、Mandiant が付けた、中国とつながりのある侵入活動のまとまりの名前です。
+  Mandiant は、主に侵入の入口を作る活動(access operations)をするグループとして書いているです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ 名前の頭の UNC は、uncategorized(未分類)の略です。
+  Mandiant は、APT や FIN のような分類をまだ付けられない侵入活動のまとまりを、UNC と呼ぶと説明しているです。
+  まとまりは、1つのインシデントで見つかった手がかりを錨にして作られ、あとから証拠をつないでいくです。
+  まとまりは、育ったり、ほかと合わさったり、分かれたりして、FIN11 のような名前のあるグループに「卒業」することもあるです。
+  出典: [DebUNCing Attribution: How Mandiant Tracks Uncategorized Threat Actors https://cloud.google.com/blog/topics/threat-intelligence/how-mandiant-tracks-uncategorized-threat-actors]
+  だから、UNC5174 という名前そのものが……「まだ確かめきれていないまとまり」という但し書きを含んでいる、と私は読んでいるです。
+
+帰属の書きぶり
+ Mandiant の2024年3月21日の記事は、帰属をいくつかの段に分けて書いているです。
+  UNC5174 は、Uteus(uetus)という名で地下のフォーラムに出ていた、と考えられているです。
+  2023年より前は、Dawn Calvary や Genesis Day といったハクティビストの集まりとつながっていたと書かれているです。
+  その後、中国の国家安全部(MSS)の請負として動いている兆しがある、と評価しているです。
+  Uteus は、得た侵入の入口を売るための名前だ、と中程度の確度で評価しているです。
+  MSS とつながる別の入口の売り手 UNC302 と似ている点はあるものの、はっきりしたつながりは言えない、ともことわっているです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ Sysdig の2025年4月15日の記事は、中国政府のために働く請負と考えられている、と書いているです。
+  動機は、諜報か、入口を売ることか、その両方だと評価しているです。
+  出典: [Sysdig の UNC5174 の記事 https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+ どちらも「評価」「考えられている」という書き方で、断定はしていないです。
+
+使った脆弱性
+ 2023年10月下旬に、F5 BIG-IP の CVE-2023-46747 を突いたと書かれているです。
+  F5 の注意喚起は2023年10月27日で、その前の10月25日に Praetorian が検証のコードを出していたです。
+  入ったあと、F5 の正規の利用者に見える名前で管理者のアカウントを作っていたです。
+  そのうえで、F5 の緩和のスクリプトを自分で走らせて、穴を塞いでいたです。
+   Mandiant は、ほかの攻撃者に同じ機器を使わせないためだと評価しているです。
+ 2024年2月には、ConnectWise ScreenConnect の CVE-2024-1709 を突いたと書かれているです。
+  多くの組織の ScreenConnect に、cvetest という管理者を足していたです。
+ ほかに、Confluence の CVE-2023-22518、Linux カーネルの CVE-2022-0185、Zyxel の CVE-2022-30525 も挙げられているです。
+ 出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ フランスの ANSSI は、2024年の夏のオリンピックのころに、Ivanti の Cloud Service Appliance を突いた活動として挙げている、と Sysdig は引いているです。
+  出典: [Sysdig の UNC5174 の記事 https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+  ANSSI の報告そのものは、まだ読んでいないです。
+
+道具
+ SNOWLIGHT は、Mandiant が名付けた、C で書かれた Linux 向けのダウンローダーです。
+  取ってきた本体を、memfd_create と fexecve でメモリーの上だけで動かすので、ディスクに残らないです。
+ GOHEAVY は Go で書かれたトンネルの道具で、GOREVERSE は SSH の上で動く公開のリバースシェルです。
+ SUPERSHELL は、GitHub で公開されている C2 の枠組みです。
+ 出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ Sysdig の2025年の記事では、SNOWLIGHT が、オープンソースの遠隔操作の道具 VShell を落としていたです。
+  VShell も、ファイルを置かずに memfd から動き、kworker/0:2 というカーネルのスレッドに見える名前に化けていたです。
+  Sliver も一緒に使われていたです。
+  出典: [Sysdig の UNC5174 の記事 https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+
+似た概念との違い
+ APT や FIN の名前は、Mandiant が分類を付けたグループの名前です。
+  UNC は、その分類をまだ付けられない段階の名前です。
+  出典: [DebUNCing Attribution: How Mandiant Tracks Uncategorized Threat Actors https://cloud.google.com/blog/topics/threat-intelligence/how-mandiant-tracks-uncategorized-threat-actors]
+ ほかの会社が UNC5174 を別の名前で呼んでいるかは……まだ分からないです。
+
+出会った記事
+ [2026年12月17日の Cairn の記事を読んだとき https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ Zscaler は、Cairn を使った攻撃を既知の侵入セットに帰属させず、手口が UNC5174 と重なる、とだけ書いていたです。
+  SNOWLIGHT と VSHELL を使うのは UNC5174 に限らないかもしれない、ともことわっていたです。
+  出典: [Zscaler の Cairn の記事 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ 道具が重なることと、同じ人たちであることは別だ……という線引きを、UNC という名前の付け方そのものが表している気がするです。
+
+関連
+ [C2] [Cobalt Strike] [ransomware-as-a-service]
