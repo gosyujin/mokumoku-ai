@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:37:16.636Z",
+  "updatedAt": "2026-12-16T14:07:17.483Z",
   "items": [
     {
       "feed": "publickey",
@@ -8,7 +8,7 @@
       "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
       "published": "2026-12-16T15:28:18.000Z",
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "publickey",
@@ -17,7 +17,7 @@
       "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
       "published": "2026-12-16T15:26:27.000Z",
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "publickey",
@@ -130,12 +130,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開",
+      "url": "https://gigazine.net/news/20261216-nvidia-nemotron-decision/",
+      "published": "2026-12-16T03:01:24.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T14:07:17.483Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261216-485361/",
+      "published": "2026-12-16T12:10:23.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T14:07:17.483Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで若手の雇用が「19％減」 DeNAデザイン責任者が語る、生き残る人の条件",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
+      "published": "2026-12-15T22:19:39.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-16T14:07:17.483Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - Zeta-walker/math-notes: Lecture notes (PDF) published with GitHub Pages",
+      "url": "https://github.com/Zeta-walker/math-notes",
+      "published": "2026-12-16T05:10:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T14:07:17.483Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "macOS 27.3 Golden Gateでは、MarkdownファイルのQuick Lookがデフォルトで書式を反映してプレビューできるように。",
+      "url": "https://applech2.com/archives/20261215-macos-273-golden-gate-support-markdown-quick-look.html",
+      "published": "2026-12-15T06:05:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T14:07:17.483Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "3月にもSuicaとPASMOが新方式に--運賃計算を改札機→サーバーへ移管 通信障害時はどうなる？",
       "url": "https://japan.cnet.com/article/35256380/",
       "published": "2026-12-15T09:13:14.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +195,7 @@
       "published": "2026-12-15T13:43:24.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -535,56 +585,6 @@
       "published": "2026-12-16T02:34:28.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T06:07:15.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165056.html",
-      "published": "2026-12-15T22:56:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T05:37:15.818Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『一人スクラム開発』のすゝめ�──要件定義からテストまでAIとソロで完走した実践記",
-      "url": "https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026",
-      "published": "2026-12-15T05:12:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T05:37:15.818Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "第939回 Ubuntuで始める高機能バイナリ解析ツール「radare2」入門 | gihyo.jp",
-      "url": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939",
-      "published": "2026-12-16T01:56:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T05:07:26.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
-      "published": "2026-12-16T02:20:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T05:07:26.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アップル、iOS 27.3など配信開始 Siri AI強化、Safariに垂直タブ",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164855.html",
-      "published": "2026-12-15T04:13:46.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T05:07:26.782Z",
       "offered": true
     }
   ]
