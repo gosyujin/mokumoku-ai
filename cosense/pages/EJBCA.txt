@@ -1,0 +1,49 @@
+定義
+ EJBCA は、PKI と認証局(CA)の仕組みを作るためのソフトウェアです。
+  証明書の申し込み、管理、検証を受け持ち、Java で書かれ、OpenJDK などの JVM の上で動くです。
+  出典: [Keyfactor/ejbca-ce README https://raw.githubusercontent.com/Keyfactor/ejbca-ce/main/README.md]
+ EJBCA Community は LGPL のオープンソースで、商用の EJBCA Enterprise の一部を切り出したものです。
+  README には、Community は本番の運用向けではなく、学習や試験、試作のためのもの……と書かれているです。
+  出典: [Keyfactor/ejbca-ce README https://raw.githubusercontent.com/Keyfactor/ejbca-ce/main/README.md]
+
+登場背景
+ Tomas Gustavsson さんたちが、2001年に最初の版を出したです。
+  2002年に、EJBCA を専門にする会社として PrimeKey ができたです。
+  2021年6月に、PrimeKey は Keyfactor の一部になったです。
+  出典: [About EJBCA https://www.ejbca.org/about/]
+
+シリアル番号の作り方
+ シリアル番号の長さは、CA ごとに4から20オクテットの間で決められ、新しい CA の既定は20オクテットです。
+  既定の生成器は、決めた長さのオクテットを CSPRNG から取り、正の整数にして、RFC 5280 と X.690 の決まりに合わない値は捨てて取り直すです。
+  出典: [CA Fields(EJBCA 9.3.2) https://docs.keyfactor.com/ejbca/9.3.2/ca-fields]
+ 乱数の生成器は、conf/cesecore.properties の ca.rngalgorithm で選ぶです。
+  選べるのは SHA1PRNG、DRBG、default、defaultstrong、BCSP800Hybrid で、ドキュメントでは SHA1PRNG が既定と書かれているです。
+  BCSP800Hybrid は EJBCA 7.4.1 からで、defaultstrong は勧められていないです。
+  出典: [CA Fields(EJBCA 9.3.2) https://docs.keyfactor.com/ejbca/9.3.2/ca-fields]
+ 2019年3月7日の 6.15.2 で、新しい CA の既定の長さを、8オクテットから20オクテットに上げたです。
+  64ビットの番号は、値の半分を捨てるので、本当の当てにくさは63ビットになる……とリリースノートが説明しているです。
+  出典: [EJBCA 6.15.2 Release Notes https://docs.keyfactor.com/ejbca/9.3.4/ejbca-6-15-2-release-notes]
+
+起動の時刻の種(第三者の報告)
+ ここから下は、Mozilla の Bugzilla に第三者の研究者が出した報告の記載で、EJBCA の開発元の説明ではないです。
+  出典: [Bug 2085752 Predictable CSPRNG in Serial Generation https://bugzilla.mozilla.org/show_bug.cgi?id=2085752]
+ 報告によると、2016年5月25日の変更までは、SHA1PRNG に、起動のときのミリ秒の時刻とオブジェクトのハッシュを足したものを、一度だけ種として与えていたです。
+  変更のあとは、SHA1PRNG が最初に使われるときに、OS から自分で種を取るようになった、と書かれているです。
+  この変更が入った版は、6.5.3(2016年6月21日)と 6.2.6.6(2016年8月2日)だと書かれているです。
+ 報告は、直したのはコードで、設定ではなかった……と書いているです。
+  古い版のまま動かしていた CA は、設定を変えても直らなかった、と読めるです。ここは私の読みです。
+ 報告は、2025年2月6日に ca.rngalgorithm の既定が BCSP800Hybrid に変わった、とも書いているです。
+  9.3.2 の CA Fields のページは、SHA1PRNG を既定と書いたままで、どちらが今の既定なのかは、わからないです。
+
+似た概念との違い
+ SHA1PRNG は Java の乱数の生成器で、EJBCA は、それを使う側の CA のソフトウェアです。
+  弱かったのは SHA-1 ではなく、EJBCA の古い版が SHA1PRNG に与えた種だった……と私は読んだです。
+ ほかのオープンソースの CA のソフトウェアとの違いは、まだ分からないです。
+
+出会った記事
+ [Bug 2085752 Predictable CSPRNG in Serial Generation https://bugzilla.mozilla.org/show_bug.cgi?id=2085752]
+  2026年12月16日に、セコムトラストシステムズの件の piyolog の記事と一緒に読んだです。
+  [セコムトラストシステムズのサーバー証明書の失効についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/074637]
+
+関連
+ [SHA1PRNG] [Certificate Transparency] [CCADB] [ACME]

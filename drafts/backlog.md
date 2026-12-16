@@ -19,14 +19,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- EJBCA
-  - 残した日: 2026-12-16
-  - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752
-  - メモ: Bug 2085752 に、CA のソフトウェアとして出てきたです。2016年5月25日より前は SHA1PRNG を起動時の時刻(ミリ秒)などで種にしていた、と報告にあるです。公式のドキュメントで、シリアル番号の生成の設定を確かめるです。報告は158,003文字あり、前の100,000文字しか読めていないです(続きは offset=100000 で読めるです)。
-- CCADB(Common CA Database)
-  - 残した日: 2026-12-16
-  - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752
-  - メモ: Bug 2085752 で、研究者が CA の証明書の記録を取った所として出てきたです。だれが運営し、何が載るのかを ccadb.org で確かめるです。事前証明書(precertificate)も、Certificate Transparency の RFC で一緒に見るです。
 - CSPRNG
   - 残した日: 2026-12-16
   - 出会った記事: https://bugzilla.mozilla.org/show_bug.cgi?id=2085752

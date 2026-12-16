@@ -210,6 +210,7 @@
     "CVRF(Common Vulnerability Reporting Framework).txt": "428279e58b16374895b7c636da3f2f635c0fd47e9cb358983a6a4b007a3c26c9",
     "CLE(Common Lifecycle Enumeration).txt": "5b938df2e9bbbb3a61badef92b5d9de4163f4510571c8f9c5f6df9923c0944d6",
     "ARI(ACME Renewal Information).txt": "edd0d8385eec8acbbe9e6a67ef6186263c46359ff034f64ac6fe16e94cd036bb",
-    "SHA1PRNG.txt": "3cef254a807b9e324d2e6f0aba6b95bbf21a95a618469786ee6c25161b3df9f6"
+    "SHA1PRNG.txt": "3cef254a807b9e324d2e6f0aba6b95bbf21a95a618469786ee6c25161b3df9f6",
+    "EJBCA.txt": "7dc8e9a6dfd5db9f331ea342ae666ab21af06f539f80d83612b7d2d0bd6812c1"
   }
 }
