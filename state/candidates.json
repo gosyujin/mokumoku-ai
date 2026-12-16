@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:37:20.251Z",
+  "updatedAt": "2026-12-16T13:07:16.554Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165395.html",
+      "published": "2026-12-16T11:00:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T13:07:16.554Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "E2EをAIに丸投げする前の整備",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "published": "2026-12-16T08:26:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T13:07:16.554Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能",
+      "url": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
+      "published": "2026-12-16T03:02:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T13:07:16.554Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
       "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
       "published": "2026-12-16T09:31:20.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +157,7 @@
       "published": "2026-12-16T08:13:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -137,7 +167,7 @@
       "published": "2026-12-16T02:02:59.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -147,7 +177,7 @@
       "published": "2026-12-16T08:35:43.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -557,36 +587,6 @@
       "published": "2026-12-16T03:02:24.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T04:37:20.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "トランプ氏、AIの国際的な規制枠組みを「全面的に拒否」 G20首脳会議",
-      "url": "https://www.afpbb.com/articles/-/3667519",
-      "published": "2026-12-15T23:05:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T04:37:20.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-      "published": "2026-12-16T03:27:51.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-16T04:07:20.702Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「VirtualBox」の先行きに暗雲、開発チーム解雇の噂が浮上するもv7.2.24はなんとかリリース／11月の「CSPU」は修正版なし、12月にようやく新版【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165118.html",
-      "published": "2026-12-16T00:40:38.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T04:07:20.702Z",
       "offered": true
     }
   ]
