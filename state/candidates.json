@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:07:27.332Z",
+  "updatedAt": "2026-12-16T22:37:15.880Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum",
+      "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10",
+      "published": "2026-12-16T03:28:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T22:37:15.880Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published": "2026-12-16T03:57:50.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-16T22:37:15.880Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "published": "2026-12-16T07:25:01.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T09:07:28.755Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今すぐLeanを使ってください - Qiita",
-      "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
-      "published": "2026-12-16T07:09:56.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-16T08:37:16.852Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多 AIが下請け構造変える - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
-      "published": "2026-12-16T01:00:51.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T08:37:16.852Z",
       "offered": true
     }
   ]
