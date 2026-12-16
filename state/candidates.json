@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:07:28.755Z",
+  "updatedAt": "2026-12-16T09:37:18.254Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
+      "url": "https://japan.cnet.com/article/35256459/",
+      "published": "2026-12-16T07:20:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T09:37:18.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "published": "2026-12-16T03:02:28.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T09:37:18.254Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "published": "2026-12-16T01:27:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T01:37:14.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "published": "2026-12-15T22:42:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T01:37:14.405Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html",
-      "published": "2026-12-15T02:36:26.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T01:07:16.842Z",
       "offered": true
     }
   ]
