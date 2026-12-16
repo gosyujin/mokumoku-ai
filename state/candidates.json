@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:29:45.855Z",
+  "updatedAt": "2026-12-16T22:07:27.332Z",
   "items": [
     {
       "feed": "publickey",
@@ -56,21 +56,39 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
-      "published": "2026-12-13T15:16:27.000Z",
-      "foundAt": "2026-12-13T22:07:18.047Z",
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/020343",
+      "published": "2026-12-16T17:03:43.000Z",
+      "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
-      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
-      "published": "2026-12-13T15:08:28.000Z",
-      "foundAt": "2026-12-13T22:07:18.047Z",
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
+      "published": "2026-12-16T16:59:51.000Z",
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
+      "published": "2026-12-16T16:57:02.000Z",
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
+      "published": "2026-12-16T16:52:01.000Z",
+      "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
     },
     {
@@ -130,12 +148,132 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
+      "published": "2026-12-16T09:15:31.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
+      "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
+      "published": "2026-12-16T10:09:49.000Z",
+      "bookmarks": 35,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
+      "published": "2026-12-16T08:14:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ",
+      "url": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
+      "published": "2026-12-16T14:42:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え 表示再開のめど示さず",
+      "url": "https://japan.cnet.com/article/35256480/",
+      "published": "2026-12-16T12:05:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表",
+      "url": "https://japan.cnet.com/article/35256482/",
+      "published": "2026-12-16T12:05:14.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -",
+      "url": "https://speakerdeck.com/gappy50/kurashiru-data-ontology",
+      "published": "2026-12-15T16:32:20.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AmazonでVポイントが使える・貯まる、三井住友カード決済で0.6％上乗せ 上限は月300ポイント | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/16/6039.html",
+      "published": "2026-12-16T08:38:32.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Software Factory のその先 - プロダクト開発を支える \"Open Kitchen\" へ",
+      "url": "https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen",
+      "published": "2026-12-16T12:03:44.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで - FabScene（ファブシーン）",
+      "url": "https://fabscene.com/new/special/solidcraft-cad-tutorial-01/",
+      "published": "2026-12-16T00:59:33.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164771.html",
+      "published": "2026-12-15T03:02:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "生成AIの問題点についてまとめておく - 達而録",
+      "url": "https://chutetsu.hateblo.jp/entry/2026/12/15/120000",
+      "published": "2026-12-16T00:41:20.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "NHK世論調査 回答者の偏りが拡大しても補正しない方針 番組内で理由を説明（楊井人文） - エキスパート - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca",
       "published": "2026-12-15T11:35:53.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T14:29:45.855Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -445,146 +583,6 @@
       "published": "2026-12-16T01:00:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T08:37:16.852Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【エキスパート座談会 #5】技術広報として、セキュリティにどう向き合い、どう発信するか / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/89970/",
-      "published": "2026-12-16T01:13:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T08:37:16.852Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "3万円台で買える認定クラウド録画の第1号、ピクセラPoiTele 「XIT-3000WP」【小寺信良の週刊 Electric Zooma!】",
-      "url": "https://av.watch.impress.co.jp/docs/series/zooma/2165050.html",
-      "published": "2026-12-16T00:36:57.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T08:37:16.852Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - tenderlove/zruby: A Ruby implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "published": "2026-12-15T18:29:44.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T08:37:16.852Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
-      "url": "https://type.jp/et/feature/32323/",
-      "published": "2026-12-16T05:23:29.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T08:07:20.344Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜 - Qiita",
-      "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
-      "published": "2026-12-15T07:10:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T08:07:20.344Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Agentic Software Factory のための Sandoboxing",
-      "url": "https://speakerdeck.com/110y/sandboxing-for-agentic-software-factory",
-      "published": "2026-12-15T10:24:59.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T08:07:20.344Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Code Proof For Everybody",
-      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
-      "published": "2026-12-15T14:18:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T07:37:23.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AI時代における金融機関等のサイバーセキュリティ対策の高度化」の公表について",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html",
-      "published": "2026-12-15T12:35:29.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T07:37:23.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり、高給取りを目指して大勢の人が大金を払った→技術の発展で今や過去の話に",
-      "url": "https://togetter.com/li/2784546",
-      "published": "2026-12-16T04:54:05.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T07:07:16.403Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも",
-      "url": "https://togetter.com/li/2784581",
-      "published": "2026-12-16T05:56:53.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T07:07:16.403Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "削除されています",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html",
-      "published": "2026-12-15T22:26:09.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-16T06:37:24.602Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
-      "url": "https://japan.cnet.com/article/35256445/",
-      "published": "2026-12-16T03:57:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T06:37:24.602Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年12月現在の Muse の活用状況 - Qiita",
-      "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
-      "published": "2026-12-16T01:17:37.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T06:07:15.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165233.html",
-      "published": "2026-12-16T03:54:09.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T06:07:15.549Z",
       "offered": true
     }
   ]
