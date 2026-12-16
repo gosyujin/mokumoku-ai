@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:07:17.889Z",
+  "updatedAt": "2026-12-16T10:37:22.205Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,16 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "電子フロンティア財団、GoogleやBingでAI要約をブロックするブラウザー拡張機能をリリース【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html",
+      "published": "2026-12-16T04:56:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-16T10:37:22.205Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "url": "https://www.watch.impress.co.jp/docs/news/2164838.html",
       "published": "2026-12-15T07:12:01.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-16T02:37:16.864Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デザインシステムをそのまま実装で使う、Panda CSSの生かし方 - ドワンゴ教育サービス開発者ブログ",
-      "url": "https://blog.nnn.dev/entry/2026/12/16/110000",
-      "published": "2026-12-16T02:06:51.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-16T02:37:16.864Z",
       "offered": true
     }

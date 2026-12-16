@@ -197,6 +197,7 @@ Web Bot Auth
 Web シェル
 WebMCP
 WinSxS
+X-Wing(KEM)
 X25519
 X25519MLKEM768
 x402
