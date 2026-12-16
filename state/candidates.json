@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16T13:07:16.554Z",
+  "updatedAt": "2026-12-16T13:37:16.636Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "published": "2026-12-16T15:28:18.000Z",
+      "foundAt": "2026-12-16T13:37:16.636Z",
+      "offered": false
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+      "published": "2026-12-16T15:26:27.000Z",
+      "foundAt": "2026-12-16T13:37:16.636Z",
+      "offered": false
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -108,6 +126,26 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "3月にもSuicaとPASMOが新方式に--運賃計算を改札機→サーバーへ移管 通信障害時はどうなる？",
+      "url": "https://japan.cnet.com/article/35256380/",
+      "published": "2026-12-15T09:13:14.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-16T13:37:16.636Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
+      "url": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
+      "published": "2026-12-15T13:43:24.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-16T13:37:16.636Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -547,46 +585,6 @@
       "published": "2026-12-15T04:13:46.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T05:07:26.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
-      "published": "2026-12-15T22:50:44.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-16T04:37:20.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
-      "published": "2026-12-15T22:01:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T04:37:20.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人情報漏えいの「タイムズカー」、再発防止策を発表 2027年2月に専用相談窓口を設置、実害補償も表明",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/15/news084.html",
-      "published": "2026-12-15T09:26:03.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T04:37:20.275Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
-      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
-      "published": "2026-12-16T03:02:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T04:37:20.275Z",
       "offered": true
     }
   ]

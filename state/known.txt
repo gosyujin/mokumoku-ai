@@ -203,6 +203,7 @@ X-Wing(KEM)
 X25519
 X25519MLKEM768
 x402
+XEdDSA
 xp_cmdshell
 イデアル格子(ideal lattice)
 オンライン DDL
