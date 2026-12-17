@@ -78,6 +78,7 @@ Executive Order 14412
 Fiat-Shamir with Aborts
 FIPS 140
 FIPS 199
+FOFA
 forward secrecy
 GAC
 GapSVP

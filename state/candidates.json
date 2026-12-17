@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:07:16.072Z",
+  "updatedAt": "2026-12-17T02:37:23.252Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,46 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "published": "2026-12-16T23:48:31.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-17T02:37:23.252Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
+      "published": "2026-12-17T01:27:53.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-17T02:37:23.252Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "published": "2026-12-15T23:35:07.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T02:37:23.252Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "published": "2026-12-17T02:02:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T02:37:23.252Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,46 +583,6 @@
       "published": "2026-12-15T22:19:39.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-16T14:07:17.483Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Zeta-walker/math-notes: Lecture notes (PDF) published with GitHub Pages",
-      "url": "https://github.com/Zeta-walker/math-notes",
-      "published": "2026-12-16T05:10:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T14:07:17.483Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "macOS 27.3 Golden Gateでは、MarkdownファイルのQuick Lookがデフォルトで書式を反映してプレビューできるように。",
-      "url": "https://applech2.com/archives/20261215-macos-273-golden-gate-support-markdown-quick-look.html",
-      "published": "2026-12-15T06:05:57.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T14:07:17.483Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "3月にもSuicaとPASMOが新方式に--運賃計算を改札機→サーバーへ移管 通信障害時はどうなる？",
-      "url": "https://japan.cnet.com/article/35256380/",
-      "published": "2026-12-15T09:13:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
-      "url": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
-      "published": "2026-12-15T13:43:24.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T13:37:16.636Z",
       "offered": true
     }
   ]
