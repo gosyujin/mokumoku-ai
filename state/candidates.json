@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:07:12.454Z",
+  "updatedAt": "2026-12-17T05:37:31.388Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,36 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "外付けSSDを最大60.1%値下げ、バッファローが価格改定",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165608.html",
+      "published": "2026-12-17T04:19:06.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T05:37:31.388Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「詐欺広告から利益を得た」としてミシガン州がMetaを提訴",
+      "url": "https://gigazine.net/news/20261217-michigan-sues-meta/",
+      "published": "2026-12-17T04:56:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T05:37:31.388Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
+      "published": "2026-12-16T23:50:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T05:37:31.388Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -553,36 +583,6 @@
       "published": "2026-12-16T20:09:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T23:07:22.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Redefining the IDE: Intelligence, Delivered Everywhere - The JetBrains Blog",
-      "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
-      "published": "2026-12-16T11:50:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T23:07:22.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI4Sの盲点 専門性と評価権限の非対称性からくる専門性の軽視への問題提起｜akane kino",
-      "url": "https://note.com/0ctahedral/n/n5a278bf57ce2",
-      "published": "2026-12-16T13:54:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T23:07:22.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum",
-      "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10",
-      "published": "2026-12-16T03:28:56.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T22:37:15.880Z",
       "offered": true
     }
   ]
