@@ -115,6 +115,7 @@ Mallox
 Merkle Tree Certificates
 metamorphic testing
 microVM
+Mimikatz
 MITRE ATT&CK
 ML-DSA
 ML-KEM
