@@ -69,6 +69,7 @@ EDNS(0)
 EJBCA
 eKYC
 Elicitation
+Elligator 2
 ENS(Esquema Nacional de Seguridad)
 environment (GitHub Actions)
 ESC1

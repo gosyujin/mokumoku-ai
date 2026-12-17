@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:37:17.727Z",
+  "updatedAt": "2026-12-17T14:07:18.050Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,36 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
+      "published": "2026-12-17T07:38:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T14:07:18.050Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コードレビューSkillsを作った話 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
+      "published": "2026-12-17T01:35:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T14:07:18.050Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows 11とWindows Serverの次期バージョンは「BIOS」をサポートせず 今後は「UEFI」での起動が必須に",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news100.html",
+      "published": "2026-12-16T17:31:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T14:07:18.050Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -553,36 +583,6 @@
       "published": "2026-12-17T04:56:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
-      "published": "2026-12-16T23:50:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自分の記憶や思考をMuseに！TwilogMCPならMuseが勝手にあなたのXポストを見るようになる｜Togetter（トゥギャッター ）",
-      "url": "https://note.com/togetter/n/nb1661dd4647a",
-      "published": "2026-12-16T16:15:45.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-17T05:07:12.454Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Rubyでロボット制御 ― SpinelとESP32で作るSLAMローバー開発記",
-      "url": "https://zenn.dev/fusic/articles/esp32-rover-espinel",
-      "published": "2026-12-16T03:17:24.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-17T05:07:12.454Z",
       "offered": true
     }
   ]
