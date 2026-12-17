@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:37:23.252Z",
+  "updatedAt": "2026-12-17T03:07:13.894Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Mac が熱い原因を調べていたら OSS のバグにたどり着いた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/mac-heat-lima-bug",
+      "published": "2026-12-17T02:37:43.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-12-17T03:07:13.894Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "推測から実測へ — 原理とデータで、試してから決める開発 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261217",
+      "published": "2026-12-17T00:52:15.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T03:07:13.894Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "もうすぐ絶滅する査読という制度について｜向井智哉 | Tomoya Mukai",
+      "url": "https://note.com/tomoya_mukai/n/n0f5257213fe4",
+      "published": "2026-12-13T00:26:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T03:07:13.894Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "published": "2026-12-16T20:08:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T03:07:13.894Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
+      "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
+      "published": "2026-12-16T09:46:38.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T03:07:13.894Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
       "published": "2026-12-16T23:48:31.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +213,7 @@
       "published": "2026-12-17T01:27:53.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +223,7 @@
       "published": "2026-12-15T23:35:07.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -183,7 +233,7 @@
       "published": "2026-12-17T02:02:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -533,56 +583,6 @@
       "published": "2026-12-15T03:02:50.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AIの問題点についてまとめておく - 達而録",
-      "url": "https://chutetsu.hateblo.jp/entry/2026/12/15/120000",
-      "published": "2026-12-16T00:41:20.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NHK世論調査 回答者の偏りが拡大しても補正しない方針 番組内で理由を説明（楊井人文） - エキスパート - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca",
-      "published": "2026-12-15T11:35:53.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T14:29:45.855Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開",
-      "url": "https://gigazine.net/news/20261216-nvidia-nemotron-decision/",
-      "published": "2026-12-16T03:01:24.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T14:07:17.483Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261216-485361/",
-      "published": "2026-12-16T12:10:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T14:07:17.483Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで若手の雇用が「19％減」 DeNAデザイン責任者が語る、生き残る人の条件",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
-      "published": "2026-12-15T22:19:39.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-16T14:07:17.483Z",
       "offered": true
     }
   ]
