@@ -13,11 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- スティグマジー(stigmergy)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://raw.githubusercontent.com/oritera/Cairn/main/README.md
-  - メモ: ブラックボードアーキテクチャを掘ったときに、Cairn の README が、エージェントが黒板だけを通して動きを合わせることをこう呼んでいたです。もとは生物学(シロアリの巣作り、Grassé さん)の言葉かを、論文で確かめるです。
-
 - ORB(operational relay box)
   - 残した日: 2026-12-17
   - 出会った記事: https://attack.mitre.org/techniques/T1584/008/

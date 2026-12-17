@@ -1,0 +1,48 @@
+定義
+ スティグマジー(stigmergy)は、動物どうしが直接やり取りせず、環境に残した跡を通して動きを合わせる仕組みです。
+  Theraulaz さんと Bonabeau さんの1999年の論文は、要旨の冒頭でこう書いているです。
+  > Stigmergy is a class of mechanisms that mediate animal-animal interactions.
+   出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22brief%20history%20of%20stigmergy%22&resultType=core&format=json]
+ 同じ要旨は、虫の社会では、1匹1匹は独りで働いているように見えるのに、全体の活動はまとまって見える、と書いているです。
+  その食い違いを説明するために出てきた言葉、という位置づけです。
+  出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22brief%20history%20of%20stigmergy%22&resultType=core&format=json]
+ Heylighen さんは2007年の arXiv の論文で、共有の環境への働きかけから生まれる、意図しない協力として説明しているです。
+  出典: [Accelerating Socio-Technological Evolution https://arxiv.org/abs/cs/0703004]
+
+登場背景
+ 言葉を作ったのは、フランスの生物学者 Pierre-P. Grassé さんで、1959年3月の Insectes Sociaux 6巻1号の論文です。
+  題は、Bellicositermes natalensis と Cubitermes sp. の巣の作り直しを調べたもので、副題が「La théorie de la stigmergie」です。
+  シロアリが巣を作る動きを説明するための理論として出てきたです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/BF02223791]
+  論文の本文はフランス語で、私は読めていないです。
+ 1999年の Theraulaz さんと Bonabeau さんの論文は、虫の社会でのスティグマジーの歴史をたどり、量的なものと質的なものの2つの型を比べているです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1162/106454699568700]
+  2つの型の中身は、要旨しか読めていないので、わからないです。
+ 語の成り立ち(どの言葉を組み合わせたか)は、一次の出典で確かめられなかったので、わからないです。
+
+計算機での使われ方
+ 2000年に、Dorigo さん、Bonabeau さん、Theraulaz さんが「Ant algorithms and stigmergy」という論文を Future Generation Computer Systems 16巻8号に出しているです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1016/S0167-739X(00)00042-X]
+  題から、蟻のアルゴリズムとスティグマジーを結びつけた論文だと分かるです。
+  本文は読めていないので、どう結びつけたかは、わからないです。
+ 2026年4月の arXiv の論文は、ブロックチェーンの上のボットが、メッセージではなく台帳の状態を読んで動きを合わせることを、Grassé さんのスティグマジーに重ねているです。
+  出典: [Ledger-State Stigmergy https://arxiv.org/abs/2604.03997]
+ 侵入テストのエージェントの基盤 Cairn は、README で、エージェントが共有の黒板だけを通して動きを合わせ、直接は話さないことを Stigmergy と呼んでいるです。
+  出典: [oritera/Cairn の README https://raw.githubusercontent.com/oritera/Cairn/main/README.md]
+
+似た概念との違い
+ ブラックボードアーキテクチャは、黒板と知識源と制御の部品を持つ、設計の型です。
+  スティグマジーは、跡を通して合わせるという、やり取りの仕方の名前です。
+  Cairn は、黒板という型の上で、スティグマジーという話し方をしている……と私は読んでいるです。
+  ここは私の読みで、2つをはっきり比べた一次の出典は、まだ読んでいないです。
+ 黒板には、制御の部品が次の知識源を選ぶ中心があるです。
+  シロアリの巣作りには、そういう中心が無いはずです。
+  中心の有無がスティグマジーの定義にとって大事かどうかは、わからないです。
+  シロアリの巣作りに中心が無いことは、私の推測で、出典では確かめていないです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ [2026年12月17日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-17.html]
+
+関連
+ [ブラックボードアーキテクチャ] [ハーネス]
