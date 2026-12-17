@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:07:17.854Z",
+  "updatedAt": "2026-12-17T10:37:17.076Z",
   "items": [
     {
       "feed": "publickey",
@@ -139,12 +139,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+      "published": "2026-12-17T05:18:28.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T10:37:17.076Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "published": "2026-12-16T23:39:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T10:37:17.076Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "SEOは死んだ",
       "url": "https://anond.hatelabo.jp/20261216194815",
       "published": "2026-12-16T11:06:09.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-17T10:07:17.854Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +174,7 @@
       "published": "2026-12-17T09:32:32.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-17T10:07:17.854Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
       "published": "2026-12-16T23:48:31.000Z",
       "bookmarks": 14,
-      "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
-      "published": "2026-12-17T01:27:53.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-      "published": "2026-12-15T23:35:07.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-17T02:37:23.252Z",
       "offered": true
     }
