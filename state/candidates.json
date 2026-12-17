@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:37:18.961Z",
+  "updatedAt": "2026-12-17T05:07:12.454Z",
   "items": [
     {
       "feed": "publickey",
@@ -143,6 +143,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自分の記憶や思考をMuseに！TwilogMCPならMuseが勝手にあなたのXポストを見るようになる｜Togetter（トゥギャッター ）",
+      "url": "https://note.com/togetter/n/nb1661dd4647a",
+      "published": "2026-12-16T16:15:45.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T05:07:12.454Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Rubyでロボット制御 ― SpinelとESP32で作るSLAMローバー開発記",
+      "url": "https://zenn.dev/fusic/articles/esp32-rover-espinel",
+      "published": "2026-12-16T03:17:24.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T05:07:12.454Z",
       "offered": true
     },
     {
@@ -563,26 +583,6 @@
       "published": "2026-12-16T03:28:56.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T22:37:15.880Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "published": "2026-12-16T03:57:50.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-16T22:37:15.880Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
-      "published": "2026-12-16T09:15:31.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
     }
   ]
