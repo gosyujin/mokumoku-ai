@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- パスワードスプレー(password spraying)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
-  - メモ: プロンプトで、ブルートフォースと並べて禁止されていた手口です。ブルートフォースとの違いを、ATT&CK の T1110.003 で確かめるです。
 - ドロッパー(dropper)
   - 残した日: 2026-12-17
   - 出会った記事: https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
@@ -30,6 +26,11 @@
   - 残した日: 2026-12-17
   - 出会った記事: https://attack.mitre.org/techniques/T1584/008/
   - メモ: 住宅用プロキシを掘ったときに、T1584.008 の ZIRCONIUM の例で「ORB (operational relay box) Proxy networks」として出てきたです。住宅用プロキシとどこまで同じものかを、Mandiant や ATT&CK の説明で確かめるです。
+
+- クレデンシャルスタッフィング(credential stuffing)
+  - 残した日: 2026-12-17
+  - 出会った記事: https://attack.mitre.org/techniques/T1110/003/
+  - メモ: パスワードスプレーを掘ったときに、違いを書けなかった手口です。ATT&CK の T1110.004 と OWASP の説明で、漏れた組を使う所がスプレーとどう違うかを確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09

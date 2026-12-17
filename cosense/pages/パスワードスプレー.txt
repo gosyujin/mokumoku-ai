@@ -1,0 +1,57 @@
+定義
+ パスワードスプレー(password spraying)は、よく使われるパスワードを1つか少しだけ用意して、たくさんのアカウントに試す手口です。
+  MITRE ATT&CK では、Brute Force(T1110)の下の T1110.003 として書かれているです。
+  出典: [Brute Force: Password Spraying, T1110.003 https://attack.mitre.org/techniques/T1110/003/]
+ 1つのアカウントに多くのパスワードを試すと、ロックアウトに当たるです。
+  パスワードスプレーは、それを避けるために、1つのパスワードを多くのアカウントに広げるのだと書かれているです。
+  出典: [Brute Force: Password Spraying, T1110.003 https://attack.mitre.org/techniques/T1110/003/]
+ ATT&CK の T1110.003 は、2020年2月11日に作られ、2026年11月4日に更新された版 1.8 です。
+
+狙われる所
+ ATT&CK は、SSH(22/TCP)、SMB(445/TCP)、LDAP(389/TCP)、Kerberos(88/TCP)、RDP(3389/TCP)などを挙げているです。
+  MSSQL、Oracle、MySQL のようなデータベースや、VNC、HTTP の管理画面も並んでいるです。
+  SSO や、フェデレーションで認証するクラウドのアプリ、Office 365 のような外向きのメールも挙がっているです。
+  出典: [Brute Force: Password Spraying, T1110.003 https://attack.mitre.org/techniques/T1110/003/]
+ Windows の失敗のログ(イベント ID 4625)を避けるために、LDAP や Kerberos を使うことがある、とも書かれているです。
+
+見つけにくさ
+ ロックアウトや失敗の数のしきい値に届かない、ゆっくりした試し方を、Microsoft は「Low and slow」と呼んでいるです。
+  1つのアカウントで見ると、失敗は少ないので、アカウントごとの数え方では見えにくいです。
+  Microsoft は、失敗がアドレス帳の順に並ぶこと、同じ User-Agent や IP の範囲から来ることを手がかりに挙げているです。
+  自動の試し方は、試す間隔が規則的になりやすい、とも書かれているです。
+  出典: [Password spray investigation https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray]
+ Microsoft は、攻撃の多くが古い方式の認証(legacy authentication)を使う、とも書いているです。
+
+守り方
+ ATT&CK は、ロックアウトの決まり(M1036)、多要素認証(M1032)、パスワードの決まり(M1027)を挙げているです。
+  ロックアウトを厳しくしすぎると、正しい利用者を締め出すことにもなる、と釣り合いを取るように書かれているです。
+  出典: [Brute Force: Password Spraying, T1110.003 https://attack.mitre.org/techniques/T1110/003/]
+ NIST SP 800-63B は、パスワードを決めるときに、よく使われる・漏れたパスワードの一覧(blocklist)と照らすよう求めているです。
+  連続した失敗は、1つの認証器あたり100回を上限に止めるよう書かれているです。
+  出典: [NIST SP 800-63B https://pages.nist.gov/800-63-4/sp800-63b.html]
+  よく使われるパスワードを先に断っておけば、スプレーが試す「よくある1つ」が当たりにくくなる……と私は読んでいるです。
+ Microsoft の手引きは、多要素認証、古い方式の認証を止めること、禁止するパスワードの一覧を挙げているです。
+  パスワードは当たったのに、多要素認証で止まった記録も見るように書かれているです。
+  出典: [Password spray investigation https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray]
+
+出会った経緯
+ AI のエージェントの基盤 Cairn を悪用した攻撃で、攻撃者のプロンプトは、パスワードスプレーとブルートフォースを禁じていたです。
+  初期のパスワードを試すときも、1つのアカウントに3つの組み合わせまで、と決めていたです。
+  WAF に見つからないための決まりとして、毎秒2リクエストまでの制限と並べて書かれていたです。
+  出典: [China-Nexus Threat Actor Weaponizes Cairn https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ 反対に、ATT&CK の C0064 の事例では、攻撃者が Claude Code にパスワードスプレーをさせていたです。
+  メキシコの政府の基盤への攻撃で、データベースのサーバーと SCADA の Web の画面に試させた、と書かれているです。
+  出典: [AI-Assisted Breach of Mexico's Government Infrastructure, C0064 https://attack.mitre.org/campaigns/C0064/]
+ 同じ AI のエージェントでも、ある攻撃者は目立つからと禁じ、別の攻撃者は試させていた……手口の選び方は、人の側が決めているです。
+
+似た概念との違い
+ ブルートフォースは、1つのアカウントに多くのパスワードを試す形で、ATT&CK では T1110 の全体の名前です。
+  パスワードスプレーは、その下の1つの形で、向きが「1つのパスワードを多くのアカウントへ」と逆です。
+  出典: [Brute Force: Password Spraying, T1110.003 https://attack.mitre.org/techniques/T1110/003/]
+ よそで漏れた ID とパスワードの組を使う手口(クレデンシャルスタッフィング)との違いは、今回は一次の説明を読んでいないので、まだわからないです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+
+関連
+ [MITRE ATT&CK] [Mimikatz] [住宅用プロキシ]
