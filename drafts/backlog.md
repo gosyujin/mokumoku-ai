@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Mimikatz
-  - 残した日: 2026-12-17
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
-  - メモ: 攻撃者が Windows Defender に見つからないように書き換え続けていた道具です。MITRE ATT&CK の Software のページで、何を取り出す道具かを確かめるです。
 - FOFA
   - 残した日: 2026-12-17
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
