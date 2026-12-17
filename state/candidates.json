@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T13:07:16.491Z",
+  "updatedAt": "2026-12-17T13:37:17.727Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "published": "2026-12-17T15:14:45.000Z",
+      "foundAt": "2026-12-17T13:37:17.727Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -139,12 +148,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Rex というターミナルが最高だった",
+      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "published": "2026-12-17T12:44:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T13:37:17.727Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "タイムズカー運営元、行政指導に異論 「そのまま受け入れることは困難」",
+      "url": "https://japan.cnet.com/article/35256520/",
+      "published": "2026-12-17T07:00:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T13:37:17.727Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165589.html",
+      "published": "2026-12-17T06:07:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T13:37:17.727Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "引っ越しをしたら段ボールの中のMac miniがコンセントだけを残してなくなってしまった話…段ボールに貴重品があることを書いてはいけない時代なのかも",
       "url": "https://togetter.com/li/2785168",
       "published": "2026-12-17T10:23:11.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T13:07:16.491Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +193,7 @@
       "published": "2026-12-17T10:02:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T13:07:16.491Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -164,7 +203,7 @@
       "published": "2026-12-16T13:16:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T13:07:16.491Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -544,46 +583,6 @@
       "published": "2026-12-16T03:17:24.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T05:07:12.454Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165561.html",
-      "published": "2026-12-17T03:07:35.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-17T04:07:18.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示",
-      "url": "https://japan.cnet.com/article/35256491/",
-      "published": "2026-12-16T22:54:28.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T04:07:18.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "産経新聞インタビュー「AIと教育」 - 内田樹の研究室",
-      "url": "https://blog.tatsuru.com/2026/12/17_0608.html",
-      "published": "2026-12-16T21:30:51.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T04:07:18.549Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自由を愛するエンジニア達に銀行員は惚れ込んだ。OSSとビジネスを20年両立し続けられた理由【クリアコード】 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_995/",
-      "published": "2026-12-17T02:26:04.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-17T03:37:18.996Z",
       "offered": true
     }
   ]
