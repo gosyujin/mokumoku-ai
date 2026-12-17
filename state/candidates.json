@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:37:14.806Z",
+  "updatedAt": "2026-12-17T02:07:16.072Z",
   "items": [
     {
       "feed": "publickey",
@@ -143,6 +143,66 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ",
+      "url": "https://japan.cnet.com/article/35256499/",
+      "published": "2026-12-16T23:53:36.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T02:07:16.072Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ES|QL Data Federationを試してみた ― Amazon S3直接検索の速度調査 - Taste of Tech Topics",
+      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/17/070000",
+      "published": "2026-12-17T00:40:04.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-17T02:07:16.072Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
+      "url": "https://japan.cnet.com/article/35256493/",
+      "published": "2026-12-16T23:16:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T02:07:16.072Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
+      "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
+      "published": "2026-12-16T07:09:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T02:07:16.072Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業 - NTT WEST Engineers' Blog",
+      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/16/093000",
+      "published": "2026-12-16T13:42:28.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T02:07:16.072Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メタのAI「Muse」アニメ声やイケボでしゃべれるように 17種類の音声を追加",
+      "url": "https://ascii.jp/elem/000/004/461/4461455/",
+      "published": "2026-12-16T13:15:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T02:07:16.072Z",
       "offered": true
     },
     {
@@ -523,66 +583,6 @@
       "published": "2026-12-15T13:43:24.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165395.html",
-      "published": "2026-12-16T11:00:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T13:07:16.554Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "E2EをAIに丸投げする前の整備",
-      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "published": "2026-12-16T08:26:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T13:07:16.554Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能",
-      "url": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
-      "published": "2026-12-16T03:02:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T13:07:16.554Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
-      "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
-      "published": "2026-12-16T09:31:20.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4",
-      "published": "2026-12-16T08:13:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Wikipediaのハードウェアコストがわずか1年で3倍に、AIデータセンターの急増による部品価格高騰が原因",
-      "url": "https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/",
-      "published": "2026-12-16T02:02:59.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-16T12:37:20.251Z",
       "offered": true
     }
   ]
