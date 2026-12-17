@@ -1,0 +1,67 @@
+定義
+ ORB(operational relay box)のネットワークは、攻撃者が通信の元を隠すために使う、中継の箱をつないだ網です。
+  Mandiant は、ボットネットに似たもの、と説明しているです。
+  > ORB networks are akin to botnets
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ 網の材料は、借りた VPS と、侵害した IoT の機器、スマート機器、ルーターです。
+  ルーターは、サポートの終わったものが多い、と書かれているです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ Mandiant の記事は2024年5月22日に、Michael Raggi さんの名前で出たです。
+
+3つの型
+ Mandiant は、ORB の網を3つの型に分けているです。
+  provisioned は、ORB の管理者が借りた VPS だけでできた網です。
+  non-provisioned は、侵害したルーターや IoT の機器でできた網です。
+  hybrid は、その2つを混ぜた網です。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+
+仕組み
+ 網を管理するのは、ACOS(Adversary-Controlled Operations Server)と呼ばれるサーバーです。
+ 入口の relay node は、中国や香港の大きなクラウドで借りた VPS であることが多い、と書かれているです。
+  relay node は、使う人を認証して、通信を traversal の層へ送るです。
+ traversal nodes が網の大部分を占めていて、通信を次々に中継して、元を見えにくくするです。
+ exit / staging node から、標的の環境へ出ていくです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ 標的の近くの、家庭向けの ISP から来た通信に見せると紛れやすい、とも書かれているです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+
+名前の付いた網
+ ORB3 / SPACEHOP は provisioned の網で、APT15 と UNC2630 が使っていた、と書かれているです。
+  UNC2630 は、2022年12月の終わりに、SPACEHOP のノードから CVE-2022-27518 を突いていたです。
+ ORB2 / FLORAHOX は、Tor の中継の層、VPS、侵害した Cisco、ASUS、Draytek のルーターを組み合わせた網です。
+  APT31 と Zirconium として追われているまとまりが使っている、と書かれているです。
+  ルーターに入れる道具として、FLOWERWATER の名前が出てくるです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ MITRE ATT&CK でも、ZIRCONIUM と FLORAHOX Activity(C0053)が、ORB のために機器を侵害した例として載っているです。
+  技術は Compromise Infrastructure: Network Devices(T1584.008)です。
+  出典: [Compromise Infrastructure: Network Devices https://attack.mitre.org/techniques/T1584/008/]
+
+登場背景
+ 商用の ORB の網は2016年からあり、今の形のものは少なくとも2020年まで辿れる、と書かれているです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ Mandiant は、1つの網を、いくつもの攻撃者のまとまりが同時に使っている、と書いているです。
+  攻撃者が自分で持つ C2 の基盤とは、そこが違うのだと読めるです(私の読みです)。
+  そのため、IP アドレスだけでは、どのまとまりの仕業かを決められない、と書かれているです。
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+
+守る側への影響
+ ORB の網の IPv4 アドレスは、短いと31日ほどで入れ替わる、と書かれているです。
+  > IOC extinction is accelerating and the shelf life of network indicators is decreasing
+  出典: [IOC Extinction? China-Nexus Cyber Espionage Actors Use ORB Networks to Raise Cost on Defenders https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-orb-networks]
+ Mandiant は、ORB の網を、IoC の並びではなく、APT のまとまりのように時間を追って追いかける相手として扱うよう勧めているです。
+  いま網に何が入っているか、誰が使っているか、どれくらいで変わるか……の3つを問うように書かれているです。
+ この評価は moderate confidence(中くらいの確かさ)として書かれているです。
+
+似た概念との違い
+ 住宅用プロキシとの違いは、Mandiant の記事には、はっきりとは書かれていないです。
+  住宅用プロキシは、出口の IP を売り買いするサービスとして説明されているです。
+  ORB は、国家とつながる攻撃者が使う、管理者のいる中継の網として説明されているです。
+  侵害した家庭のルーターを使う所は、どちらにも出てくるです(ここは私の読みです)。
+ ボットネットとの違いは、「似たもの」と書かれているだけで、線の引き方はわからないです。
+
+出会った記事
+ [Compromise Infrastructure: Network Devices https://attack.mitre.org/techniques/T1584/008/]
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+
+関連
+ [住宅用プロキシ] [UNC5174] [C2] [IoC] [MITRE ATT&CK]

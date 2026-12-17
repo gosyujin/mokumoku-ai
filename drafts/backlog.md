@@ -13,11 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ORB(operational relay box)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://attack.mitre.org/techniques/T1584/008/
-  - メモ: 住宅用プロキシを掘ったときに、T1584.008 の ZIRCONIUM の例で「ORB (operational relay box) Proxy networks」として出てきたです。住宅用プロキシとどこまで同じものかを、Mandiant や ATT&CK の説明で確かめるです。
-
 - クレデンシャルスタッフィング(credential stuffing)
   - 残した日: 2026-12-17
   - 出会った記事: https://attack.mitre.org/techniques/T1110/003/
