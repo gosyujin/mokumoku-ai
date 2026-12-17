@@ -138,6 +138,7 @@ NTRU
 NVD
 NVLAP
 Office of the National Cyber Director
+OGNL インジェクション
 ONS(Oficina Nacional de Seguridad)
 OpenCRE
 OpenTofu

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:07:32.391Z",
+  "updatedAt": "2026-12-17T23:37:15.606Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165864.html",
+      "published": "2026-12-17T15:05:09.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T23:37:15.606Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "相次いだ5G SA通信障害の原因は「2つのバグと判断ミス」 ドコモが説明",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165682.html",
+      "published": "2026-12-17T08:47:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T23:37:15.606Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
+      "url": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
+      "published": "2026-12-17T09:14:28.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T23:37:15.606Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-17T02:58:26.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T08:57:25.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自動推論を支える Lean 言語がつなぐ数学とコーディング | Amazon Web Services",
-      "url": "https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/",
-      "published": "2026-12-16T14:36:44.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T08:37:17.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "X（旧Twitter）のアカウントが凍結された - ARTIFACT@はてブロ",
-      "url": "https://kanose.hateblo.jp/entry/2026/12/15/x-account-suspended",
-      "published": "2026-12-15T09:04:04.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T08:37:17.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-      "published": "2026-12-17T03:35:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T08:37:17.793Z",
       "offered": true
     }
   ]
