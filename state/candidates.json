@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:37:17.076Z",
+  "updatedAt": "2026-12-17T11:07:23.501Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,36 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
+      "published": "2026-12-17T09:17:10.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-17T11:07:23.501Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発実践ガイドブック",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "published": "2026-12-17T06:08:15.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T11:07:23.501Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
+      "url": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
+      "published": "2026-12-17T02:58:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T11:07:23.501Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "published": "2026-12-13T00:26:40.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T03:07:13.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338/",
-      "published": "2026-12-16T20:08:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T03:07:13.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
-      "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
-      "published": "2026-12-16T09:46:38.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T03:07:13.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "published": "2026-12-16T23:48:31.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-17T02:37:23.252Z",
       "offered": true
     }
   ]
