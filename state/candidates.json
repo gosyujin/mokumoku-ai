@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:07:18.050Z",
+  "updatedAt": "2026-12-17T22:07:46.747Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,24 +44,6 @@
       "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
       "published": "2026-12-15T15:08:15.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
-      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
-      "published": "2026-12-14T15:32:13.000Z",
-      "foundAt": "2026-12-14T22:07:17.995Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
-      "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
-      "published": "2026-12-14T15:29:38.000Z",
-      "foundAt": "2026-12-14T22:07:17.995Z",
       "offered": true
     },
     {
@@ -148,12 +130,152 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ヘビメタバンド、死亡率高いパートは「ボーカル」 ギターの1.25倍 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
+      "published": "2026-12-17T10:12:39.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+      "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+      "published": "2026-12-17T09:31:31.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Google Chrome」に搭載されている「Gemini」のスキル機能に3つの新機能／スキルへの参照ファイル追加やチャットでのスキル作成、スキル自動適用が可能に",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165713.html",
+      "published": "2026-12-17T10:34:52.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "published": "2026-12-17T06:46:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+      "published": "2026-12-17T10:28:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開",
+      "url": "https://japan.cnet.com/article/35256502/",
+      "published": "2026-12-17T03:44:26.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+      "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
+      "published": "2026-12-17T12:00:56.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "まかすな危険？ Safariの適応型ダークモード - ICS MEDIA",
+      "url": "https://ics.media/entry/261217/",
+      "published": "2026-12-17T13:45:34.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ - Qiita",
+      "url": "https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0",
+      "published": "2026-12-17T12:16:24.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhone Duoで、いつでもどこでも使える開発環境を作ってみた - Mobile Factory Tech Blog",
+      "url": "https://tech.mobilefactory.jp/entry/2026/12/17/150000",
+      "published": "2026-12-17T06:10:50.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Famelack – Free Live TV, Radio & Webcams Worldwide",
+      "url": "https://famelack.com/",
+      "published": "2025-04-03T05:09:06.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+      "published": "2026-12-17T06:08:13.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165732.html",
+      "published": "2026-12-17T10:34:10.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+      "published": "2026-12-17T10:36:32.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-17T22:07:46.747Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
       "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
       "published": "2026-12-17T07:38:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +285,7 @@
       "published": "2026-12-17T01:35:09.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +295,7 @@
       "published": "2026-12-16T17:31:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -463,126 +585,6 @@
       "published": "2026-12-17T06:28:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T08:07:13.730Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
-      "published": "2026-12-16T23:49:18.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円 - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261217-485548/",
-      "published": "2026-12-17T06:34:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
-      "published": "2026-12-17T07:33:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
-      "published": "2026-12-17T01:36:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T07:07:16.596Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Software Factoryも形式検証も必要ありません",
-      "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
-      "published": "2026-12-17T01:24:55.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T07:07:16.596Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デスクトップAIのゲームチェンジャー「Skydive」にクローン続々登場。ChatGPTクレジットが尽きたので自分もクローン「SkyOne」を開発してみた（CloseBox） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/17/6042.html",
-      "published": "2026-12-17T02:55:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T06:37:16.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
-      "published": "2026-12-16T22:56:16.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T06:37:16.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
-      "published": "2026-12-17T04:40:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T06:37:16.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
-      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-      "published": "2026-12-17T04:05:40.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-17T06:07:17.138Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
-      "published": "2026-12-16T22:13:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T06:07:17.138Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "外付けSSDを最大60.1%値下げ、バッファローが価格改定",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165608.html",
-      "published": "2026-12-17T04:19:06.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「詐欺広告から利益を得た」としてミシガン州がMetaを提訴",
-      "url": "https://gigazine.net/news/20261217-michigan-sues-meta/",
-      "published": "2026-12-17T04:56:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T05:37:31.388Z",
       "offered": true
     }
   ]
