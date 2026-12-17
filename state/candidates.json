@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:37:24.542Z",
+  "updatedAt": "2026-12-17T13:07:16.491Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,36 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "引っ越しをしたら段ボールの中のMac miniがコンセントだけを残してなくなってしまった話…段ボールに貴重品があることを書いてはいけない時代なのかも",
+      "url": "https://togetter.com/li/2785168",
+      "published": "2026-12-17T10:23:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T13:07:16.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める 職員「自分の判断で画像を修正した」福岡県議会（KBC九州朝日放送） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
+      "published": "2026-12-17T10:02:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T13:07:16.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+      "published": "2026-12-16T13:16:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T13:07:16.491Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -553,36 +583,6 @@
       "url": "https://levtech.jp/media/detail_995/",
       "published": "2026-12-17T02:26:04.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み／長さは最大30秒、複数シーンを一括生成、つなげて長い動画にも。「Muse Image 2」も同時発表",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165483.html",
-      "published": "2026-12-17T01:14:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JSConf JP 2026 にスポンサーとして参加しました！ - ドワンゴ教育サービス開発者ブログ",
-      "url": "https://blog.nnn.dev/entry/jsconf-jp-2026",
-      "published": "2026-12-17T02:21:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
-      "published": "2026-12-17T03:04:02.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-17T03:37:18.996Z",
       "offered": true
     }
