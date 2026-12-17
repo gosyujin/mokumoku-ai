@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:07:46.747Z",
+  "updatedAt": "2026-12-17T22:37:17.477Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+      "published": "2026-12-17T08:19:20.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-17T22:37:17.477Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "published": "2026-12-17T03:35:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T08:37:17.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた",
-      "url": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
-      "published": "2026-12-17T06:28:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T08:07:13.730Z",
       "offered": true
     }
   ]
