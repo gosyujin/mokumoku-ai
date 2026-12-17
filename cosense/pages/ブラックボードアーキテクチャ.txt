@@ -1,0 +1,50 @@
+定義
+ ブラックボードアーキテクチャは、共有のデータの置き場(黒板)を、専門の部品たちが読み書きして問題を解く作りです。
+  部品は、知識源(knowledge source)と呼ばれるです。
+  NASA の McManus さんの1991年の報告は、知識源、黒板、制御の3つでできている、と説明しているです。
+  出典: [Design and Analysis Tools for Concurrent Blackboard Systems https://ntrs.nasa.gov/citations/20040121017]
+ 黒板は、全体で1つのデータの構造で、知識源どうしが話す、ただ1つの場所として説明されているです。
+  多くの場合、黒板は階層に分けられているです。
+  出典: [Design and Analysis Tools for Concurrent Blackboard Systems https://ntrs.nasa.gov/citations/20040121017]
+ 知識源は、それぞれ狭い分野の知識を持ち、黒板から読んで、計算して、黒板に書き戻すです。
+  1985年の IJCAI の論文は、知識源がそれぞれ、分野の知識の一部を持つ、と書いているです。
+  出典: [Transactional Blackboards https://ijcai.org/proceedings/1985/65]
+ どの知識源を動かすかは、黒板の上の変化を見て、制御の部品が決めるです。
+  その場その場で決めるので、opportunistic(日和見的)な制御と呼ばれているです。
+  出典: [Design and Analysis Tools for Concurrent Blackboard Systems https://ntrs.nasa.gov/citations/20040121017]
+
+登場背景
+ 最初のブラックボードシステムは、音声を理解する HEARSAY-II だと、Nii さんの1986年の AI Magazine の記事に書かれているです。
+  HEARSAY-II は、1971年から1976年にかけて作られたです。
+  出典: [The Blackboard Model of Problem Solving and the Evolution of Blackboard Architectures https://aitopics.org/doc/journals:9007C6C8]
+ HEARSAY-II は、カーネギーメロン大学で作られ、1980年の ACM Computing Surveys の論文にまとめられているです。
+  著者は Erman さん、Hayes-Roth さん、Lesser さん、Reddy さんです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145/356810.356816]
+  論文の本文は、取れた PDF が画像だけで、私は読めていないです。
+ 1977年の IJCAI の論文は、HEARSAY-II を振り返って、問題を解くことを「仮説を立てて試す」動きの集まりとして見ていたです。
+  共有の黒板があると、知識源を作って組み合わせるのが楽になった、とも書かれているです。
+  出典: [A Retrospective View of the Hearsay-II Architecture https://ijcai.org/proceedings/1977/191]
+ 音声のように、答えの形が前もって決まらず、部分の答えを積み上げるしかない問題のために出てきた作り……と私は読んでいるです。
+  ここは私の読みで、出典の言い回しではないです。
+
+いまの使われ方
+ 2026年に悪用が報じられた、侵入テストのエージェントの基盤 Cairn は、README で自分を Blackboard Architecture の上に作ったと書いているです。
+  黒板には、確かめた事実(Fact)、これから試す向き(Intent)、人が差し込むヒント(Hint)が載るです。
+  エージェントどうしは直接話さず、黒板だけを通して動きを合わせる、と書かれているです。
+  出典: [oritera/Cairn の README https://raw.githubusercontent.com/oritera/Cairn/main/README.md]
+ 40年前の知識源の席に、LLM のエージェントが座っている形です。
+  黒板に書けるのは Dispatcher だけで、エージェントは構造化した出力を返すだけ、という所は、HEARSAY-II と同じかどうか、わからないです。
+
+似た概念との違い
+ 部品どうしが直接メッセージを送り合う作りとは、黒板を通してしか話さない点で違うです。
+  Cairn の README は、この話し方を stigmergy と呼んでいるです。
+  出典: [oritera/Cairn の README https://raw.githubusercontent.com/oritera/Cairn/main/README.md]
+ 黒板と、ただの共有のデータベースとの違いは、制御の部品が黒板の変化で次の知識源を選ぶ所にある……と私は読んでいるです。
+  はっきり比べた一次の出典は、まだ読んでいないです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ [Zscaler の分析 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+
+関連
+ [ハーネス]

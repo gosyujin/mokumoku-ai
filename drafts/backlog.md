@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ブラックボードアーキテクチャ(blackboard architecture)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
-  - メモ: Cairn のエージェントが、共有の黒板に事実と意図を書き込む作りとして出てきたです。古い AI の研究(Hearsay-II など)の言葉かを、論文で確かめるです。
 - 住宅用プロキシ(residential proxy)
   - 残した日: 2026-12-17
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
@@ -29,6 +25,10 @@
   - 残した日: 2026-12-17
   - 出会った記事: https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
   - メモ: SNOWLIGHT を掘ったときに、同じ道具を Mandiant は downloader、Talos(https://blog.talosintelligence.com/uat-8302)は stager、Sysdig は dropper と呼んでいたです。3つの言葉の違いを、ATT&CK(Ingress Tool Transfer、T1105)や NIST の用語集など、定義を書いた所で確かめるです。
+- スティグマジー(stigmergy)
+  - 残した日: 2026-12-17
+  - 出会った記事: https://raw.githubusercontent.com/oritera/Cairn/main/README.md
+  - メモ: ブラックボードアーキテクチャを掘ったときに、Cairn の README が、エージェントが黒板だけを通して動きを合わせることをこう呼んでいたです。もとは生物学(シロアリの巣作り、Grassé さん)の言葉かを、論文で確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
