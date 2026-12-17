@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:07:15.433Z",
+  "updatedAt": "2026-12-17T00:37:27.301Z",
   "items": [
     {
       "feed": "publickey",
@@ -144,6 +144,46 @@
       "published": "2026-12-14T05:43:23.000Z",
       "foundAt": "2026-12-14T06:07:16.399Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も 制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899",
+      "published": "2026-12-16T10:35:56.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T00:37:27.301Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「住所もばれた、本当に怖い」 楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
+      "published": "2026-12-16T19:31:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T00:37:27.301Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI誤処理でHDD内データ全消去…Google製AIエージェントはフィードバック受け謝罪も復旧ならず（Game Spark） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/8245fef30bad6af0d6181a7035a25781f88676e5",
+      "published": "2025-12-06T05:05:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T00:37:27.301Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」",
+      "url": "https://www.sbbit.jp/article/cont1/189177",
+      "published": "2026-12-16T05:00:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T00:37:27.301Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,46 +583,6 @@
       "published": "2026-12-16T07:43:08.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T12:07:18.838Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/2",
-      "published": "2026-12-16T05:43:59.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-16T11:37:15.041Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
-      "published": "2026-12-16T05:36:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T11:37:15.041Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道",
-      "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
-      "published": "2026-12-16T04:17:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T11:07:17.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、完全な再帰的自己改善（RSI）を「目指さない」と表明 開発減速も容認",
-      "url": "https://japan.cnet.com/article/35256410/",
-      "published": "2026-12-15T23:12:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T11:07:17.782Z",
       "offered": true
     }
   ]

@@ -169,6 +169,7 @@ Sizzle
 SLH-DSA
 slop
 SMIME
+SNOWLIGHT
 sntrup761
 Software Bill of Materials
 Software Identification Tag
