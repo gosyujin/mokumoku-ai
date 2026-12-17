@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- OGNL インジェクション
-  - 残した日: 2026-12-18
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
-  - メモ: Apache Struts 2 の RestfulActionMapper の件(S2-075、CVE-2026-104711)で出てきたです。記事の参照に oss-security の https://www.openwall.com/lists/oss-security/2026/10/05/10 があるです(まだ取得していないです)。
 - embargo(脆弱性の開示の)
   - 残した日: 2026-12-18
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
@@ -30,6 +26,10 @@
   - 残した日: 2026-12-18
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
   - メモ: Cisco CUCM の6段のチェーンの1つとして出てきたです。CWE-611 と OWASP を当たるです。
+- SSTI(サーバーサイドテンプレートインジェクション)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cwe.mitre.org/data/definitions/917.html
+  - メモ: OGNL インジェクションを掘ったときに、CWE-917 の PeerOf として CWE-1336(テンプレートエンジン)が出てきたです。式言語の注入と、どこで線を引くのかを、CWE-1336 と OWASP の WSTG で確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09

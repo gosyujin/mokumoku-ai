@@ -1,0 +1,62 @@
+定義
+ OGNL インジェクションは、外から来た文字列を、OGNL の式として評価させてしまう脆弱性です。
+  Apache Struts 2 の告知では、Expression Language Injection の一種として書かれているです。
+  2026年10月5日の CVE-2026-104711 の告知は、細工したリクエストで OGNL の式を注入でき、リモートでのコードの実行につながりうる、と書いているです。
+  > a crafted request can inject an OGNL expression that may lead to remote code execution
+   出典: [CVE-2026-104711: Apache Struts: OGNL injection in the legacy RESTful action mapper https://www.openwall.com/lists/oss-security/2026/10/05/10]
+ CWE では、OGNL という名前の項目は見つからなかったです。
+  近いのは CWE-917 で、式言語(EL)の文を、外から影響される入力で組み立てて、特別な要素を無害にしないこと、と書かれているです。
+  別名に EL Injection と Expression Language Injection が挙がっているです。
+  CWE-917 の本文には OGNL の語は無く、観測例には Log4Shell(CVE-2021-44228)が載っているです。
+  出典: [CWE-917 https://cwe.mitre.org/data/definitions/917.html]
+
+OGNL とは
+ OGNL は、Object Graph Navigation Library の略です。
+  Java のオブジェクトの属性をたどったり、値を取り出したりするための式の言語です。
+  出典: [OGNL Language Guide (Apache Commons) https://commons.apache.org/dormant/commons-ognl/language-guide.html]
+ 式の中から、static のメソッドを呼んだり、new でオブジェクトを作ったりできるです。
+  > You can call a static method using the syntax @class@method(args).
+   出典: [OGNL Language Guide (Apache Commons) https://commons.apache.org/dormant/commons-ognl/language-guide.html]
+  値を読むだけでなく、メソッドを呼べる……ここが、注入されたときに危ない理由だと思うです(これは私の読みです)。
+
+Struts 2 での例
+ 2020年の S2-061(CVE-2020-17530)は、タグの属性で %{...} の強制評価を使うと、属性が2回評価されることがある、という件です。
+  生の利用者の入力が強制評価に入ると、リモートでのコードの実行につながりうる、と書かれているです。
+  深刻度は Important で、影響は 2.0.0 から 2.5.25 までです。
+  出典: [S2-061 https://cwiki.apache.org/confluence/display/WW/S2-061]
+ 2017年の S2-045(CVE-2017-5638)は、Jakarta の Multipart のパーサーで、細工した Content-Type から RCE に届く件です。
+  深刻度は Critical で、影響は 2.3.5 から 2.3.31 と、2.5 から 2.5.10 までです。
+  告知の本文には、OGNL という語は書かれていなかったです。
+  出典: [S2-045 https://cwiki.apache.org/confluence/display/WW/S2-045]
+ 2026年の S2-075(CVE-2026-104711)は、古い RESTful の action mapper を使うときだけの件です。
+  影響は 2.0.0 から 7.3.0 までの4つの系列で、6.12.0 と 7.4.0 で直ったです。
+  Struts 7 は、OGNL の allowlist を無効にしているときだけ影響を受ける、と書かれているです(既定では有効です)。
+  深刻度は Moderate です。
+  出典: [CVE-2026-104711: Apache Struts: OGNL injection in the legacy RESTful action mapper https://www.openwall.com/lists/oss-security/2026/10/05/10]
+
+守り方
+ Struts のセキュリティの文書には、OGNL の式の注入を前もって防ぐための節があるです。
+  いちばん厳しい守りとして、使ってよいクラスだけを並べる allowlist(struts.allowlist.enable)を勧めているです。
+  使ってはいけないクラスやパッケージの除外の一覧は、減らさずに足していくよう書かれているです。
+  7.5.0 と 6.13.0 からは、除外の既定に java.beans、java.lang.reflect、java.lang.invoke が入ったです。
+  式の長さの上限(struts.ognl.expressionMaxLength)の既定は256です。
+  OGNL から ActionContext に触れないようにすることも勧めているです。
+  出典: [Security (Apache Struts) https://struts.apache.org/security/]
+ 届いたリクエストの値を、強制評価の入力にしない、と書かれているです。
+  > Never use value of incoming request parameter as input for forced expression evalaution.
+   出典: [Security (Apache Struts) https://struts.apache.org/security/]
+  綴りの evalaution は、原文のままです。
+ Java Security Manager で囲う古いやり方は、JDK 21 以上では動かないので勧めない、と書かれているです。
+
+似た概念との違い
+ Log4Shell も、CWE-917 の観測例として同じ項目に入っているです。
+  Log4Shell は ${...} の形の式を無害にしない件で、OGNL ではないです。
+  出典: [CWE-917 https://cwe.mitre.org/data/definitions/917.html]
+ CWE-917 の仲間(PeerOf)には、テンプレートエンジンの特別な要素の件の CWE-1336 があるです。
+  テンプレートへの注入(SSTI)と、どこで線を引くのかは、まだ分からないです。
+
+出会った記事
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+
+関連
+ [CWE]
