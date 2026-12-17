@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:37:31.388Z",
+  "updatedAt": "2026-12-17T06:07:17.138Z",
   "items": [
     {
       "feed": "publickey",
@@ -137,12 +137,23 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "はてなブログへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
-      "published": "2026-12-14T05:43:23.000Z",
-      "foundAt": "2026-12-14T06:07:16.399Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "published": "2026-12-17T04:05:40.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-17T06:07:17.138Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+      "published": "2026-12-16T22:13:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T06:07:17.138Z",
       "offered": true
     },
     {
@@ -153,7 +164,7 @@
       "published": "2026-12-17T04:19:06.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +174,7 @@
       "published": "2026-12-17T04:56:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +184,7 @@
       "published": "2026-12-16T23:50:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T05:37:31.388Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,16 +583,6 @@
       "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
       "published": "2026-12-16T19:25:30.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-16T23:07:22.358Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
-      "url": "https://togetter.com/li/2784857",
-      "published": "2026-12-16T20:09:38.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-16T23:07:22.358Z",
       "offered": true
     }
