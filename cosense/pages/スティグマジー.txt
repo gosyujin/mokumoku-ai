@@ -2,10 +2,10 @@
  スティグマジー(stigmergy)は、動物どうしが直接やり取りせず、環境に残した跡を通して動きを合わせる仕組みです。
   Theraulaz さんと Bonabeau さんの1999年の論文は、要旨の冒頭でこう書いているです。
   > Stigmergy is a class of mechanisms that mediate animal-animal interactions.
-   出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22brief%20history%20of%20stigmergy%22&resultType=core&format=json]
+   出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/article/MED/10633572?resultType=core&format=json]
  同じ要旨は、虫の社会では、1匹1匹は独りで働いているように見えるのに、全体の活動はまとまって見える、と書いているです。
   その食い違いを説明するために出てきた言葉、という位置づけです。
-  出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22brief%20history%20of%20stigmergy%22&resultType=core&format=json]
+  出典: [Europe PMC の書誌と要旨(PMID 10633572) https://www.ebi.ac.uk/europepmc/webservices/rest/article/MED/10633572?resultType=core&format=json]
  Heylighen さんは2007年の arXiv の論文で、共有の環境への働きかけから生まれる、意図しない協力として説明しているです。
   出典: [Accelerating Socio-Technological Evolution https://arxiv.org/abs/cs/0703004]
 
@@ -22,7 +22,7 @@
 
 計算機での使われ方
  2000年に、Dorigo さん、Bonabeau さん、Theraulaz さんが「Ant algorithms and stigmergy」という論文を Future Generation Computer Systems 16巻8号に出しているです。
-  出典: [Crossref の書誌 https://api.crossref.org/works/10.1016/S0167-739X(00)00042-X]
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1016/S0167-739X%2800%2900042-X]
   題から、蟻のアルゴリズムとスティグマジーを結びつけた論文だと分かるです。
   本文は読めていないので、どう結びつけたかは、わからないです。
  2026年4月の arXiv の論文は、ブロックチェーンの上のボットが、メッセージではなく台帳の状態を読んで動きを合わせることを、Grassé さんのスティグマジーに重ねているです。
