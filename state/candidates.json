@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:37:18.996Z",
+  "updatedAt": "2026-12-17T04:07:18.549Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165561.html",
+      "published": "2026-12-17T03:07:35.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-17T04:07:18.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示",
+      "url": "https://japan.cnet.com/article/35256491/",
+      "published": "2026-12-16T22:54:28.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T04:07:18.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "産経新聞インタビュー「AIと教育」 - 内田樹の研究室",
+      "url": "https://blog.tatsuru.com/2026/12/17_0608.html",
+      "published": "2026-12-16T21:30:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T04:07:18.549Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "自由を愛するエンジニア達に銀行員は惚れ込んだ。OSSとビジネスを20年両立し続けられた理由【クリアコード】 - レバテックLAB",
       "url": "https://levtech.jp/media/detail_995/",
       "published": "2026-12-17T02:26:04.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +193,7 @@
       "published": "2026-12-17T01:14:27.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +203,7 @@
       "published": "2026-12-17T02:21:30.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -183,7 +213,7 @@
       "published": "2026-12-17T03:04:02.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -193,7 +223,7 @@
       "published": "2026-12-17T01:38:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -203,7 +233,7 @@
       "published": "2026-12-17T03:06:50.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -213,7 +243,7 @@
       "published": "2026-12-16T16:07:01.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -552,36 +582,6 @@
       "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
       "published": "2026-12-16T09:15:31.000Z",
       "bookmarks": 13,
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
-      "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
-      "published": "2026-12-16T10:09:49.000Z",
-      "bookmarks": 35,
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
-      "url": "https://ascii.jp/elem/000/004/455/4455142/",
-      "published": "2026-12-16T08:14:33.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ",
-      "url": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
-      "published": "2026-12-16T14:42:38.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
     }
