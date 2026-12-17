@@ -1,0 +1,50 @@
+定義
+ 住宅用プロキシ(residential proxy)は、家庭や小さな事業所の回線の IP アドレスを通して、通信を中継する仕組みです。
+  Google の GTIG は、ほかのプロキシと違い、ISP が家庭や小さな事業所に割り当てた IP を通す権利を売るもの、と説明しているです。
+  出典: [Disrupting the World's Largest Residential Proxy Network https://cloud.google.com/blog/topics/threat-intelligence/disrupting-largest-residential-proxy-network]
+ 通信を受け取って外に出す端末は、出口のノード(exit node)と呼ばれているです。
+  出典: [Disrupting the World's Largest Residential Proxy Network https://cloud.google.com/blog/topics/threat-intelligence/disrupting-largest-residential-proxy-network]
+ データセンターの IP ではなく、ふつうの家の回線から来たように見えるのが、売りになっているです。
+  攻撃の元を隠したい人にとっては、ふつうの利用者の通信に紛れられる所が都合がよいのだと読めるです(私の読みです)。
+
+端末が加わる道
+ GTIG は、プロキシのソフトが最初から入っている機器と、知らずに入れたアプリに組み込まれていた場合を挙げているです。
+  出典: [Disrupting the World's Largest Residential Proxy Network https://cloud.google.com/blog/topics/threat-intelligence/disrupting-largest-residential-proxy-network]
+ アプリに組み込む SDK があり、組み込まれると、そのアプリの端末が出口のノードになるです。
+  GTIG が調べた多くのアプリは、プロキシの網に加えることを利用者に示していなかった、と書かれているです。
+  空いている帯域を「お金に変えられる」と聞いて、知った上で入れる人もいる、とも書かれているです。
+ 侵害したルーターに、プロキシを入れる道もあるです。
+  FBI は2025年5月7日に、サポートの終わったルーターが TheMoon の変種に感染し、プロキシとして売られていると注意を出したです。
+  出典: [Cyber Criminal Proxy Services Exploiting End of Life Routers https://www.ic3.gov/PSA/2025/PSA250507]
+  リモートの管理が有効なままのルーターが狙われていた、と書かれているです。
+
+規模
+ GTIG は2026年1月28日に、IPIDEA という住宅用プロキシの網を、法的な手続きで弱めたと発表したです。
+  2026年1月の7日間だけで、550を超える脅威グループが IPIDEA の出口の IP を使っていた、と書かれているです。
+  見かけは別々の13のブランドと、4つの SDK が、同じ人たちのものだったと書かれているです。
+  出典: [Disrupting the World's Largest Residential Proxy Network https://cloud.google.com/blog/topics/threat-intelligence/disrupting-largest-residential-proxy-network]
+ 「倫理的に集めた」と言うなら、利用者の同意を確かめられる形で示すべきだ、と GTIG は書いているです。
+
+出会った経緯
+ AI のエージェントの基盤 Cairn を悪用した攻撃で、攻撃者は侵害した家庭のネットワーク機器を、住宅用プロキシと Tor の出口として使っていたです。
+  ドイツの Raspberry Pi のサーバーも、住宅用プロキシにするために狙われていた、と書かれているです。
+  Cloudflare の後ろの標的には、まず住宅用プロキシと本物のブラウザーを使え、とプロンプトにあったです。
+  出典: [China-Nexus Threat Actor Weaponizes Cairn https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ 攻撃の踏み台を、攻撃そのものの中で増やしていた……と私は読んでいるです。
+
+似た概念との違い
+ MITRE ATT&CK には、住宅用プロキシという名前の技術は無いです。
+  近いのは Proxy(T1090)で、C2 の通信を中継して、自分の基盤に直接つながないようにする手口です。
+  出典: [Proxy, Technique T1090 https://attack.mitre.org/techniques/T1090/]
+  プロキシをいくつもつないで、元をさらに隠すこともある、と書かれているです。
+ 家庭や小さな事業所のルーターを乗っ取る所は、Compromise Infrastructure: Network Devices(T1584.008)に書かれているです。
+  そこでは、SOHO のルーターや、ORB(operational relay box)のプロキシの網の例が挙がっているです。
+  出典: [Compromise Infrastructure: Network Devices https://attack.mitre.org/techniques/T1584/008/]
+ ORB と住宅用プロキシが、どこまで同じものを指すかは、まだわからないです。
+  ORB は国家とつながる攻撃者の文脈で、住宅用プロキシは売り買いされるサービスの文脈で出てくる……ように見えるですが、確かめていないです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+
+関連
+ [UNC5174] [FOFA] [C2]

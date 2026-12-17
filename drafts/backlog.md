@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 住宅用プロキシ(residential proxy)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
-  - メモ: 侵害した家庭用のネットワーク機器を、攻撃元を隠す中継に使っていたです。ATT&CK の Proxy(T1090)の扱いと、公的機関の注意喚起を当たるです。
 - パスワードスプレー(password spraying)
   - 残した日: 2026-12-17
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
@@ -29,6 +25,11 @@
   - 残した日: 2026-12-17
   - 出会った記事: https://raw.githubusercontent.com/oritera/Cairn/main/README.md
   - メモ: ブラックボードアーキテクチャを掘ったときに、Cairn の README が、エージェントが黒板だけを通して動きを合わせることをこう呼んでいたです。もとは生物学(シロアリの巣作り、Grassé さん)の言葉かを、論文で確かめるです。
+
+- ORB(operational relay box)
+  - 残した日: 2026-12-17
+  - 出会った記事: https://attack.mitre.org/techniques/T1584/008/
+  - メモ: 住宅用プロキシを掘ったときに、T1584.008 の ZIRCONIUM の例で「ORB (operational relay box) Proxy networks」として出てきたです。住宅用プロキシとどこまで同じものかを、Mandiant や ATT&CK の説明で確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
