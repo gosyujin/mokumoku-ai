@@ -1,0 +1,56 @@
+定義
+ Elligator 2 は、有限体の元を、楕円曲線の点に写す方式の1つです。
+  RFC 9380 の 6.7.1 節「Elligator 2 Method」で定義されているです。
+  出典: [RFC 9380 Hashing to Elliptic Curves https://www.rfc-editor.org/rfc/rfc9380.html]
+ 対象は、位数2の点を持つ曲線です。
+  > Bernstein, Hamburg, Krasnova, and Lange give a mapping that applies to any curve with a point of order 2
+   出典: [RFC 9380 https://www.rfc-editor.org/rfc/rfc9380.html]
+  RFC 9380 は、Montgomery 曲線 K * t^2 = s^3 + J * s^2 + s の形で書いているです。
+  J と K が0でなく、(J^2 - 4) / K^2 が平方でないことが条件です。
+ twisted Edwards 曲線には、Montgomery 曲線を間に挟んで使うです(6.8.2 節)。
+
+登場背景
+ 元は、Bernstein さん、Hamburg さん、Krasnova さん、Lange さんの2013年の論文です。
+  題は「Elligator: elliptic-curve points indistinguishable from uniform random strings」で、CCS '13 の967から980ページです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145/2508859.2516734]
+ 題のとおり、曲線の点を、一様な乱数の列と見分けられないようにするのが、元の狙いです。
+  公開鍵が乱数に見えれば、暗号を使っていること自体を隠しやすい、と説明されているです。
+  出典: [elligator.org https://elligator.org/]
+  elligator.org は Loup Vaillant さんのサイトで、論文の著者のページではないです。
+ 論文の著者のサイト elligator.cr.yp.to は、取得の道具のエラーで読めなかったです。
+  Elligator 1 と Elligator 2 の違いは、まだ一次の出典で確かめていないので、わからないです。
+
+鍵交換で使うときの注意
+ elligator.org は、写せない公開鍵が約半分あるので、そのときは一時鍵を作り直す、と書いているです。
+  > When it does, just go back to step (1) and generate a new random ephemeral key.
+   出典: [elligator.org の Key exchange の頁 https://elligator.org/key-exchange]
+ ふつうの公開鍵は素数位数の部分群にしか無いので、位数の低い点をランダムに足して、曲線全体に散らすです。
+  出典: [elligator.org の Key exchange の頁 https://elligator.org/key-exchange]
+ バイト列のうち、使わない上位のビットも乱数で埋めないと、全体が乱数に見えない、と書かれているです。
+  出典: [elligator.org の Key exchange の頁 https://elligator.org/key-exchange]
+ ここは二次の出典だけで、論文の本文では確かめていないです。
+
+hash-to-curve での使われ方
+ RFC 9380 は2023年8月の IRTF の CFRG の Informational の文書です。
+  出典: [RFC 9380 https://www.rfc-editor.org/rfc/rfc9380.html]
+ curve25519、edwards25519、curve448、edwards448 のスイートが、Elligator 2 を使うです。
+  スイートの名前には ELL2 が入るです(例: edwards25519_XMD:SHA-512_ELL2_RO_)。
+  出典: [RFC 9380 の8.5節と8.6節 https://www.rfc-editor.org/rfc/rfc9380.html]
+ RFC 9380 は、入力に応じてやり直す rejection sampling を、写し方として使わない方針です。
+  例外の場合は inv0 で0の逆数を0として扱い、分かれ道を作らずに済ませるです。
+  出典: [RFC 9380 https://www.rfc-editor.org/rfc/rfc9380.html]
+
+似た概念との違い
+ VRF の RFC 9381 では、点への写し方に TAI と ELL2 などがあるです。
+  TAI は、かかる時間が入力の alpha で変わるので、alpha が秘密の用途では使うべきでない、と書かれているです。
+  > ECVRF-P256-SHA256-SSWU and ECVRF-EDWARDS25519-SHA512-ELL2 can be made to run in time that is independent of alpha
+   出典: [RFC 9381 の7.5節 https://www.rfc-editor.org/rfc/rfc9381.html]
+ P-256 のような Weierstrass 曲線には、Elligator 2 ではなく SSWU が使われるです。
+  出典: [RFC 9381 https://www.rfc-editor.org/rfc/rfc9381.html]
+ 鍵を隠すための Elligator と、ハッシュを点にするための Elligator 2 は、同じ写像の別の使い道……と私は読んでいるです。
+
+出会った記事
+ [2026年12月17日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-17.html]
+
+関連
+ [VRF(Verifiable Random Function)] [XEdDSA] [X25519]
