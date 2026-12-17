@@ -140,6 +140,7 @@ Office of the National Cyber Director
 ONS(Oficina Nacional de Seguridad)
 OpenCRE
 OpenTofu
+ORB(operational relay box)
 OSINT
 OSV
 oxlint
