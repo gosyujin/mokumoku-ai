@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- FOFA
-  - 残した日: 2026-12-17
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
-  - メモ: Cloudflare の後ろの標的で、起点のサーバーの IP を探すのに使え、とプロンプトにあった検索の道具です。Shodan や Censys と同じ種類かを確かめるです。
 - ブラックボードアーキテクチャ(blackboard architecture)
   - 残した日: 2026-12-17
   - 出会った記事: https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack

@@ -1,0 +1,48 @@
+定義
+ FOFA は、インターネットにつながった機器やサービスを探す、中国の検索エンジンです。
+  公式の英語のページは、Hunan HuaShun Xin'an Technology Co., Ltd. の、グローバルなサイバー空間のマッピングの検索エンジンだと書いているです。
+  出典: [About FOFA https://en.fofa.info/about/en]
+ 公式のページには、40億を超える資産と、35万を超えるフィンガープリントのルールを集めた、と書かれているです。
+  出典: [About FOFA https://en.fofa.info/about/en]
+ ページの副題は「Foresee & Find it All」です。
+  FOFA という名前の由来がこの副題なのかは、公式の説明を見つけていないので、わからないです。
+
+仕組み
+ Web のページの中身ではなく、IP アドレスやポートの先にある資産を集めて、検索できるようにしているです。
+  資産を IP ごとに、階層をつけて描き出せる、と公式のページに書かれているです。
+  出典: [About FOFA https://en.fofa.info/about/en]
+ API があり、キーと、Base64 にした検索の式を渡して結果を受け取る形です。
+  Zscaler が載せた攻撃者のプロンプトに、/api/v1/search/all の道と、key と qbase64 と size の引数が書かれていたです。
+  出典: [China-Nexus Threat Actor Weaponizes Cairn https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ 公式の API の文書は、目次しか取れなかったです。
+  引数の意味や使用の制限は、まだ確かめていないです。
+ 検索の式では、cert のような証明書の項目を && や || でつなげるです。
+  非公式の Go のクライアントの README に、cert.is_valid=true && (cert="google") という例があるです。
+  出典: [LubyRuffy/gofofa https://github.com/LubyRuffy/gofofa]
+  この README は、自分は公式のライブラリではない、と書いているです。公式の構文の文書は、まだ読めていないです。
+
+出会った経緯
+ AI のエージェントの基盤 Cairn を悪用した攻撃で、攻撃者が FOFA を使っていたです。
+  Zscaler は FOFA を「a Chinese internet asset search engine」と説明しているです。
+  出典: [China-Nexus Threat Actor Weaponizes Cairn https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ Cloudflare の後ろにある標的では、起点のサーバーの IP を探すのが優先されていたです。
+  手がかりは、証明書、ファビコンのハッシュ、Cloudflare ではない A レコードだったと書かれているです。
+  出典: [China-Nexus Threat Actor Weaponizes Cairn https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ 同じ標的を何度も調べ直すより、FOFA の新しい検索で範囲を広げる、という決まりもあったです。
+  検索エンジンが、エージェントにとっての「次の標的の供給元」になっていた……と私は読んでいるです。
+ Zscaler は、FOFA を使ったことを、中国語話者と評価する手がかりの1つに挙げているです。
+  道具の選び方は手がかりで、それだけで誰かを断定するものではないです。
+
+似た概念との違い
+ Shodan は、自分を「a search engine for Internet-connected devices」と説明しているです。
+  Google は Web を、Shodan はインターネットを巡回する、というのがいちばんの違いだと書かれているです。
+  出典: [What is Shodan? https://help.shodan.io/the-basics/what-is-shodan]
+ FOFA も、Web のページではなく、つながった資産を探す点で、Shodan と同じ種類の道具だと読めるです。
+  ただ、集め方や検索の項目が、どこまで同じで、どこが違うかは、まだ比べていないです。
+ Censys も同じ種類として名前を聞くですが、今回は一次の説明を読んでいないので、わからないです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+
+関連
+ [UNC5174] [SNOWLIGHT] [Mimikatz]
