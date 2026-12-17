@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:37:10.210Z",
+  "updatedAt": "2026-12-17T10:07:17.854Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,26 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SEOは死んだ",
+      "url": "https://anond.hatelabo.jp/20261216194815",
+      "published": "2026-12-16T11:06:09.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-17T10:07:17.854Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソニー銀行に不正アクセス、顧客121人の口座番号や氏名、住所が漏えい",
+      "url": "https://japan.cnet.com/article/35256545/",
+      "published": "2026-12-17T09:32:32.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-17T10:07:17.854Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,26 +584,6 @@
       "published": "2026-12-15T23:35:07.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-      "published": "2026-12-17T02:02:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T02:37:23.252Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ",
-      "url": "https://japan.cnet.com/article/35256499/",
-      "published": "2026-12-16T23:53:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T02:07:16.072Z",
       "offered": true
     }
   ]
