@@ -13,11 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- クレデンシャルスタッフィング(credential stuffing)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://attack.mitre.org/techniques/T1110/003/
-  - メモ: パスワードスプレーを掘ったときに、違いを書けなかった手口です。ATT&CK の T1110.004 と OWASP の説明で、漏れた組を使う所がスプレーとどう違うかを確かめるです。
-
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf

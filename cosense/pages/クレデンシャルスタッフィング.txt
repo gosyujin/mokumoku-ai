@@ -1,0 +1,49 @@
+定義
+ クレデンシャルスタッフィング(credential stuffing)は、よそで漏れたユーザー名とパスワードの組を、別のサービスのログインに流し込む手口です。
+  OWASP は、盗まれた組を自動で注入すること、と説明しているです。
+  > the automated injection of stolen username and password pairs
+   出典: [Credential stuffing (OWASP) https://community.owasp.org/attacks/Credential_stuffing]
+ MITRE ATT&CK では、Brute Force(T1110)の下の T1110.004 として書かれているです。
+  関係のないアカウントの漏えいで手に入れた資格情報を、重なりを当てにして使う、と書かれているです。
+  出典: [Brute Force: Credential Stuffing, T1110.004 https://attack.mitre.org/techniques/T1110/004/]
+
+なぜ通るのか
+ 多くの人が、同じユーザー名やメールアドレスと、同じパスワードを、いくつものサイトで使い回すからです。
+  OWASP は、2011年の Sony と Gawker の漏えいの分析で、両方に載っていた人の3分の2が同じパスワードだった、という数を挙げているです。
+  出典: [Credential stuffing (OWASP) https://community.owasp.org/attacks/Credential_stuffing]
+ パスワードを使い回していなくても、漏れた個人の情報(秘密の質問や回復用のメール)で、パスワードの再設定を狙われることがある、とも書かれているです。
+
+似た概念との違い
+ OWASP のチートシートは、3つの手口を、何をどこに試すかで分けているです。
+  ブルートフォースは、辞書などのたくさんのパスワードを、1つのアカウントに試すです。
+  クレデンシャルスタッフィングは、別のサイトの漏えいで得た組を試すです。
+  パスワードスプレーは、弱いパスワードを1つ、たくさんのアカウントに試すです。
+  出典: [Credential Stuffing Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html]
+ パスワードスプレーは「よくあるパスワード」を当てにし、クレデンシャルスタッフィングは「その人が前に使ったパスワード」を当てにする……と私は読んでいるです。
+  だから、1つのアカウントに試す回数は、どちらも少なくて済むです。
+  ロックアウトだけでは止めにくいのは、2つに共通だと思うです。
+ OWASP は、クレデンシャルスタッフィングをブルートフォースの一部(subset)と位置づけているです。
+  出典: [Credential stuffing (OWASP) https://community.owasp.org/attacks/Credential_stuffing]
+
+守り方
+ OWASP のチートシートは、多要素認証をいちばん強い守りとして最初に挙げているです。
+  多要素認証を入れられないときの守りとして、CAPTCHA、IP の評判、端末や接続のフィンガープリントなどを重ねるよう書いているです。
+  接続のフィンガープリントの例として、JA3 や HTTP/2 の特徴、ヘッダーの順が挙がっているです。
+  プロキシの網で攻撃が散らばるので、IP を止めるだけでは弱い、とも書かれているです。
+  出典: [Credential Stuffing Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html]
+ 新しいパスワードを、Pwned Passwords のような漏えいの一覧と照らすことも挙がっているです。
+  パスワードは合ったのに多要素認証で止まったときに、利用者に知らせることも勧めているです。
+ ATT&CK は、アカウントの決まり(M1036)、多要素認証(M1032)、パスワードの決まり(M1027)、漏えいに載ったアカウントのリセット(M1018)を挙げているです。
+  出典: [Brute Force: Credential Stuffing, T1110.004 https://attack.mitre.org/techniques/T1110/004/]
+ ATT&CK の事例の欄には、Chimera(G0114)、TrickBot(S0266)、VOID MANTICORE(G1055)が並んでいるです。
+
+出会った経緯
+ パスワードスプレーを掘ったときに、違いを書けなかった手口です。
+  パスワードスプレーの用語ページで、「まだわからない」と書いていたです。
+
+出会った記事
+ [AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ [2026年12月17日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-17.html]
+
+関連
+ [パスワードスプレー] [MITRE ATT&CK] [住宅用プロキシ]
