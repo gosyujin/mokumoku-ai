@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:07:13.730Z",
+  "updatedAt": "2026-12-17T08:37:17.793Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,36 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自動推論を支える Lean 言語がつなぐ数学とコーディング | Amazon Web Services",
+      "url": "https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/",
+      "published": "2026-12-16T14:36:44.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T08:37:17.793Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "X（旧Twitter）のアカウントが凍結された - ARTIFACT@はてブロ",
+      "url": "https://kanose.hateblo.jp/entry/2026/12/15/x-account-suspended",
+      "published": "2026-12-15T09:04:04.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T08:37:17.793Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
+      "published": "2026-12-17T03:35:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T08:37:17.793Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "published": "2026-12-16T22:03:33.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T01:07:14.165Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "React Routerのmiddlewareで返したエラーは途中で形を変える ― single-fetchの内側で起きていること - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors",
-      "published": "2026-12-16T23:13:33.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T01:07:14.165Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も 制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899",
-      "published": "2026-12-16T10:35:56.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「住所もばれた、本当に怖い」 楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
-      "published": "2026-12-16T19:31:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T00:37:27.301Z",
       "offered": true
     }
   ]
