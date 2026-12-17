@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:37:17.793Z",
+  "updatedAt": "2026-12-17T08:57:25.900Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,26 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "published": "2026-12-17T05:15:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T08:57:25.900Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能",
+      "url": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
+      "published": "2026-12-17T02:58:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T08:57:25.900Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,26 +584,6 @@
       "published": "2026-12-16T13:42:28.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T02:07:16.072Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メタのAI「Muse」アニメ声やイケボでしゃべれるように 17種類の音声を追加",
-      "url": "https://ascii.jp/elem/000/004/461/4461455/",
-      "published": "2026-12-16T13:15:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T02:07:16.072Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "published": "2026-12-16T22:03:33.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-17T01:07:14.165Z",
       "offered": true
     }
   ]
