@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:37:17.477Z",
+  "updatedAt": "2026-12-17T23:07:32.391Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,15 @@
       "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
       "published": "2026-12-15T15:08:15.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "12月に修正されたPHPの脆弱性についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+      "published": "2026-12-17T22:38:54.000Z",
+      "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
     },
     {
@@ -110,21 +119,13 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "セコムトラストシステムズのサーバー証明書の失効についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637",
-      "published": "2026-12-14T22:46:37.000Z",
-      "foundAt": "2026-12-14T23:07:16.142Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "NTT西日本の「証明書発行サービス」への不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
-      "published": "2026-12-14T22:42:22.000Z",
-      "foundAt": "2026-12-14T23:07:16.142Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
+      "url": "https://note.com/sbskgng/n/ne58067c9181f",
+      "published": "2026-12-16T04:00:27.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
     },
     {
@@ -135,7 +136,7 @@
       "published": "2026-12-17T08:19:20.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-17T22:37:17.477Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
