@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:07:16.596Z",
+  "updatedAt": "2026-12-17T07:37:11.229Z",
   "items": [
     {
       "feed": "publickey",
@@ -135,6 +135,36 @@
       "published": "2026-12-14T22:42:22.000Z",
       "foundAt": "2026-12-14T23:07:16.142Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
+      "published": "2026-12-16T23:49:18.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T07:37:11.229Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円 - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261217-485548/",
+      "published": "2026-12-17T06:34:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T07:37:11.229Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+      "published": "2026-12-17T07:33:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T07:37:11.229Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "published": "2025-12-06T05:05:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」",
-      "url": "https://www.sbbit.jp/article/cont1/189177",
-      "published": "2026-12-16T05:00:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Claudeでログイン」始動 22サービスのプラグインに対応 ログインの手間低減",
-      "url": "https://japan.cnet.com/article/35256486/",
-      "published": "2026-12-16T22:15:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T00:07:15.433Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "守りを固めたら、自分たちの運用が詰んだ話（依存関係サプライチェーン対策の失敗録） - ANDPAD Tech Blog",
-      "url": "https://tech.andpad.co.jp/entry/2026/12/15/100000",
-      "published": "2026-12-16T02:16:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T00:07:15.433Z",
       "offered": true
     }
   ]
