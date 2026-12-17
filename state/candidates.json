@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:07:33.325Z",
+  "updatedAt": "2026-12-17T12:37:24.542Z",
   "items": [
     {
       "feed": "publickey",
@@ -139,12 +139,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ドコモ「5G SA」3回の通信障害、延べ約495万人に影響 原因は2つのバグと作業ミス",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165618.html",
+      "published": "2026-12-17T08:12:54.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T12:37:24.542Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
       "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
       "published": "2026-12-17T08:03:11.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +164,7 @@
       "published": "2026-12-17T01:34:42.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -164,7 +174,7 @@
       "published": "2026-12-17T06:36:19.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -174,7 +184,7 @@
       "published": "2026-12-17T03:19:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,16 +582,6 @@
       "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ",
       "url": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
       "published": "2026-12-17T03:04:02.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T03:37:18.996Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
-      "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
-      "published": "2026-12-17T01:38:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T03:37:18.996Z",
       "offered": true
