@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:07:23.501Z",
+  "updatedAt": "2026-12-17T11:37:17.733Z",
   "items": [
     {
       "feed": "publickey",
@@ -139,12 +139,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて｜SBIネオバンキングシステム株式会社",
+      "url": "https://www.sbineobanking.co.jp/news/20261217",
+      "published": "2026-12-17T09:35:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T11:37:17.733Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
       "published": "2026-12-17T09:17:10.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +164,7 @@
       "published": "2026-12-17T06:08:15.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -164,7 +174,7 @@
       "published": "2026-12-17T02:58:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,16 +582,6 @@
       "title": "推測から実測へ — 原理とデータで、試してから決める開発 - Tabelog Tech Blog",
       "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261217",
       "published": "2026-12-17T00:52:15.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T03:07:13.894Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "もうすぐ絶滅する査読という制度について｜向井智哉 | Tomoya Mukai",
-      "url": "https://note.com/tomoya_mukai/n/n0f5257213fe4",
-      "published": "2026-12-13T00:26:40.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T03:07:13.894Z",
       "offered": true
