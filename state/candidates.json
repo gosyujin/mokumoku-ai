@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:37:11.229Z",
+  "updatedAt": "2026-12-17T08:07:13.730Z",
   "items": [
     {
       "feed": "publickey",
@@ -139,12 +139,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた",
+      "url": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
+      "published": "2026-12-17T06:28:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T08:07:13.730Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
       "published": "2026-12-16T23:49:18.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +164,7 @@
       "published": "2026-12-17T06:34:29.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -164,7 +174,7 @@
       "published": "2026-12-17T07:33:15.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T07:37:11.229Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,16 +583,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
       "published": "2026-12-16T19:31:41.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI誤処理でHDD内データ全消去…Google製AIエージェントはフィードバック受け謝罪も復旧ならず（Game Spark） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/8245fef30bad6af0d6181a7035a25781f88676e5",
-      "published": "2025-12-06T05:05:49.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-17T00:37:27.301Z",
       "offered": true
     }
