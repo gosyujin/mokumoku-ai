@@ -1,0 +1,59 @@
+定義
+ ドロッパー(dropper)は、ほかのマルウェアを、狙った端末に届けるための悪意のあるプログラムです。
+  Kaspersky の用語集は、Trojan dropper とも呼ぶと書いているです。
+  > A Trojan dropper, or simply a dropper, is a malicious program designed to deliver other malware
+   出典: [Trojan Droppers (Kaspersky IT Encyclopedia) https://encyclopedia.kaspersky.com/glossary/dropper/]
+ NIST の CSRC の用語集で dropper の項目を探したですが、取得できず、確かめられていないです。
+  だから、標準の団体が決めた定義があるかは……わからないです。
+
+ダウンローダーとの違い
+ Kaspersky の用語集は、届ける本体をはじめから持っているかどうかで、ダウンローダーと分けているです。
+  > Unlike a downloader, which receives the necessary components from the attackers' server, a dropper already contains them.
+   出典: [Trojan Droppers (Kaspersky IT Encyclopedia) https://encyclopedia.kaspersky.com/glossary/dropper/]
+  ダウンローダーは攻撃者のサーバーから取ってくるもの、ドロッパーは中に抱えているもの、という分け方です。
+ 同じ用語集は、ドロッパーを、居座るものと、本体を入れたら自分を消すものの2つに分けているです。
+  居座るものは、隠したファイルに自分を写し、消されても入れ直せる、と書かれているです。
+  出典: [Trojan Droppers (Kaspersky IT Encyclopedia) https://encyclopedia.kaspersky.com/glossary/dropper/]
+
+ステージャーとの違い
+ ステージャー(stager)は、Metasploit の payload の作りから来た言葉として、公式の文書で説明されているです。
+  > Stagers are a small stub designed to create some form of communication and then pass execution to the next stage.
+   出典: [How payloads work (Metasploit Documentation) https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+  ステージャーは小さな部品で、通信の道を作って、大きな次の段(stage)に実行を渡すです。
+  ステージャーがメモリーを用意するので、次の段はいくら大きくてもよい、と書かれているです。
+ Metasploit は、payload を single、stager、stage の3つに分けているです。
+  single は、1つで完結する「fire-and-forget」の payload だと書かれているです。
+  出典: [How payloads work (Metasploit Documentation) https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+ だから、ステージャーは「通信の道を作って次に渡す」所に目を向けた言葉だと、私は読んでいるです。
+  ドロッパーとダウンローダーは「本体をどこから持ってくるか」で分けた言葉で、切り口が違うです(私の読みです)。
+
+呼び方の揺れ
+ 同じ SNOWLIGHT を、Mandiant は downloader、Cisco Talos は stager、Sysdig は dropper と呼んでいるです。
+  SNOWLIGHT は、本体を攻撃者のサーバーから TCP 443 で取ってくるです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+  Sysdig は、SNOWLIGHT を、メモリーだけにある VShell の dropper だと書いているです。
+  > The SNOWLIGHT malware acts as a dropper for a fileless payload that resides solely in memory, called VShell.
+   出典: [UNC5174's evolution in China's ongoing cyber warfare: From SNOWLIGHT to VShell https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+  Sysdig の同じ記事の IoC の表には、「SNOWLIGHT Downloader」という見出しもあったです。
+  Talos は、VShell のための汎用の stager と呼んでいるです。
+  出典: [UAT-8302 and its box full of malware https://blog.talosintelligence.com/uat-8302]
+ Kaspersky の分け方に当てはめると、SNOWLIGHT はダウンローダーの側に入るです。
+  それでも dropper と呼ばれるのは、実際の文章では、言葉が広く「次の段を落とすもの」として使われているからだと思うです(私の推測です)。
+
+決まった分類の中での扱い
+ Microsoft の検知名の型の一覧には、TrojanDownloader はあるですが、TrojanDropper は載っていないです。
+  Microsoft は、CARO の名付けの方式に沿って、型・環境・家族・変種で名前を付けるです。
+  出典: [How Microsoft names malware https://learn.microsoft.com/en-us/defender-xdr/malware-naming]
+  Microsoft が、ドロッパーをどの型で検知しているかは……わからないです。
+ MITRE ATT&CK には、ドロッパーという名前の技術は無く、外から道具を持ち込む動きは Ingress Tool Transfer(T1105)にまとめられているです。
+  > Adversaries may transfer tools or other files from an external system into a compromised environment.
+   出典: [Ingress Tool Transfer, Technique T1105 https://attack.mitre.org/techniques/T1105/]
+  同じページの事例の欄には、dropper、downloader、stager の3つの言葉がどれも出てくるです。
+  ATT&CK では、3つは呼び方の違いで、技術としては同じ T1105 に入る……と私は読んでいるです。
+
+出会った記事
+ [2026年12月17日の Cairn の記事を読んだとき https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ SNOWLIGHT を掘ったときに、同じ道具の呼び方が3つに分かれていて、気になった語です。
+
+関連
+ [SNOWLIGHT] [UNC5174] [MITRE ATT&CK] [C2]

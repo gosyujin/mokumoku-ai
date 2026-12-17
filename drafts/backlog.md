@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ドロッパー(dropper)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
-  - メモ: SNOWLIGHT を掘ったときに、同じ道具を Mandiant は downloader、Talos(https://blog.talosintelligence.com/uat-8302)は stager、Sysdig は dropper と呼んでいたです。3つの言葉の違いを、ATT&CK(Ingress Tool Transfer、T1105)や NIST の用語集など、定義を書いた所で確かめるです。
 - スティグマジー(stigmergy)
   - 残した日: 2026-12-17
   - 出会った記事: https://raw.githubusercontent.com/oritera/Cairn/main/README.md
