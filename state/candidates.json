@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:37:20.801Z",
+  "updatedAt": "2026-12-17T00:07:15.433Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Claudeでログイン」始動 22サービスのプラグインに対応 ログインの手間低減",
+      "url": "https://japan.cnet.com/article/35256486/",
+      "published": "2026-12-16T22:15:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-17T00:07:15.433Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "守りを固めたら、自分たちの運用が詰んだ話（依存関係サプライチェーン対策の失敗録） - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/15/100000",
+      "published": "2026-12-16T02:16:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-17T00:07:15.433Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
       "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
       "published": "2026-12-16T22:49:42.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-16T23:37:20.801Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +183,7 @@
       "published": "2026-12-16T15:47:36.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-16T23:37:20.801Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +193,7 @@
       "published": "2026-12-16T00:11:27.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-16T23:37:20.801Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -561,26 +581,6 @@
       "title": "OpenAI、完全な再帰的自己改善（RSI）を「目指さない」と表明 開発減速も容認",
       "url": "https://japan.cnet.com/article/35256410/",
       "published": "2026-12-15T23:12:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T11:07:17.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-      "published": "2026-12-15T09:07:14.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-16T11:07:17.782Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本橋首都高地下化エリアを歩く 青空を取り戻すだけではない街の変容",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2161353.html",
-      "published": "2026-12-16T01:31:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-16T11:07:17.782Z",
       "offered": true
