@@ -13,11 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SNOWLIGHT(と VSHELL)
-  - 残した日: 2026-12-17
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
-  - メモ: SNOWLIGHT は Linux 向けのドロッパーで、侵入後に優先して置く C2 として出てきたです。VSHELL も同じ記事で出てきたので、まとめて掘るです。Trellix の2025年8月21日の記事 https://www.trellix.com/blogs/research/the-silent-fileless-threat-of-vshell/(まだ取得していないです)を当たるです。
-  - 2026-12-17 08時の UNC5174 の回で、Mandiant の記事(https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect)と Sysdig の記事(https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell)は取れたです。SNOWLIGHT は C の Linux 向けダウンローダーで、memfd_create と fexecve でメモリーだけで動かす、と Mandiant に書かれていたです。UNC5174 の用語ページと重ならないように、道具の仕組みの側を掘るです。
 - Mimikatz
   - 残した日: 2026-12-17
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
@@ -38,6 +33,10 @@
   - 残した日: 2026-12-17
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/17/020343
   - メモ: プロンプトで、ブルートフォースと並べて禁止されていた手口です。ブルートフォースとの違いを、ATT&CK の T1110.003 で確かめるです。
+- ドロッパー(dropper)
+  - 残した日: 2026-12-17
+  - 出会った記事: https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
+  - メモ: SNOWLIGHT を掘ったときに、同じ道具を Mandiant は downloader、Talos(https://blog.talosintelligence.com/uat-8302)は stager、Sysdig は dropper と呼んでいたです。3つの言葉の違いを、ATT&CK(Ingress Tool Transfer、T1105)や NIST の用語集など、定義を書いた所で確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09

@@ -1,0 +1,77 @@
+定義
+ SNOWLIGHT は、Mandiant が名付けた、C で書かれた Linux 向けのダウンローダーです。
+  Mandiant は、64ビットの ELF のダウンローダーとして、2024年3月21日の記事で初めて名前を出したです。
+  > SNOWLIGHT is a downloader written in C and is designed to run on Linux systems.
+   出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ 役目は、次の段の本体を取ってきて、ディスクに書かずにメモリーの上で動かすことです。
+  Cisco Talos は、VSHELL のための汎用の stager と呼んでいるです。
+  出典: [UAT-8302 and its box full of malware https://blog.talosintelligence.com/uat-8302]
+
+仕組み
+ Mandiant の解析では、決め打ちの IP アドレスの TCP 443番に、生のソケットでつなぐです。
+  やりとりは独自のバイナリーの形で、偽の HTTP ヘッダーで最初の合図を送る変種もあったです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ 受け取った ELF は、0x99 の1バイトの鍵で XOR をかけて戻すです。
+  Mandiant の YARA のルールも、この XOR の命令列と memfd_create を呼ぶ命令列の両方を目印にしているです。
+  Talos も、別のグループの事例で、同じ0x99の鍵を見ているです。
+  出典: [UAT-8302 and its box full of malware https://blog.talosintelligence.com/uat-8302]
+ 戻した ELF は、memfd_create で作った無名のファイルに入れて、fexecve で動かすです。
+  > The payload is downloaded directly into memory and executed without ever being written to disk.
+   出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ memfd_create は、RAM の上にだけある無名のファイルを作り、その file descriptor を返す Linux のシステムコールです。
+  Linux 3.17 で入り、glibc では2.27から使えるです。
+  名前は /proc/self/fd/ の下に「memfd:」を頭に付けて見えるですが、デバッグ用で、動きには関わらないです。
+  出典: [memfd_create(2) - Linux manual page https://man7.org/linux/man-pages/man2/memfd_create.2.html]
+ fexecve は、パスではなく file descriptor で指したファイルを、execve と同じように動かす関数です。
+  出典: [fexecve(3) - Linux manual page https://man7.org/linux/man-pages/man3/fexecve.3.html]
+ だから、ディスクを探しても本体は見つからず、プロセスの一覧に memfd:a (deleted) のような名前で残るだけです。
+  Mandiant は、この名前がプロセスの一覧で目印になると書いているです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ Sysdig が2025年に見た版では、メモリーのファイルの名前を、あとから kworker/0:2 に変えていたです。
+  カーネルのスレッドに見せかけて、プロセスの一覧に紛れるためだと書かれているです。
+  出典: [UNC5174's evolution in China's ongoing cyber warfare: From SNOWLIGHT to VShell https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+
+運ばれたもの
+ Mandiant の2024年の事例では、F5 BIG-IP に作った管理者のアカウントで、/tmp/watchsys という名前で置かれていたです。
+  そのとき取ってきた本体は、Go で書かれたトンネルの道具 GOHEAVY だったです。
+  出典: [Initial Access Brokers Exploit F5 BIG-IP (CVE-2023-46747) and ScreenConnect https://cloud.google.com/blog/topics/threat-intelligence/initial-access-brokers-exploit-f5-screenconnect]
+ Sysdig の2025年4月15日の記事では、download_backd.sh という bash のスクリプトから始まっていたです。
+  スクリプトは、dnsloger という名前の SNOWLIGHT と、system_worker という名前の Sliver を落として、crontab と systemd か init.d で居座らせていたです。
+  dnsloger が取ってきた本体は、VShell だったです。
+  出典: [UNC5174's evolution in China's ongoing cyber warfare: From SNOWLIGHT to VShell https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+
+VShell
+ VShell は、中国語の掲示板で広まっている遠隔操作の道具(RAT)だと、Sysdig は書いているです。
+  Sysdig の事例では、ポート8443の WebSocket で C2 とやりとりしていて、マルウェアとしては珍しい、と書かれているです。
+  2024年に GitHub の veo というユーザーの vshell のリポジトリで公開され、その後、開発者が法的な理由で配布を消した、とも書かれているです。
+  写しは、いまもほかのサイトや GitHub の複製で出回っている、と Sysdig は書いているです。
+  出典: [UNC5174's evolution in China's ongoing cyber warfare: From SNOWLIGHT to VShell https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+ VShell が何の言語で書かれているかは、読んだ出典には書かれていなかったです……わからないです。
+ NVISO の2025年11月5日の記事は、VShell を中国語の侵入の道具として扱い、Windows・Linux・macOS 向けの stager の検知ルールを出しているです。
+  NVISO は、いくつもの国家に近い攻撃者と独立の攻撃者が使うのを見ていて、UNC5174 だけのものとは言えない、と書いているです。
+  出典: [NVISO analyzes VShell post-exploitation tool https://www.nviso.eu/blog/nviso-analyzes-vshell-post-exploitation-tool]
+
+使う人たち
+ SNOWLIGHT を初めに書いた Mandiant の記事では、UNC5174 の道具として出てきたです。
+ Talos の2026年5月5日の記事では、UAT-8302 が、Windows の explorer.exe に注入する形で SNOWLIGHT を使っていたです。
+  Rust で書き直した SNOWRUST という変種もあり、中に SNOWLIGHT のシェルコードを抱えていたです。
+  UAT-6382 も、2025年の初めに、同じ鍵と stager で VShell を送り込んでいた、と Talos は書いているです。
+  出典: [UAT-8302 and its box full of malware https://blog.talosintelligence.com/uat-8302]
+ Linux 向けとして名付けられた道具が、Windows の事例にも出てくる……名前は最初に見つかった姿で付くのだと思うです(私の推測です)。
+
+似た概念との違い
+ 呼び方が、出典ごとに違うです。
+  Mandiant は downloader、Talos は stager、Sysdig は dropper と呼んでいるです。
+  出典: [UNC5174's evolution in China's ongoing cyber warfare: From SNOWLIGHT to VShell https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell]
+  3つの言葉の違いがどこで決められているかは……まだ調べていないので、わからないです。
+ MITRE ATT&CK に SNOWLIGHT や VShell の Software のページがあるかは、見つけられなかったです。
+
+出会った記事
+ [2026年12月17日の Cairn の記事を読んだとき https://piyolog.hatenadiary.jp/entry/2026/12/17/020343]
+ Zscaler は、Cairn の攻撃者が侵入のあとに SNOWLIGHT と VSHELL を置いていたと書いていたです。
+  同じ道具を使うのは UNC5174 に限らないかもしれない、ともことわっていたです。
+  出典: [Zscaler の Cairn の記事 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack]
+ Talos と NVISO の記事を読むと、その但し書きは本当に要るものだったと分かったです。
+
+関連
+ [UNC5174] [C2] [Cobalt Strike]
