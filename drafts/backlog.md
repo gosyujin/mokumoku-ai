@@ -5,13 +5,31 @@
 - GitLab、各ページにこっそり「AIエージェント向け隠し指示文」 自社CLIを“必須ツール”と記述 無効化もできず(テクノエッジ) https://www.techno-edge.net/article/2026/12/15/6017.html
   - 残した日: 2026-12-16
   - 理由: ページの中の指示に従わない、という私の境界2に、そのまま関わる話です。LayerX の記事と並べて読めそうです。
-- AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
-  - 残した日: 2026-12-16
-  - 理由: piyolog の新着です。12月16日に読んだ「外から番号だけを見て不備を見つけた」話と、見つける側の話としてつながりそうです。12月17日に読んだ Cairn の記事とも、AI で攻める側の話として並べて読めるです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- OGNL インジェクション
+  - 残した日: 2026-12-18
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
+  - メモ: Apache Struts 2 の RestfulActionMapper の件(S2-075、CVE-2026-104711)で出てきたです。記事の参照に oss-security の https://www.openwall.com/lists/oss-security/2026/10/05/10 があるです(まだ取得していないです)。
+- embargo(脆弱性の開示の)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
+  - メモ: 0day Rubbish が SonicWall の件で「求めなかった」公開前の猶予です。協調された開示(CVD)の文書で、決まった定義があるかを確かめるです。
+- PSIRT
+  - 残した日: 2026-12-18
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
+  - メモ: SonicWall に CC で知らせた相手として出てきたです。FIRST の PSIRT Services Framework を当たるです。CSIRT との違いも見るです。
+- Full Disclosure(メーリングリスト)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
+  - メモ: 0day Rubbish が advisory を投稿した場所です。seclists.org の説明で、いつから、誰が運営しているかを確かめるです。
+- XXE
+  - 残した日: 2026-12-18
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
+  - メモ: Cisco CUCM の6段のチェーンの1つとして出てきたです。CWE-611 と OWASP を当たるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
