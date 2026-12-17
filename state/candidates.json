@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:37:27.301Z",
+  "updatedAt": "2026-12-17T01:07:14.165Z",
   "items": [
     {
       "feed": "publickey",
@@ -148,12 +148,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "published": "2026-12-16T22:03:33.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-17T01:07:14.165Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "React Routerのmiddlewareで返したエラーは途中で形を変える ― single-fetchの内側で起きていること - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors",
+      "published": "2026-12-16T23:13:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-17T01:07:14.165Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も 制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899",
       "published": "2026-12-16T10:35:56.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -163,7 +183,7 @@
       "published": "2026-12-16T19:31:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -173,7 +193,7 @@
       "published": "2025-12-06T05:05:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -183,7 +203,7 @@
       "published": "2026-12-16T05:00:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T00:37:27.301Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "published": "2026-12-16T02:02:59.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「PostPet」来年1月に30周年、ティザーサイトでカウントダウン開始",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165401.html",
-      "published": "2026-12-16T08:35:43.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T12:37:20.251Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "台湾における日本人盗撮犯の逮捕事件に関して、報道風AI画像が作成された影響で日本側に台湾の報道について勘違いが発生していたようで - 電脳塵芥",
-      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/16/140000",
-      "published": "2026-12-16T07:43:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-16T12:07:18.838Z",
       "offered": true
     }
   ]
