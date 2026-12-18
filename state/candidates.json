@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:30:13.143Z",
+  "updatedAt": "2026-12-18T02:07:16.308Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
+      "published": "2026-12-18T00:50:37.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-18T02:07:16.308Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Announcing TypeScript 7.1 - TypeScript",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "published": "2026-12-17T22:17:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T02:07:16.308Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Gmail、他社アドレスでの送信機能を存続へ 廃止を撤回 POP取り込みは1月終了",
+      "url": "https://japan.cnet.com/article/35256549/",
+      "published": "2026-12-17T10:44:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T02:07:16.308Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
+      "published": "2026-12-17T22:15:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T02:07:16.308Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "個人情報保護委員会からの行政指導に関する当社の見解について｜パーク２４株式会社",
       "url": "https://www.park24.co.jp/news/2026/12/20261217-1.html",
       "published": "2026-12-17T22:32:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-17T21:25:27.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +186,7 @@
       "published": "2026-12-17T23:15:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +196,7 @@
       "published": "2026-12-17T10:56:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -166,7 +206,7 @@
       "published": "2026-12-17T22:10:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-17T03:19:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて｜SBIネオバンキングシステム株式会社",
-      "url": "https://www.sbineobanking.co.jp/news/20261217",
-      "published": "2026-12-17T09:35:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T11:37:17.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
-      "published": "2026-12-17T09:17:10.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI駆動開発実践ガイドブック",
-      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
-      "published": "2026-12-17T06:08:15.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
-      "url": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
-      "published": "2026-12-17T02:58:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T11:07:23.501Z",
       "offered": true
     }
   ]
