@@ -1,0 +1,58 @@
+定義
+ PSIRT は Product Security Incident Response Team の略です。
+ FIRST の PSIRT Services Framework 1.1 は、組織の中にある1つの役として説明しているです。
+  > A Product Security Incident Response Team (PSIRT) is an entity within an organization
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+  中心にあるのは、自社が作ったり売ったりする製品の脆弱性について、見つけ、見積もり、どう扱うかを決めることです。
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+ Cisco の方針の文書は、自社の PSIRT を、製品のセキュリティのインシデントに応じる役と書いているです。
+  > The Cisco Product Security Incident Response Team (PSIRT) is responsible for responding to Cisco product security incidents.
+   出典: [Cisco Security Vulnerability Policy https://sec.cloudapps.cisco.com/security/center/resources/security_vulnerability_policy.html]
+
+登場背景
+ FIRST は、CSIRT の Services Framework を作っている途中で、PSIRT の仕事がかなり違うと気づいた、と書いているです。
+  PSIRT は提供するサービスも、働く環境も違うので、別の文書にすることにした、と説明されているです。
+  2つの文書は、似ているところが分かるように、そろえて作られているです。
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+ FIRST の一覧には、PSIRT の Framework は 1.1 と 1.0 が並び、日本語訳は 1.0 だけです。
+  CSIRT の Framework は 2.1 が今の版と書かれているです。
+  どちらの版にも、公開の日付は書かれていなかったので、いつからあるのかは、わからないです。
+   出典: [FIRST Services Frameworks https://www.first.org/standards/frameworks/]
+ PSIRT という言葉がいつ、どこで使われ始めたのかは、出典が見つからず、わからないです。
+
+仕組み
+ PSIRT Services Framework 1.1 は、サービスを6つの領域に分けているです。
+  1 Stakeholder Ecosystem Management、2 Vulnerability Discovery、3 Vulnerability Triage and Analysis です。
+  4 Remediation、5 Vulnerability Disclosure、6 Training and Education です。
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+ 組織の形は、多くの会社が Distributed、Centralized、Hybrid の3つのどれかを使う、と書かれているです。
+  Distributed は、小さな中心の PSIRT が方針と受付を持ち、製品の側の人が切り分けと修正をする形です。
+  Centralized は、大きな PSIRT が上の経営層に直接つながり、修正まで自分で受け持つ形です。
+  Hybrid は、その2つを、会社の作りや製品の数に合わせて混ぜる形です。
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+ FIRST の PSIRT Maturity Document は、成熟度を Basic、Intermediate、Advanced の3段に分けているです。
+  Basic は受付・切り分け・修正・公開の土台で、Advanced は外と組んで、生態系をまたいで公開を調整する段です。
+   出典: [PSIRT Maturity Document https://www.first.org/standards/frameworks/psirts/psirt_maturity_document]
+
+具体例
+ Cisco は、報告の窓口を psirt@cisco.com のメールとし、PGP で暗号化したメールも受けるです。
+  特定の問題に、決まった水準の対応は約束しない、と書いているです。
+  報告した人には、完全な修正が出るまで秘密を守るよう求めているです。
+  セキュリティのアドバイザリは、ふつうは水曜日の 1600 GMT に出す、と書かれているです。
+   出典: [Cisco Security Vulnerability Policy https://sec.cloudapps.cisco.com/security/center/resources/security_vulnerability_policy.html]
+
+似た概念との違い
+ PSIRT と CSIRT の違いは、守る対象です。
+  PSIRT Services Framework 1.1 は、製品に焦点があることが、ほかのインシデント対応チームとの決め手の違いだ、と書いているです。
+  Enterprise CSIRT は、組織の中のコンピューターやネットワークの安全を見る、と説明されているです。
+  同じ組織の中の2つのチームは、近く協力するべき、とも書かれているです。
+   出典: [PSIRT Services Framework 1.1 https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1]
+ 社内の PC が侵害されたら CSIRT、売った製品に穴が見つかったら PSIRT……と私は読んでいるです。
+ CNA(CVE の番号を割り当てる役)と PSIRT が同じ組織の中でどう重なるのかは、まだ分からないです。
+
+出会った記事
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+  SonicWall の件で、知らせた相手として出てきたです。
+
+関連
+ [embargo(脆弱性の開示)] [NVD]
