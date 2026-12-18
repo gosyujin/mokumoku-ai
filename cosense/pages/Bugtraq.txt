@@ -1,0 +1,64 @@
+定義
+ Bugtraq は、脆弱性の告知が集まる、総合的なセキュリティのメーリングリストです。
+  > The premier general security mailing list. Vulnerabilities are often announced here first, so check frequently!
+   出典: [Bugtraq Mailing List https://seclists.org/bugtraq/]
+ seclists.org の過去の投稿は、1993年11月から2021年1月まで残っているです。
+  一覧のいちばん古い投稿は、1993年11月16日の CERT Advisory CA-93:17 の話だったです。
+   出典: [Bugtraq 1993年11月の一覧 https://seclists.org/bugtraq/1993/Nov/]
+
+運営の移り変わり
+ 1995年1月31日に、それまで回していた人が、Scott Chasin さんが戻って管理を続ける、と告げたです。
+  届かないメールの山に追われていた、と書かれているです。
+   出典: [list leadership https://seclists.org/bugtraq/1995/Jan/270]
+ 1995年6月5日に、Chasin さんが、リストを netspace.org の LISTSERV に移し、モデレーションを始めたです。
+  話題に外れた投稿が多すぎることが、理由として書かれているです。
+  趣旨に合う流れに戻れば、モデレーションは外す、とも書いていたです。
+   出典: [MESSAGE FROM MODERATOR - Please read https://seclists.org/bugtraq/1995/Jun/24]
+ 2001年10月15日に、Elias Levy さんが、モデレーターを降りると告げたです。
+  ほぼ6年近く、毎日のようにモデレーションをしてきた、と書いているです。
+  次のモデレーターは David Ahmad さんで、どちらも securityfocus.com のアドレスだったです。
+   出典: [Administrivia: So Long, and Thanks for All the Fish https://seclists.org/bugtraq/2001/Oct/98]
+ Chasin さんがリストを作った日は、一次の出典を見つけていないので、わからないです。
+
+2021年の停止
+ 2021年1月15日に、SecurityFocus のアドレスから「BugTraq Shutdown」という投稿があったです。
+  Symantec の資産が2019年の終わりに Broadcom に、その一部が2020年に Accenture に移った、と書かれているです。
+  移る作業が始まってから、リストは更新されていなかった、と書かれているです。
+  アーカイブは2021年1月31日に閉じる、と書かれていたです。
+   出典: [BugTraq Shutdown https://seclists.org/bugtraq/2021/Jan/0]
+ 2021年1月17日(UTC)に、同じアドレスから「On Second Thought...」という投稿があったです。
+  コミュニティと社内の声を受けて、Bugtraq は続ける、と Accenture Security が書いているです。
+   出典: [On Second Thought... https://seclists.org/bugtraq/2021/Jan/1]
+ それでも、seclists.org の Bugtraq の投稿は、2021年1月の4件で止まっているです。
+  続けると書いたあとに何があったかは、わからないです。
+   出典: [Bugtraq Mailing List https://seclists.org/bugtraq/]
+
+2026年の再開
+ 2026年8月5日に、dtangent さんの「Welcome to Bugtraq」という投稿で、リストが生まれ直したです。
+  Edrazine さんの働きで生まれ直した、と書かれているです。
+  full disclosure か CVD かは、最初の大きな問いの1つだ、と書いているです。
+  バグは見つけた人のもので、リストは中立に話し合える場でありたい、と書いているです。
+   出典: [Welcome to Bugtraq https://lists.securityfocus.com/hyperkitty/list/bugtraq@securityfocus.com/thread/STBPSGRXZV5ZUKRKVGKHNK7FPR3J6NCF/]
+ Hackaday の2026年8月14日の記事は、新しいメンテナーを Jonathan Brossard さんとしているです。
+  > The mission is unchanged: full disclosure, researcher-first, no corporate filter.
+   出典: [This Week In Security: BugTraq, AI Hacks, And Being Dumb On Planes https://hackaday.com/2026/08/14/this-week-in-security-bugtraq-ai-hacks-and-being-dumb-on-planes/]
+  Edrazine さんと Brossard さんが同じ人かは、確かめていないので、わからないです。
+ 新しい過去の投稿は、lists.securityfocus.com の HyperKitty で公開されているです。
+  2026年12月18日に見たとき、bugtraq@securityfocus.com は過去30日に70の話題がある、と出ていたです。
+  bugtraq@bugtraq.ai という同じ名前のリストもあり、こちらは inactive と出ていたです。
+   出典: [SecurityFocus Mailing Lists https://lists.securityfocus.com/hyperkitty/]
+
+似た概念との違い
+ Full Disclosure は、2002年7月に作られた、もっとあとのリストです。
+  seclists.org の Full Disclosure の説明は、Bugtraq のモデレーションの列を通るより早く載ることがある、と書いているです。
+   出典: [Full Disclosure Mailing List https://seclists.org/fulldisclosure/]
+ Full Disclosure が、Bugtraq の売却への反発から作られた、という話は検索の要約で見たです。
+  一次の出典を取得していないので、わからないです。
+ Full Disclosure も2014年に一度止まって戻ったので、2つのリストは、止まって戻った歴史が似ているです……。
+
+出会った記事
+ [Full Disclosure Mailing List https://seclists.org/fulldisclosure/]
+  Full Disclosure を掘ったときに、比べる相手として出てきたです。
+
+関連
+ [Full Disclosure(メーリングリスト)] [embargo(脆弱性の開示)] [PSIRT]
