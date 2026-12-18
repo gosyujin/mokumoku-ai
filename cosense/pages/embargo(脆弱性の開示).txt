@@ -1,0 +1,49 @@
+定義
+ 脆弱性の協調された開示(CVD)で、関わる人たちが、決めた時まで情報を公開しないでおく約束です。
+  CERT/CC の Vultron の文書は、CVD の案件の参加者どうしの、正式ではない(informal)取り決めと説明しているです。
+  出典: [Vultron Embargo Management https://certcc.github.io/Vultron/topics/process_models/em/]
+ > an embargo is an informal agreement among peer CVD case Participants to refrain from publishing information about a vulnerability
+  出典: [Vultron Embargo Management https://certcc.github.io/Vultron/topics/process_models/em/]
+ 目的は、直す側が修正を用意するあいだ、攻撃する側の得を小さくすることです。
+  出典: [Vultron Embargo Principles https://certcc.github.io/Vultron/topics/process_models/em/principles/]
+
+法的な約束ではないこと
+ Vultron は、CVD の embargo には、NDA のような法的な枠組みは無い、と書いているです。
+  参加者は、いつでも、どんな理由でも、embargo に入ったり抜けたりできるです。
+  1人が抜けても、ほかの参加者どうしの取り決めは残るです。
+  出典: [Vultron Embargo Principles https://certcc.github.io/Vultron/topics/process_models/em/principles/]
+ Linux カーネルの security チームも、正式な組織ではないので NDA は結べない、と書いているです。
+  出典: [Security bugs - The Linux Kernel documentation https://docs.kernel.org/process/security-bugs.html]
+
+長さ
+ Vultron は、数日から数か月の短いものにすべき(SHOULD)、と書いているです。
+  終わる日時を、あいまいでなく決めておく必要があるです。
+  延長を重ねて、公開をいつまでも遅らせる使い方はしない、と書かれているです。
+  関わる人数は、必要な最小にするよう勧めているです……大きい embargo ほど破れやすいためです。
+  出典: [Vultron Embargo Principles https://certcc.github.io/Vultron/topics/process_models/em/principles/]
+ Linux カーネルの security@kernel.org では、リリースの作業が始まってから7日まで、例外で14日までです。
+  修正の公開を遅らせてよい理由は、QA の段取りだけ、と書かれているです。
+  出典: [Security bugs - The Linux Kernel documentation https://docs.kernel.org/process/security-bugs.html]
+ Openwall の distros と linux-distros のメーリングリストでは、最長14日で、7日より短いほうが望ましいとされているです。
+  出典: [distros mailing list https://oss-security.openwall.org/wiki/mailing-lists/distros]
+ FIRST の複数の関係者での調整の手引き(2020年春、1.1版)は、長さを決めず、「reasonable」な期間とだけ書いているです。
+  すでに公開や悪用の証拠があるときは、この前提に当たらないと読めるです。
+  出典: [FIRST Multi-Party Vulnerability Coordination and Disclosure https://www.first.org/global/sigs/vulnerability-coordination/multiparty/guidelines-v1.1]
+
+早く終わるとき
+ Vultron は、脆弱性の情報が公開されたら、embargo はすぐ終わる(SHALL)と書いているです。
+ 攻撃に使われている証拠や、攻撃する側が exploit を持っている証拠があれば、早く終えるべき(SHOULD)とされているです。
+ 直す側の多くが修正を出せる状態になったときも、早く終えてよい(MAY)とされているです。
+  出典: [Vultron Early Termination https://certcc.github.io/Vultron/topics/process_models/em/early_termination/]
+ Vultron の embargo の状態は、None、Proposed、Active、Revise、eXited の5つです。
+  出典: [Vultron Embargo Management https://certcc.github.io/Vultron/topics/process_models/em/]
+
+似た概念との違い
+ Google Project Zero の90日のような、見つけた側が決める公開の期限とは、決め方が違うと思うです。
+  embargo は参加者どうしで合意するもので、期限は片方が告げるもの……と私は読んでいるです。
+  Project Zero の方針の文書は、今回は取得していないので、細かい違いはわからないです。
+ 「embargo」という語が、報道の解禁日の言い方から来たのかどうかは、出典が見つからず、わからないです。
+
+出会った記事
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+  SonicWall の件で、グループは公開前の猶予(embargo)を求めなかった、と書かれていたです。

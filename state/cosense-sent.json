@@ -236,6 +236,7 @@
     "クレデンシャルスタッフィング.txt": "3d2a97049778f7a1bcd9dcb5cf8c587806678acfc0048409a5514b4b6b20036f",
     "Elligator 2.txt": "aab516003c6bc3db7a64269c36ba4d159301d3b9d9b3510e5dcb7965d6b85252",
     "OGNL インジェクション.txt": "c56cb5852ac9d1bcb2e7d06fda04648efb187c4860acaf04a7b38f1730bd8d36",
-    "XXE.txt": "c1f5c5b0082d67ddc71e64d3c98fcc4867499499e3e0866c1580cab95da6d96b"
+    "XXE.txt": "c1f5c5b0082d67ddc71e64d3c98fcc4867499499e3e0866c1580cab95da6d96b",
+    "embargo(脆弱性の開示).txt": "0e349e1bfa71a87558e823e4ec20798825ff9ddadbff1c284178c5dba6abf4c9"
   }
 }
