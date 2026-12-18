@@ -82,6 +82,7 @@ FIPS 140
 FIPS 199
 FOFA
 forward secrecy
+Full Disclosure(メーリングリスト)
 GAC
 GapSVP
 gh-aw

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:07:44.086Z",
+  "updatedAt": "2026-12-18T03:37:27.316Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "published": "2026-12-17T22:02:40.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T03:37:27.316Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ラックサーバーを自宅用に買って初期化したら、いきなり詰んだ話",
+      "url": "https://ascii.jp/elem/000/004/460/4460490/",
+      "published": "2026-12-17T21:35:18.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T03:37:27.316Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "url": "https://gigazine.net/news/20261218-ai-miserable/",
+      "published": "2026-12-17T23:04:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T03:37:27.316Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交省などに体制強化を求める",
+      "url": "https://japan.cnet.com/article/35256569/",
+      "published": "2026-12-17T23:15:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T03:37:27.316Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-16T17:31:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Rex というターミナルが最高だった",
-      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
-      "published": "2026-12-17T12:44:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T13:37:17.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "タイムズカー運営元、行政指導に異論 「そのまま受け入れることは困難」",
-      "url": "https://japan.cnet.com/article/35256520/",
-      "published": "2026-12-17T07:00:11.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T13:37:17.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165589.html",
-      "published": "2026-12-17T06:07:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T13:37:17.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "引っ越しをしたら段ボールの中のMac miniがコンセントだけを残してなくなってしまった話…段ボールに貴重品があることを書いてはいけない時代なのかも",
-      "url": "https://togetter.com/li/2785168",
-      "published": "2026-12-17T10:23:11.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T13:07:16.491Z",
       "offered": true
     }
   ]
