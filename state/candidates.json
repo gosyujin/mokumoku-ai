@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:37:26.324Z",
+  "updatedAt": "2026-12-18T09:07:18.854Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+      "published": "2026-12-18T07:38:26.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T09:07:18.854Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "xkcd ♯3338「ネットの友だち」日本語版（注釈付き）",
+      "url": "https://kdmsnr.com/2026/12/18/index",
+      "published": "2026-12-18T05:48:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T09:07:18.854Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ラクスベトナムと進めるグローバル開発 ― AIで顧客視点とスピードの両立を目指す開発プロセス改善 - RAKUS Developers Blog | ラクス エンジニアブログ",
+      "url": "https://tech-blog.rakus.co.jp/entry/20261218/vietnam",
+      "published": "2026-12-18T06:34:32.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T09:07:18.854Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+      "published": "2026-12-18T08:33:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T09:07:18.854Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中",
       "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
       "published": "2026-12-18T08:08:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T08:37:26.324Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +176,7 @@
       "published": "2026-12-18T03:03:38.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T08:37:26.324Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +186,7 @@
       "published": "2026-12-18T00:34:00.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-18T08:37:26.324Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-17T22:00:42.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "published": "2026-12-17T22:19:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
-      "url": "https://note.com/hideaki_isono/n/n1ac7f7496349",
-      "published": "2026-12-17T03:29:04.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-18T00:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165864.html",
-      "published": "2026-12-17T15:05:09.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "相次いだ5G SA通信障害の原因は「2つのバグと判断ミス」 ドコモが説明",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165682.html",
-      "published": "2026-12-17T08:47:47.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T23:37:15.606Z",
       "offered": true
     }
   ]
