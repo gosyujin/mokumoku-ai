@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:07:18.854Z",
+  "updatedAt": "2026-12-18T09:37:19.939Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出",
+      "url": "https://japan.cnet.com/article/35256565/",
+      "published": "2026-12-17T23:52:38.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T09:37:19.939Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
+      "published": "2026-12-18T08:07:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T09:37:19.939Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "約2200台のMacの認証先を「内製IdP」へ DeNAが挑んだ認証基盤刷新の舞台裏",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html",
+      "published": "2026-12-18T09:02:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T09:37:19.939Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever",
+      "url": "https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever",
+      "published": "2026-12-18T03:52:34.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T09:37:19.939Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -546,46 +586,6 @@
       "published": "2026-12-17T10:56:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsの脆弱性検知、1年前の8.6倍 世界同時障害のリスク高まる - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC205X40Q6A121C2000000/",
-      "published": "2026-12-17T22:10:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T01:30:13.143Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
-      "published": "2026-12-17T23:53:08.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T01:07:21.910Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
-      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "published": "2026-12-17T16:29:41.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
-      "url": "https://gigazine.net/news/20261218-opensky/",
-      "published": "2026-12-17T22:00:42.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T00:37:16.310Z",
       "offered": true
     }
   ]
