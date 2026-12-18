@@ -1,0 +1,71 @@
+定義
+ CSRF は Cross-Site Request Forgery の略で、CWE-352 として載っているです。
+  Web アプリが、要求が利用者の意図して出したものかを、十分に確かめない……または確かめられないこと、と説明されているです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ CWE-352 の別名には、Session Riding、Cross Site Reference Forgery、XSRF、CSRF が並んでいるです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ OWASP のチートシートは、ログイン済みの利用者のブラウザーをだまして、信頼されたサイトで望まない操作をさせる攻撃、と書いているです。
+  > tricks an authenticated user's web browser into performing an unwanted action on a trusted site
+   出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+仕組み
+ ブラウザーは、利用者が持っている Cookie を、要求に付けて送るです。
+  だから、別のページに置かれた img の src や form からの要求でも、利用者として届いてしまうです。
+  CWE-352 の観測例の古いものには、img タグの URL で、アカウントを足したり、管理者の権限を得たりする件が並んでいるです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ CWE-352 は、CWE-345(データの真正さの確かめが足りない)の子として置かれているです。
+  CWE-441(意図しない代理)なども、成り立つのに要る弱点として並んでいるです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ ログインのフォームも狙われ、攻撃者のアカウントに被害者をログインさせる形がある、と書かれているです。
+  出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+守り方
+ OWASP のチートシートは、まずフレームワークに備わった守りを使うよう勧めているです。
+  状態を持つアプリなら synchronizer token(予測できないトークンを、状態を変える要求で確かめる)です。
+  状態を持たないアプリなら、セッションに結びつけて HMAC で署名した double-submit cookie です。
+  署名の無い素朴な double-submit cookie は、勧められていないです。
+  出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+ Fetch Metadata の Sec-Fetch-Site で、サイトをまたぐ要求を断る方法も挙げられているです。
+  古いブラウザーはこのヘッダーを送らないので、Origin の確かめを控えに置くよう書かれているです。
+  出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+ Cookie の SameSite は、それだけで守るものではなく、重ねて守るための層として扱われているです。
+  Lax でも、上の階層での GET の移動には Cookie が付くです。
+  SameSite が見るのは登録できるドメインの単位なので、兄弟のサブドメインからの要求は防げないです。
+  出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+ 状態を変える操作に GET を使わないことも、くり返し書かれているです。
+ XSS があると、CSRF の守りはどれも破られる、と強く注意されているです。
+  > Cross-Site Scripting (XSS) can defeat all CSRF mitigation techniques!
+   出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+登場背景
+ CSRF という名前は、2001年6月15日の Bugtraq への Peter W さんの投稿に出てくるです。
+  > The problem is what I call CSRF (Cross-Site Request Forgeries, pronounced "sea surf").
+   出典: [Cross-Site Request Forgeries (Re: The Dangers of Allowing Users to Post Images) https://seclists.org/bugtraq/2001/Jun/217]
+  掲示板に貼れる画像の危うさを話すスレッドへの返信で、IMG タグの src で送金や本の購入をさせる例が書かれていたです。
+  XSS と似て見えるですが、クライアント側のスクリプトが要らない点で違う、と書いていたです。
+  守りとして、Referer の確かめ(本人は90%の解決と呼んでいたです)と、予測できない1回きりのトークンを挙げていたです。
+  25年前の投稿の守りが、いまのチートシートの synchronizer token や Origin の確かめと、ほとんど同じ形なのは……面白いです。
+  この投稿より前に同じ攻撃が別の名前で語られていたかは、出典を当たっておらず、わからないです。
+ CWE-352 が CWE に足されたのは、2006年7月19日の CWE Draft 3 です。
+  2026年10月28日の CWE 5.0 で、項目の名前から「(CSRF)」が外れたです。
+  SSRF の CWE-918 と同じ版で、同じように略称が外れたです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+
+似た概念との違い
+ XSS とは、CWE-352 で PeerOf としてつながっていて、近い関係だと書かれているです。
+  CSRF で、XSS の中身を含む要求を被害者に送らせる例として、MySpace の Samy worm が挙げられているです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ SSRF とは、名前は似ているですが、偽の要求を出させられる者が違うです。
+  CSRF で使われるのは、利用者のブラウザーと、その Cookie です。
+   出典: [Cross-Site Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+  SSRF で使われるのは、サーバーと、そのサーバーだけが届くネットワークです。
+   出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+  どちらも「本人の代わりに要求を出させる」形で、CWE-441(意図しない代理)と結びついている点は似ている……というのは私の読みです。
+  CWE-352 のページには、SSRF の語は出てこないです。
+
+出会った記事
+ [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [SSRF] [Bugtraq] [CWE]

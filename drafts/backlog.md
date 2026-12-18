@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CSRF(Cross-Site Request Forgery)
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cwe.mitre.org/data/definitions/918.html
-  - メモ: SSRF を掘ったときに、名前が似ているのに違いを書けなかった語です。CWE-352 と OWASP のチートシートで、偽の要求を出させられるのが誰か(ブラウザーかサーバーか)を確かめるです。
 - DNS rebinding
   - 残した日: 2026-12-18
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
@@ -21,6 +17,14 @@
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
   - メモ: SSRF のチートシートで、IMDSv1 を止めて移るよう勧められていたです。AWS の公式の文書で、セッションのトークンと PUT の要求で、なぜ SSRF に強くなるかを確かめるです。
 
+- Fetch Metadata(Sec-Fetch-Site)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+  - メモ: CSRF を掘ったときに、サイトをまたぐ要求を断る守りとして出てきたです。W3C の Fetch Metadata Request Headers の仕様で、Sec-Fetch-Site の値(same-origin / same-site / cross-site / none)と、古いブラウザーでの扱いを確かめるです。
+- Confused Deputy
+  - 残した日: 2026-12-18
+  - 出会った記事: https://seclists.org/bugtraq/2001/Jun/217
+  - メモ: CSRF を掘ったときに、検索の要約で、Black Hat USA 2009 の Hamiel さんたちの論文が CSRF と結びつけていると見たです(PDF は文字が取り出せなかったです)。Norm Hardy さんの1988年の論文が元と言われているので、一次の出典を探すです。CWE-441(意図しない代理)との関係も見るです。
 - CVD(Coordinated Vulnerability Disclosure)
   - 残した日: 2026-12-18
   - 出会った記事: https://lists.securityfocus.com/hyperkitty/list/bugtraq@securityfocus.com/thread/STBPSGRXZV5ZUKRKVGKHNK7FPR3J6NCF/
