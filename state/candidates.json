@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:07:21.910Z",
+  "updatedAt": "2026-12-18T01:30:13.143Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,56 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人情報保護委員会からの行政指導に関する当社の見解について｜パーク２４株式会社",
+      "url": "https://www.park24.co.jp/news/2026/12/20261217-1.html",
+      "published": "2026-12-17T22:32:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T01:30:13.143Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "published": "2026-12-17T21:25:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T01:30:13.143Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "10年前の「iPhone 7」が女子中高生に人気のワケ “エモい”写りの正体と「完璧すぎない写真」を求める流れ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+      "published": "2026-12-17T23:15:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T01:30:13.143Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "政府 データセンターの円滑な整備に向け行動計画を公表 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93318",
+      "published": "2026-12-17T10:56:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T01:30:13.143Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windowsの脆弱性検知、1年前の8.6倍 世界同時障害のリスク高まる - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC205X40Q6A121C2000000/",
+      "published": "2026-12-17T22:10:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T01:30:13.143Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -536,56 +586,6 @@
       "published": "2026-12-17T02:58:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-17T11:07:23.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
-      "published": "2026-12-17T05:18:28.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T10:37:17.076Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-      "published": "2026-12-16T23:39:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T10:37:17.076Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SEOは死んだ",
-      "url": "https://anond.hatelabo.jp/20261216194815",
-      "published": "2026-12-16T11:06:09.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-17T10:07:17.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソニー銀行に不正アクセス、顧客121人の口座番号や氏名、住所が漏えい",
-      "url": "https://japan.cnet.com/article/35256545/",
-      "published": "2026-12-17T09:32:32.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-17T10:07:17.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も",
-      "url": "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/",
-      "published": "2026-12-17T03:14:38.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T09:37:10.210Z",
       "offered": true
     }
   ]

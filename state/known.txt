@@ -70,6 +70,7 @@ EJBCA
 eKYC
 Elicitation
 Elligator 2
+embargo(脆弱性の開示)
 ENS(Esquema Nacional de Seguridad)
 environment (GitHub Actions)
 ESC1
