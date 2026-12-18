@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:07:22.698Z",
+  "updatedAt": "2026-12-18T08:37:26.324Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "published": "2026-12-18T08:08:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T08:37:26.324Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本は日常の延長、欧米は「区切り」 約1分でAI故人を生成できる「RightBack.ai」で日本語版だけに見られる“ある傾向”とは？",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news071.html",
+      "published": "2026-12-18T03:03:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T08:37:26.324Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS WAF now detects Agentic Offensive Framework infrastructure - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+      "published": "2026-12-18T00:34:00.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T08:37:26.324Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-17T08:47:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
-      "url": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
-      "published": "2026-12-17T09:14:28.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
-      "url": "https://note.com/sbskgng/n/ne58067c9181f",
-      "published": "2026-12-16T04:00:27.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T23:07:32.391Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
-      "published": "2026-12-17T08:19:20.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-17T22:37:17.477Z",
       "offered": true
     }
   ]
