@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:37:27.316Z",
+  "updatedAt": "2026-12-18T04:07:20.545Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "[法林岳之・石川温・石野純也・佐藤文彦のスマホ会議（仮）] 不祥事が続くドコモと課題の残る楽天モバイルの今後はどうなる",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
+      "published": "2026-12-17T15:33:31.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T04:07:20.545Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
       "published": "2026-12-17T22:02:40.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +146,7 @@
       "published": "2026-12-17T21:35:18.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +156,7 @@
       "published": "2026-12-17T23:04:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +166,7 @@
       "published": "2026-12-17T23:15:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "title": "コードレビューSkillsを作った話 - freee Developers Hub",
       "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
       "published": "2026-12-17T01:35:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11とWindows Serverの次期バージョンは「BIOS」をサポートせず 今後は「UEFI」での起動が必須に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news100.html",
-      "published": "2026-12-16T17:31:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T14:07:18.050Z",
       "offered": true
