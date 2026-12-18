@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:37:26.789Z",
+  "updatedAt": "2026-12-18T11:07:22.879Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと AI音声「Kata」は“割と使える”が、設定のハードルは高い",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
+      "published": "2026-12-18T07:56:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T11:07:22.879Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "東大、Linuxのプログラム読み込みを最大11倍に高速化 WindowsやmacOSの技術を導入",
+      "url": "https://xenospectrum.com/linux-program-loading-11x-glibc/",
+      "published": "2026-12-17T13:58:44.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T11:07:22.879Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を",
       "url": "https://ascii.jp/elem/000/004/462/4462158/",
       "published": "2026-12-18T07:42:34.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-18T10:37:26.789Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +156,7 @@
       "published": "2026-12-17T23:59:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T10:37:26.789Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
       "published": "2026-12-18T00:50:37.000Z",
       "bookmarks": 16,
-      "foundAt": "2026-12-18T02:07:16.308Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Announcing TypeScript 7.1 - TypeScript",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-      "published": "2026-12-17T22:17:48.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T02:07:16.308Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gmail、他社アドレスでの送信機能を存続へ 廃止を撤回 POP取り込みは1月終了",
-      "url": "https://japan.cnet.com/article/35256549/",
-      "published": "2026-12-17T10:44:09.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-18T02:07:16.308Z",
       "offered": true
     }
