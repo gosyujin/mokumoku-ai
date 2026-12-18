@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:37:34.546Z",
+  "updatedAt": "2026-12-18T07:07:20.224Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+      "published": "2026-12-18T05:51:27.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-18T07:07:20.224Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "2026年のローカルLLMまとめ - きしだのHatena",
       "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
       "published": "2026-12-17T19:44:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T06:37:34.546Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +146,7 @@
       "published": "2026-12-18T00:23:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T06:37:34.546Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://japan.cnet.com/article/35256502/",
       "published": "2026-12-17T03:44:26.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
-      "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
-      "published": "2026-12-17T12:00:56.000Z",
-      "bookmarks": 19,
       "foundAt": "2026-12-17T22:07:46.747Z",
       "offered": true
     }
