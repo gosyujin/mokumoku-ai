@@ -185,6 +185,7 @@ SPDX
 Spotless
 Squid
 SRP
+SSRF
 SSTI
 SSVC
 stateful hash-based signatures

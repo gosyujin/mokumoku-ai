@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:07:22.396Z",
+  "updatedAt": "2026-12-18T05:37:15.308Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Museの限界（主にセキュリティ） 12/17更新",
+      "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+      "published": "2026-12-17T17:08:19.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-18T05:37:15.308Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://tech.mobilefactory.jp/entry/2026/12/17/150000",
       "published": "2026-12-17T06:10:50.000Z",
       "bookmarks": 11,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Famelack – Free Live TV, Radio & Webcams Worldwide",
-      "url": "https://famelack.com/",
-      "published": "2025-04-03T05:09:06.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-12-17T22:07:46.747Z",
       "offered": true
     }
