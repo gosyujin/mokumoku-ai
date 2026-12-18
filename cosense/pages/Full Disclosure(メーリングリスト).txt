@@ -1,0 +1,56 @@
+定義
+ Full Disclosure は、脆弱性と攻撃の手法を詳しく話し合うための、公開のメーリングリストです。
+  > The Full Disclosure mailing list is a public forum for detailed discussion of vulnerabilities and exploitation techniques
+   出典: [fulldisclosure Info Page https://nmap.org/mailman/listinfo/fulldisclosure]
+ 道具や論文、ニュース、催しの話も扱う、と書かれているです。
+ 研究者が、自分で見つけたバグをどう開示するかを、自分で決める権利を支える、と書いているです。
+  出典: [fulldisclosure Info Page https://nmap.org/mailman/listinfo/fulldisclosure]
+ ベンダーの法的な脅しや検閲の試みは許さない、とはっきり書いてあるです。
+  出典: [fulldisclosure Info Page https://nmap.org/mailman/listinfo/fulldisclosure]
+
+運営
+ いまの運営者は、Nmap を作った Fyodor さんです。
+  出典: [fulldisclosure Info Page https://nmap.org/mailman/listinfo/fulldisclosure]
+ モデレーションは、ボランティアのチームが軽く行っている、と書かれているです。
+  脆弱性の開示では時間が大事なので、モデレーションの遅れは短くするようにしている、と書かれているです。
+  投稿の中身は、ふつうは確かめていない、とも書かれているです。
+   出典: [fulldisclosure Info Page https://nmap.org/mailman/listinfo/fulldisclosure]
+ 投稿するには、先にリストに入る必要があるです。
+ 過去の投稿は seclists.org で公開されていて、読むのに登録は要らないです。
+  出典: [Full Disclosure Mailing List https://seclists.org/fulldisclosure/]
+
+登場背景
+ リストは、2002年7月に John Cartwright さんと Len Rose さんが作ったです。
+  出典: [Full Disclosure Mailing List: A Fresh Start http://insecure.org/news/fulldisclosure/]
+ seclists.org の説明は、Bugtraq のモデレーションの列を通るより、何時間か何日か早く載ることがある、と書いているです。
+  出典: [Full Disclosure Mailing List https://seclists.org/fulldisclosure/]
+  同じ説明は、ゆるい雰囲気と、業界のうわさ話もある、と自分のことを書いているです。
+ 名前の Full Disclosure は、脆弱性の詳細をすべて公開するという考え方の名前と同じです。
+  このリストが、その考え方から名前を取ったと書いた一次の出典は、まだ見つけていないので、わからないです。
+
+一度閉じて、作り直された
+ 2014年3月19日に、Cartwright さんが「Administrivia: The End」という投稿で、リストを無期限に止めたです。
+  コミュニティの中の1人から、過去の投稿をたくさん消すよう求められたことが、最後のきっかけだった、と書いているです。
+   出典: [Administrivia: The End https://seclists.org/fulldisclosure/2014/Mar/332]
+ 2014年3月25日に、Fyodor さんが、Cartwright さんの了承を得て、新しいリストとして始め直したです。
+  Cartwright さんの時代の投稿は91,500件を超えていた、と書かれているです。
+  前の購読者の一覧は引き継がず、入り直す必要があったです。
+   出典: [Full Disclosure Mailing List: A Fresh Start http://insecure.org/news/fulldisclosure/]
+ 消すように求められて閉じたリストが、消さない方針の人の手で戻った……その流れが面白いです。
+
+似た概念との違い
+ Bugtraq は、1993年11月から投稿が残る、もっと古い総合的なリストです。
+  seclists.org の Bugtraq の投稿は、2021年1月の4件で止まっているです。
+   出典: [Bugtraq Mailing List https://seclists.org/bugtraq/]
+  Bugtraq が正式に終わったかどうかは、そのページには書かれておらず、わからないです。
+ embargo は、公開しないでおく取り決めです。
+  Full Disclosure は、その取り決めの外で、研究者が自分で開示を決める場所として説明されているです。
+
+出会った記事
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+  0day Rubbish が advisory を投稿した場所として出てきたです。
+ XXE を掘ったときにも、2002年10月29日の Steuck さんの告知が、このリストの投稿だったです。
+  出典: [Full Disclosure の2002年10月の投稿 https://seclists.org/fulldisclosure/2002/Oct/369]
+
+関連
+ [embargo(脆弱性の開示)] [PSIRT] [XXE]

@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Full Disclosure(メーリングリスト)
-  - 残した日: 2026-12-18
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
-  - メモ: 0day Rubbish が advisory を投稿した場所です。seclists.org の説明で、いつから、誰が運営しているかを確かめるです。
 - SSTI(サーバーサイドテンプレートインジェクション)
   - 残した日: 2026-12-18
   - 出会った記事: https://cwe.mitre.org/data/definitions/917.html
@@ -27,10 +23,10 @@
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
   - メモ: XXE を掘ったときに、外部実体が無くても起こる XML の DoS として出てきたです。CWE-776 と、名前の出どころを確かめるです。
 
-- CNA(CVE Numbering Authority)
+- Bugtraq
   - 残した日: 2026-12-18
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
-  - メモ: 0day Rubbish の記事で、「ベンダーの CNA が4件、MITRE の割り当てが11件」として出てきたです。PSIRT を掘ったときに、同じ会社の中で PSIRT と CNA がどう重なるかが分からなかったです。cve.org の CNA の説明と規則で確かめるです。
+  - 出会った記事: https://seclists.org/fulldisclosure/
+  - メモ: Full Disclosure を掘ったときに、比べる相手として出てきたです。seclists.org の投稿は2021年1月で止まっているです。終わった告知の投稿と、SecurityFocus との関係を確かめるです。
 
 - Project Zero の開示の期限(90日)
   - 残した日: 2026-12-18
