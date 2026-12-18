@@ -8,6 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- clickjacking(DOM を使った拡張機能の clickjacking)
+  - 残した日: 2026-12-19
+  - 出会った記事: https://www.terra.security/blog/1leak-1password-autofill-leak
+  - メモ: 1Password の自動入力の漏えいで、入力欄とメニューを隠す方法の元として出てきたです。昔からの clickjacking(OWASP、X-Frame-Options や CSP の frame-ancestors)と、Marek Tóth さんの DEF CON 33 の研究の違いを確かめるです。
+- closed shadow root(Shadow DOM)
+  - 残した日: 2026-12-19
+  - 出会った記事: https://www.terra.security/blog/1leak-1password-autofill-leak
+  - メモ: 1Password の拡張がメニューを描く場所として出てきたです。DOM Standard と MDN の attachShadow の mode で、open と closed の違いを確かめるです。
 - IMDSv2
   - 残した日: 2026-12-18
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
