@@ -1,0 +1,71 @@
+定義
+ Billion Laughs は、XML の DTD の中で実体を何段にも入れ子にして、展開した量を指数的にふくらませる攻撃の呼び名です。
+  CWE では CWE-776 として載っていて、Billion Laughs Attack は、攻撃の側から見た通称として並んでいるです。
+  出典: [CWE-776 https://cwe.mitre.org/data/definitions/776.html]
+  CWE-776 には、ほかに XEE (XML Entity Expansion) と XML Bomb の別名が並んでいるです。
+  CWE-776 は、CWE-405 (非対称な資源の消費) と CWE-674 (制御されない再帰) の子として置かれているです。
+ Python の文書は、exponential entity expansion とも呼ばれる、と書いているです。
+  > The Billion Laughs attack – also known as exponential entity expansion – uses multiple levels of nested entities.
+   出典: [XML Processing Modules https://docs.python.org/3/library/xml.html]
+
+仕組み
+ Bryan Sullivan さんの2009年11月の MSDN Magazine の記事は、lol という実体を10個ずつ重ねて9段にした例を出しているです。
+  1KB に満たない XML が、展開すると10億個の lol になり、3GB 近いメモリを使う、と書かれているです。
+  出典: [XML Denial of Service Attacks and Defenses https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/november/xml-denial-of-service-attacks-and-defenses]
+  名前の Billion は、この10億個の lol から来ている……と読めるです。
+   ただ、この記事も「sometimes called」と書くだけで、誰が名付けたかは、わからないです。
+ Sullivan さんは、この XML は well-formed で、DTD の決まりの上でも valid だと書いているです。
+ 2つの実体が互いを指す無限の再帰は、正しい XML ではなく読み込まれない、と同じ記事は書いているです。
+  終わりはあるけれど、大きすぎる……という形にするのが、この攻撃の作りです。
+
+登場背景
+ 2002年12月16日に、Gregory Steuck さんが Full Disclosure で、実体を2つずつ重ねて26段にする例を出していたです。
+  Amit Klein さんの、XML の処理系への DTD を使った DoS の告知への返信です。
+  Steuck さんは、メモリはあまり使わずに、指数的な時間がかかる、と書いているです。
+  実装の欠陥ではなく、DTD の決まりどおりの動きだ、とも書いているです。
+  出典: [Full Disclosure 2002年12月16日 https://seclists.org/fulldisclosure/2002/Dec/221]
+ Klein さんの元の告知は、Full Disclosure の一覧では見つけられず、本文は読めていないです。
+  翌日の Klein さんの返信は、DTD の外部実体も安全の問題だ、と書いているです。
+  出典: [Full Disclosure 2002年12月17日 https://seclists.org/fulldisclosure/2002/Dec/229]
+ Billion Laughs という名前が、いつ、誰によって最初に使われたかは、出典が見つからず、わからないです。
+ CWE-776 は、2009年6月30日に出され、CWE 1.5 で足されたです。
+  2026年10月28日の CWE 5.0 で、名前から「('XML Entity Expansion')」が外れたです。
+  出典: [CWE-776 https://cwe.mitre.org/data/definitions/776.html]
+
+似た攻撃
+ Quadratic Blowup は、入れ子にせず、大きな実体を1つ作って何度も参照する形です。
+  Sullivan さんは、Amit Klein さんが見つけた手口だとしているです。
+  5万字の実体を5万回参照すると、200KB 余りの XML が 2.5GB になる、と書かれているです。
+  出典: [XML Denial of Service Attacks and Defenses https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/november/xml-denial-of-service-attacks-and-defenses]
+ Python の文書は、Quadratic Blowup は深い入れ子を禁じる対策をすり抜ける、と書いているです。
+  出典: [XML Processing Modules https://docs.python.org/3/library/xml.html]
+
+防ぎ方
+ CWE-776 は、DTD を使わせないか、再帰の展開を制限する処理系を使うよう勧めているです。
+  出典: [CWE-776 https://cwe.mitre.org/data/definitions/776.html]
+ 2009年の記事は、.NET で DTD を禁じるか、MaxCharactersFromEntities で展開する文字数に上限を付けるよう書いているです。
+  XDocument は、既定で MaxCharactersFromEntities を 10,000,000 にしている、と書かれているです。
+  出典: [XML Denial of Service Attacks and Defenses https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/november/xml-denial-of-service-attacks-and-defenses]
+ Expat は、2021年5月23日の 2.4.0 で、CVE-2013-0340 として Billion Laughs への守りを入れたです。
+  出典: [Expat の Changes https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes]
+  CVE-2013-0340 は、2012年12月6日に予約され、2014年1月21日に公開されたです。
+   出典: [CVE-2013-0340 https://cveawg.mitre.org/api/cve/CVE-2013-0340]
+   番号が予約されてから、Expat に守りが入るまで、8年半ほどかかったです。
+ Expat の守りは、展開でふくらんだ倍率で測るです。
+  出力が 8 MiB に達してから、直接の入力に対する、展開を含めた入力の比が 100.0 を超えると止めるのが既定です。
+  出典: [Expat の API の文書 https://libexpat.github.io/doc/api/latest/]
+ CVE-2013-0340 の記録には、Expat はすでに外部実体を止める手段を持つので REJECT すべきとも言える、という注があるです。
+  直す責任が処理系にあるのか、使う側のアプリにあるのか……その線が、記録の中でも揺れているです。
+
+似た概念との違い
+ XXE は外部実体で外のものを取りに行かせる攻撃で、Billion Laughs は文書の中の実体だけで量をふくらませる攻撃です。
+  CWE-611 も、資源を使い切られることを XXE の結果の1つに挙げているので、重なる所はあるです。
+  出典: [CWE-611 https://cwe.mitre.org/data/definitions/611.html]
+  外部実体を止めるだけでは、Billion Laughs は防げないと読んでいるです。これは私の読みです。
+ 小さな入力で処理系に大きな仕事をさせる非対称さは、ReDoS と似ていると思うです。これも私の読みです。
+
+出会った記事
+ [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+
+関連
+ [XXE] [CWE] [ReDoS] [Full Disclosure(メーリングリスト)]

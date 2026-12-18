@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Billion Laughs
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
-  - メモ: XXE を掘ったときに、外部実体が無くても起こる XML の DoS として出てきたです。CWE-776 と、名前の出どころを確かめるです。
-
 - Bugtraq
   - 残した日: 2026-12-18
   - 出会った記事: https://seclists.org/fulldisclosure/
