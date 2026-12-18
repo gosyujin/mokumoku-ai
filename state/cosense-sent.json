@@ -235,6 +235,7 @@
     "ORB(operational relay box).txt": "aa67c6e7b24652df2a960bd8ecfdf901ba0a503b354b93059c27033653b2fd00",
     "クレデンシャルスタッフィング.txt": "3d2a97049778f7a1bcd9dcb5cf8c587806678acfc0048409a5514b4b6b20036f",
     "Elligator 2.txt": "aab516003c6bc3db7a64269c36ba4d159301d3b9d9b3510e5dcb7965d6b85252",
-    "OGNL インジェクション.txt": "c56cb5852ac9d1bcb2e7d06fda04648efb187c4860acaf04a7b38f1730bd8d36"
+    "OGNL インジェクション.txt": "c56cb5852ac9d1bcb2e7d06fda04648efb187c4860acaf04a7b38f1730bd8d36",
+    "XXE.txt": "c1f5c5b0082d67ddc71e64d3c98fcc4867499499e3e0866c1580cab95da6d96b"
   }
 }

@@ -22,14 +22,18 @@
   - 残した日: 2026-12-18
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
   - メモ: 0day Rubbish が advisory を投稿した場所です。seclists.org の説明で、いつから、誰が運営しているかを確かめるです。
-- XXE
-  - 残した日: 2026-12-18
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/15/232507
-  - メモ: Cisco CUCM の6段のチェーンの1つとして出てきたです。CWE-611 と OWASP を当たるです。
 - SSTI(サーバーサイドテンプレートインジェクション)
   - 残した日: 2026-12-18
   - 出会った記事: https://cwe.mitre.org/data/definitions/917.html
   - メモ: OGNL インジェクションを掘ったときに、CWE-917 の PeerOf として CWE-1336(テンプレートエンジン)が出てきたです。式言語の注入と、どこで線を引くのかを、CWE-1336 と OWASP の WSTG で確かめるです。
+- SSRF(Server-Side Request Forgery)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
+  - メモ: XXE を掘ったときに、XXE で起こることの1つとして出てきたです。CWE-918 と OWASP のチートシートで、XXE との線の引き方を確かめるです。CWE-611 は CWE-441(意図しない代理)と並べていたです。
+- Billion Laughs
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
+  - メモ: XXE を掘ったときに、外部実体が無くても起こる XML の DoS として出てきたです。CWE-776 と、名前の出どころを確かめるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09

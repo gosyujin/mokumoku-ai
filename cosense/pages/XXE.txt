@@ -1,0 +1,72 @@
+定義
+ XXE は、XML eXternal Entities の頭文字で、CWE-611 の別名として載っているです。
+  CWE-611 の名前は「Improper Restriction of XML External Entity Reference」です。
+  出典: [CWE-611 https://cwe.mitre.org/data/definitions/611.html]
+ OWASP は、XML の処理系が、信頼できない入力の中の外部実体を解決してしまうこと、と説明しているです。
+  > XML External Entity (XXE) injection occurs when an XML processor resolves an external entity from untrusted input.
+   出典: [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+ CWE の分類では、CWE-610 (別の領域の資源への、外から操れる参照) の子で、CWE-441 (意図しない代理) と並べられているです。
+  出典: [CWE-611 https://cwe.mitre.org/data/definitions/611.html]
+
+仕組み
+ 外部実体は、XML の仕様そのものにある機能です。
+  XML 1.0 は、内部ではない実体を外部実体と呼び、SYSTEM のあとの文字列を URI の参照に直してたどる、と書いているです。
+  > If the entity is not internal, it is an external entity, declared as follows:
+   出典: [Extensible Markup Language (XML) 1.0 (Fifth Edition) https://www.w3.org/TR/xml/]
+ つまり、文書の中の DTD で URI を指すと、処理系がその中身を取りに行って、文書に差し込むです。
+  その URI に file:// を書けば、サーバーの手元のファイルを読ませられるです。
+  アプリがその結果を返すと、ファイルの中身が攻撃者に見えるです。
+  出典: [CWE-611 https://cwe.mitre.org/data/definitions/611.html]
+
+起こること
+ CWE-611 は、起こることを3つの面で書いているです。
+  機密性: file:// の URI で、手元のファイルを読まれるです。
+  完全性: サーバーから外へ HTTP の要求を出させて、ファイアウォールを越えたり、ポートの走査の出どころを隠したりされるです。
+  可用性: 大きなファイル、終わらない装置、再帰する実体の参照で、CPU やメモリを使い切られるです。
+  出典: [CWE-611 https://cwe.mitre.org/data/definitions/611.html]
+ OWASP のチートシートも、手元のファイルの漏えい、SSRF、資源の枯渇を挙げているです。
+  ただし、XXE を防いでも、XML による DoS のすべてが防げるわけではない、と書いているです。
+  出典: [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+
+登場背景
+ 1999年2月の RFC 2518 (WebDAV) は、17.7節で、外部実体は信頼できないものとして扱うべき、と書いていたです。
+  > External XML entities have no inherent trustworthiness
+   出典: [RFC 2518 https://www.rfc-editor.org/rfc/rfc2518.html]
+ XXE という名前は、2002年10月29日に Gregory Steuck さんが出した「XXE (Xml eXternal Entity) attack」という告知に出てくるです。
+  SOAP や XML-RPC の実装のいくつかが、ファイルを開かされたり、TCP の接続を張らされたりする、と書いているです。
+  /dev/random のような特別なファイルを開かせる DoS や、ファイアウォールの内側の走査も挙げているです。
+  直し方は、信頼できない入力では、外部の一般実体をすべて禁じること、と書いているです。
+  出典: [Full Disclosure の投稿 https://seclists.org/fulldisclosure/2002/Oct/369]
+ Steuck さん自身は、危うさに気づいた最初の人だとは言えない、と書き、RFC 2518 の17.7節を挙げているです。
+  出典: [Full Disclosure の投稿 https://seclists.org/fulldisclosure/2002/Oct/369]
+  翌日の返信で、Miles Sabin さんは、xml-dev では2年ほど前から話題になっていた、と書いているです。
+  出典: [Bugtraq の返信 https://seclists.org/bugtraq/2002/Oct/424]
+ 名前が付いたのは2002年でも、危うさは仕様の側では1999年には書かれていた……という順です。
+
+防ぎ方
+ OWASP は、できるなら DTD をまるごと無効にするのが、いちばん確かだと書いているです。
+  DTD が要るときは、外部実体と外部の DTD の読み込みを止め、実体の展開に上限を設けるです。
+  出典: [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+ Java では、disallow-doctype-decl という feature を true にするのが要だと書かれているです。
+  守りの設定が効かなかったときは、例外を握りつぶして処理を続けず、止めるように書かれているです。
+ .NET の XmlDocument などは、4.5.2 より前は危なく、4.5.2 からは既定で守られる、と書かれているです。
+ libxml2 は 2.9 から、既定で XXE を無効にしている、と書かれているです。
+  PHP でも、libxml 2.9.0 以降なら、既定で実体の置き換えはしないです。
+  出典: [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+ 処理系の既定が、年を追って「外部実体を読まない」側に寄ってきたと読めるです。
+  逆に、古い処理系や、わざと設定を緩めた所に、穴が残りやすいと思うです (私の読みです)。
+
+似た概念との違い
+ OGNL インジェクションは、入力を式として評価させて、コードの実行につなげるものです。
+  XXE は、コードを動かすのではなく、仕様にある「取りに行く」機能を使わせる点が違うと思うです (私の読みです)。
+ XML の実体の展開で処理系を止める攻撃 (Billion Laughs と呼ばれるもの) は、外部実体が無くても起こるです。
+  OWASP が、XXE を防いでも DoS のすべては防げない、と書いているのは、このためだと読めるです。
+  Billion Laughs そのものは、まだ一次の出典で確かめていないです。
+ SSRF との線の引き方は、XXE が SSRF の入口の1つになる……くらいにしか、まだ分からないです。
+
+出会った記事
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+  2026年12月18日に読んだ記事で、Cisco Unified Communications Manager の6段のチェーンの1つとして出てきたです。
+
+関連
+ [CWE] [OGNL インジェクション]
