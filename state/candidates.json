@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:37:24.254Z",
+  "updatedAt": "2026-12-18T13:07:21.564Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,7 +126,7 @@
       "published": "2026-12-18T09:19:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +136,7 @@
       "published": "2026-12-18T11:33:36.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +146,7 @@
       "published": "2026-12-18T08:05:40.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +156,7 @@
       "published": "2026-12-18T09:43:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -166,7 +166,7 @@
       "published": "2026-12-18T04:44:45.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -176,7 +176,7 @@
       "published": "2026-12-18T02:11:49.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -186,7 +186,7 @@
       "published": "2026-12-18T07:54:32.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
