@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:07:20.224Z",
+  "updatedAt": "2026-12-18T07:37:18.808Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,46 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+      "published": "2026-12-18T05:48:25.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-18T07:37:18.808Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI Agent Platform Novaの紹介",
+      "url": "https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15",
+      "published": "2026-12-18T01:03:51.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T07:37:18.808Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントを全社で活用するために- Amazon Bedrock AgentCore による共通基盤の整備 - LayerX エンジニアブログ",
+      "url": "https://tech.layerx.co.jp/entry/agentcore-mcp-platform",
+      "published": "2026-12-17T06:46:15.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T07:37:18.808Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/",
+      "published": "2026-12-18T00:43:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T07:37:18.808Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -545,46 +585,6 @@
       "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
       "published": "2026-12-17T09:31:31.000Z",
       "bookmarks": 13,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Google Chrome」に搭載されている「Gemini」のスキル機能に3つの新機能／スキルへの参照ファイル追加やチャットでのスキル作成、スキル自動適用が可能に",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165713.html",
-      "published": "2026-12-17T10:34:52.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "published": "2026-12-17T06:46:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
-      "published": "2026-12-17T10:28:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開",
-      "url": "https://japan.cnet.com/article/35256502/",
-      "published": "2026-12-17T03:44:26.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-17T22:07:46.747Z",
       "offered": true
     }
