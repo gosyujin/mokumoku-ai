@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:37:16.310Z",
+  "updatedAt": "2026-12-18T01:07:21.910Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "published": "2026-12-17T23:53:08.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T01:07:21.910Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
       "published": "2026-12-17T16:29:41.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +146,7 @@
       "published": "2026-12-17T22:00:42.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +156,7 @@
       "published": "2026-12-17T22:19:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T00:37:16.310Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/",
       "published": "2026-12-17T03:14:38.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-17T09:37:10.210Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
-      "url": "https://gigazine.net/news/20261217-comfy-tatami/",
-      "published": "2026-12-17T04:07:48.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-17T09:37:10.210Z",
       "offered": true
     }
