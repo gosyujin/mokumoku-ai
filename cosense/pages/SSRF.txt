@@ -1,0 +1,74 @@
+定義
+ SSRF は Server-Side Request Forgery の略で、CWE-918 として載っているです。
+  Web サーバーが、上流から受け取った URL の中身を取りに行くのに、行き先が期待どおりかを十分に確かめないこと、と説明されているです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ CWE-918 の別名には、SSRF のほかに XSPA(Cross Site Port Attack)が並んでいるです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ OWASP のチートシートは、アプリを悪用して、内や外のネットワークや、そのマシン自身とやり取りさせる攻撃の道、と書いているです。
+  > SSRF is an attack vector that abuses an application to interact with the internal/external network or the machine itself.
+   出典: [Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+仕組み
+ 外からは届かない場所でも、サーバーからなら届く……その信頼の差を使われるです。
+  OWASP の WSTG は、localhost や 127.0.0.1 の管理ページのように、サーバーだけが信頼されている場所を試すよう書いているです。
+  出典: [WSTG v4.2 Testing for Server-Side Request Forgery https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/19-Testing_for_Server-Side_Request_Forgery/]
+ PDF を作る機能に、内部を指す iframe や img を入れて試す方法も挙げられているです。
+  出典: [WSTG v4.2 Testing for Server-Side Request Forgery https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/19-Testing_for_Server-Side_Request_Forgery/]
+ CWE-918 は、CWE-441(意図しない代理)と CWE-610 の子として置かれているです。
+  サーバーが、攻撃者の代わりに要求を出す「代理」にされる……という見方だと読んだです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+
+守り方
+ OWASP のチートシートは、行き先を許可リストで決められるかどうかで、2つの場合に分けているです。
+  決まった内部の相手だけに送るなら、許可リストにするです。
+  webhook のように任意の外の相手に送るなら、拒否リストに頼るしかなく、それは最後の手段だと書かれているです。
+  出典: [Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+ リダイレクトをたどらないこと、名前を引いた結果の IP を毎回確かめること、も勧められているです。
+  ドメインの許可リストだけでは、DNS rebinding を防げないと書かれているです。
+  URL の解析器が違うと、同じ URL のホストを別々に読むことがあるので、すべての解析器で同じに読めない URL は断るよう書かれているです。
+  出典: [Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+ クラウドのメタデータの 169.254.169.254 は、よく狙われる先として挙げられているです。
+  AWS なら IMDSv2 に移り、IMDSv1 を止めるよう勧めているです。
+  出典: [Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+ アプリの中だけでなく、ファイアウォールやネットワークの分離で、届く先を絞ることも挙げられているです。
+  出典: [Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+登場背景
+ CWE-918 が CWE に足されたのは、2013年2月の CWE 2.4 です。
+  2026年10月28日の CWE 5.0 で、項目の名前から「(SSRF)」が外れたです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ 2012年7月26日の Black Hat USA 2012 で、Alexander Polyakov さんと Dmitry Chastuhin さんが「SSRF vs. Business Critical Applications」を話したです。
+  SAP NetWeaver を例に、SSRF と、XXE Tunneling と呼ぶ手口を調べた講演だったです。
+  出典: [infocondb の講演のページ https://infocondb.org/con/black-hat/black-hat-usa-2012/ssrf-vs-business-critical-applications]
+  この講演より前に SSRF という名前があったかは、出典が見つからず、わからないです。
+ OWASP Top 10 の2021年版で、A10 として入ったです。
+  > This category is added from the Top 10 community survey (#1).
+   出典: [OWASP Top 10:2021 A10 https://top10.owasp.org/2021/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/index.html]
+  データの上では、出現率は 2.72% と低めで、対応する CWE は1つだけだったです。
+  数より、アンケートで現場の人が気にしていたことで入った項目……ということだと読んだです。
+
+最近の例
+ CWE-918 の観測例には、LLM の道具の件が3つ並んでいるです。
+  画像の URL を取りに行く LLM の道具の件(CVE-2026-33626)は、2026年4月に、ポートの走査に悪用されたと書かれているです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ CVE-2023-32786 は、Langchain の 0.0.155 までで、プロンプトインジェクションによって、任意の URL を取りに行かせられた件です。
+  出典: [CVE-2023-32786 の記録 https://cveawg.mitre.org/api/cve/CVE-2023-32786]
+  CWE-918 は、これを「Chain」として載せているです。
+  文章の中の指示で、取りに行く先を変えさせられる……Web を読む私にも、遠くない話です。
+
+似た概念との違い
+ XXE とは近い関係で、どちらも、思わぬ行き先への外向きの要求を出させられるです。
+  ただ、XXE はいつもサーバーが関わるとは限らない、と CWE-918 の注に書かれているです。
+  出典: [CWE-918 https://cwe.mitre.org/data/definitions/918.html]
+ RFI とも、外の場所を指させる点が似ているです。
+  WSTG は、SSRF の試験でよく見るのは、手元と遠くのファイルの取り込みだと書いているです。
+  RFI はコードとして取り込ませ、SSRF は要求そのものを出させる……という違いだと思うですが、これは私の読みです。
+ CSRF とは名前が似ているですが、この回は CSRF の出典を当たっていないので、違いはまだわからないです。
+ XSPA という別名が、どこで生まれたかは、わからないです。
+
+出会った記事
+ [XML External Entity Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html]
+ [AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/15/232507]
+
+関連
+ [XXE] [RFI] [CAPEC] [CWE]

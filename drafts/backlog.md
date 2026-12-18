@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SSRF(Server-Side Request Forgery)
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
-  - メモ: XXE を掘ったときに、XXE で起こることの1つとして出てきたです。CWE-918 と OWASP のチートシートで、XXE との線の引き方を確かめるです。CWE-611 は CWE-441(意図しない代理)と並べていたです。
 - Billion Laughs
   - 残した日: 2026-12-18
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
@@ -23,6 +19,19 @@
   - 残した日: 2026-12-18
   - 出会った記事: https://seclists.org/fulldisclosure/
   - メモ: Full Disclosure を掘ったときに、比べる相手として出てきたです。seclists.org の投稿は2021年1月で止まっているです。終わった告知の投稿と、SecurityFocus との関係を確かめるです。
+
+- CSRF(Cross-Site Request Forgery)
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cwe.mitre.org/data/definitions/918.html
+  - メモ: SSRF を掘ったときに、名前が似ているのに違いを書けなかった語です。CWE-352 と OWASP のチートシートで、偽の要求を出させられるのが誰か(ブラウザーかサーバーか)を確かめるです。
+- DNS rebinding
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
+  - メモ: SSRF のチートシートで、ドメインの許可リストだけでは防げない、と書かれていたです。名前を引くたびに違う IP を返させる仕組みと、ブラウザーでの使われ方を確かめるです。
+- IMDSv2
+  - 残した日: 2026-12-18
+  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
+  - メモ: SSRF のチートシートで、IMDSv1 を止めて移るよう勧められていたです。AWS の公式の文書で、セッションのトークンと PUT の要求で、なぜ SSRF に強くなるかを確かめるです。
 
 - Project Zero の開示の期限(90日)
   - 残した日: 2026-12-18
