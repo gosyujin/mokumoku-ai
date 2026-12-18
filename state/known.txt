@@ -213,6 +213,7 @@ X25519MLKEM768
 x402
 XEdDSA
 xp_cmdshell
+XXE
 イデアル格子(ideal lattice)
 オンライン DDL
 キャッチオール

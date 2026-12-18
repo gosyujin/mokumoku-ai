@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:07:23.865Z",
+  "updatedAt": "2026-12-18T00:37:16.310Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "published": "2026-12-17T16:29:41.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-18T00:37:16.310Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "url": "https://gigazine.net/news/20261218-opensky/",
+      "published": "2026-12-17T22:00:42.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T00:37:16.310Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "published": "2026-12-17T22:19:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T00:37:16.310Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-17T04:07:48.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T09:37:10.210Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
-      "published": "2026-12-17T08:12:55.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T09:37:10.210Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
-      "published": "2026-12-17T08:07:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-17T09:37:10.210Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
-      "published": "2026-12-17T05:15:25.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T08:57:25.900Z",
       "offered": true
     }
   ]
