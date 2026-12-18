@@ -48,6 +48,7 @@ cryptographic bill of materials
 Cryptographic Module Validation Program
 CSAF(Common Security Advisory Framework)
 CSPRNG
+CSRF
 CVRF(Common Vulnerability Reporting Framework)
 CVSS
 CWE
