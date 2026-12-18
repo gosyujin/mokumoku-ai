@@ -12,6 +12,7 @@ Azure Run Command
 Baseline Requirements
 BEAST
 Betterer
+Billion Laughs
 binlog
 Bleichenbacher の攻撃
 Brainpool 曲線
