@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:07:38.922Z",
+  "updatedAt": "2026-12-18T23:37:22.137Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,56 @@
       "published": "2026-12-16T00:10:43.000Z",
       "foundAt": "2026-12-16T00:37:25.163Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+      "published": "2026-12-18T10:44:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T23:37:22.137Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+      "published": "2026-12-18T16:01:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T23:37:22.137Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+      "published": "2026-12-18T14:46:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T23:37:22.137Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "published": "2026-12-18T10:06:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T23:37:22.137Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
+      "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+      "published": "2026-12-18T08:24:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T23:37:22.137Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -540,56 +590,6 @@
       "published": "2026-12-18T01:03:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T07:37:18.808Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントを全社で活用するために- Amazon Bedrock AgentCore による共通基盤の整備 - LayerX エンジニアブログ",
-      "url": "https://tech.layerx.co.jp/entry/agentcore-mcp-platform",
-      "published": "2026-12-17T06:46:15.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T07:37:18.808Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/",
-      "published": "2026-12-18T00:43:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T07:37:18.808Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
-      "published": "2026-12-18T05:51:27.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-18T07:07:20.224Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年のローカルLLMまとめ - きしだのHatena",
-      "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
-      "published": "2026-12-17T19:44:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T06:37:34.546Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "published": "2026-12-18T00:23:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T06:37:34.546Z",
       "offered": true
     }
   ]
