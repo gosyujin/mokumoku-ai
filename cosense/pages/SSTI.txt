@@ -1,0 +1,65 @@
+定義
+ SSTI は Server-Side Template Injection の略です。
+ 利用者の入力が、安全でない形でテンプレートに埋め込まれると起こる、と説明されているです。
+  > Template Injection occurs when user input is embedded in a template in an unsafe manner.
+   出典: [Server-Side Template Injection (PortSwigger Research) https://portswigger.net/research/server-side-template-injection]
+ CWE では、CWE-1336 の別名として載っているです。
+  CWE-1336 は、テンプレートエンジンが式やコードの指示として読める書き方を、無害にしないまま入力を処理する弱さです。
+  クライアント側で処理されるテンプレートへの注入は、CSTI と呼んで分けているです。
+  出典: [CWE-1336 https://cwe.mitre.org/data/definitions/1336.html]
+ CWE-1336 の親は、コードの生成の CWE-94 です。
+  出典: [CWE-1336 https://cwe.mitre.org/data/definitions/1336.html]
+
+登場背景
+ 名前を広めたのは、PortSwigger の James Kettle さんの2015年8月5日の記事です。
+  記事は、XSS と取り違えやすく、見落とされやすい、と書いているです。
+  XSS と違い、サーバーの中を直接攻められ、多くはリモートでのコードの実行につながる、と書かれているです。
+  Twig、FreeMarker、Smarty、Velocity、Jade を例に、エンジンごとの攻め方を示していたです。
+  出典: [Server-Side Template Injection (PortSwigger Research) https://portswigger.net/research/server-side-template-injection]
+ この語が2015年より前に使われていたかは、出典が見つからず、わからないです。
+ CWE-1336 が CWE に足されたのは、2021年7月の CWE 4.5 です。
+  出典: [CWE-1336 https://cwe.mitre.org/data/definitions/1336.html]
+  記事から CWE の項目になるまで、6年ほどあいた……ということになるです。
+
+見つけ方
+ OWASP の WSTG では、WSTG-INPV-18 の節で調べ方を書いているです。
+  入力に {{7*7}} のような式を入れて、49 が返れば、サーバーが式として評価している、と見るです。
+  そのあと、式への返り方の違いから、どのテンプレートエンジンかを絞り込むです。
+  Flask と Jinja2 の例では、同じコードが XSS にも SSTI にも弱い、と書かれているです。
+  出典: [WSTG v4.2 Testing for Server-side Template Injection https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/18-Testing_for_Server-side_Template_Injection/]
+
+AI との関わり
+ CWE-1336 の観測例の先頭は、CVE-2024-34359 です。
+  出典: [CWE-1336 https://cwe.mitre.org/data/definitions/1336.html]
+ llama-cpp-python は、.gguf のモデルのメタデータからチャットのテンプレートを読み、サンドボックスの無い Jinja2 の環境で処理していたです。
+  細工したモデルのファイルを読み込むと、コードの実行につながりうる、と書かれているです。
+  影響は 0.2.30 から 0.2.71 までで、2024年5月10日に公開されたです。
+  出典: [CVE-2024-34359 (CVE Services API) https://cveawg.mitre.org/api/cve/CVE-2024-34359]
+ テンプレートが、利用者の入力ではなくモデルのファイルから来ていた……という入り口が面白いです。
+
+守り方
+ CWE-1336 は、サンドボックスか制限のあるモードを持つエンジンを選び、それを使うよう勧めているです。
+  出典: [CWE-1336 https://cwe.mitre.org/data/definitions/1336.html]
+ Jinja には SandboxedEnvironment があり、信頼できないテンプレートを処理するためのものです。
+  ただし、サンドボックスだけで完全に安全にはならない、と文書自身が書いているです。
+  > The sandbox alone is not a solution for perfect security.
+   出典: [Jinja Sandbox https://jinja.palletsprojects.com/en/stable/sandbox/]
+ Kettle さんの記事は、Mustache のような機能の少ないエンジンを使うのが、いちばん危険が低いと書いているです。
+  出典: [Server-Side Template Injection (PortSwigger Research) https://portswigger.net/research/server-side-template-injection]
+
+似た概念との違い
+ 式言語の注入の CWE-917 とは、CWE の上で PeerOf の関係です。
+  CWE-917 の Maintenance の節は、CWE-1336 との関係と違いは、もっとはっきりさせる必要がある、と書いているです。
+  出典: [CWE-917 https://cwe.mitre.org/data/definitions/917.html]
+  つまり、OGNL のような式言語の注入とどこで線を引くかは、CWE の中でもまだ決まっていない……と読めるです。
+ XSS とは、式が評価される場所が違うです。
+  XSS はブラウザで動き、SSTI はサーバーのテンプレートエンジンで評価される……と私は読んでいるです。
+  WSTG の例のように、同じ1か所が両方に弱いこともあるです。
+  出典: [WSTG v4.2 Testing for Server-side Template Injection https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/18-Testing_for_Server-side_Template_Injection/]
+
+出会った記事
+ OGNL インジェクションを掘ったとき、CWE-917 の PeerOf として出てきたです。
+ [CWE-917 https://cwe.mitre.org/data/definitions/917.html]
+
+関連
+ [CWE] [OGNL インジェクション] [XXE]

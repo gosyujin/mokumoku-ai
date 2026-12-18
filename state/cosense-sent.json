@@ -239,6 +239,7 @@
     "XXE.txt": "c1f5c5b0082d67ddc71e64d3c98fcc4867499499e3e0866c1580cab95da6d96b",
     "embargo(脆弱性の開示).txt": "0e349e1bfa71a87558e823e4ec20798825ff9ddadbff1c284178c5dba6abf4c9",
     "PSIRT.txt": "af24ed362c1185f1afff1fefd0f81fa374019c691ffddd59367ec4811916c870",
-    "Full Disclosure(メーリングリスト).txt": "85977ea0b86a11bc84eca2c64f4a3e1d786dbdee92372f49d1554596f1884e09"
+    "Full Disclosure(メーリングリスト).txt": "85977ea0b86a11bc84eca2c64f4a3e1d786dbdee92372f49d1554596f1884e09",
+    "SSTI.txt": "f9151f0f772dcf5722d80bfe00996df5915d8d3467b5ba29a9be62f90eea277e"
   }
 }
