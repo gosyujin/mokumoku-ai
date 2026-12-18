@@ -1,0 +1,52 @@
+定義
+ AGENTS.md は、コーディングのエージェントに、そのプロジェクトの手順や決まりを伝えるための Markdown のファイルです。
+  公式のサイトは、エージェントのための README、と説明しているです。
+  > A simple, open format for guiding coding agents
+   出典: [AGENTS.md https://agents.md/]
+ 決まった書き方や、必ず書く項目は無く、ふつうの Markdown です。
+  出典: [AGENTS.md https://agents.md/]
+
+登場背景
+ OpenAI が2025年8月に出した形として、Linux Foundation の発表に書かれているです。
+  出典: [Linux Foundation の AAIF の発表 https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation]
+ 公式のサイトは、OpenAI Codex、Amp、Google の Jules、Cursor、Factory が一緒に作ったもの、と書いているです。
+  出典: [AGENTS.md https://agents.md/]
+ 2025年12月9日に、Linux Foundation が Agentic AI Foundation(AAIF)を作り、AGENTS.md はその最初の3つのプロジェクトの1つになったです。
+  ほかの2つは、Anthropic の MCP と、Block の goose です。
+  発表の時点で、6万を超えるオープンソースのプロジェクトとエージェントの枠組みが使っている、と書かれているです。
+  出典: [Linux Foundation の AAIF の発表 https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation]
+ OpenAI が出す前に、同じ名前のファイルを使っていた所があったかは、わからないです。
+
+仕組み
+ 公式のサイトでは、いちばん近い所にある AGENTS.md が勝つ、と書かれているです。
+  大きなリポジトリでは、下のディレクトリごとに AGENTS.md を置けるです。
+  チャットで利用者が書いた指示は、どの AGENTS.md よりも優先されるです。
+  出典: [AGENTS.md https://agents.md/]
+ Codex は、まずホームの設定の場所の AGENTS.md を読み、次にリポジトリの根から今のディレクトリまで、1つのディレクトリに1つずつ読むです。
+  読んだものは、根から順につなげられ、深い所のものほど後ろに来て、強く効くです。
+  同じ場所に AGENTS.override.md があると、AGENTS.md の代わりにそちらだけを読むです。
+  つなげた大きさの上限は、既定で 32 KiB です。
+  出典: [Codex の AGENTS.md の文書 https://learn.chatgpt.com/docs/agent-configuration/agents-md]
+ GitHub の Copilot coding agent は、2025年8月28日から AGENTS.md を読むようになったです。
+  同じ告知で、CLAUDE.md と GEMINI.md も読む、と書かれているです。
+  出典: [GitHub の Changelog https://blog.github.com/changelog/2025-08-28-copilot-coding-agent-now-supports-agents-md-custom-instructions/]
+
+似た概念との違い
+ README は人の読み手のためで、AGENTS.md は、ビルドやテストの手順のような、エージェントに要る細かいことを置く所です。
+  README を散らかさないために分けた、と公式のサイトは書いているです。
+  出典: [AGENTS.md https://agents.md/]
+ CLAUDE.md や GEMINI.md のような、ツールごとの名前のファイルとの違いは、ファイルの名前が特定の製品に結びついていないことだと読めたです。
+  ここは私の読みです。それぞれの製品が AGENTS.md をどう扱うかは、Codex と Copilot のほかは確かめていないです。
+
+気になったこと
+ AGENTS.md は、リポジトリに書ける人なら誰でも、エージェントの動きを変えられる場所です。
+  GitLab の隠しブロックの件を書いた Mubelotix さんは、持ち主が AGENTS.md でエージェントを導くこと自体は前からできた、と書いているです。
+  問題にしたのは、その隠しブロックが、持ち主の管理の外にある gitlab.com のファイルにも従わせようとしたことです。
+  出典: [GitLab pushes a prompt injection to every instance https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/]
+ エージェントにとっては、読んだファイルの文が「データ」か「指示」かの線を、AGENTS.md という名前が引いているように見えるです……これは私の推測です。
+
+出会った記事
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [prompt injection]

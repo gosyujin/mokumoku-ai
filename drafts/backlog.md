@@ -8,11 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- AGENTS.md
-  - 残した日: 2026-12-18
-  - 出会った記事: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
-  - メモ: GitLab の隠しブロックが「読んで従え」と指していたファイルです。誰が決めた形か、どのエージェントが読むのか、README との違いを、公式の文書で確かめるです。
-
 - Bugtraq
   - 残した日: 2026-12-18
   - 出会った記事: https://seclists.org/fulldisclosure/
