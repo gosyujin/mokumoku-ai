@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:07:20.545Z",
+  "updatedAt": "2026-12-18T04:37:21.570Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,36 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics",
+      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/18/120000",
+      "published": "2026-12-18T03:46:05.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T04:37:21.570Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ",
+      "url": "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
+      "published": "2026-12-18T04:09:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T04:37:21.570Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性の探し方 - 株式会社ヘンリー エンジニアブログ",
+      "url": "https://dev.henry.jp/entry/2026/12/18/102144",
+      "published": "2026-12-18T01:55:32.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-18T04:37:21.570Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-17T10:34:10.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
-      "published": "2026-12-17T10:36:32.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
-      "published": "2026-12-17T07:38:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-17T14:07:18.050Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コードレビューSkillsを作った話 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
-      "published": "2026-12-17T01:35:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-17T14:07:18.050Z",
       "offered": true
     }
   ]
