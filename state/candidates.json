@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:07:16.308Z",
+  "updatedAt": "2026-12-18T02:37:19.880Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,26 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165821.html",
+      "published": "2026-12-17T23:25:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T02:37:19.880Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/",
+      "published": "2026-12-18T01:08:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T02:37:19.880Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
       "published": "2026-12-17T01:34:42.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀 - Qiita",
-      "url": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
-      "published": "2026-12-17T06:36:19.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-17T12:07:33.325Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "クラシック版「Outlook」のサポートが“少なくとも2035年”に、6年間延長／旧版を開いたまま新版を起動できるボタンも2027年1月に導入",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165500.html",
-      "published": "2026-12-17T03:19:40.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-17T12:07:33.325Z",
       "offered": true
     }

@@ -157,6 +157,7 @@ PP-Configuration
 PQXDH
 prompt injection
 property-based testing
+PSIRT
 QNAME minimization
 QROM(quantum random oracle model)
 Quantum-resistant Root Store
