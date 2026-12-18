@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:07:22.643Z",
+  "updatedAt": "2026-12-18T22:37:22.197Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,6 +81,36 @@
       "published": "2026-12-16T00:10:43.000Z",
       "foundAt": "2026-12-16T00:37:25.163Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "published": "2026-12-18T16:42:56.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T22:37:22.197Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+      "published": "2026-12-17T14:01:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T22:37:22.197Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+      "published": "2026-12-16T05:16:13.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T22:37:22.197Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-18T00:23:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T06:37:34.546Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
-      "published": "2026-12-18T03:44:20.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-18T06:07:19.993Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Museの限界（主にセキュリティ） 12/17更新",
-      "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
-      "published": "2026-12-17T17:08:19.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-18T05:37:15.308Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代でも学び続ける｜すてぃお",
-      "url": "https://note.com/suthio/n/n0d5f1fd7ea09",
-      "published": "2026-12-18T02:41:55.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-18T05:07:22.396Z",
       "offered": true
     }
   ]
