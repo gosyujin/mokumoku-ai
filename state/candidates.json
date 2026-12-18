@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:07:23.221Z",
+  "updatedAt": "2026-12-18T12:37:24.254Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,76 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Yahoo! JAPAN ID、新規登録にLINEアカウントが原則必須に",
+      "url": "https://japan.cnet.com/article/35256616/",
+      "published": "2026-12-18T09:19:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+      "published": "2026-12-18T11:33:36.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "published": "2026-12-18T08:05:40.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "published": "2026-12-18T09:43:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】米アンソロピック、AIで数万の生物学仮説",
+      "url": "https://www.47news.jp/15396329.html",
+      "published": "2026-12-18T04:44:45.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "published": "2026-12-18T02:11:49.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について",
+      "url": "https://about.mercari.com/press/news/articles/20261218_incidentreport/",
+      "published": "2026-12-18T07:54:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-18T12:37:24.254Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -516,76 +586,6 @@
       "published": "2026-12-17T23:04:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交省などに体制強化を求める",
-      "url": "https://japan.cnet.com/article/35256569/",
-      "published": "2026-12-17T23:15:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "November 2026 Security Incident: Technical Analysis | 1Password",
-      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "published": "2026-12-18T00:01:35.000Z",
-      "bookmarks": 3,
-      "foundAt": "2026-12-18T03:07:44.086Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "開発メンバーから、プロジェクトオーナーへ ―― 新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/from-member-to-owner",
-      "published": "2026-12-18T02:37:41.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-18T03:07:44.086Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeの入出力をAnthropicに残さない「ゼロデータ保持」 外部サービスにも対象拡大",
-      "url": "https://japan.cnet.com/article/35256564/",
-      "published": "2026-12-17T22:46:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T03:07:44.086Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS アカウントでセキュリティイベントが疑われる場合の対応 | Amazon Web Services",
-      "url": "https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "published": "2026-12-18T01:54:32.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T03:07:44.086Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "金曜17時の「ちょっといいですか？」から考える、「いつかやる」がない組織 ― EMがAIで現場に戻ってみた話 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261218",
-      "published": "2026-12-18T01:49:11.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T03:07:44.086Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165821.html",
-      "published": "2026-12-17T23:25:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T02:37:19.880Z",
       "offered": true
     }
   ]
