@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:37:21.570Z",
+  "updatedAt": "2026-12-18T05:07:22.396Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI時代でも学び続ける｜すてぃお",
+      "url": "https://note.com/suthio/n/n0d5f1fd7ea09",
+      "published": "2026-12-18T02:41:55.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-18T05:07:22.396Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "What to do when you suspect a security event in your AWS account | Amazon Web Services",
+      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "published": "2026-12-18T01:10:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T05:07:22.396Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics",
       "url": "https://acro-engineer.hatenablog.com/entry/2026/12/18/120000",
       "published": "2026-12-18T03:46:05.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +156,7 @@
       "published": "2026-12-18T04:09:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +166,7 @@
       "published": "2026-12-18T01:55:32.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://famelack.com/",
       "published": "2025-04-03T05:09:06.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "published": "2026-12-17T06:08:13.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2165732.html",
-      "published": "2026-12-17T10:34:10.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-17T22:07:46.747Z",
       "offered": true
     }
