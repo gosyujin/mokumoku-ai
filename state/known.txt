@@ -66,6 +66,7 @@ Digital Policy Committee(NATO)
 direct rationale
 DISM
 DNS over HTTPS
+DNS rebinding
 DNSSEC
 Double Ratchet
 eBPF

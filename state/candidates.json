@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:07:21.564Z",
+  "updatedAt": "2026-12-18T13:37:21.900Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-15T14:25:07.000Z",
       "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
+      "published": "2026-12-18T10:58:14.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-18T13:37:21.900Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://ascii.jp/elem/000/004/460/4460490/",
       "published": "2026-12-17T21:35:18.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-18T03:37:27.316Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
-      "url": "https://gigazine.net/news/20261218-ai-miserable/",
-      "published": "2026-12-17T23:04:29.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-18T03:37:27.316Z",
       "offered": true
     }
