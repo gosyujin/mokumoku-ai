@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:57:56.102Z",
+  "updatedAt": "2026-12-18T22:07:22.643Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,24 +26,6 @@
       "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
       "published": "2026-12-16T15:26:27.000Z",
       "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
-      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
-      "published": "2026-12-15T15:09:37.000Z",
-      "foundAt": "2026-12-15T22:07:19.392Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
-      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
-      "published": "2026-12-15T15:08:15.000Z",
-      "foundAt": "2026-12-15T22:07:19.392Z",
       "offered": true
     },
     {
@@ -101,21 +83,103 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "ランサムギャングAkiraに対する国際共同摘発についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232754",
-      "published": "2026-12-15T14:27:54.000Z",
-      "foundAt": "2026-12-15T22:07:19.392Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
+      "url": "https://japan.cnet.com/article/35256619/",
+      "published": "2026-12-18T11:14:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T22:07:22.643Z",
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
-      "published": "2026-12-15T14:25:07.000Z",
-      "foundAt": "2026-12-15T22:07:19.392Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published": "2026-12-18T16:42:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1Password Autofill Leaked Name, Email & Card Digits",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "published": "2026-12-17T23:03:49.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "published": "2026-12-18T13:07:33.000Z",
+      "bookmarks": 30,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+      "url": "https://anond.hatelabo.jp/20261205023035",
+      "published": "2026-12-17T13:18:03.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+      "published": "2026-12-18T13:44:05.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIツールをガンガン使って研究する（2026年版） - 実践的倫理学",
+      "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
+      "published": "2026-12-18T00:55:44.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Codeの2026年の振り返りと、2027年の展望",
+      "url": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
+      "published": "2026-12-18T04:20:37.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】",
+      "url": "https://av.watch.impress.co.jp/docs/series/rt/2165075.html",
+      "published": "2026-12-18T01:51:07.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-18T22:07:22.643Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ",
+      "url": "https://business.nikkei.com/atcl/gen/19/00800/120700057/",
+      "published": "2026-12-17T15:09:59.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-18T22:07:22.643Z",
       "offered": true
     },
     {
@@ -126,7 +190,7 @@
       "published": "2026-12-18T11:48:45.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T13:57:56.102Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +200,7 @@
       "published": "2026-12-18T10:58:14.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T13:37:21.900Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -526,66 +590,6 @@
       "published": "2026-12-18T02:41:55.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-18T05:07:22.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What to do when you suspect a security event in your AWS account | Amazon Web Services",
-      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "published": "2026-12-18T01:10:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-18T05:07:22.396Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics",
-      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/18/120000",
-      "published": "2026-12-18T03:46:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
-      "published": "2026-12-18T04:09:53.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "脆弱性の探し方 - 株式会社ヘンリー エンジニアブログ",
-      "url": "https://dev.henry.jp/entry/2026/12/18/102144",
-      "published": "2026-12-18T01:55:32.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-18T04:37:21.570Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[法林岳之・石川温・石野純也・佐藤文彦のスマホ会議（仮）] 不祥事が続くドコモと課題の残る楽天モバイルの今後はどうなる",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
-      "published": "2026-12-17T15:33:31.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T04:07:20.545Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "published": "2026-12-17T22:02:40.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T03:37:27.316Z",
       "offered": true
     }
   ]
