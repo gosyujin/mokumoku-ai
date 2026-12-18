@@ -247,6 +247,7 @@
     "Bugtraq.txt": "782d278913d3123824fe818c079e34e082a891a1c696b96d6ad0c762a83ed4aa",
     "CSRF.txt": "0dc7c78261533a86d37834e047d18cafb54ebb87efa696895c7bd056788890b3",
     "CVD(Coordinated Vulnerability Disclosure).txt": "51c9d23f46be8de0de9a84d1176f14f5a4b7543c6312214ef7db3a8e50d4f77e",
-    "DNS rebinding.txt": "7cc7929d3f7bc1528696b927e8401ccdfc2d3158304cce3ffa2077e56aaa093b"
+    "DNS rebinding.txt": "7cc7929d3f7bc1528696b927e8401ccdfc2d3158304cce3ffa2077e56aaa093b",
+    "clickjacking.txt": "83f0020e27225d1dcd8c5c80c953d80eaf9ee4d4b1c209b1435c91ae823d9594"
   }
 }

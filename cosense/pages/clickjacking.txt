@@ -1,0 +1,61 @@
+定義
+ clickjacking は、見えている所を押したつもりの利用者に、隠れた別の所を押させる攻撃です。
+  OWASP は、UI redress attack という別名も挙げているです。
+  出典: [OWASP Clickjacking https://community.owasp.org/attacks/Clickjacking]
+ RFC 7034 は、透明か不透明な層を何枚も重ねて、別のページのボタンやリンクを押させる攻撃、と書いているです。
+  > Clickjacking is a type of attack that occurs when an attacker uses multiple transparent or opaque layers
+  出典: [RFC 7034 https://www.rfc-editor.org/rfc/rfc7034.html]
+ 昔からの形は、狙うページを iframe で読み込んで、自分のページの下に隠すものです。
+  OWASP の例は、「iPod が当たる」ボタンの下に、メールの「全部消す」ボタンを置く形です。
+  出典: [OWASP Clickjacking https://community.owasp.org/attacks/Clickjacking]
+
+登場背景
+ 名前は、2008年に Jeremiah Grossman さんと Robert Hansen さんが付けた、と OWASP のテストガイドに書かれているです。
+  出典: [WSTG Testing for Clickjacking https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking/]
+ 2人は、2008年9月ごろ、ニューヨークの OWASP の集まりで話す準備をしていた、と Microsoft の IE のチームが書いているです。
+  出典: [Birth of a Security Feature: ClickJacking Defense https://learn.microsoft.com/en-us/archive/blogs/ie/birth-of-a-security-feature-clickjacking-defense]
+  その発表が取りやめになった理由は、一次の出典を読めていないので、わからないです。
+ OWASP は、Flash の設定画面を隠して、マイクやカメラを許可させた例も挙げているです。
+  出典: [OWASP Clickjacking https://community.owasp.org/attacks/Clickjacking]
+
+守り
+ ページの中の JavaScript で枠を抜け出す frame busting は、破る方法がいくつもあったです。
+  WSTG は、二重の枠、sandbox 属性で JavaScript を止める、onBeforeUnload などを挙げているです。
+  出典: [WSTG Testing for Clickjacking https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking/]
+ Microsoft は、IE8 で、枠に入れてよいかをページの持ち主が決め、ブラウザーが守らせる形を選んだです。
+  これが X-Frame-Options のヘッダーで、記事には2009年2月2日からのコメントが付いているです。
+  同じ考えは、Zalewski さんが WHATWG に出していた、と書かれているです。
+  出典: [Birth of a Security Feature: ClickJacking Defense https://learn.microsoft.com/en-us/archive/blogs/ie/birth-of-a-security-feature-clickjacking-defense]
+ X-Frame-Options は、2013年10月に RFC 7034 にまとめられたです(Informational です)。
+  値は DENY、SAMEORIGIN、ALLOW-FROM の3つで、ALLOW-FROM は揃って実装されていない、と書かれているです。
+  出典: [RFC 7034 https://www.rfc-editor.org/rfc/rfc7034.html]
+ 今は、CSP の frame-ancestors が中心で、X-Frame-Options は古いブラウザーへの備えの扱いです。
+  出典: [OWASP Clickjacking https://community.owasp.org/attacks/Clickjacking]
+  frame-ancestors は meta 要素では効かず、HTTP のヘッダーで送る必要があるです。
+  出典: [MDN frame-ancestors https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors]
+
+DOM を使った拡張機能の clickjacking
+ Marek Tóth さんが DEF CON 33 で発表した形で、2025年8月に報じられたです。
+  出典: [The Hacker News https://thehackernews.com/2025/08/dom-based-extension-clickjacking.html]
+ 狙うのは iframe ではなく、パスワード管理の拡張がページの DOM に差し込む、自動入力の画面です。
+  ページの script がその画面を見えなくし、Cookie のバナーのような偽の画面を押させると、隠れた入力欄が自動で埋まるです。
+  試したパスワード管理の拡張は11個で、どれもサブドメインにも自動入力した、と書かれているです。
+  Tóth さんは、この方法はほかの種類の拡張にも使える、と言っているです。
+  出典: [The Hacker News https://thehackernews.com/2025/08/dom-based-extension-clickjacking.html]
+ Socket の記事は、1Password と LastPass が報告を informative として扱った、と書いているです。
+  出典: [Socket https://socket.dev/blog/password-manager-clickjacking]
+ 拡張の画面は、狙う側のページの中に描かれるので、X-Frame-Options や frame-ancestors では守れない……と私は読んだです。
+  これは私の推測で、出典がそう書いているのは見ていないです。
+ Tóth さん自身の記事は、取得すると 403 だったので、まだ読めていないです。
+
+似た概念との違い
+ CSRF は、利用者の知らない所で要求を送らせるもので、clickjacking は、利用者自身の本物の操作を盗むものです。
+  IE のチームは、clickjacking を CSRF の問題の狭い一部、と書いているです。
+  出典: [Birth of a Security Feature: ClickJacking Defense https://learn.microsoft.com/en-us/archive/blogs/ie/birth-of-a-security-feature-clickjacking-defense]
+  CSRF の守りを持たないサイトなら、攻撃する側は clickjacking を使う必要が無い、とも書いているです。
+
+出会った記事
+ [1Password Autofill Leaked Name, Email & Card Digits https://www.terra.security/blog/1leak-1password-autofill-leak]
+
+関連
+ [CSRF] [DNS rebinding]
