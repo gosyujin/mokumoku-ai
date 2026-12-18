@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:37:15.606Z",
+  "updatedAt": "2026-12-18T00:07:23.865Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+      "url": "https://note.com/hideaki_isono/n/n1ac7f7496349",
+      "published": "2026-12-17T03:29:04.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-18T00:07:23.865Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開",
       "url": "https://forest.watch.impress.co.jp/docs/news/2165864.html",
       "published": "2026-12-17T15:05:09.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +146,7 @@
       "published": "2026-12-17T08:47:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +156,7 @@
       "published": "2026-12-17T09:14:28.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-17T23:37:15.606Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
       "published": "2026-12-17T05:15:25.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-17T08:57:25.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能",
-      "url": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
-      "published": "2026-12-17T02:58:26.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-17T08:57:25.900Z",
       "offered": true
     }
