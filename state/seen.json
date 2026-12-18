@@ -137,21 +137,22 @@
         "https://note.com/sbskgng/n/ne58067c9181f",
         "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
         "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
-        "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
         "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+        "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
         "https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
         "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
         "https://tech.speee.jp/entry/from-member-to-owner",
         "https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
         "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+        "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+        "https://japan.cnet.com/article/35256564/",
+        "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
         "https://gigazine.net/news/20261218-opensky/",
         "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-        "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
         "https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-        "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
-        "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
         "https://dev.henry.jp/entry/2026/12/18/102144",
-        "https://japan.cnet.com/article/35256564/",
+        "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
         "https://acro-engineer.hatenablog.com/entry/2026/12/18/120000",
         "https://forest.watch.impress.co.jp/docs/news/2165821.html",
         "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
@@ -623,8 +624,7 @@
         "https://line-boil-studio.midori-tatsuta.workers.dev/",
         "https://portablemarkdown.com/",
         "https://www.watch.impress.co.jp/docs/news/2164298.html",
-        "https://japan.cnet.com/article/35256219/",
-        "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0"
+        "https://japan.cnet.com/article/35256219/"
       ]
     }
   }

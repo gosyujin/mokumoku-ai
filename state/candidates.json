@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:37:15.308Z",
+  "updatedAt": "2026-12-18T06:07:19.993Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "published": "2026-12-18T03:44:20.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-18T06:07:19.993Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Museの限界（主にセキュリティ） 12/17更新",
       "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
       "published": "2026-12-17T17:08:19.000Z",
       "bookmarks": 15,
       "foundAt": "2026-12-18T05:37:15.308Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "title": "これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ - Qiita",
       "url": "https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0",
       "published": "2026-12-17T12:16:24.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-17T22:07:46.747Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhone Duoで、いつでもどこでも使える開発環境を作ってみた - Mobile Factory Tech Blog",
-      "url": "https://tech.mobilefactory.jp/entry/2026/12/17/150000",
-      "published": "2026-12-17T06:10:50.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-17T22:07:46.747Z",
       "offered": true
