@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNS rebinding
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
-  - メモ: SSRF のチートシートで、ドメインの許可リストだけでは防げない、と書かれていたです。名前を引くたびに違う IP を返させる仕組みと、ブラウザーでの使われ方を確かめるです。
 - IMDSv2
   - 残した日: 2026-12-18
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html

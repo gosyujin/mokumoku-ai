@@ -1,0 +1,55 @@
+定義
+ DNS rebinding は、確かめたときと、つなぐときで、同じ名前が別の IP アドレスを指すようにさせる攻撃です。
+  攻撃する側が自分の DNS サーバーを持っていれば、名前にどんなアドレスを答えさせるかを決められるです。
+ ブラウザーの同一オリジンの決まりをすり抜けて、ブラウザーを、開いたままのネットワークの代理にしてしまう、と説明されているです。
+  出典: [Protecting Browsers from DNS Rebinding Attacks の要旨 https://crypto.stanford.edu/~dabo/pubs/abstracts/dnsrebind.html]
+ サーバーの側では、SSRF の守りをすり抜ける手として出てくるです。
+  OWASP のチートシートは、ドメインの許可リストだけでは DNS rebinding を防げない、と書いているです。
+  > Domain allowlisting alone does not prevent DNS rebinding.
+   出典: [OWASP Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+  確かめたあとに、もう一度、確かめていない名前の解決が入ると、そこを突かれるです。
+   出典: [OWASP Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+登場背景
+ 1996年の Dean さん、Felten さん、Wallach さんの論文が、Java のアプレットで同じ形の穴を書いていたです。
+  ブラウザーは、つなぐ先が、アプレットの来たホストと同じ IP アドレスを持つかを確かめていたです。
+  その名前の解決を、攻撃する側の DNS サーバーに任せていたので、両方のアドレスを答えられると、確かめが通ってしまったです。
+  > There is nothing to prevent an attacker from creating a DNS server that lies.
+   出典: [Java Security: From HotJava to Netscape and Beyond https://people.eecs.berkeley.edu/~daw/teaching/cs261-f98/papers/javasec.txt]
+  ブラウザーがファイアウォールの内側にあると、内側のマシンを攻撃できるので、特に危ない、と書かれているです。
+   出典: [Java Security: From HotJava to Netscape and Beyond https://people.eecs.berkeley.edu/~daw/teaching/cs261-f98/papers/javasec.txt]
+  この論文には、rebinding という語は出てこないです。
+ 2007年の ACM CCS で、Jackson さん、Barth さん、Bortz さん、Shao さん、Boneh さんが、この名前の論文を出したです。
+  昔からの守りの DNS pinning は、今のブラウザーでは効かない、と示したです。
+  Flash や Java のプラグインが、新しい rebinding の道を作っていた、と書かれているです。
+  ファイアウォールをすり抜け、迷惑メールや広告の不正に安く使える、とも書かれているです。
+  完全版は、2009年の ACM Transactions on the Web の 3巻1号です。
+   出典: [Protecting Browsers from DNS Rebinding Attacks の要旨 https://crypto.stanford.edu/~dabo/pubs/abstracts/dnsrebind.html]
+ rebinding という名前を最初に使った人と時期は、わからないです。
+
+守り
+ 2007年の論文は、プラグインの直し、dnswall という道具、policy-based pinning、host name authorization を提案したです。
+  出典: [Protecting Browsers from DNS Rebinding Attacks の要旨 https://crypto.stanford.edu/~dabo/pubs/abstracts/dnsrebind.html]
+ OWASP は、名前を解決した IP アドレスを確かめて、つなぐのも、その確かめた IP アドレスだけにするよう勧めているです。
+  元のホスト名は、Host ヘッダーや SNI、証明書の確かめのために残すです。
+  やり直しの接続や、別の接続への切り替えにも、同じ決まりを当てるよう書かれているです。
+  出典: [OWASP Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+ WICG の Private Network Access の草案は、新しい接続ごとに確かめを行うことを、DNS rebinding への備えにしていたです。
+  実際につなぐ IP アドレスで確かめる、と書かれているです。
+  2024年9月26日の Draft Community Group Report で、W3C の標準ではないです。
+  出典: [Private Network Access https://wicg.github.io/private-network-access/]
+ Chrome は、PNA を止めて、Local Network Access に置き換えたです。
+  サイトがローカルのネットワークに要求を送る前に、利用者の許可を求める仕組みで、許可の画面は Chrome 142 からです。
+  Chrome のブログには、DNS rebinding の語は無かったです。
+  出典: [Chrome for Developers のブログ Local Network Access https://developer.chrome.com/blog/local-network-access]
+
+似た概念との違い
+ SSRF は、サーバーに要求を出させる攻撃で、DNS rebinding は、その守りをすり抜ける手の1つです。
+ CSRF は、ブラウザーに偽の要求を出させる攻撃で、名前の解決は関係しないです……ここは私の読みです。
+ DNS のキャッシュを汚す攻撃とは、攻撃する側が自分の名前に正しく答えている点で違う、と読めるです……出典での比べは、まだ見つけていないです。
+
+出会った記事
+ [OWASP Server Side Request Forgery Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+関連
+ [SSRF] [CSRF]
