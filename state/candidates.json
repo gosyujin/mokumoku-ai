@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:37:25.062Z",
+  "updatedAt": "2026-12-19T09:07:24.160Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "published": "2026-12-18T17:23:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T09:07:24.160Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-18T01:45:07.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T12:07:23.221Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー",
-      "url": "https://weekly.ascii.jp/elem/000/004/462/4462158/",
-      "published": "2026-12-18T06:07:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T11:37:17.948Z",
       "offered": true
     }
   ]
