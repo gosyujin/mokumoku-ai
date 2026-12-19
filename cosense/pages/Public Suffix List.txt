@@ -1,0 +1,77 @@
+定義
+ Public Suffix List は、人が名前を直に登録できる(または、かつてできた)接尾辞を集めた一覧です。
+  例として、com、co.uk、pvt.k12.ma.us が挙げられているです。
+  出典: [Public Suffix List https://publicsuffix.org/]
+ Mozilla が始めたもので、今はみんなで保つ資源として扱われているです。
+  > The Public Suffix List is an initiative of Mozilla, but is maintained as a community resource.
+   出典: [Public Suffix List https://publicsuffix.org/]
+ 一覧が要るのは、どの階層から登録できるかを、計算で求める方法が無いからです。
+  登録の決まりは、レジストリごとに違うと書かれているです。
+  出典: [Learn about the Public Suffix List https://publicsuffix.org/learn/]
+
+登場背景
+ 古いブラウザーは、com のような点の無い TLD にだけ、広すぎる Cookie を断っていたです。
+  それでは co.uk のような接尾辞を守れず、co.uk の下の全部のサイトに渡る Cookie を置けたそうです。
+  出典: [Learn about the Public Suffix List https://publicsuffix.org/learn/]
+ RFC 6265(2011年4月)は、Domain 属性が public suffix なら Cookie を無視できる、と書いているです。
+  attacker.com が Domain を com にして、example.com を邪魔するのを防ぐため、と説明されているです。
+  public suffix の集まりは、時とともに変わる、とも書かれているです。
+  出典: [RFC 6265 https://www.rfc-editor.org/rfc/rfc6265.html]
+ いつ作られたかは、ページの著作権の表示に2007年からとあるだけで、はっきりした日は、わからないです。
+  出典: [Public Suffix List https://publicsuffix.org/]
+
+使われる所
+ ブラウザーは、Cookie を広く置かせない、アドレスの大事な所を強く表示する、履歴をサイトごとにまとめる、に使うです。
+  出典: [Public Suffix List https://publicsuffix.org/]
+ ブラウザーのほかに、DMARC、CA/Browser Forum の Baseline Requirements、Let's Encrypt の回数の制限なども挙げられているです。
+  出典: [Learn about the Public Suffix List https://publicsuffix.org/learn/]
+
+書き方
+ 1行に1つの規則を書き、// で始まる行は注釈です。
+  出典: [Public Suffix List Format https://github.com/publicsuffix/list/wiki/Format]
+ * は、いちばん左の1つのラベルにだけ使える、ワイルドカードです。
+ ! で始まる規則は、ワイルドカードの例外で、ほかの規則より強いです。
+  例は、*.hokkaido.jp に対する !pref.hokkaido.jp です。
+  出典: [Public Suffix List Format https://github.com/publicsuffix/list/wiki/Format]
+ どの規則にも合わなければ、既定の規則 * が使われるです……つまり、一覧に無い TLD も public suffix として扱われるです。
+  合う規則がいくつかあれば、例外が勝ち、無ければラベルのいちばん多い規則が勝つです。
+  出典: [Public Suffix List Format https://github.com/publicsuffix/list/wiki/Format]
+ 一覧は、ICANN の節と PRIVATE の節に分かれているです。
+  PRIVATE の節は、ドメインの持ち主が自分で申し出た接尾辞です。
+  出典: [Public Suffix List Format https://github.com/publicsuffix/list/wiki/Format]
+
+same-site の線
+ URL Standard は、registrable domain を、public suffix と、そのすぐ左のラベル1つ、と決めているです。
+  www.example.com の registrable domain は example.com です。
+  github.io は public suffix なので、whatwg.github.io が registrable domain になるです。
+  出典: [URL Standard https://url.spec.whatwg.org/#host-public-suffix]
+ HTML Standard の site は、スキームと、ホストの registrable domain の組です。
+  registrable domain が無いホストは、ホストそのものが使われるです。
+  出典: [HTML Standard https://html.spec.whatwg.org/multipage/browsers.html#sites]
+ Fetch Metadata の Sec-Fetch-Site は、この HTML の same site を使って、same-site かどうかを決めているです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+  だから、a.github.io と b.github.io は、別のサイト(cross-site)になる……と私は読んだです。
+   これは上の出典をつないだ私の読みで、仕様がこの例を挙げているわけではないです。
+
+注意
+ URL Standard は、public suffix と registrable domain は、固い安全の境界にならない、と書いているです。
+  > the public suffix list will diverge from client to client.
+   出典: [URL Standard https://url.spec.whatwg.org/#host-public-suffix]
+  安全の判断には、origin を使うよう書かれているです。
+ HTML Standard も、same site はなるべく避けて、same origin で確かめるよう書いているです。
+  出典: [HTML Standard https://html.spec.whatwg.org/multipage/browsers.html#sites]
+ 一覧でドメインの正しさを確かめるのは危ない、と PSL 自身が書いているです。
+  古い写しのままだと、新しい TLD を正しくないと思い込むためです。
+  出典: [Learn about the Public Suffix List https://publicsuffix.org/learn/]
+
+似た概念との違い
+ origin は、スキーム・ホスト・ポートの組で、site は、スキームと registrable domain の組です……site のほうが広いです。
+  出典: [HTML Standard https://html.spec.whatwg.org/multipage/browsers.html#sites]
+ 一覧は、DNS からは読み取れない「誰が持っているか」の切れ目を、人が書き足していく形です。
+  ここは私のまとめで、出典がこう言い表しているわけではないです。
+
+出会った記事
+ [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+
+関連
+ [Fetch Metadata(Sec-Fetch-Site)] [CSRF]
