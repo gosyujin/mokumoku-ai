@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:07:19.746Z",
+  "updatedAt": "2026-12-19T05:37:20.730Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "TP-Link Systemsが社名を「Arqorem」に変更",
+      "url": "https://24wireless.info/tp-link-systems-name-change-to-arqorem",
+      "published": "2026-12-19T03:26:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T05:37:20.730Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+      "published": "2026-12-15T00:50:52.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T05:37:20.730Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-18T03:12:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T10:07:16.352Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166154.html",
-      "published": "2026-12-18T08:41:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T10:07:16.352Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出",
-      "url": "https://japan.cnet.com/article/35256565/",
-      "published": "2026-12-17T23:52:38.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-18T09:37:19.939Z",
       "offered": true
     }
   ]

@@ -223,6 +223,7 @@ Web Bot Auth
 Web シェル
 WebMCP
 WinSxS
+workload federation(workload identity federation)
 X-Wing(KEM)
 X25519
 X25519MLKEM768
