@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Project Zero の開示の期限(90日)
-  - 残した日: 2026-12-18
-  - 出会った記事: https://certcc.github.io/Vultron/topics/process_models/em/principles/
-  - メモ: embargo を掘ったときに、合意で決める embargo と、見つけた側が告げる期限の違いとして気になったです。Project Zero の方針の文書は、まだ取得していないです。
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf

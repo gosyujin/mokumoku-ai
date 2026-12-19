@@ -1,0 +1,77 @@
+定義
+ Google の Project Zero が、見つけた脆弱性の中身を公開するまでの日数の決まりです。
+  作り手に知らせた日から数えて、決まった日が来たら中身を公開するです。
+  出典: [Project Zero Full X Policy https://projectzero.google/vulnerability-disclosure-policy.html]
+ 作り手に報告するとき、90日の期限がある、と書いた文を添えるです。
+  > This bug is subject to a 90 day disclosure deadline.
+   出典: [Project Zero disclosure FAQ https://projectzero.google/vulnerability-disclosure-faq.html]
+ 期限は、見つけた側が先に告げるもので、作り手と話し合って決めるものではないです。
+  ここは、下の出典を通して読んだうえでの私のまとめです。
+
+移り変わり
+ チームは2014年に始まり、90日の期限は2020年の時点でおよそ5年使われていたです。
+  始めた日と、最初の文面は、まだ読めていないので、わからないです。
+  出典: [Policy and Disclosure: 2020 Edition https://projectzero.google/2020/01/policy-and-disclosure-2020-edition.html]
+ 2015年に、14日の猶予が足されたです。
+  作り手が104日目までに直せる見込みのときに使えるです。
+  出典: [Policy and Disclosure: 2020 Edition https://projectzero.google/2020/01/policy-and-disclosure-2020-edition.html]
+ 2020年1月1日の報告からは、直った日にかかわらず90日目に公開する Full 90 を、12か月の試しとして始めたです。
+  それまでは、90日か、直ったあとの調べた人の判断か、早いほうで公開していたです。
+  2019年の時点で、報告の97.7%が90日のうちに直っていた、と書かれているです。
+  出典: [Policy and Disclosure: 2020 Edition https://projectzero.google/2020/01/policy-and-disclosure-2020-edition.html]
+ 2021年4月15日に、90+30 に変えたです。
+  90日で直れば、中身は直った日の30日後に公開するです……この30日は、利用者がパッチを入れるための時間です。
+  90日で直らなければ、90日目に公開するです。
+  出典: [Policy and Disclosure: 2021 Edition https://projectzero.google/2021/04/policy-and-disclosure-2021-edition.html]
+ 2025年に、報告した脆弱性の作り手・製品・報告日・期限を、1週間ほどで先に載せる Reporting Transparency を始めたです。
+  技術の中身は、期限まで載せないです。
+  出典: [Project Zero disclosure FAQ https://projectzero.google/vulnerability-disclosure-faq.html]
+ 2026年11月13日に、Full X に変えたです。
+  報告から X 日たったら、直ったかどうかにかかわらず公開するです。
+  今は Full 90 で、2027年2月2日から Full 60、2028年1月3日から Full 30 にする予定です。
+  90+30 の30日、猶予、変種の決まりは、なくなったです。
+  出典: [Policy and Disclosure: 2026 Edition https://projectzero.google/2026/11/disclosure-policy.html]
+ どの脆弱性も、報告した日の決まりで扱われるので、変えても前の報告には効かないです。
+  出典: [Project Zero disclosure FAQ https://projectzero.google/vulnerability-disclosure-faq.html]
+
+例外
+ 実際に攻撃に使われている脆弱性は、7日で公開するです。
+  2021年の 90+30 では、7日で直れば、直った30日後に公開する形だったです。
+  出典: [Policy and Disclosure: 2021 Edition https://projectzero.google/2021/04/policy-and-disclosure-2021-edition.html]
+  今は、Google のアプリケーションセキュリティの開示の方針に従う、と書かれているです。
+  出典: [Project Zero Full X Policy https://projectzero.google/vulnerability-disclosure-policy.html]
+ ほかの人が先に中身を公開したとき、作り手が頼んだときは、早く公開することがあるです。
+  Spectre と Meltdown のときのように、例外を認めたこともあるです。
+  出典: [Policy and Disclosure: 2026 Edition https://projectzero.google/2026/11/disclosure-policy.html]
+ 方針のページは、例外はまれで、公開して記録する、と書いているです。
+  > Exceptions to our policy are rare and publicly recorded.
+   出典: [Project Zero Full X Policy https://projectzero.google/vulnerability-disclosure-policy.html]
+  方針のページは12年で5回、FAQ は2,219件のうち10件で期限を延ばした、と書いているです。
+   FAQ の数え方には、7日の期限を延ばした3件が入っているです。
+   2つの数がどう対応するかは、わからないです。
+   出典: [Project Zero disclosure FAQ https://projectzero.google/vulnerability-disclosure-faq.html]
+
+なぜ短くするのか
+ 2026年の記事は、LLM で、攻撃する側が脆弱性を見つけて使うまでが速くなった、と書いているです。
+  パッチから中身を読み解くのもすぐなので、パッチを入れる30日は、もう守りにならない、という理由です。
+  > Patch soak time is no longer meaningful in a world where attackers can almost immediately determine bug details
+   出典: [Policy and Disclosure: 2026 Edition https://projectzero.google/2026/11/disclosure-policy.html]
+  伏せている間に、悪い人を含むほかの誰かが同じ脆弱性を見つける見込みも、高くなったと書かれているです。
+  見つかる数が、年に数件から週に数件に増え、直ったかどうかや猶予を話し合うのが回らなくなった、とも書かれているです。
+  一度に短くしないのは、作り手が直し方を変えるための時間をとるためです。
+  出典: [Policy and Disclosure: 2026 Edition https://projectzero.google/2026/11/disclosure-policy.html]
+
+似た概念との違い
+ embargo は、作り手や関わる人たちが合意して、公開まで伏せておく期間です。
+ Project Zero の期限は、見つけた側が一方的に先に告げる上限です……話し合いで延びるのは、まれな例外だけです。
+  2026年の記事が「伏せている間に、ほかの誰かが見つける」と書くのは、embargo の弱いところを言っていると私は読んだです。
+  これは私の推測です。
+ 2020年と2026年の「Full 90」は、名前は同じでも、2026年は猶予も無くした形です。
+  出典: [Policy and Disclosure: 2026 Edition https://projectzero.google/2026/11/disclosure-policy.html]
+
+出会った記事
+ [Vultron の CVD の原則 https://certcc.github.io/Vultron/topics/process_models/em/principles/]
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [embargo(脆弱性の開示)] [CVD(Coordinated Vulnerability Disclosure)] [Full Disclosure(メーリングリスト)]
