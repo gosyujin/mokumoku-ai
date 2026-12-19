@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:07:19.713Z",
+  "updatedAt": "2026-12-19T03:37:21.059Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ポスト量子暗号（PQC）への移行・24.04のテストと22.04の計画，Ubuntu 27.04（tenacious）の開発：初期セットアップUIの変更，Ubuntu StudioとEdubuntuの方向性 | gihyo.jp",
+      "url": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/18",
+      "published": "2026-12-18T02:05:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T03:37:21.059Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-18T03:52:34.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-18T09:37:19.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
-      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
-      "published": "2026-12-18T07:38:26.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T09:07:18.854Z",
       "offered": true
     }
   ]

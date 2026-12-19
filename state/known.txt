@@ -42,6 +42,7 @@ Commercial National Security Algorithm Suite 2.0
 Common Criteria
 composed evaluation
 composite evaluation
+Confused Deputy
 cookieless セッション
 coverage-guided fuzzing
 CPE(Common Platform Enumeration)
