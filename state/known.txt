@@ -109,6 +109,7 @@ HTTP.sys
 IDOR
 IMDSv2
 IND-CCA2
+installation access token
 IoC
 ISAPI フィルター
 JPKI
