@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:37:22.137Z",
+  "updatedAt": "2026-12-19T00:07:21.353Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "published": "2026-12-18T19:31:57.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-19T00:07:21.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+      "url": "https://www.family.co.jp/info/info_20261218.html",
+      "published": "2026-12-18T15:30:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T00:07:21.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+      "published": "2026-12-18T11:40:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T00:07:21.353Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
       "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
       "published": "2026-12-18T10:44:03.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +130,7 @@
       "published": "2026-12-18T16:01:49.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -110,7 +140,7 @@
       "published": "2026-12-18T14:46:43.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -120,7 +150,7 @@
       "published": "2026-12-18T10:06:44.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -130,7 +160,7 @@
       "published": "2026-12-18T08:24:30.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "published": "2026-12-18T03:29:19.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T08:07:22.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/89315/",
-      "published": "2026-12-17T22:15:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T08:07:22.698Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
-      "published": "2026-12-18T05:48:25.000Z",
-      "bookmarks": 16,
-      "foundAt": "2026-12-18T07:37:18.808Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI Agent Platform Novaの紹介",
-      "url": "https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15",
-      "published": "2026-12-18T01:03:51.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T07:37:18.808Z",
       "offered": true
     }
   ]
