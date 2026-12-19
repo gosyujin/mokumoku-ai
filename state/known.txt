@@ -168,6 +168,7 @@ PITR
 Post-Compromise Security
 PP-Configuration
 PQXDH
+Project Zero の開示の期限
 prompt injection
 property-based testing
 PSIRT

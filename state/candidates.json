@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:37:19.188Z",
+  "updatedAt": "2026-12-19T10:07:27.832Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,46 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "@eladgil のポスト on X（2026-12-18 05:46） / X",
+      "url": "https://x.com/eladgil/status/2133665154470683001",
+      "published": "2026-12-19T07:13:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T10:07:27.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞",
+      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+      "published": "2026-12-19T08:10:44.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T10:07:27.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services",
+      "url": "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
+      "published": "2026-12-18T22:01:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T10:07:27.832Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-19T08:04:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T10:07:27.832Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -551,46 +591,6 @@
       "published": "2026-12-18T09:43:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】米アンソロピック、AIで数万の生物学仮説",
-      "url": "https://www.47news.jp/15396329.html",
-      "published": "2026-12-18T04:44:45.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "published": "2026-12-18T02:11:49.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について",
-      "url": "https://about.mercari.com/press/news/articles/20261218_incidentreport/",
-      "published": "2026-12-18T07:54:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Terraform Monorepo: How to Structure Code and State",
-      "url": "https://stategraph.com/blog/terraform-monorepo",
-      "published": "2026-12-18T01:45:07.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T12:07:23.221Z",
       "offered": true
     }
   ]
