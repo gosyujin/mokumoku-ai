@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Confused Deputy
-  - 残した日: 2026-12-18
-  - 出会った記事: https://seclists.org/bugtraq/2001/Jun/217
-  - メモ: CSRF を掘ったときに、検索の要約で、Black Hat USA 2009 の Hamiel さんたちの論文が CSRF と結びつけていると見たです(PDF は文字が取り出せなかったです)。Norm Hardy さんの1988年の論文が元と言われているので、一次の出典を探すです。CWE-441(意図しない代理)との関係も見るです。
 - Project Zero の開示の期限(90日)
   - 残した日: 2026-12-18
   - 出会った記事: https://certcc.github.io/Vultron/topics/process_models/em/principles/

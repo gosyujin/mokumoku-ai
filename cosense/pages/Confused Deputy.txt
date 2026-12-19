@@ -1,0 +1,69 @@
+定義
+ Confused Deputy は、権限を持つ者(代理人)が、頼んだ側の権限ではなく自分の権限で動いてしまい、頼んだ側に許されないことをさせられる問題です。
+  AWS の IAM の文書は、権限の無い者が、より強い権限を持つ者に、その操作をさせられる問題、と説明しているです。
+  出典: [The confused deputy problem - AWS IAM https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html]
+ CWE では、CWE-441「Unintended Proxy or Intermediary」の別名として挙げられているです。
+  CWE-441 は、上流から受けた要求を、元の送り手を十分に保たないまま、外の相手へ転送してしまう弱点です。
+  > sometimes referred to as the 'Confused deputy' problem
+   出典: [CWE-441 https://cwe.mitre.org/data/definitions/441.html]
+
+登場背景
+ 名前は、Norm Hardy さんの「The Confused Deputy (or why capabilities might have been invented)」から来ているです。
+  ACM SIGOPS Operating Systems Review の第22巻第4号(1988年10月)、36〜38ページに載ったです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145/54289.871709]
+ 話の舞台は Tymshare で、保護の作りが Unix によく似た OS だった、と書かれているです。
+  > The events happened about eleven years ago at Tymshare.
+   出典: [The Confused Deputy (MIT 6.566 の講義資料の写し) https://css.csail.mit.edu/6.566/2011/readings/confused-deputy.html]
+ SYSX というディレクトリにコンパイラが置かれ、使った量の統計を (SYSX)STAT に書いていたです。
+  統計を書けるように、コンパイラには home files license という印が付けられていたです。
+  課金の情報の (SYSX)BILL も、同じ SYSX に置かれていたです。
+  利用者が、デバッグの出力先の名前に (SYSX)BILL を渡すと、コンパイラはその名前を OS に渡して開き、課金の情報が消えたです。
+  出典: [The Confused Deputy (MIT 6.566 の講義資料の写し) https://css.csail.mit.edu/6.566/2011/readings/confused-deputy.html]
+ Hardy さんは、コンパイラが2人の主人に仕えて、それぞれから権限を持っていたことを、原因として書いているです。
+  > The compiler serves two masters and carries some authority from each to perform its respective duties.
+   出典: [The Confused Deputy (MIT 6.566 の講義資料の写し) https://css.csail.mit.edu/6.566/2011/readings/confused-deputy.html]
+  OS から見ると、どちらの権限で開こうとしているのか、区別できなかった……と私は読んだです。
+ 結論は、capability を仕組みの土台にすべき、というものです。
+  > Our view is that capabilities must be the foundation of the system.
+   出典: [The Confused Deputy (MIT 6.566 の講義資料の写し) https://css.csail.mit.edu/6.566/2011/readings/confused-deputy.html]
+  アクセスリストではこの問題を解けないことを、読者への演習として残しているです。
+  ファイルの名前ではなく、書いてよいという許しそのものを一緒に渡せば、取り違えが起きない、という考えだと理解しているです。
+
+今の形
+ CWE-441 の子には、SSRF(CWE-918)と、描画の層や枠の制限が足りない弱点(CWE-1021)が置かれているです。
+  CWE-1021 は、別名の最初に Clickjacking が挙がっている項目です。
+   出典: [CWE-1021 https://cwe.mitre.org/data/definitions/1021.html]
+  XXE(CWE-611)とは、PeerOf でつながっているです。
+  出典: [CWE-441 https://cwe.mitre.org/data/definitions/441.html]
+ CWE-441 の観測例は、FTP の PORT を使った bounce attack や、URL を取りに行くサーバーを使った内側の走査が並んでいるです。
+  出典: [CWE-441 https://cwe.mitre.org/data/definitions/441.html]
+ 2026年10月28日の CWE 5.0 で、CWE-441 の名前から「('Confused Deputy')」が外れたです。
+  CSRF の CWE-352 や SSRF の CWE-918 と同じ版で、同じように名前の括弧が外れたです。
+  出典: [CWE-441 https://cwe.mitre.org/data/definitions/441.html]
+ CWE は、能動的な攻撃者が要る弱点の多くに、confused deputy の面がある、という考えも書いているです。
+  出典: [CWE-441 https://cwe.mitre.org/data/definitions/441.html]
+ AWS では、外部の会社に IAM のロールを引き受けさせるときに、この問題が起きるです。
+  ロールの ARN は秘密ではないので、別の客が同じ ARN を渡すと、会社があなたの資源に触れてしまうです。
+  守りは、会社が客ごとに決めて渡す external ID を、ロールの信頼ポリシーの条件に入れることです。
+  サービスどうしの場合は、aws:SourceArn や aws:SourceAccount などの条件で、誰の代わりに動いているかを確かめるよう勧められているです。
+  出典: [The confused deputy problem - AWS IAM https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html]
+
+似た概念との違い
+ CSRF の CWE-352 には、成り立つのに要る弱点として CWE-441 が並んでいるです。
+  CSRF ではブラウザーが、SSRF ではサーバーが、迷わされる代理人になる……と私は読んだです。
+  出典: [CWE-352 https://cwe.mitre.org/data/definitions/352.html]
+ Hardy さんの話で、Trojan horse は、アクセスリストの仕組みの「対になる問題」として出てくるです。
+  2つの違いを、Hardy さん自身がどう分けたかは、短い論文の写しだけでは、まだ分からないです。
+ CWE-441 のページには、CSRF の CWE-352 は関係として出てこないです。
+  CWE-352 の側からだけ、CWE-441 へつながっている形です。
+
+わからないこと
+ Black Hat USA 2009 の論文が CSRF と結びつけている、という話は、PDF の文字が取り出せず、確かめていないです。
+ Tymshare の件が実際に何年に起きたかは、論文の「about eleven years ago」以上のことは、わからないです。
+
+出会った記事
+ [CSRF の投稿(Bugtraq, 2001年6月15日) https://seclists.org/bugtraq/2001/Jun/217]
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [CSRF] [SSRF] [clickjacking] [XXE] [CWE] [IMDSv2]
