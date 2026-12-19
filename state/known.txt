@@ -32,6 +32,7 @@ CIRG
 claude -p
 CLE(Common Lifecycle Enumeration)
 clickjacking
+closed shadow root(Shadow DOM)
 CNA(CVE Numbering Authority)
 CNSSP 11
 CNSSP 15
