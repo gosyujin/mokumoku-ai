@@ -1,0 +1,54 @@
+定義
+ 別の機械にあるサーバーのメソッドを、手元の関数のように呼べる RPC の仕組みです。
+  クライアントとサーバーは、gRPC が対応する別々の言語で書けるです。
+  出典: [Introduction to gRPC https://grpc.io/docs/what-is-grpc/introduction/]
+ 呼べるメソッドと、やり取りする型は、.proto のファイルに書くです。
+  既定では、Protocol Buffers を、定義の言葉にも、送る形にも使うです。
+  JSON のような別の形でも使える、と書かれているです。
+  protoc と gRPC のプラグインで、クライアントのスタブとサーバーの骨組みを作るです。
+  出典: [Introduction to gRPC https://grpc.io/docs/what-is-grpc/introduction/]
+
+登場背景
+ Google の中で10年以上使われていた、Stubby という汎用の RPC の基盤が元です。
+  2015年3月に、Google は Stubby の次の版を作って公開すると決めた、と書かれているです。
+  出典: [About gRPC https://grpc.io/about/]
+
+仕組み
+ gRPC の呼び出しは、HTTP/2 の上に乗っているです。
+  メソッドは POST で、:path は /サービス名/メソッド名 の形です。
+  content-type は application/grpc で始まり、+proto や +json が付くこともあるです。
+  te: trailers は、合わないプロキシを見つけるために入れるです。
+  出典: [gRPC over HTTP2 https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md]
+ メッセージは、1バイトの圧縮の印と、4バイトの長さを前に付けて、DATA のフレームで送るです。
+  フレームの区切りとメッセージの区切りは、そろっていなくてよいです。
+  出典: [gRPC over HTTP2 https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md]
+ 結果は、HTTP の 200 のあと、最後の trailers の grpc-status で返すです。
+  成功のときも、grpc-status は trailers に入れる決まりです。
+  すぐ失敗する呼び出しは、ヘッダーの塊1つだけで返す Trailers-Only の形でもよいです。
+  出典: [gRPC over HTTP2 https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md]
+ メソッドは、unary、server streaming、client streaming、bidirectional streaming の4種類です。
+  双方向のときは、両側が別々の流れで、好きな順に送れるです。
+  出典: [Core concepts https://grpc.io/docs/what-is-grpc/core-concepts/]
+ クライアントは deadline を決められ、過ぎると DEADLINE_EXCEEDED で失敗するです。
+  ヘッダーの grpc-timeout が無ければ、サーバーは時間切れが無いものとして扱うです。
+  出典: [Core concepts https://grpc.io/docs/what-is-grpc/core-concepts/]
+  出典: [gRPC over HTTP2 https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md]
+ 取り消しは、どちらの側からでもできるですが、取り消す前の変更は戻らないです。
+  出典: [Core concepts https://grpc.io/docs/what-is-grpc/core-concepts/]
+ metadata のキーは、grpc- で始められないです……grpc- は gRPC のために取ってあるです。
+  バイナリの値のキーは、-bin で終えるです。
+  出典: [Core concepts https://grpc.io/docs/what-is-grpc/core-concepts/]
+
+似た概念との違い
+ Microsoft は、WCF と gRPC を、同じ目的の RPC の枠組みとして並べているです。
+  WCF からの移り先として、HTTP/2 と Protobuf の小ささ・速さを挙げているです。
+  今の WCF のクライアントとつなぎ続けたいなら、CoreWCF を勧めているです。
+  出典: [Why migrate WCF to ASP.NET Core gRPC https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/grpc/why-migrate-wcf-to-dotnet-grpc.md]
+ ブラウザーからそのまま呼べるかどうかは、まだ一次の文書で確かめていないです。
+  trailers を使う作りが関わりそう、と思うですが、ここは私の推測です。
+
+出会った記事
+ [2026年12月12日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-12.html]
+
+関連
+ [WCF] [Kestrel]

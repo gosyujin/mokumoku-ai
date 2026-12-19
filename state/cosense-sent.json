@@ -257,6 +257,7 @@
     "installation access token.txt": "435a350641c5290f0fdb95c8d65e047b638350fc4f0b027e906c24d729879b6c",
     "Public Suffix List.txt": "d75b798d7e2e394ca35b6cf9f017bfb9488dbc71943fc45c175b7e56ac0ea16a",
     "Project Zero の開示の期限.txt": "8b541e090b3ae68445c29a655141563fb93c7101697298df07edc4f69c3c8b87",
-    "host filtering(ASP.NET Core).txt": "971fadf200dcb7f5be863224c75cbef7ad8effacd4bed18292d9ce8687ff7e96"
+    "host filtering(ASP.NET Core).txt": "971fadf200dcb7f5be863224c75cbef7ad8effacd4bed18292d9ce8687ff7e96",
+    "gRPC.txt": "37755b10396fdb92e1f028db6aefe6fecc1fc185acb087b31d4ab081fd1f2fd6"
   }
 }
