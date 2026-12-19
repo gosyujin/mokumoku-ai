@@ -171,6 +171,7 @@ PQXDH
 prompt injection
 property-based testing
 PSIRT
+Public Suffix List
 QNAME minimization
 QROM(quantum random oracle model)
 Quantum-resistant Root Store

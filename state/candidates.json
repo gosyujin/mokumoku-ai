@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:37:18.593Z",
+  "updatedAt": "2026-12-19T08:07:16.865Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Muse Glimmer 1.5 | Meta",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "published": "2026-12-18T23:19:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T08:07:16.865Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-17T13:58:44.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-18T11:07:22.879Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を",
-      "url": "https://ascii.jp/elem/000/004/462/4462158/",
-      "published": "2026-12-18T07:42:34.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-18T10:37:26.789Z",
       "offered": true
     }
   ]
