@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:00:52.440Z",
+  "updatedAt": "2026-12-19T07:37:18.593Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
+      "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
+      "published": "2026-12-19T03:15:22.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T07:37:18.593Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
+      "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+      "published": "2026-12-18T16:49:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T07:37:18.593Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
       "url": "https://gihyo.jp/article/2026/12/rattle-research-preview",
       "published": "2026-12-19T04:13:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T07:00:52.440Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-18T07:42:34.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-18T10:37:26.789Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "二酸化炭素から「超分子プラスチック」を高速合成",
-      "url": "https://www.riken.jp/press/2026/20261218_1/index.html",
-      "published": "2026-12-17T23:59:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T10:37:26.789Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デザインハーネスの設計パターン｜こぎそ",
-      "url": "https://note.com/kgsi/n/n39ef074ef515",
-      "published": "2026-12-18T08:25:01.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T10:07:16.352Z",
       "offered": true
     }
   ]
