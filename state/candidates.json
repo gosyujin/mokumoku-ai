@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:37:20.730Z",
+  "updatedAt": "2026-12-19T06:07:25.780Z",
   "items": [
     {
       "feed": "publickey",
@@ -81,7 +81,7 @@
       "published": "2026-12-19T03:26:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T05:37:20.730Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +91,7 @@
       "published": "2026-12-15T00:50:52.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T05:37:20.730Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
