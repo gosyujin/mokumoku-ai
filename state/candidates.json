@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:07:16.865Z",
+  "updatedAt": "2026-12-19T08:37:25.062Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト 復活の舞台裏をKDDI砂原哲氏に聞く",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
+      "published": "2026-12-18T10:06:29.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T08:37:25.062Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Strataとは？ローカルLLMの仕組み・必要スペック・使い方を解説｜ドスパラ",
+      "url": "https://www.dospara.co.jp/ai-pc/tfc-ai-strata-how-to-use-guide.html",
+      "published": "2026-12-18T15:38:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T08:37:25.062Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Muse Glimmer 1.5 | Meta",
       "url": "https://dev.meta.ai/models/muse-glimmer",
       "published": "2026-12-18T23:19:25.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T08:07:16.865Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-18T06:07:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T11:37:17.948Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと AI音声「Kata」は“割と使える”が、設定のハードルは高い",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
-      "published": "2026-12-18T07:56:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T11:07:22.879Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "東大、Linuxのプログラム読み込みを最大11倍に高速化 WindowsやmacOSの技術を導入",
-      "url": "https://xenospectrum.com/linux-program-loading-11x-glibc/",
-      "published": "2026-12-17T13:58:44.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-18T11:07:22.879Z",
       "offered": true
     }
   ]
