@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- deep embedding
-  - 残した日: 2026-12-20
-  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
-  - メモ: SQL を Lean の中に写して、証明付きのクエリビルダにする方法として出てきたです。shallow embedding との違いを確かめるです。
 - 依存型
   - 残した日: 2026-12-20
   - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/

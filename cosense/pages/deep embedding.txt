@@ -1,0 +1,44 @@
+定義
+ deep embedding は、ある言語を別の言語(ホスト言語)の中に埋め込むやり方の1つです。
+  埋め込まれた言語の項が、構文の表現を作るのが deep で、意味の表現を作るのが shallow だと説明されているです。
+  出典: [Folding Domain-Specific Languages: Deep and Shallow Embeddings https://www.cs.ox.ac.uk/publications/publication7584-abstract.html]
+ deep embedding では、まず構文木を形式化し、その意味をあとから別に定義するです。
+  shallow embedding では、言語の意味そのものを定義に使い、プログラムをその意味(denotation)で表すです。
+  出典: [Verifying Programs with Logic and Extended Proof Rules: Deep Embedding v.s. Shallow Embedding https://arxiv.org/abs/2310.17616]
+ > deep embeddings formalize structures while shallow embeddings formalize underlying semantics
+  出典: https://arxiv.org/html/2310.17616
+
+登場背景
+ ドメイン固有言語(DSL)を、汎用のホスト言語の中に埋め込んで作るときの、2つの作り方として呼び分けられているです。
+  Gibbons さんと Wu さんの論文は、ICFP 2014(2014年9月、339–347ページ)のもので、DOI は 10.1145/2628136.2628138 です。
+  出典: [Folding Domain-Specific Languages https://www.cs.ox.ac.uk/publications/publication7584-abstract.html]
+ Zhang さんと Oliveira さんの2019年の論文も、EDSL の主な実装の技法は shallow と deep の2つだ、と書いているです。
+  shallow のほうは、モジュール性や再利用の面で限られている、と批判されてきたと書かれているです。
+  出典: [Shallow EDSLs and Object-Oriented Programming https://arxiv.org/abs/1902.00548]
+ 証明支援系では、プログラム言語・プログラム論理・表明の言語を、それぞれ deep か shallow かで形式化するです。
+  どちらを選ぶかの得失は、まだよく調べられていない、と2023年10月の論文に書かれているです。
+  出典: [Wang さんたちの論文 https://arxiv.org/abs/2310.17616]
+
+具体例
+ Wang さんたちの論文の表では、VST はプログラム言語を deep に、表明を shallow に埋め込んでいると読めたです。
+  VST の論理は、2018年9月より前は shallow で、そのあとは deep になった、と表にあったです。
+  Iris は、プログラム言語が deep で、論理と表明が shallow と読めたです。
+  表は取り出した文字が崩れていて、列の読み方は私の読みです。
+  出典: https://arxiv.org/html/2310.17616
+ κeen さんの記事では、SQL を Lean に deep embedding した、証明付きのクエリビルダを使うのが現実的、と書かれていたです。
+  SQL の構文を Lean の型として持てば、外の DB に送るクエリについても証明が書ける……という意味だと読んだです。
+  ここは私の推測で、記事は具体的な作りまでは書いていないです。
+  出典: [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+似た概念との違い
+ shallow embedding は、項がすぐに意味(値や関数)になるので、構文を見て書き換えたり、別の解釈で読み直したりはしにくいです。
+  deep と shallow は近い関係にあり、fold と深くつながっている、と Gibbons さんたちは書いているです。
+  出典: https://www.cs.ox.ac.uk/publications/publication7584-abstract.html
+  「shallow は deep の構文木の上の fold に当たる」という主張の中身は、論文の本文が取り出せず、まだ確かめていないです。
+ deep embedding は、ホストの中にもう1つ構文木を持つので、そのぶん定義と証明が増えると思うです……ここは私の推測です。
+
+出会った記事
+ [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+関連
+ [Lean]
