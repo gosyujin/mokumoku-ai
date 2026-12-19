@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:37:17.490Z",
+  "updatedAt": "2026-12-19T07:00:52.440Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/rattle-research-preview",
+      "published": "2026-12-19T04:13:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T07:00:52.440Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -580,16 +590,6 @@
       "url": "https://note.com/kgsi/n/n39ef074ef515",
       "published": "2026-12-18T08:25:01.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-18T10:07:16.352Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAグラボ「RTX 〇〇 Ti」の「Ti」、公式がついに正しい発音を明かす。“タイ”と読んでも大丈夫 - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261218-485862/",
-      "published": "2026-12-18T03:12:51.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-18T10:07:16.352Z",
       "offered": true
     }
