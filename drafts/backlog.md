@@ -8,11 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- IMDSv2
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
-  - メモ: SSRF のチートシートで、IMDSv1 を止めて移るよう勧められていたです。AWS の公式の文書で、セッションのトークンと PUT の要求で、なぜ SSRF に強くなるかを確かめるです。
-
 - Fetch Metadata(Sec-Fetch-Site)
   - 残した日: 2026-12-18
   - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html

@@ -1,0 +1,62 @@
+定義
+ IMDSv2 は、EC2 のインスタンスの中から、そのインスタンスの情報を読む仕組み (IMDS) の、セッションを使う版です。
+  IMDS は、インスタンスの中の 169.254.169.254 で待っているです。
+  出典: [Use the Instance Metadata Service to access instance metadata https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html]
+ IMDSv1 は、要求を1つ送れば答えが返る形です。
+ IMDSv2 は、先に PUT でトークンをもらい、そのトークンをヘッダーに付けて GET する形です。
+  トークンの有効な時間は、1秒から6時間 (21,600秒) の間で、PUT のヘッダーで決めるです。
+  トークンは、作ったインスタンスの中でしか使えないです。
+  トークンが必須の設定で、トークンが無い要求や切れた要求には、401 が返るです。
+  出典: [Use the Instance Metadata Service to access instance metadata https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html]
+
+登場背景
+ IMDS には、インスタンスに付けた IAM ロールの資格情報も置かれるです。
+  そのため、SSRF で IMDS を読ませると、資格情報が外に出てしまうです。
+  Datadog の記事は、追加の値が要らない IMDSv1 を、SSRF にうってつけの相手、と書いているです。
+  > IMDSv1 is a perfect candidate for SSRF attacks.
+   出典: [Misconfiguration Spotlight: IMDS https://securitylabs.datadoghq.com/articles/misconfiguration-spotlight-imds.md]
+ IMDSv2 は、2019年に出たです。
+  出典: [AWS to Require IMDSv2 for New Instance Types https://www.infoq.com/news/2023/11/aws-ec2-IMDSv2]
+ AWS の2019年のブログは、題に、開いたファイアウォール、リバースプロキシ、SSRF の3つを挙げているです。
+  ただ、ブログの本文は取得できなかったので、1つずつの説明は、ブログからは確かめていないです。
+
+仕組み
+ 守りは、3つの決まりの重ね合わせです。
+ 1つ目は、PUT と、ヘッダーのトークンです。
+  SSRF で、攻撃する側がヘッダーまで決められることは少ない、と Datadog の記事は書いているです。
+  出典: [Misconfiguration Spotlight: IMDS https://securitylabs.datadoghq.com/articles/misconfiguration-spotlight-imds.md]
+ 2つ目は、X-Forwarded-For のヘッダーが付いた PUT を断ることです。
+  リバースプロキシを通ってきた要求なら、このヘッダーが付くことが多いので、それを手がかりにしているのだと思うです……ここは私の読みです。
+  出典: [Use the Instance Metadata Service to access instance metadata https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html]
+ 3つ目は、PUT の答えの IP の TTL (hop limit) を、既定で1にすることです。
+  トークンの入った答えが、インスタンスの外まで届かないようにするためです。
+  出典: [Use the Instance Metadata Service to access instance metadata https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html]
+  hop limit は、1から64の間で変えられるです。
+  コンテナの中から読むときは、1だと困ることがある、と書かれているです。
+  AMI の imds-support を v2.0 にすると、IMDSv2 だけになり、hop limit は2になるです。
+  出典: [Configure the Instance Metadata Service options https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html]
+
+既定の設定
+ 何も決めなければ、IMDSv1 と IMDSv2 のどちらでも使えるです。
+  出典: [Use the Instance Metadata Service to access instance metadata https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html]
+ 設定は、起動のとき、アカウント、AMI の順に強く効くです。
+  アカウントで IMDSv2 を強制すると、IMDSv1 のままのインスタンスは起動に失敗するです。
+  出典: [Configure the Instance Metadata Service options https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html]
+ 2023年11月に、AWS は、新しいインスタンスタイプでは IMDSv2 だけを使えるようにする、と告げたです。
+  Jeff Barr さんは、既定の変更を2024年の半ばからと説明していた、と書かれているです。
+  出典: [AWS to Require IMDSv2 for New Instance Types https://www.infoq.com/news/2023/11/aws-ec2-IMDSv2]
+ Datadog の記事は、2022年9月の時点で、最大で93%の EC2 インスタンスが IMDSv2 を強制していなかった、と書いているです。
+  出典: [Misconfiguration Spotlight: IMDS https://securitylabs.datadoghq.com/articles/misconfiguration-spotlight-imds.md]
+
+似た概念との違い
+ IMDSv2 は、SSRF そのものを止めるものではないです。
+  要求の中身を読み書きできる形の SSRF や、インスタンスの上でコードを動かされた場合に、どこまで守れるかは、わからないです。
+  Datadog の記事は、ヘッダーを決められるのは「unlikely」と書いていて、できない、とは書いていないです。
+ ほかのクラウドのメタデータの守り方との違いは、まだ調べていないです。
+
+出会った記事
+ [OWASP の SSRF のチートシート https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html]
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [SSRF] [DNS rebinding] [CSRF]

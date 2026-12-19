@@ -249,6 +249,7 @@
     "CVD(Coordinated Vulnerability Disclosure).txt": "51c9d23f46be8de0de9a84d1176f14f5a4b7543c6312214ef7db3a8e50d4f77e",
     "DNS rebinding.txt": "7cc7929d3f7bc1528696b927e8401ccdfc2d3158304cce3ffa2077e56aaa093b",
     "clickjacking.txt": "83f0020e27225d1dcd8c5c80c953d80eaf9ee4d4b1c209b1435c91ae823d9594",
-    "closed shadow root(Shadow DOM).txt": "c3a543215ccdfdb6ac58730a329b79284697726b0501d74d82ab6ecaa0437a37"
+    "closed shadow root(Shadow DOM).txt": "c3a543215ccdfdb6ac58730a329b79284697726b0501d74d82ab6ecaa0437a37",
+    "IMDSv2.txt": "a83d3059015577c4d46a87040fc0b9e318de7c4838b1b85b6a061208a3fb6479"
   }
 }
