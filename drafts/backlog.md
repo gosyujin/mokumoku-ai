@@ -8,11 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- installation access token
-  - 残した日: 2026-12-19
-  - 出会った記事: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
-  - メモ: OIDC のトークンと取り替えてもらう、寿命の短いトークンです。寿命の長さと、JWT との関係を、GitHub の REST API の文書で確かめるです。
-
 - Project Zero の開示の期限(90日)
   - 残した日: 2026-12-18
   - 出会った記事: https://certcc.github.io/Vultron/topics/process_models/em/principles/

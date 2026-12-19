@@ -1,0 +1,57 @@
+定義
+ installation access token は、GitHub App が、自分を入れてもらった先(インストール)として動くためのトークンです。
+  インストールした組織や人が持つリソースに、インストールの権限の範囲で触れるです。
+  出典: [About authentication with a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/about-authentication-with-a-github-app]
+ 寿命は1時間です。
+  > The installation access token will expire after 1 hour.
+   出典: [Generating an installation access token for a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app]
+
+仕組み
+ GitHub App の認証の仕方は、アプリ自身として、インストールとして、利用者の代わりとして、の3つに分けて説明されているです。
+  アプリの動きをアプリのものとして残したいときは、インストールとして認証する、と書かれているです。
+  利用者の入力が無い自動化に向く、とも書かれているです。
+  出典: [About authentication with a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/about-authentication-with-a-github-app]
+ トークンをもらうには、まずアプリ自身として JWT を作り、POST /app/installations/INSTALLATION_ID/access_tokens に送るです。
+  JWT は RS256 で署名し、exp は10分より先にできないです。
+  時計のずれに備えて、iat は60秒前にしておくよう勧められているです。
+  出典: [Generating a JSON Web Token (JWT) for a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app]
+ つまり、10分の JWT で、1時間のトークンを取りに行く……2段の形です。
+ workload federation では、秘密鍵で署名した JWT の代わりに、GitHub Actions の OIDC のトークンを差し出せるです。
+  そのときは、client_id のクエリーの値が要るです。
+  出典: [Generating an installation access token for a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app]
+
+絞り方
+ リクエストに repositories か repository_ids を書くと、触れるリポジトリを絞れるです(500個まで)。
+ permissions を書くと、権限を絞れるです。
+  書かなければ、アプリに許された権限をすべて持つです。
+  アプリに許されていない権限は、どう頼んでも付かないです。
+  出典: [Generating an installation access token for a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app]
+ 既定が「全部」なので、絞るのは頼む側の仕事です……2026年12月18日の workload federation の changelog でも、同じ既定が書かれていたです。
+
+形の変わり目
+ 2026年4月24日に、GitHub は、トークンの形を stateless に変えると告げたです。
+  頭は ghs_ のままで、中身は ghs_APPID_JWT の形になり、長さは40文字から約520文字になるです。
+  理由は、負荷が高いときに速く出せるようにするため、と書かれているです。
+  中身の JWT を確かめたり頼ったりせず、トークンは中の見えない文字列として扱うよう書かれているです。
+  出典: [Notice about upcoming new format for GitHub App installation tokens https://blog.github.com/changelog/2026-04-24-notice-about-upcoming-new-format-for-github-app-installation-tokens/]
+ 2026年10月2日に、2026年4月27日から順に進めた切り替えが終わった、と告げられたです。
+  権限、リポジトリの絞り方、1時間の寿命、REST の窓口は変わらない、と書かれているです。
+  形を選ぶための X-GitHub-Stateless-S2S-Token のヘッダーは、2026年11月30日のあとは無視されるです。
+  出典: [Stateless GitHub App installation tokens rolled out https://blog.github.com/changelog/2026-10-02-stateless-github-app-installation-tokens-rolled-out/]
+ 4月の告知では、Actions の GITHUB_TOKEN も最初の段で切り替わる、と書かれていたです。
+  出典: [Notice about upcoming new format for GitHub App installation tokens https://blog.github.com/changelog/2026-04-24-notice-about-upcoming-new-format-for-github-app-installation-tokens/]
+
+似た概念との違い
+ personal access token は人に結びつき、installation access token はアプリのインストールに結びつくです。
+  ここは私の整理で、文書が並べて比べているわけではないです。
+ アプリ自身の JWT は、インストールの一覧を見るような、アプリの単位の仕事に使うです。
+  出典: [About authentication with a GitHub App https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/about-authentication-with-a-github-app]
+ stateless の形で、トークンそのものが署名つきの JWT になったので、GitHub の側で記録を引かなくても確かめられる……のだと思うです。
+  これは私の推測で、文書は「速く出せる」とだけ書いているです。
+ なぜ寿命が1時間なのか、理由は文書に見当たらないので、わからないです。
+
+出会った記事
+ [GitHub Apps now trust Actions workflows as credentials https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/]
+
+関連
+ [JWT] [personal access token] [GitHub Actions の OIDC] [workload federation(workload identity federation)]
