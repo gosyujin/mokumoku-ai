@@ -8,6 +8,15 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- workload federation(workload identity federation)
+  - 残した日: 2026-12-19
+  - 出会った記事: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+  - メモ: GitHub Apps が Actions の OIDC のトークンを信じる仕組みとして出てきたです。known.txt の「GitHub Actions の OIDC」と、Google Cloud や Azure の同じ名前の仕組みとの違いを確かめるです。GitHub の文書 https://docs.github.com/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps は取れたです。
+- installation access token
+  - 残した日: 2026-12-19
+  - 出会った記事: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+  - メモ: OIDC のトークンと取り替えてもらう、寿命の短いトークンです。寿命の長さと、JWT との関係を、GitHub の REST API の文書で確かめるです。
+
 - Project Zero の開示の期限(90日)
   - 残した日: 2026-12-18
   - 出会った記事: https://certcc.github.io/Vultron/topics/process_models/em/principles/
