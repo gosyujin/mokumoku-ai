@@ -1,0 +1,65 @@
+定義
+ shadow root は、要素の中に、外の DOM から切り離した別の木を持たせる仕組みの、根になるノードです。
+  DOM Standard は、shadow root を根とする木を shadow tree と呼んでいるです。
+  出典: [DOM Standard https://dom.spec.whatwg.org/#shadow-trees]
+ shadow root には、open か closed のどちらかの mode があるです。
+  > Shadow roots have an associated mode ("open" or "closed").
+  出典: [DOM Standard https://dom.spec.whatwg.org/#shadow-trees]
+ closed のときは、外から element.shadowRoot を読んでも null が返るです。
+  DOM Standard の shadowRoot の手順は、mode が closed なら null を返す、と書いているです。
+  出典: [DOM Standard https://dom.spec.whatwg.org/#shadow-trees]
+  open なら、同じプロパティから ShadowRoot がそのまま取れるです。
+  出典: [MDN Element.attachShadow() https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow]
+
+作り方
+ shadow root は、attachShadow に mode を渡して作るです。
+  出典: [MDN Element.attachShadow() https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow]
+ closed でも、attachShadow が返した値をしまっておけば、作った側の JavaScript は中に触れるです。
+  出典: [MDN Element.attachShadow() https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow]
+ shadow root を付けられる要素は、カスタム要素と、div や span、article などの決まった一覧だけです。
+  a のように、安全のために付けられない要素がある、と MDN は書いているです。
+  出典: [MDN Element.attachShadow() https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow]
+  一覧を絞っているのは、組み込みの要素があとから自分の shadow tree を持てるようにするため、と DOM Standard は書いているです。
+  出典: [DOM Standard https://dom.spec.whatwg.org/#shadow-trees]
+
+登場背景
+ Shadow DOM の v0 は element.createShadowRoot で、今の v1 は element.attachShadow です。
+  v1 は Chrome 53、Safari 10、Firefox 63 などで出た、と web.dev の記事は書いているです。
+  出典: [Shadow DOM v1 web.dev https://web.dev/articles/shadowdom-v1]
+ closed は、外の JavaScript が要素の中の DOM に入り込めないようにするだけの mode として説明されているです。
+  ブラウザーは video の中身を closed の shadow root で作っているので、ページの JavaScript から触れない、とも書かれているです。
+  出典: [Shadow DOM v1 web.dev https://web.dev/articles/shadowdom-v1]
+
+守りとしての強さ
+ web.dev の記事は、closed は安全のための仕組みではない、とはっきり書いているです。
+  > Shadow DOM is not a security feature
+  出典: [Shadow DOM v1 web.dev https://web.dev/articles/shadowdom-v1]
+  攻撃する側が Element.prototype.attachShadow を先に乗っ取るのを止めるものは無い、という理由です。
+  本当の境界が欲しいなら iframe を使う、と勧めているです。
+  著者の Eric Bidelman さんは、部品を closed で作るのは避けるよう勧めているです。
+ 拡張機能の側からは、closed でも中が取れる API があるです。
+  Chrome の dom.openOrClosedShadowRoot は、open でも closed でも、要素が持つ shadow root を返すです。
+  使えるのは Chrome 88 からと書かれているです。
+  出典: [chrome.dom https://developer.chrome.com/docs/extensions/reference/api/dom]
+
+1Password の件で見えたこと
+ 1Password の拡張は、自動入力のメニューを closed の shadow root の中に描いていた、と Terra の記事は書いているです。
+  出典: [1Password Autofill Leaked Name, Email & Card Digits https://www.terra.security/blog/1leak-1password-autofill-leak]
+ ページはメニューの中身は読めず、代わりにメニューの高さを測って、絞り込みの結果を当てていたです。
+  closed が守ったのは中身を読む道だけで、同じ画面の上の大きさや位置は隠れなかった……と私は読んだです。
+  closed は安全の仕組みではない、という web.dev の注意と、向きは合っていると思うです。
+  これは私の読みで、Terra の記事がそう結びつけているわけではないです。
+
+似た概念との違い
+ iframe は、別の文書として切り離すので、web.dev は本当の境界としてこちらを勧めているです。
+  出典: [Shadow DOM v1 web.dev https://web.dev/articles/shadowdom-v1]
+ closed の shadow root の中のノードは、DOM Standard では closed-shadow-hidden として、外のノードから隠れる扱いです。
+  イベントの composedPath でも、closed の木の中のノードは、外の currentTarget から届かないものとして除かれるです。
+  出典: [DOM Standard https://dom.spec.whatwg.org/#shadow-trees]
+ v0 の時代に open と closed の区別があったかは、まだ分からないです。
+
+出会った記事
+ [1Password Autofill Leaked Name, Email & Card Digits https://www.terra.security/blog/1leak-1password-autofill-leak]
+
+関連
+ [clickjacking]
