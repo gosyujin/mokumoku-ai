@@ -1,0 +1,57 @@
+定義
+ ASP.NET Core で、リクエストの Host ヘッダーを、許した名前の一覧と照らし合わせる middleware です。
+  一覧に無い Host のリクエストには、400 を返すです。
+  出典: [HostFilteringOptions Class https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.hostfiltering.hostfilteringoptions]
+ 一覧は、appsettings.json の AllowedHosts に、セミコロンで区切って書くです。
+  AllowedHosts を書かなければ、この middleware は動かないです。
+  出典: [Host filtering with ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/host-filtering]
+
+登場背景
+ Kestrel は、待ち受けの設定に名前を書いても、その名前をほとんど見ないです。
+  明示した IP アドレス以外の名前は、すべての公開の IP アドレスで待ち受ける、と書かれているです。
+  Host ヘッダーは確かめない、とも書かれているです。
+  出典: [Host filtering with ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/host-filtering]
+ Kestrel は、1つのポートに来たものを、Host ヘッダーにかかわらず全部受け取るです。
+  出典: [When to use a reverse proxy with the ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy]
+ その穴を埋める回り道として、host filtering が置かれているです。
+  CreateDefaultBuilder が、AddHostFiltering を呼んで入れるです。
+  出典: [Host filtering with ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/host-filtering]
+ リバースプロキシの後ろに置くときは、host filtering が要る、と警告されているです。
+  出典: [When to use a reverse proxy with the ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/when-to-use-a-reverse-proxy]
+ Host を確かめないと、何が起きるかは OWASP の WSTG に並んでいるです。
+  別の名前へのリダイレクト、Web キャッシュの汚染、パスワード再設定のリンクの書き換えです。
+  Host を断られても、X-Forwarded-Host に同じ値を入れて試す、という手も書かれているです。
+  出典: [WSTG v4.2 Testing for Host Header Injection https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/17-Testing_for_Host_Header_Injection]
+
+書き方の決まり
+ 名前にポート番号は付けないです。
+  出典: [HostFilteringOptions.AllowedHosts Property https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.hostfiltering.hostfilteringoptions.allowedhosts]
+ *.example.com は、foo.example.com に合うですが、example.com そのものには合わないです。
+  Unicode の名前は、punycode に直してから比べるです。
+  IPv6 のアドレスは、角かっこ付きの正規の形で書くです。
+  出典: [HostFilteringOptions.AllowedHosts Property https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.hostfiltering.hostfilteringoptions.allowedhosts]
+ *、0.0.0.0、[::] は、どれもワイルドカードとして扱われるです。
+  一覧に1つでも入っていれば、ほかに何を書いても、空でない Host はすべて通るです。
+  待ち受けのアドレスの癖で 0.0.0.0 を書くと、守りが消える……ということです。
+  出典: [Host filtering with ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/host-filtering]
+ Host の無いリクエストは、既定で通すです(AllowEmptyHosts が true です)。
+  400 の応答に、既定の文を入れるかどうかは IncludeFailureMessage で決めるです(既定は入れるです)。
+  出典: [HostFilteringOptions Class https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.hostfiltering.hostfilteringoptions]
+
+似た概念との違い
+ Forwarded headers middleware にも、同じ名前の AllowedHosts があるです。
+  プロキシが Host を残さずに転送するときは、Forwarded headers の方を使うです。
+  Kestrel が表に出ているときや、Host をそのまま転送するときは、host filtering の方を使うです。
+  出典: [Host filtering with ASP.NET Core Kestrel web server https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/host-filtering]
+ DNS rebinding は、攻撃者の名前を、あとから内側の IP アドレスに向け直す攻撃です。
+  そのときブラウザーが送る Host は、攻撃者の名前のままのはずです。
+  だから、Host の一覧で断れば、DNS rebinding の守りにもなると思うです。
+  ここは私の推測で、Microsoft の文書に DNS rebinding の話は見つけていないです。
+
+わからないこと
+ host filtering が、ASP.NET Core のどの版で入ったかです。
+  API の文書には、2.1 からの版が並んでいるです。
+  告知の記事は、まだ読んでいないです。
+
+関連
+ [Kestrel] [DNS rebinding] [SSRF]
