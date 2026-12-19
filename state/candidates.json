@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:37:42.454Z",
+  "updatedAt": "2026-12-19T02:07:35.240Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+      "published": "2026-12-18T02:10:23.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T02:07:35.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
       "published": "2026-12-17T09:31:17.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-19T01:37:42.454Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "published": "2026-12-18T08:33:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-18T09:07:18.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
-      "published": "2026-12-18T08:08:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T08:37:26.324Z",
       "offered": true
     }
   ]
