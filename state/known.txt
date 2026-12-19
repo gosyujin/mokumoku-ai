@@ -63,6 +63,7 @@ CycloneDX
 CycloneDX Attestations
 DCSync
 Decimal128
+deep embedding
 defend forward
 dependency-cruiser
 Digital Policy Committee(NATO)
