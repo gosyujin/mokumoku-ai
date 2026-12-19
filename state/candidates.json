@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:37:20.588Z",
+  "updatedAt": "2026-12-19T05:07:19.746Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,6 +71,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
+      "url": "https://gadget.phileweb.com/post-140022/",
+      "published": "2026-12-18T06:25:31.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T05:07:19.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『ぷよぷよ』は100年続くべきだ。いちファンから開発者となり、シリーズを20年担当してきた総合プロデューサー・細山田水紀氏が語る35年の歩みとこれから",
+      "url": "https://news.denfaminicogamer.jp/interview/261218h",
+      "published": "2026-12-19T00:46:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T05:07:19.746Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "仕事ができる人の「具体的ムーブ」大全｜もとやま",
+      "url": "https://note.com/yusuke_motoyama/n/n4678447e172b",
+      "published": "2026-12-12T10:03:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T05:07:19.746Z",
       "offered": true
     },
     {
@@ -560,36 +590,6 @@
       "url": "https://japan.cnet.com/article/35256565/",
       "published": "2026-12-17T23:52:38.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-18T09:37:19.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
-      "published": "2026-12-18T08:07:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T09:37:19.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "約2200台のMacの認証先を「内製IdP」へ DeNAが挑んだ認証基盤刷新の舞台裏",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html",
-      "published": "2026-12-18T09:02:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-18T09:37:19.939Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever",
-      "url": "https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever",
-      "published": "2026-12-18T03:52:34.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-18T09:37:19.939Z",
       "offered": true
     }
