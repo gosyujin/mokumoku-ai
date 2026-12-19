@@ -8,6 +8,27 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- deep embedding
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: SQL を Lean の中に写して、証明付きのクエリビルダにする方法として出てきたです。shallow embedding との違いを確かめるです。
+- 依存型
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: 証明の道具と言語を分けずに済む仕組みとして、Idris と Anthropic の rattle が挙がっていたです。Idris の公式の説明と、Lean の文書を当たるです。
+- Rocq
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: アプリの検証に向いていそうな老舗の道具として出てきたです。Coq からの改名の時期と理由を、公式のページで確かめるです。
+- Proof-Carrying Code
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: 証明を付けたコードの考え方として出てきたです。元の論文(Necula さんの1997年ごろ、と思っているですが未確認)を当たるです。
+- relvar
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: Lean で DB を作る話の中で出てきたです。リレーショナルモデルの用語として、出典を当たるです。
+
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
   - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
