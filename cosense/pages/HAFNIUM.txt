@@ -1,0 +1,56 @@
+定義
+ Microsoft が、中国から活動する国家の支援を受けたグループと評価して付けた名前です。
+  2021年3月2日に、on-premises の Exchange Server を 0-day で狙った件で、この名前で公表したです。
+  Microsoft は、high confidence でこのグループの仕業と見ている、と書いているです。
+  出典: [HAFNIUM targeting Exchange Servers with 0-day exploits https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/]
+ 今の Microsoft の名前では、Silk Typhoon です。
+  天気の名前の付け方で、Typhoon は中国に結び付けたグループの印です。
+  対応表の Silk Typhoon の行には、HAFNIUM、MURKY PANDA、timmy が並んでいるです。
+  出典: [How Microsoft names threat actors https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming]
+ MITRE ATT&CK では、グループ G0125 です。
+  別名に、Operation Exchange Marauder と Silk Typhoon が載っているです。
+  出典: [HAFNIUM, Operation Exchange Marauder, Silk Typhoon, Group G0125 https://attack.mitre.org/groups/G0125/]
+
+2021年の Exchange の件
+ 使われた脆弱性は、CVE-2021-26855、CVE-2021-26857、CVE-2021-26858、CVE-2021-27065 の4つです。
+  CVE-2021-26855 は SSRF で、Exchange のサーバーとして認証を通れたです。
+  CVE-2021-26857 は Unified Messaging の安全でないデシリアライズで、SYSTEM としてコードを動かせたです。
+  残りの2つは、認証のあとに好きなファイルを書ける脆弱性です。
+  出典: [HAFNIUM targeting Exchange Servers with 0-day exploits https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/]
+ 入ったあとは、ASP の Web シェルを置き、LSASS のメモリーを Procdump で取ったです。
+  7-Zip で固めて持ち出す、Exchange の PowerShell でメールボックスを書き出す、という手順も書かれているです。
+  出典: [HAFNIUM targeting Exchange Servers with 0-day exploits https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/]
+ Exchange Online には影響しない、と書かれているです。
+  2021年3月5日の追記で、HAFNIUM 以外の攻撃者による悪用も増えた、と書き足されたです。
+  出典: [HAFNIUM targeting Exchange Servers with 0-day exploits https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/]
+
+狙う先
+ 主に米国の、感染症の研究者、法律事務所、高等教育、防衛の請負、政策のシンクタンク、NGO を狙う、と書かれているです。
+  拠点は、主に米国で借りた VPS だと書かれているです。
+  出典: [HAFNIUM targeting Exchange Servers with 0-day exploits https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/]
+
+2025年の Silk Typhoon
+ 2025年3月5日に、Microsoft は、IT のサプライチェーンを狙う形に移ったと書いたです。
+  RMM の会社や MSP のような IT のサービスの会社に入り、その先の顧客へ進むです。
+  盗んだ API キーや資格情報で顧客のテナントに入り、Microsoft Graph や EWS でメールなどを持ち出したです。
+  パスワードスプレーや、GitHub などに漏れていた会社のパスワードも使ったと書かれているです。
+  出典: [Silk Typhoon targeting IT supply chain https://www.microsoft.com/en-us/security/blog/2025/03/05/silk-typhoon-targeting-it-supply-chain/]
+ Ivanti の CVE-2025-0282、Palo Alto Networks の CVE-2024-3400、Citrix の CVE-2023-3519 も、0-day として使ったと書かれているです。
+  出典: [Silk Typhoon targeting IT supply chain https://www.microsoft.com/en-us/security/blog/2025/03/05/silk-typhoon-targeting-it-supply-chain/]
+
+食い違い
+ ATT&CK は、少なくとも2021年1月から活動している、と書いているです。
+  出典: [HAFNIUM, Operation Exchange Marauder, Silk Typhoon, Group G0125 https://attack.mitre.org/groups/G0125/]
+ Microsoft の2025年の記事は、2020年から追っている、と書いているです。
+  出典: [Silk Typhoon targeting IT supply chain https://www.microsoft.com/en-us/security/blog/2025/03/05/silk-typhoon-targeting-it-supply-chain/]
+  どちらが正しいかではなく、何を数えているかの違いかもしれないです……ここは私の推測です。
+ ATT&CK は、使った道具に China Chopper と ASPXSpy を挙げているです。
+  出典: [HAFNIUM, Operation Exchange Marauder, Silk Typhoon, Group G0125 https://attack.mitre.org/groups/G0125/]
+  Microsoft の2021年の記事では、China Chopper の名前は検知の名前に出てくるだけで、HAFNIUM の道具とは書いていないです。
+  ATT&CK が何を元に挙げたかは、まだ確かめていないです。
+
+出会った記事
+ [2026年12月12日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-12.html]
+
+関連
+ [China Chopper] [ASPXSpy] [Web シェル] [SSRF] [パスワードスプレー] [MITRE ATT&CK]
