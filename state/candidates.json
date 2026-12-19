@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:37:24.662Z",
+  "updatedAt": "2026-12-19T12:07:20.591Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,26 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
+      "url": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
+      "published": "2026-12-18T06:34:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T12:07:20.591Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
+      "url": "https://gigazine.net/news/20261218-just-the-links/",
+      "published": "2026-12-18T12:02:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T12:07:20.591Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-17T15:09:59.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
-      "published": "2026-12-18T11:48:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T13:57:56.102Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
-      "published": "2026-12-18T10:58:14.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T13:37:21.900Z",
       "offered": true
     }
   ]
