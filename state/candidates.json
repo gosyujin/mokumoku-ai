@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:07:22.439Z",
+  "updatedAt": "2026-12-19T22:37:20.294Z",
   "items": [
     {
       "feed": "publickey",
@@ -20,40 +20,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/020343",
-      "published": "2026-12-16T17:03:43.000Z",
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream",
+      "url": "https://gfx.hatenablog.com/entry/2026/12/19/224758",
+      "published": "2026-12-19T14:28:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T22:37:20.294Z",
+      "offered": false
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
-      "published": "2026-12-16T16:59:51.000Z",
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
-      "published": "2026-12-16T16:57:02.000Z",
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
-      "published": "2026-12-16T16:52:01.000Z",
-      "foundAt": "2026-12-16T22:07:27.332Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明",
+      "url": "https://www.sbbit.jp/article/fj/189462",
+      "published": "2026-12-19T10:53:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T22:37:20.294Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
