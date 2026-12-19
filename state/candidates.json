@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:37:19.016Z",
+  "updatedAt": "2026-12-19T03:07:19.713Z",
   "items": [
     {
       "feed": "publickey",
@@ -71,6 +71,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-18T23:06:05.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-19T03:07:19.713Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "e-honサイトの一時停止について│全国書店ネットワーク e-hon",
+      "url": "https://www.e-hon.ne.jp/Sorry.html",
+      "published": "2026-12-18T02:20:20.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-19T03:07:19.713Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media",
+      "url": "https://iret.media/214814",
+      "published": "2026-12-18T04:03:50.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T03:07:19.713Z",
       "offered": true
     },
     {
@@ -560,36 +590,6 @@
       "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
       "published": "2026-12-18T07:38:26.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-18T09:07:18.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "xkcd ♯3338「ネットの友だち」日本語版（注釈付き）",
-      "url": "https://kdmsnr.com/2026/12/18/index",
-      "published": "2026-12-18T05:48:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T09:07:18.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ラクスベトナムと進めるグローバル開発 ― AIで顧客視点とスピードの両立を目指す開発プロセス改善 - RAKUS Developers Blog | ラクス エンジニアブログ",
-      "url": "https://tech-blog.rakus.co.jp/entry/20261218/vietnam",
-      "published": "2026-12-18T06:34:32.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T09:07:18.854Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
-      "published": "2026-12-18T08:33:33.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-18T09:07:18.854Z",
       "offered": true
     }
