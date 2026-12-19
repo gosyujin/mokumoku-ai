@@ -103,6 +103,7 @@ Godzilla
 Groq
 gRPC
 GSI
+HAFNIUM
 High Value Asset
 host filtering(ASP.NET Core)
 HOTL

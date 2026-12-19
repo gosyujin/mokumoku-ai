@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:07:40.128Z",
+  "updatedAt": "2026-12-19T22:07:22.439Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,86 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
+      "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
+      "published": "2026-12-19T01:02:07.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
+      "published": "2026-12-19T15:23:00.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "published": "2026-12-18T12:59:41.000Z",
+      "bookmarks": 27,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z",
+      "url": "https://note.com/shi3zblog/n/nc89b903e0829",
+      "published": "2026-12-19T09:48:19.000Z",
+      "bookmarks": 31,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
+      "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
+      "published": "2026-12-19T14:33:10.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
+      "published": "2026-12-19T09:33:26.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
+      "published": "2026-12-19T02:22:45.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T22:07:22.439Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
+      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
+      "published": "2026-12-19T06:06:31.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-19T22:07:22.439Z",
       "offered": true
     },
     {
@@ -513,86 +593,6 @@
       "published": "2026-12-18T08:24:30.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "published": "2026-12-18T16:42:56.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T22:37:22.197Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
-      "published": "2026-12-17T14:01:23.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T22:37:22.197Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
-      "published": "2026-12-16T05:16:13.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T22:37:22.197Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
-      "url": "https://japan.cnet.com/article/35256619/",
-      "published": "2026-12-18T11:14:40.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "published": "2026-12-18T16:42:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1Password Autofill Leaked Name, Email & Card Digits",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "published": "2026-12-17T23:03:49.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "published": "2026-12-18T13:07:33.000Z",
-      "bookmarks": 30,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
-      "url": "https://anond.hatelabo.jp/20261205023035",
-      "published": "2026-12-17T13:18:03.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-18T22:07:22.643Z",
       "offered": true
     }
   ]
