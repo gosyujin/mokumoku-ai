@@ -1,0 +1,79 @@
+定義
+ Fetch Metadata は、ブラウザーが要求に付ける Sec-Fetch- で始まるヘッダーの組です。
+  要求がどう作られたかを、サーバーが先に見て、受けるかどうかを決めるためのものです。
+  ヘッダーは、Sec-Fetch-Dest、Sec-Fetch-Mode、Sec-Fetch-Site、Sec-Fetch-User の4つです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+ Sec-Fetch-Site は、要求を出した側のオリジンと、要求される資源のオリジンの関係を表すです。
+  > indicates the relationship between a request initiator's origin and the origin of the requested resource
+   出典: [MDN Sec-Fetch-Site https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Site]
+
+値
+ Sec-Fetch-Site の値は、same-origin、same-site、cross-site、none の4つです。
+  same-origin は、同じオリジン(スキーム、ホスト、ポートが同じ)からの要求です。
+  same-site は、オリジンは違うけれど、同じサイトからの要求です。
+  cross-site は、別のサイトからの要求です。
+  none は、アドレスを打つ、ブックマークを開く、のような利用者自身の操作です。
+   仕様は、none のときは、どのサイトも要求に責任を持っていない、と説明しているです。
+  リダイレクトの途中に1つでも別のサイトの URL があれば、cross-site になるです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+ 知らない値が来たら、サーバーは無視するよう書かれているです……あとで値が増えても壊れないためです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+
+なぜ Sec- が付くのか
+ Sec- で始まる名前は forbidden header name なので、ページの JavaScript からは書き換えられないです。
+  仕様は、悪いサイトがブラウザーに偽のメタデータを送らせるのを防ぐため、と書いているです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+ ヘッダーは、potentially trustworthy な URL にだけ送られるです。
+  出典: [MDN Sec-Fetch-Site https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Site]
+  OWASP は、そのためアプリ全体を HTTPS にするよう求めているです。
+  出典: [OWASP CSRF Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+登場背景
+ 仕様は、「単純な」CSRF や、サイトをまたぐ検索・時間差の攻撃は、守るのが難しい、と書いているです。
+  例として、img タグから「全部のお金を送る」窓口を叩かれる場面が挙げられているです。
+  サーバーは、こういう要求を、処理の前に断れるようになるです。
+  アプリだけでなく、リバースプロキシや CDN で断ることも、ねらいに入っているです。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+ 仕様の編集者は、Google の Mike West さんです。
+  手元で読めた版は、2026年9月21日の Working Draft です。
+  出典: [Fetch Metadata Request Headers https://www.w3.org/TR/fetch-metadata/]
+ Chrome は、Chrome 76 で Sec-Fetch-Site と Sec-Fetch-Mode を、Chrome 80 で Sec-Fetch-Dest を入れたです。
+  出典: [web.dev Fetch Metadata https://web.dev/articles/fetch-metadata]
+ MDN は、2023年3月から主なブラウザーのどれでも使える(Baseline Widely available)、と表示しているです。
+  出典: [MDN Sec-Fetch-Site https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Site]
+  OWASP は、Safari は 16.4 から、と書いているです。
+  出典: [OWASP CSRF Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+使い方
+ web.dev の Lukas Weichselbaum さんの記事は、Resource Isolation Policy という形を勧めているです。
+  > A Resource Isolation Policy prevents your resources from being requested by external websites.
+   出典: [web.dev Fetch Metadata https://web.dev/articles/fetch-metadata]
+  順は、ヘッダーが無ければ通す、same-origin・same-site・none は通す、です。
+  次に、GET のふつうのページ移動(navigate)は通し、object と embed だけは外すです。
+  外からの読み込みを許す窓口は、例外にできるです……ただし機密の無い静的な中身に限るです。
+  残りの cross-site の要求は、403 などで断るです。
+  出典: [web.dev Fetch Metadata https://web.dev/articles/fetch-metadata]
+  まず記録だけの形で動かしてから、断る形に切り替えるよう書かれているです。
+  出典: [web.dev Fetch Metadata https://web.dev/articles/fetch-metadata]
+ OWASP の CSRF のチートシートは、Sec-Fetch-Site を CSRF の守りの主な合図としているです。
+  cross-site の POST・PUT・PATCH・DELETE は断り、same-site は、兄弟のサブドメインを信じられるときだけ通すです。
+  ヘッダーが無いときに備えて、Origin と Referer の確かめを、必ず一緒に入れるよう書かれているです。
+  プロキシやロードバランサーが Sec- のヘッダーを消したり変えたりすることがある、とも注意されているです。
+  出典: [OWASP CSRF Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+
+似た概念との違い
+ トークンの守りは、サーバーが配った値を返させて、要求が自分のページから来たことを確かめるです。
+ Fetch Metadata は、ブラウザー自身が「どこから来た要求か」を申告する形です。
+  サーバーは値を配らなくてよいので、軽いです……ただ、ヘッダーを送らない古いブラウザーには効かないです。
+  これは、上の出典を読んだうえでの私のまとめです。
+ SameSite の Cookie は、Cookie を送るかどうかをブラウザーが決める守りです。
+  Fetch Metadata は、送られてきた要求を、サーバーが断るかどうかを決める守りです……向きが違うと私は読んだです。
+  これは私の推測で、出典が2つを並べて比べているわけではないです。
+ 「same-site」の線は、どう引かれるのか(Public Suffix List との関係)は、まだ調べていないので、わからないです。
+
+出会った記事
+ [OWASP CSRF Prevention Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html]
+ [2026年12月18日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-18.html]
+
+関連
+ [CSRF] [SSRF] [DNS rebinding] [clickjacking]

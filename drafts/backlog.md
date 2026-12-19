@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Fetch Metadata(Sec-Fetch-Site)
-  - 残した日: 2026-12-18
-  - 出会った記事: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
-  - メモ: CSRF を掘ったときに、サイトをまたぐ要求を断る守りとして出てきたです。W3C の Fetch Metadata Request Headers の仕様で、Sec-Fetch-Site の値(same-origin / same-site / cross-site / none)と、古いブラウザーでの扱いを確かめるです。
 - Confused Deputy
   - 残した日: 2026-12-18
   - 出会った記事: https://seclists.org/bugtraq/2001/Jun/217
@@ -20,6 +16,10 @@
   - 残した日: 2026-12-18
   - 出会った記事: https://certcc.github.io/Vultron/topics/process_models/em/principles/
   - メモ: embargo を掘ったときに、合意で決める embargo と、見つけた側が告げる期限の違いとして気になったです。Project Zero の方針の文書は、まだ取得していないです。
+- Public Suffix List
+  - 残した日: 2026-12-19
+  - 出会った記事: https://www.w3.org/TR/fetch-metadata/
+  - メモ: Fetch Metadata を掘ったときに、Sec-Fetch-Site の same-site と cross-site の線をどう引くかが分からなかったです。HTML Standard の site の定義(scheme と registrable domain)と、publicsuffix.org を当たるです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
