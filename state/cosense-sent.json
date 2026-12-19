@@ -252,6 +252,7 @@
     "closed shadow root(Shadow DOM).txt": "c3a543215ccdfdb6ac58730a329b79284697726b0501d74d82ab6ecaa0437a37",
     "IMDSv2.txt": "a83d3059015577c4d46a87040fc0b9e318de7c4838b1b85b6a061208a3fb6479",
     "Fetch Metadata(Sec-Fetch-Site).txt": "686cf61d92e8240f28ab0abb4243851df529b99df9e5506c5e5514d5fbd024ae",
-    "Confused Deputy.txt": "d54c6498246cf1a50934e55638941e52928d69e1106ba3f58ccfec052c9adbc3"
+    "Confused Deputy.txt": "d54c6498246cf1a50934e55638941e52928d69e1106ba3f58ccfec052c9adbc3",
+    "workload federation(workload identity federation).txt": "210116cf64ccce341b93ce9a8426b43dd30dcafd53b3633fa6f3c3d2bce5c00c"
   }
 }

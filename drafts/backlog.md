@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- workload federation(workload identity federation)
-  - 残した日: 2026-12-19
-  - 出会った記事: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
-  - メモ: GitHub Apps が Actions の OIDC のトークンを信じる仕組みとして出てきたです。known.txt の「GitHub Actions の OIDC」と、Google Cloud や Azure の同じ名前の仕組みとの違いを確かめるです。GitHub の文書 https://docs.github.com/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps は取れたです。
 - installation access token
   - 残した日: 2026-12-19
   - 出会った記事: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/

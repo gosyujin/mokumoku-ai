@@ -1,0 +1,69 @@
+定義
+ workload federation は、外の仕組みが出したトークンを信じて、保存した秘密鍵なしで、別の所の身元として認証させる仕組みです。
+  GitHub は、ワークフローがアプリの秘密鍵を secrets に置かずに、GitHub App として認証できるもの、と説明しているです。
+  出典: [Workload federation in GitHub Apps https://docs.github.com/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps]
+ Google Cloud は、オンプレミスや別のクラウドで動く処理に、Google Cloud の資源への入り口を与えるもの、と説明しているです。
+  出典: [Workload Identity Federation https://docs.cloud.google.com/iam/docs/workload-identity-federation]
+ Microsoft Entra では、ユーザー割り当てのマネージド ID か、アプリの登録に、外の IdP のトークンを信じさせる形です。
+  出典: [Workload Identity Federation - Microsoft Entra https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation]
+
+登場背景
+ 外で動く処理は、これまで、サービスアカウントの鍵や、アプリの秘密・証明書を持って入るしかなかったです。
+  Google Cloud は、サービスアカウントの鍵を、扱いを誤ると危ない強い資格情報だ、と書いているです。
+  出典: [Workload Identity Federation https://docs.cloud.google.com/iam/docs/workload-identity-federation]
+  Microsoft は、秘密は安全にしまって回し続ける必要があり、期限が切れればサービスが止まる恐れもある、と書いているです。
+  出典: [Workload Identity Federation - Microsoft Entra https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation]
+ 2026年12月18日に、GitHub Apps も、Actions のワークフローを相手にした workload federation に対応したです(public preview)。
+  出典: [GitHub Apps now trust Actions workflows as credentials https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/]
+
+仕組み
+ 流れは、どこでもほぼ同じで、外のトークンを、受ける側の短いトークンと取り替える形です。
+  処理が外の IdP からトークンをもらい、受ける側に差し出して、アクセストークンと取り替えるです。
+  受ける側は、信頼の設定を見て、外の IdP の OIDC の issuer の URL に照らしてトークンを確かめるです。
+  出典: [Workload Identity Federation - Microsoft Entra https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation]
+ Google Cloud は、OAuth 2.0 の token exchange の仕様に沿って、Security Token Service が取り替える、と書いているです。
+  出典: [Workload Identity Federation https://docs.cloud.google.com/iam/docs/workload-identity-federation]
+  token exchange は、2020年1月の RFC 8693 で、grant_type は urn:ietf:params:oauth:grant-type:token-exchange です。
+  出典: [RFC 8693 https://www.rfc-editor.org/rfc/rfc8693.html]
+ 何を信じるかの決め方は、所ごとに違うです。
+  Microsoft は、federated identity credential の issuer・subject・audience が、トークンの値と大文字小文字まで一致することを求めるです。
+  出典: [Workload Identity Federation - Microsoft Entra https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation]
+  Google Cloud は、pool と provider を作り、attribute mapping と、CEL で書く attribute condition で絞るです。
+  出典: [Workload Identity Federation https://docs.cloud.google.com/iam/docs/workload-identity-federation]
+  GitHub Apps は、policy に、リポジトリ、ワークフローのファイル、ブランチ、イベントの種類を書くです。
+   1つの policy が信じるのは、1つのブランチで動く、1つのワークフローのファイルです。
+   出典: [Workload federation in GitHub Apps https://docs.github.com/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps]
+
+気をつける所
+ GitHub のように、issuer の URL をたくさんの利用者で分け合う IdP では、issuer だけを確かめても足りないです。
+  Google Cloud は、信じる組織から来たトークンかを、attribute condition で確かめるよう勧めているです。
+  利用者が書き換えられる属性ではなく、書き換えられず使い回されない属性に結びつけるよう、とも書いているです。
+  出典: [Best practices for using Workload Identity Federation https://docs.cloud.google.com/iam/docs/best-practices-for-using-workload-identity-federation]
+ Google Cloud は、attribute condition で、別のクラウド向けのトークンが使い回されるのを防げる、とも書いているです。
+  ここは Confused Deputy への備えとして説明されているです。
+  出典: [Workload Identity Federation https://docs.cloud.google.com/iam/docs/workload-identity-federation]
+ GitHub Apps では、取り替えたトークンは、既定でインストールの権限をすべて持つです。
+  ワークフローの permissions では狭まらないので、action の permission- の入力で狭めるです。
+  出典: [Workload federation in GitHub Apps https://docs.github.com/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps]
+
+似た概念との違い
+ GitHub Actions の OIDC は、ワークフローがトークンを「出す」側の話です。
+  workload federation は、そのトークンを「受けて信じる」側の設定の名前、と私は読んだです。
+  これは私の整理で、どの文書もこの言い方で比べているわけではないです。
+ GitHub は「workload federation」、Google Cloud と Microsoft は「Workload Identity Federation」と書いているです。
+  呼び名が揃っていない理由は、わからないです。
+ RFC 8693 は、impersonation と delegation を分けているです。
+  impersonation は、主体の権利を受け取り、主体と見分けがつかなくなる形です。
+  delegation は、自分の身元を保ったまま、主体の代わりに動く形です。
+  出典: [RFC 8693 https://www.rfc-editor.org/rfc/rfc8693.html]
+  3つの所の取り替えが、どちらに当たるかは、文書に書かれていないので、わからないです。
+
+わからないこと
+ この語を最初に使ったのがどこで、いつなのかは、出典を見つけていないです。
+ GitHub Apps の最後の秘密鍵を消せない理由は、文書に書かれていないです。
+
+出会った記事
+ [GitHub Apps now trust Actions workflows as credentials https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/]
+
+関連
+ [GitHub Actions の OIDC] [JWT] [Confused Deputy]
