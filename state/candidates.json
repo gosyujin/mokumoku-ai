@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:37:22.431Z",
+  "updatedAt": "2026-12-19T11:07:19.828Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,46 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性 インプレス、山と渓谷社、リットーミュージックの会員サービスが影響",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166312.html",
+      "published": "2026-12-19T08:27:55.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T11:07:19.828Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
+      "published": "2026-12-19T04:57:13.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T11:07:19.828Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "published": "2026-12-19T10:05:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T11:07:19.828Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88282",
+      "published": "2026-12-19T09:12:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-19T11:07:19.828Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -551,46 +591,6 @@
       "published": "2026-12-18T10:58:14.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-18T13:37:21.900Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Yahoo! JAPAN ID、新規登録にLINEアカウントが原則必須に",
-      "url": "https://japan.cnet.com/article/35256616/",
-      "published": "2026-12-18T09:19:16.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
-      "published": "2026-12-18T11:33:36.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "published": "2026-12-18T08:05:40.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-18T12:37:24.254Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
-      "published": "2026-12-18T09:43:00.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T12:37:24.254Z",
       "offered": true
     }
   ]
