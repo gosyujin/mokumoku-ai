@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:37:19.244Z",
+  "updatedAt": "2026-12-19T13:07:19.424Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,36 @@
       "published": "2026-12-16T16:52:01.000Z",
       "foundAt": "2026-12-16T22:07:27.332Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高",
+      "url": "https://japan.cnet.com/article/35256632/",
+      "published": "2026-12-19T01:10:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T13:07:19.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "published": "2026-12-19T10:41:33.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T13:07:19.424Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "published": "2026-12-19T09:57:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-19T13:07:19.424Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -560,36 +590,6 @@
       "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
       "published": "2026-12-18T00:55:44.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Codeの2026年の振り返りと、2027年の展望",
-      "url": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
-      "published": "2026-12-18T04:20:37.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】",
-      "url": "https://av.watch.impress.co.jp/docs/series/rt/2165075.html",
-      "published": "2026-12-18T01:51:07.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ",
-      "url": "https://business.nikkei.com/atcl/gen/19/00800/120700057/",
-      "published": "2026-12-17T15:09:59.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-18T22:07:22.643Z",
       "offered": true
     }

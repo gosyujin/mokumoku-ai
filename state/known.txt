@@ -101,6 +101,7 @@ GHSA
 GitHub Actions の OIDC
 Godzilla
 Groq
+gRPC
 GSI
 High Value Asset
 host filtering(ASP.NET Core)
