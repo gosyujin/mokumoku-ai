@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:37:28.849Z",
+  "updatedAt": "2026-12-19T01:07:41.733Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
+      "url": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
+      "published": "2026-12-18T10:01:46.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-19T01:07:41.733Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+      "url": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+      "published": "2026-12-18T11:03:22.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-19T01:07:41.733Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
       "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
       "published": "2026-12-18T23:15:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T00:37:28.849Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "published": "2026-12-18T03:03:38.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-18T08:37:26.324Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS WAF now detects Agentic Offensive Framework infrastructure - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
-      "published": "2026-12-18T00:34:00.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-18T08:37:26.324Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Google 検索」、ログインなしで4ページ目以降が閲覧不能に。“人間”確認が必須／検索順位チェックツールなどに影響【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165894.html",
-      "published": "2026-12-18T03:29:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-18T08:07:22.698Z",
       "offered": true
     }
   ]
