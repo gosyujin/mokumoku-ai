@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:07:19.424Z",
+  "updatedAt": "2026-12-19T14:07:40.128Z",
   "items": [
     {
       "feed": "publickey",
@@ -8,24 +8,6 @@
       "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
       "published": "2026-12-17T15:14:45.000Z",
       "foundAt": "2026-12-17T13:37:17.727Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-      "published": "2026-12-16T15:28:18.000Z",
-      "foundAt": "2026-12-16T13:37:16.636Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-      "published": "2026-12-16T15:26:27.000Z",
-      "foundAt": "2026-12-16T13:37:16.636Z",
       "offered": true
     },
     {
@@ -76,12 +58,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+      "published": "2026-12-19T04:14:31.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-19T14:07:40.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
+      "published": "2026-12-19T11:08:11.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-19T14:07:40.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+      "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+      "published": "2026-12-19T08:07:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T14:07:40.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.",
+      "url": "https://github.com/meta-models/muse-inference",
+      "published": "2026-12-19T03:50:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-19T14:07:40.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高",
       "url": "https://japan.cnet.com/article/35256632/",
       "published": "2026-12-19T01:10:20.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T13:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +113,7 @@
       "published": "2026-12-19T10:41:33.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T13:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -101,7 +123,7 @@
       "published": "2026-12-19T09:57:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T13:07:19.424Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -570,26 +592,6 @@
       "url": "https://anond.hatelabo.jp/20261205023035",
       "published": "2026-12-17T13:18:03.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
-      "published": "2026-12-18T13:44:05.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-18T22:07:22.643Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIツールをガンガン使って研究する（2026年版） - 実践的倫理学",
-      "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
-      "published": "2026-12-18T00:55:44.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-18T22:07:22.643Z",
       "offered": true
     }
