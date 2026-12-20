@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:07:18.367Z",
+  "updatedAt": "2026-12-20T04:37:21.057Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,46 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
+      "published": "2026-12-19T23:31:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T04:37:21.057Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカルLLMを学習なしで魔改造 日本の首都を大阪と答えるように",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/",
+      "published": "2026-12-19T13:15:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T04:37:21.057Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "published": "2026-12-19T09:21:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T04:37:21.057Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "published": "2026-12-19T22:52:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T04:37:21.057Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,46 +597,6 @@
       "published": "2026-12-19T00:46:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T05:07:19.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕事ができる人の「具体的ムーブ」大全｜もとやま",
-      "url": "https://note.com/yusuke_motoyama/n/n4678447e172b",
-      "published": "2026-12-12T10:03:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-19T05:07:19.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ポスト量子暗号（PQC）への移行・24.04のテストと22.04の計画，Ubuntu 27.04（tenacious）の開発：初期セットアップUIの変更，Ubuntu StudioとEdubuntuの方向性 | gihyo.jp",
-      "url": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/18",
-      "published": "2026-12-18T02:05:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T03:37:21.059Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "published": "2026-12-18T23:06:05.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-19T03:07:19.713Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "e-honサイトの一時停止について│全国書店ネットワーク e-hon",
-      "url": "https://www.e-hon.ne.jp/Sorry.html",
-      "published": "2026-12-18T02:20:20.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-19T03:07:19.713Z",
       "offered": true
     }
   ]
