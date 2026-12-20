@@ -1,0 +1,63 @@
+定義
+ Mark-of-the-Web(MOTW)は、インターネットなど信頼できない所から来たファイルに、Windows が付ける印です。
+  ブラウザで落としたファイルや、メールの添付が例に挙がっているです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+ 印の正体は、ファイルに付いた NTFS の代替データストリーム(ADS)で、名前は Zone.Identifier です。
+  出典: [Subvert Trust Controls: Mark-of-the-Web Bypass https://attack.mitre.org/techniques/T1553/005/]
+ Zone.Identifier の中の [ZoneTransfer] の節に、ZoneId という値が入っているです。
+  ZoneId は、0 が My Computer、1 が Local intranet、2 が Trusted sites、3 が Internet、4 が Restricted sites です。
+  既定では、Internet と Restricted sites のゾーンから来たファイルにだけ、印が付くです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+ NTFS の機能なので、FAT32 の機器に保存したファイルには、印が付かないです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+
+印を見て動くもの
+ Office は、MOTW の付いたファイルを Protected View で開くです。
+  出典: [Subvert Trust Controls: Mark-of-the-Web Bypass https://attack.mitre.org/techniques/T1553/005/]
+ Office は、インターネットから来たファイルの VBA マクロを、既定で止めるようになったです。
+  Current Channel では、Version 2206 で2022年7月27日から配られ始めたです。
+  ZoneId が 2 なら既定で止めず、3 なら既定で止める、と例が書かれているです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+ PowerShell の実行ポリシー RemoteSigned は、インターネットから来た、署名の無いスクリプトを動かさないです。
+  出典: [Unblock-File https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/unblock-file]
+ SmartScreen は、MOTW の付いた信頼できない実行ファイルを止めうる、と ATT&CK に書かれているです。
+  出典: [Subvert Trust Controls: Mark-of-the-Web Bypass https://attack.mitre.org/techniques/T1553/005/]
+  SmartScreen 自身の説明は、落としたファイルを評判の一覧と照らす、という書き方で、MOTW の語は出てこなかったです。
+  出典: [Microsoft Defender SmartScreen https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/]
+ Windows が、入れたあとのプログラムの署名を確かめるのは、ふつう MOTW が付いているときだけ、と2011年ごろの IEInternals の記事に書かれているです。
+  インターネットから落とした書庫から取り出したファイルも、含まれると書かれているです。
+  出典: [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+  今の Windows でも同じかは、新しい文書で確かめていないです。
+
+印を外す
+ ファイルのプロパティの「Unblock」と、PowerShell の Unblock-File は、同じことをするです。
+  Unblock-File は、内部で Zone.Identifier のストリームを消すと書かれているです。
+  Windows PowerShell 3.0 で入り、PowerShell 7 から macOS でも動くです。
+  出典: [Unblock-File https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/unblock-file]
+ Office の Trusted Location に置いたファイルは、MOTW の確認を飛ばして、マクロを有効にして開くです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+ OneDrive の同期クライアントが落としたファイルや、「Open in Desktop App」で開いたファイルには、印が付かないです。
+  出典: [Macros from the internet are blocked by default in Office https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked]
+
+印が受け継がれない所
+ ISO や VHD などの入れ物は、落とすと印が付くですが、中のファイルには受け継がれないことがあるです。
+  多くの入れ物の形式が、NTFS の代替データストリームを持てないためと書かれているです。
+  取り出したりマウントしたりしたファイルは、ふつうのローカルのファイルとして動いてしまうです。
+  出典: [Subvert Trust Controls: Mark-of-the-Web Bypass https://attack.mitre.org/techniques/T1553/005/]
+ ATT&CK は、.iso や .vhd などの自動マウントを止めることと、入れ物の形式をゲートウェイで止めることを、対策に挙げているです。
+  出典: [Subvert Trust Controls: Mark-of-the-Web Bypass https://attack.mitre.org/techniques/T1553/005/]
+ 印はファイルの横に付いたメモで、中身とは別の所にある……だから、コピーの経路しだいで落ちるのだと思うです(私の読みです)。
+
+似た概念との違い
+ Authenticode の署名は、ファイルの中に入っていて、誰が作ったかを示すです。
+ MOTW は、ファイルの外のストリームにあって、どこから来たかを示すです。
+  2つを合わせて「外から来た、署名の無いものを止める」形になっている、と私はまとめたです。
+ macOS の似た仕組み(quarantine の属性)との違いは、まだ調べていないので、わからないです。
+
+出会った記事
+ Authenticode を掘ったとき、Windows が署名を確かめるのは、この印が付いたファイルのとき、として出てきたです。
+  [Everything you need to know about Authenticode Code Signing https://learn.microsoft.com/en-ca/archive/blogs/ieinternals/everything-you-need-to-know-about-authenticode-code-signing]
+ [2026年12月13日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-13.html]
+
+関連
+ [Authenticode] [MITRE ATT&CK]
