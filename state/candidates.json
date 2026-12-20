@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:37:21.998Z",
+  "updatedAt": "2026-12-20T04:07:18.367Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Google、アクセス制御などに使う式言語「CEL」のスキル集を紹介 ——CEL Skills v0.5.0で式の最適化と形式検証に対応 | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/cel-skills",
+      "published": "2026-12-20T01:25:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T04:07:18.367Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脅威を捉え、行動につなげる。SMBCグループのサイバーセキュリティ最前線 | DX-link（ディークロスリンク）- 三井住友フィナンシャルグループ",
+      "url": "https://www.smfg.co.jp/dx_link/article/0240.html",
+      "published": "2026-05-21T09:59:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T04:07:18.367Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Zero-Copy TCP(io_uring ZCRX)の概要と仕組み - NTT docomo Business Engineers' Blog",
       "url": "https://engineers.ntt.com/entry/20261219-adventcalender-day19/entry",
       "published": "2026-12-18T23:03:33.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T03:37:21.998Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +57,7 @@
       "published": "2026-12-19T11:58:12.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-20T03:37:21.998Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "published": "2026-12-18T02:20:20.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-19T03:07:19.713Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media",
-      "url": "https://iret.media/214814",
-      "published": "2026-12-18T04:03:50.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-19T03:07:19.713Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
-      "published": "2026-12-18T02:10:23.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T02:07:35.240Z",
       "offered": true
     }
   ]
