@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-20T13:07:19.449Z",
+  "updatedAt": "2026-12-20T13:37:19.271Z",
   "items": [
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
-      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-      "published": "2026-12-17T15:14:45.000Z",
-      "foundAt": "2026-12-17T13:37:17.727Z",
-      "offered": true
-    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -18,6 +9,16 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026 年に読んでよかった本",
+      "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
+      "published": "2026-12-20T12:06:34.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T13:37:19.271Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
