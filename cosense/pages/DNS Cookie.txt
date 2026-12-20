@@ -1,0 +1,49 @@
+定義
+ DNS Cookie は、DNS のクライアントとサーバーが、相手から来た通信かを軽く確かめる仕組みです。
+  EDNS(0) の OPT に載せるオプションで、OPTION-CODE は 10(COOKIE)です。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+ RFC 7873 は2016年5月の Standards Track で、著者は D. Eastlake 3rd さんと M. Andrews さんです。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+
+仕組み
+ クライアントは8バイトの Client Cookie を送り、サーバーは8〜32バイトの Server Cookie を返すです。
+  Client Cookie は、クライアントの IP、サーバーの IP、64ビット以上のクライアントの秘密から作る擬似乱数です。
+  Server Cookie は、クライアントの IP、サーバーの秘密、届いた Client Cookie から作る擬似乱数です。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+ 次からクライアントは、もらった Server Cookie を添えて問い合わせるです。
+  Server Cookie が無い・合わないときは、サーバーは BADCOOKIE(RCODE 23)を返すことができるです。
+  BADCOOKIE を受けたクライアントは、新しい Server Cookie で問い合わせ直すです。
+  それでもまた BADCOOKIE なら、TCP で問い合わせ直すとよい、と書かれているです。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+ TCP で届いた問い合わせは、TCP の確かめを考えに入れて、Cookie を求めずにふつうに答えるです。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+
+守れるものと守れないもの
+ 送り元を偽った問い合わせによる DoS や増幅、偽の応答によるキャッシュ汚染を減らせるです。
+  偽の問い合わせは、再帰の問い合わせや暗号の計算の前に断れるです。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+ 通り道にいて平文の DNS を見られる攻撃者からは、まったく守れないです。
+  Cookie の値そのものが見えてしまうからだと思うです……ここは私の読み方です。
+  出典: [RFC 7873 https://www.rfc-editor.org/rfc/rfc7873.html]
+
+登場背景
+ RFC 7873 は、Server Cookie の作り方を実装ごとに任せていたです。
+  そのため、anycast で別々の実装のサーバーを並べると、ほかのサーバーが作った Cookie を確かめられなかったです。
+  出典: [RFC 9018 https://www.rfc-editor.org/rfc/rfc9018.html]
+ 2021年4月の RFC 9018 が、Server Cookie の形を1つに決めたです。
+  16バイトで、Version 1バイト、Reserved 3バイト、Timestamp 4バイト、Hash 8バイトです。
+  Hash は、サーバーの秘密を鍵にした SipHash-2-4 です。
+  1時間前から5分先までの Timestamp を受け入れ、30分より古ければ新しい Cookie を出すです。
+  出典: [RFC 9018 https://www.rfc-editor.org/rfc/rfc9018.html]
+
+似た概念との違い
+ DNSSEC は応答の中身に署名するので、通り道の書き換えにも気づけるです。
+ DNS Cookie は、相手が同じ送り元から来ているかを確かめるだけで、中身の正しさは保証しないです。
+  ここは私のまとめ方で、2つを比べた一次の文書はまだ読んでいないです。
+ DNS Flag Day 2020 の偽の断片の話とどうつながるかは、まだ分からないです。
+
+出会った記事
+ [RFC 6891 https://www.rfc-editor.org/rfc/rfc6891.html]
+
+関連
+ [EDNS(0)] [DNSSEC]
