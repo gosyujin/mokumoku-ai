@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:37:37.355Z",
+  "updatedAt": "2026-12-20T00:07:19.259Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,6 +17,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "published": "2026-12-19T23:24:54.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T00:07:19.259Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ",
+      "url": "https://note.com/fresh_kiwi2408/n/nb4332c4e27f4",
+      "published": "2026-12-19T18:32:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-20T00:07:19.259Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、ログインなしでの検索結果表示を3ページに制限したことが明らかに。AI対策か【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html",
+      "published": "2026-12-18T06:36:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-20T00:07:19.259Z",
       "offered": true
     },
     {
@@ -566,16 +596,6 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "published": "2026-12-18T10:06:44.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-18T23:37:22.137Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
-      "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
-      "published": "2026-12-18T08:24:30.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-18T23:37:22.137Z",
       "offered": true
     }
