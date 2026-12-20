@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:07:20.056Z",
+  "updatedAt": "2026-12-20T05:37:20.491Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,56 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "徒然研究室✍🏻 on X: \"Webメディアの自社PVが減少しています。日本ABC協会が公開する出版社のWebメディア69サイトでは、半数のサイトで自社PV（自社サイトで読まれたページ数）が2021年度の56%以下に減り、中央値で見ると2021年度からの減り幅の4割が2025年の1年間に集中しています。 さらに、ジャンル別では 「モノ・トレンド」と「ビジネス」が、年代別では「若い女性向け」が大き",
+      "url": "https://x.com/tsurezure_lab/status/2134116509421068523",
+      "published": "2026-12-19T04:47:40.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T05:37:20.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Discordサーバー復活と説明や今後のいろいろ｜nyalra",
+      "url": "https://note.com/nyalra2/n/n6dc58e9759bf",
+      "published": "2026-12-19T12:37:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T05:37:20.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年 世界中で海外端末を追い続けた歩み",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html",
+      "published": "2026-12-20T03:09:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T05:37:20.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+      "url": "https://github.com/githubnext/pdd-kit",
+      "published": "2026-12-19T13:26:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T05:37:20.491Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "三井住友銀行、iPhone版アプリの更新呼びかけ 前日に数百万円の不正出金報道",
+      "url": "https://japan.cnet.com/article/35256666/",
+      "published": "2026-12-20T04:36:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T05:37:20.491Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -547,56 +597,6 @@
       "published": "2026-12-19T03:15:22.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-19T07:37:18.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
-      "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
-      "published": "2026-12-18T16:49:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-19T07:37:18.593Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/rattle-research-preview",
-      "published": "2026-12-19T04:13:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T07:00:52.440Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "TP-Link Systemsが社名を「Arqorem」に変更",
-      "url": "https://24wireless.info/tp-link-systems-name-change-to-arqorem",
-      "published": "2026-12-19T03:26:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T05:37:20.730Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
-      "published": "2026-12-15T00:50:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T05:37:20.730Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
-      "url": "https://gadget.phileweb.com/post-140022/",
-      "published": "2026-12-18T06:25:31.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-19T05:07:19.746Z",
       "offered": true
     }
   ]

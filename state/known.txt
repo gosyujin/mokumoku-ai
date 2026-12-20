@@ -93,6 +93,7 @@ FIPS 140
 FIPS 199
 FOFA
 forward secrecy
+Foundational Proof-Carrying Code
 Full Disclosure(メーリングリスト)
 GAC
 GapSVP
