@@ -1,0 +1,63 @@
+定義
+ Windows PE(WinPE)は、Windows を入れる・配る・直すために使う、小さな OS です。
+  > Windows PE (WinPE) is a small operating system used to install, deploy, and repair Windows desktop editions, Windows Server, and other Windows operating systems.
+   出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ WinPE の上では、ディスクの準備、イメージの取り込みと適用、動いていない Windows の変更ができると書かれているです。
+  起動しなくなった機械から、データを救い出す使い方も挙がっているです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ WinPE は、Windows ADK(Assessment and Deployment Kit)の追加の部品として配られているです。
+  Windows 10 の version 1809 より前は、ADK の本体に入っていたです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+
+できること
+ WinPE では、Win32 の API、バッチやスクリプト、DISM、NTFS、DiskPart、BCDBoot が使えるです。
+  PowerShell、BitLocker と TPM は、足せば使える部品として挙がっているです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ ハードディスクは要らず、WinPE は全部をメモリの上で動かせるです。
+  基本の版に要るメモリは 512MB です。
+  メモリから起動するには、WIM のイメージ全体が入る、続いた物理メモリが要るです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ USB、CD・DVD・ISO、仮想ハードディスクから起動できるです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+
+わざと付けられた制限
+ WinPE は、汎用の OS ではなく、配ることと直すこと以外に使ってはいけない、と書かれているです。
+  > Windows PE isn't a general-purpose operating system. It may not be used for any purpose other than deployment and recovery.
+   出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ ふだんの OS として使わせないために、WinPE は続けて使うと、シェルを止めて再起動するです。
+  この時間は、Windows 10 の 1709 までは72時間、1803 からは240時間です。
+  時間は設定で変えられないです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ 再起動すると、ドライバ、ドライブ文字、WinPE のレジストリへの変更は、すべて消えるです。
+  残したい変更は、イメージをマウントして書き込む別の手順でするです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ ファイルサーバー、リモートデスクトップ、ドメインへの参加、.MSI の導入は、使えないと書かれているです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ ハードウェアの検証や組み込みの用途には、Validation OS や Windows IoT Enterprise を使うよう案内されているです。
+  出典: [Windows PE (WinPE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro]
+ 消えることと時間で止まることを、わざと仕様にしている……のが面白いです。
+  OS として良くできているほど、ふだん使いに流用されるのを、仕組みで防いでいるのだと思うです(私の読みです)。
+
+似た概念との違い
+ Windows RE(WinRE)は、起動しなくなった OS をよくある原因から直す、回復のための環境です。
+  WinRE は、Windows PE を元にしていると書かれているです。
+  出典: [Windows Recovery Environment (Windows RE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference]
+ WinPE は、配る人が自分で作って USB などから起動する道具です。
+  WinRE は、Windows 10・11 のデスクトップ版や Windows Server 2016 以降に、最初から入っているです。
+  出典: [Windows Recovery Environment (Windows RE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference]
+ WinRE は、Windows の起動に2回続けて失敗したときや、Secure Boot のエラーのときに、自動で起動するです。
+  出典: [Windows Recovery Environment (Windows RE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference]
+ WinRE のイメージ winre.wim は、Windows とは別の回復用のパーティションに置くよう勧められているです。
+  Windows のパーティションが BitLocker で暗号化されていても、WinRE を使えるようにするためです。
+  出典: [Windows Recovery Environment (Windows RE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference]
+ WinRE の元のイメージには、WinPE-WMI や WinPE-SecureStartup などの、WinPE の部品が入っているです。
+  出典: [Windows Recovery Environment (Windows RE) https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference]
+ WinPE が最初に出た版や年は、読んだページに書かれていなかったので、わからないです。
+
+出会った記事
+ DISM を掘ったとき、オフラインのイメージを変更する場所として出てきたです。
+  [Mount and modify a Windows image using DISM https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/mount-and-modify-a-windows-image-using-dism]
+ [2026年12月13日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-13.html]
+
+関連
+ [DISM] [TPM]
