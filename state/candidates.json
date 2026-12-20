@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:37:26.964Z",
+  "updatedAt": "2026-12-20T02:07:18.479Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "url": "https://nhn-techorus.com/support/detail/2026_1218_1",
+      "published": "2026-12-18T14:40:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T02:07:18.479Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui/",
       "published": "2026-12-19T03:25:14.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-20T01:37:26.964Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-19T12:02:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-20T01:37:26.964Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-18T23:15:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T00:37:28.849Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "published": "2026-12-18T19:31:57.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-19T00:07:21.353Z",
       "offered": true
     }
   ]
