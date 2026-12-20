@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:37:21.096Z",
+  "updatedAt": "2026-12-20T23:07:22.804Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "マクロ経済学の家計行動モデルにAIを組み込むとどうなるか - 元官庁エコノミストのブログ",
+      "url": "http://economist.cocolog-nifty.com/blog/2026/12/post-5c6126.html",
+      "published": "2026-12-20T11:27:10.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-20T23:07:22.804Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "眠っていたEcho Show 5を再生！中身をLinux化してMetaのAI「Muse」専用端末にした｜noz.app",
+      "url": "https://note.com/noz_app/n/nefff0f6cc9e8",
+      "published": "2026-12-20T13:28:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T23:07:22.804Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment | Amazon Web Services",
       "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
       "published": "2026-12-19T01:05:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-20T22:37:21.096Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +66,7 @@
       "published": "2026-12-20T09:02:41.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-20T22:37:21.096Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,26 +596,6 @@
       "published": "2026-12-19T09:06:28.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T00:37:36.118Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能",
-      "url": "https://gigazine.net/news/20261219-opentodo/",
-      "published": "2026-12-19T10:09:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T00:37:36.118Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "published": "2026-12-19T23:24:54.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T00:07:19.259Z",
       "offered": true
     }
   ]
