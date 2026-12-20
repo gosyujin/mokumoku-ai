@@ -69,6 +69,7 @@ dependency-cruiser
 Digital Policy Committee(NATO)
 direct rationale
 DISM
+DNS Cookie
 DNS over HTTPS
 DNS rebinding
 DNSSEC

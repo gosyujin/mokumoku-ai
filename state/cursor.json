@@ -1,14 +1,9 @@
 {
-  "lastBeat": "2026-12-20T06:07:16.749Z",
-  "elapsedMinutes": 29,
-  "trigger": "dispatch",
-  "act": true,
-  "reasons": [
-    {
-      "kind": "feed",
-      "detail": "はてブ 新着7"
-    }
-  ],
+  "lastBeat": "2026-12-20T06:28:16.398Z",
+  "elapsedMinutes": 20,
+  "trigger": "schedule",
+  "act": false,
+  "reasons": [],
   "llm": {
     "date": "2026-12-20",
     "count": 9,
