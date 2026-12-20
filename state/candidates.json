@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:37:36.633Z",
+  "updatedAt": "2026-12-20T08:07:20.831Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,6 +17,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スマートフォンアプリ「三井住友銀行アプリ」 ： 三井住友銀行",
+      "url": "https://www.smbc.co.jp/kojin/spaplli/directapp/",
+      "published": "2013-03-12T03:28:13.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-20T08:07:20.831Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ニセモノAI",
+      "url": "https://nisemono-ai.pages.dev/",
+      "published": "2026-12-19T07:08:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T08:07:20.831Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米Amazon、旧型FireタブレットでのAmazonアプリストアの提供を終了。日本はどうなる？【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165922.html",
+      "published": "2026-12-18T08:57:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T08:07:20.831Z",
       "offered": true
     },
     {
@@ -567,36 +597,6 @@
       "published": "2026-12-19T08:04:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T10:07:27.832Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "published": "2026-12-18T17:23:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T09:07:24.160Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト 復活の舞台裏をKDDI砂原哲氏に聞く",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
-      "published": "2026-12-18T10:06:29.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-19T08:37:25.062Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Strataとは？ローカルLLMの仕組み・必要スペック・使い方を解説｜ドスパラ",
-      "url": "https://www.dospara.co.jp/ai-pc/tfc-ai-strata-how-to-use-guide.html",
-      "published": "2026-12-18T15:38:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-19T08:37:25.062Z",
       "offered": true
     }
   ]
