@@ -1,0 +1,65 @@
+定義
+ LFI(Local File Inclusion)は、サーバーの中にすでにあるファイルを、アプリケーションに取り込ませる脆弱性です。
+  OWASP の WSTG は、取り込むファイルのパスを利用者の入力で決めて、その入力を検証しないときに起きる、と書いているです。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ CWE では、LFI は独立した番号ではなく、CWE-98 の別名の1つとして載っているです。
+  CWE-98 の題は「Improper Control of Filename for Include/Require Statement in PHP Program」です。
+  LFI の名前は、遠くからの取り込みが無効にされている場面でよく使われる、と書かれているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+
+仕組み
+ PHP の include は、指定したファイルを取り込んで、PHP のコードとして評価するです。
+  > The include expression includes and evaluates the specified file.
+   出典: [PHP Manual include https://www.php.net/manual/en/function.include.php]
+  取り込まれたファイルは、先頭で HTML のモードに戻り、PHP の開始タグの中だけがコードとして動くです。
+   出典: [PHP Manual include https://www.php.net/manual/en/function.include.php]
+ WSTG の例は、preview.php?file=../../../../etc/passwd のように、../ でたどって /etc/passwd を読ませる形です。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ アプリが末尾に .php を足す場合に、それを外す手口として、NUL の文字や、長いパスで切り詰める方法が挙げられているです。
+  切り詰めは、PHP の4096バイトの限りを越えるまでパスを伸ばす方法と書かれているです。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+
+コードの実行につながる道
+ CWE-98 は、前もって PHP のコードを入れておいたファイルを取り込ませる形を挙げているです。
+  例として、Web のアクセスログが書かれているです。
+  データのファイルに PHP の記述を入れて、そのファイルを取り込ませる形も書かれているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+ WSTG は、PHP のラッパーを使う形も挙げているです。
+  php://filter で base64 に変えると、コードを実行させずに、ソースコードそのものを読み出せるです。
+  zip:// では、画像の拡張子で上げた ZIP の中の PHP ファイルを動かせる、と書かれているです。
+  data:// は allow_url_include が有効なとき、expect:// は既定で無効、と書かれているです。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ WSTG のページには、ログを汚して取り込ませる手口の名前は出てこないです。
+  ログの例は、CWE-98 のほうにだけあったです。
+
+影響
+ WSTG は、サーバーでのコードの実行、利用者側の JavaScript の実行(XSS)、DoS、機密の情報の漏えいを挙げているです。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ CWE-98 は、CWE-94(コードの生成の制御の不備)の前に来ることがある、と関係を書いているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+
+守り方
+ いちばん効くのは、利用者の入力をファイルシステムや API に渡さないこと、と書かれているです。
+  渡すしかないときは、取り込んでよいファイルを許可リストで決め、番号などの識別子で選ばせるです。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ allow_url_include を無効にしても、防げるのは遠くからの取り込みだけで、LFI は防げないです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+
+似た概念との違い
+ RFI は外のサーバーのファイルを取り込ませる形で、LFI はサーバーの中のファイルを取り込ませる形です。
+  出典: [WSTG 11.5.1 File Inclusion https://wstg.owasp.org/latest/11-Injection/05.1-File_Inclusion]
+ ディレクトリトラバーサルとは、重なるけれど同じではないです。
+  WSTG は、ファイルを読ませるだけの話は Directory Traversal の試験に、取り込みの仕組みを使う話はこちらに分けているです。
+  CWE-98 は、LFI がローカルの取り込みの場面でディレクトリトラバーサルと重なることがある、と書いているです。
+  ファイル名の先頭を攻撃者が決められないときは、CWE-23(相対パスのたどり)の手口になる、とも書かれているです。
+  出典: [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+ 私の理解では、トラバーサルは「どこを開くか」の穴で、LFI は「開いたものを……コードとして評価してしまう」所まで含む話です。
+  ここは私のまとめ方です。
+ PHP の外の言語で、同じ形の穴がどう呼ばれるかは、まだ分からないです。
+
+出会った記事
+ 2026年12月12日に RFI を掘ったとき、CWE-98 の別名として出会ったです。
+  [CWE-98 https://cwe.mitre.org/data/definitions/98.html]
+
+関連
+ [RFI] [CWE] [CAPEC] [Web シェル]
