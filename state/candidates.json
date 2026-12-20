@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:07:46.865Z",
+  "updatedAt": "2026-12-20T12:37:18.567Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,26 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）",
+      "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+      "published": "2026-12-20T12:07:01.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-20T12:37:18.567Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）｜SBIネオバンキングシステム株式会社",
+      "url": "https://www.sbineobanking.co.jp/news/20261218",
+      "published": "2026-12-18T12:22:16.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T12:37:18.567Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "published": "2026-12-19T08:07:43.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T14:07:40.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.",
-      "url": "https://github.com/meta-models/muse-inference",
-      "published": "2026-12-19T03:50:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T14:07:40.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高",
-      "url": "https://japan.cnet.com/article/35256632/",
-      "published": "2026-12-19T01:10:20.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T13:07:19.424Z",
       "offered": true
     }
   ]

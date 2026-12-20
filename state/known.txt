@@ -236,6 +236,7 @@ WCF
 Web Bot Auth
 Web シェル
 WebMCP
+Windows PE
 WinSxS
 workload federation(workload identity federation)
 X-Wing(KEM)
