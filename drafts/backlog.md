@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Foundational Proof-Carrying Code
-  - 残した日: 2026-12-20
-  - 出会った記事: https://lics.siglog.org/2001/Appel-FoundationalProofCa.html
-  - メモ: Proof-Carrying Code を掘ったときに、Appel さんの2001年の LICS の要旨だけ読めたです。元の PCC の何を信じずに済むようにしたかがわからないです。Princeton の PDF(fpcc.pdf、flit.pdf)は取得の道具で文字が取り出せなかったです。Flit の検査器の TCB が2,700行ほど、という話は検索の要約でしか見ていないです。
 - relvar
   - 残した日: 2026-12-20
   - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/

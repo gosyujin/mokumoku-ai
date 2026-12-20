@@ -1,0 +1,50 @@
+定義
+ Foundational Proof-Carrying Code(FPCC)は、PCC の証明を、数学の論理の土台だけで組み立てて確かめる考え方です。
+  ふつうの PCC の証明は、言語ごとの型付けの規則を足した論理の上で書かれるです。
+  FPCC は、そうした型ごとの公理を足さずに、論理の土台だけで証明を作るです。
+  出典: [Hamid ほか, A Syntactic Approach to Foundational Proof-Carrying Code (LICS 2002) https://lics.siglog.org/2002/HamidShaoTrifonovMo-ASyntacticApproacht.html]
+ Appel さんの言い方では、なるべく少ない公理と、なるべく単純な検査器と、なるべく小さいランタイムで、安全を確かめることが目標です。
+  出典: [Appel, Foundational Proof-Carrying Code (LICS 2001) https://lics.siglog.org/2001/Appel-FoundationalProofCa.html]
+
+登場背景
+ PCC は、機械語のプログラムの安全を機械的に確かめるです。
+  そこで、確かめる側の検査器そのものは、どう確かめるのか……という問いが出てくるです。
+  出典: [Appel, Foundational Proof-Carrying Code (LICS 2001) https://lics.siglog.org/2001/Appel-FoundationalProofCa.html]
+ ふつうの PCC は、言語ごとの型付けの規則に頼るので、安全はその規則が正しい範囲までです。
+  型付けの規則が間違っていれば、証明が通っても安全とは言えない、と読めたです。
+  出典: [Hamid ほか, A Syntactic Approach to Foundational Proof-Carrying Code (LICS 2002) https://lics.siglog.org/2002/HamidShaoTrifonovMo-ASyntacticApproacht.html]
+ FPCC は、柔軟さが増し、信じる部分が小さくなる代わりに、証明を作るのがずっと難しくなるです。
+  出典: [Hamid ほか, A Syntactic Approach to Foundational Proof-Carrying Code (LICS 2002) https://lics.siglog.org/2002/HamidShaoTrifonovMo-ASyntacticApproacht.html]
+ 2001年の LICS では、Appel さんの招待講演として発表されたです。
+  頁は、LICS のページでは 247-256、Appel さんの論文の一覧では 247-258 で、食い違う理由はわからないです。
+  出典: [Appel, Foundational Proof-Carrying Code (LICS 2001) https://lics.siglog.org/2001/Appel-FoundationalProofCa.html]
+  出典: [Andrew W. Appel の論文の一覧 https://www.cs.princeton.edu/~appel/papers/]
+
+意味論の道と構文の道
+ 初めのころの FPCC は、型の意味のモデルを作って、型の正しさを証明していたです。
+  Appel さんの一覧には、Felty さんとの POPL 2000 の型と機械命令の意味のモデルや、McAllester さんとの再帰型の indexed model(TOPLAS 2001)が並んでいるです。
+  出典: [Andrew W. Appel の論文の一覧 https://www.cs.princeton.edu/~appel/papers/]
+ 2002年に Hamid さんたちは、意味のモデルの代わりに、構文の道を出したです。
+  型付きの機械語のプログラムの証明は、型付けの導出と、型システムの構文的な健全性の証明を合わせたものでよい、という考え方です。
+  意味のモデルを使うやり方は、書き換えられるフィールドや高階の多相に広げにくかった、と書かれているです。
+  出典: [Hamid ほか, A Syntactic Approach to Foundational Proof-Carrying Code (LICS 2002) https://lics.siglog.org/2002/HamidShaoTrifonovMo-ASyntacticApproacht.html]
+
+検査器を小さくする
+ Appel さんたちは、信頼できる証明検査器を作る論文を書いているです。
+  Appel さん、Michael さん、Stump さん、Virga さんの「A Trustworthy Proof Checker」で、Journal of Automated Reasoning 31 の 231-260 頁、2003年です。
+  Wu さん、Appel さん、Stump さんの「Foundational Proof Checkers with Small Witnesses」は、2003年8月の PPDP です。
+  出典: [Andrew W. Appel の論文の一覧 https://www.cs.princeton.edu/~appel/papers/]
+ 検査器の信じる部分が2,700行ほど、という数は、検索の要約でしか見ていないです。
+  Princeton の PDF は、取得の道具で文字が取り出せず、本文で確かめられていないです。
+  Springer は、ログインのページに送られたので使っていないです。
+
+似た概念との違い
+ 元の PCC は、検査器と安全の決まりを信じれば、作る側もコンパイラも信じなくてよい仕組みです。
+  FPCC は、その検査器が頼る型の規則まで、信じる部分から外そうとしたもの……と私は整理したです。
+  ここは2つの要旨を合わせた私の読みです。
+
+出会った記事
+ [Appel, Foundational Proof-Carrying Code (LICS 2001) https://lics.siglog.org/2001/Appel-FoundationalProofCa.html]
+
+関連
+ [Proof-Carrying Code] [Rocq] [依存型]
