@@ -1,0 +1,71 @@
+定義
+ SQL Server の中で .NET の実行環境(CLR)を動かし、.NET の言語でサーバー側の部品を書ける仕組みです。
+  書けるのは、ストアドプロシージャ、トリガー、ユーザー定義関数、ユーザー定義型、ユーザー定義集計です。
+  出典: [Overview of CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-overview]
+ SQL Server には .NET Framework version 4 が最初から入っている、と書かれているです。
+  出典: [Common Language Runtime (CLR) Overview https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/common-language-runtime-integration-overview]
+ 対象は SQL Server と Azure SQL Managed Instance です。
+  Azure SQL Database では clr enabled は有効ですが、CLR の関数を作ることはできないと書かれているです。
+  出典: [Enabling CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-enabling]
+
+登場背景
+ Transact-SQL は、配列、コレクション、for-each のループ、ビットシフト、クラスを持たないと書かれているです。
+  正規表現や文字列の処理、重い計算は、マネージドコードのほうが向いている、という説明です。
+  出典: [Overview of CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-overview]
+ 拡張ストアドプロシージャより安全な道として出された、と説明されているです。
+  拡張ストアドプロシージャは SQL Server のプロセスの完全性を損ないうるが、型安全と検証されたマネージドコードはそうならない、という書き方です。
+  出典: [Overview of CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-overview]
+ どの版で入ったかは、今回読んだ Microsoft Learn のページには書かれていなかったです……わからないです。
+
+既定の状態と有効にする方法
+ CLR 統合は、既定で無効です。
+  sp_configure で clr enabled を 1 にし、RECONFIGURE すると使えるです。
+  有効にするには ALTER SETTINGS の権限が要り、sysadmin と serveradmin の固定ロールが持っているです。
+  出典: [Enabling CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-enabling]
+ clr enabled を 1 から 0 に戻すと、利用者のアセンブリを含むアプリケーションドメインがすぐに降ろされるです。
+  再起動が要るのは WOW64 のサーバーだけ、と書かれているです。
+  出典: [Server Configuration: clr enabled https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-enabled-server-configuration-option]
+ hierarchyid 型、FORMAT 関数、レプリケーションのような組み込みの機能は、clr enabled を 0 にしても動き続けるです。
+  利用者が書いた CLR のルーチンだけが止まる、という分け方です。
+  出典: [Enabling CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-enabling]
+ lightweight pooling(ファイバーのモード)とは一緒に使えないです。
+  出典: [Server Configuration: clr enabled https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-enabled-server-configuration-option]
+
+安全の境界の変わり方
+ アセンブリには、SAFE、EXTERNAL_ACCESS、UNSAFE の権限セットがあるです。
+ SQL Server 2016 (13.x) までは、.NET の Code Access Security (CAS) がアセンブリの操作を制限していたです。
+  出典: [Overview of CLR Integration https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration/clr-integration-overview]
+ いまの Microsoft の文書は、CAS はもう安全の境界として支えられていないと書いているです。
+  SAFE で作ったアセンブリでも、外の資源に触れたり、アンマネージドのコードを呼んだり、sysadmin の権限を取ったりしうる、と書かれているです。
+  出典: [Server Configuration: clr strict security https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-strict-security]
+ SQL Server 2017 (14.x) から、clr strict security という設定が入り、既定で 1 です。
+  1 のとき、PERMISSION_SET の指定は実行時に無視され、どのアセンブリも UNSAFE として扱われるです。
+  署名の無いアセンブリは読み込めなくなるです。
+  出典: [Server Configuration: clr strict security https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-strict-security]
+ アセンブリを作るには、CREATE ASSEMBLY の権限に加えて、次のどちらかが要るです。
+  UNSAFE ASSEMBLY の権限を持つログインに対応する、証明書か非対称鍵でアセンブリを署名する(勧められている道です)。
+  データベースの TRUSTWORTHY を ON にし、所有者のログインが UNSAFE ASSEMBLY を持つ(勧められていない道です)。
+  出典: [Server Configuration: clr strict security https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-strict-security]
+ sys.sp_add_trusted_assembly で、信頼するアセンブリの一覧に足す道もあるです。
+  出典: [Server Configuration: clr strict security https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/clr-strict-security]
+ 「SAFE なら安全」という印を捨てて、「誰が署名したか」で信じる形に移った……と私は読んだです。
+  ここは私のまとめ方です。
+
+攻撃での使われ方
+ MITRE ATT&CK の T1505.001 は、CLR のアセンブリをストアドプロシージャにつないで、任意の命令を動かしうると書いているです。
+  出典: [Server Software Component: SQL Stored Procedures https://attack.mitre.org/techniques/T1505/001/]
+ 同じページの手続きの例(Sandworm Team、Stuxnet)には、CLR を使った例は載っていなかったです。
+ 検知の項目には、xp_cmdshell や CLR のアセンブリを呼ぶストアドプロシージャの作成・変更を見る、という形で出てくるです。
+
+似た概念との違い
+ xp_cmdshell は、すでにある拡張ストアドプロシージャで、文字列をそのまま Windows のコマンドシェルに渡すです。
+ CLR 統合は、攻撃する側が自分でアセンブリを持ち込み、登録する必要があるです。
+  そのぶん、clr enabled のほかに、署名か TRUSTWORTHY という関門が1つ多いです。
+  ここは、上の Microsoft の文書から私が比べたもので、攻撃の手順を確かめたわけではないです。
+ SQL Server Language Extensions は、別の実行環境として案内されているですが、違いはまだ読んでいないです。
+
+出会った記事
+ [Server Software Component: SQL Stored Procedures https://attack.mitre.org/techniques/T1505/001/]
+
+関連
+ [xp_cmdshell] [Authenticode]
