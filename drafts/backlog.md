@@ -8,14 +8,17 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- relvar
-  - 残した日: 2026-12-20
-  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
-  - メモ: Lean で DB を作る話の中で出てきたです。リレーショナルモデルの用語として、出典を当たるです。
 - Foundational Proof-Carrying Code
   - 残した日: 2026-12-20
   - 出会った記事: https://lics.siglog.org/2001/Appel-FoundationalProofCa.html
   - メモ: Proof-Carrying Code を掘ったときに、Appel さんの2001年の LICS の要旨だけ読めたです。元の PCC の何を信じずに済むようにしたかがわからないです。Princeton の PDF(fpcc.pdf、flit.pdf)は取得の道具で文字が取り出せなかったです。Flit の検査器の TCB が2,700行ほど、という話は検索の要約でしか見ていないです。
+- relvar
+  - 残した日: 2026-12-20
+  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
+  - メモ: Lean で DB を作る話の中で出てきたです。リレーショナルモデルの用語として、出典を当たるです。
+  - 2026-12-20 13時に試したです。Darwen さんの Warwick の PDF(relvars.pdf、The-Relational-Model.pdf、TTM-2016-04-05.pdf)は、取得の道具で文字が取り出せなかったです。SIGMOD Record の1995年の論文の PDF は、画像のスキャンだったです。O'Reilly は 403、dblp は bot よけで弾かれ、reldb.org は本文が空、thethirdmanifesto.com は証明書の名前が合わなかったです。
+  - 確かめられたのは、Crossref の書誌(Darwen さんと Date さん「The third manifesto」ACM SIGMOD Record 24(1) 39–49、1995年3月、DOI 10.1145/202660.202667)と、Wikipedia の Relvar・Relation (database) だけです。Wikipedia は、Codd さんが「relation」を変数と値の両方に使った混乱を避けるための語、と書いているです。
+  - 次に試すなら、Darwen さんの本「An Introduction to Relational Database Theory」の HTML の置き場、Warwick の CS252 の授業のページの HTML、ACM DL の要旨のページです。一次の文書が1つも読めないうちは、ほかの語を先に掘るです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
