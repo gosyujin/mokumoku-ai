@@ -184,6 +184,7 @@ ransomware-as-a-service
 ReDoS
 RFI
 RLO
+Rocq
 SCEPVA
 SCVS
 SEP
