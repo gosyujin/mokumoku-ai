@@ -8,6 +8,19 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- Verus
+  - 残した日: 2026-12-21
+  - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
+  - メモ: PDD Kit で、Rust のコードの検証に使われている道具です。公式のドキュメントか論文を当たるです。
+- Pulse
+  - 残した日: 2026-12-21
+  - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
+  - メモ: PDD Kit で、C と C# の検証に使われている道具です。なぜ両方を扱えるのかを確かめるです。
+- LemmaScript
+  - 残した日: 2026-12-21
+  - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
+  - メモ: PDD Kit で、TypeScript の仕様つきのコードを Lean に変換する道具として出てきたです。
+
 - relvar
   - 残した日: 2026-12-20
   - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
