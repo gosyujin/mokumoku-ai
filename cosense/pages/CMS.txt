@@ -1,0 +1,66 @@
+定義
+ CMS(Cryptographic Message Syntax)は、任意の中身に署名・ダイジェスト・認証・暗号化をかけるための形式です。
+  ASN.1 で書かれた入れ物の決まりで、中身そのものの形は問わないです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ 今の版は2009年9月の RFC 5652 で、著者は R. Housley さん、Standards Track です。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ 入れ物は入れ子にできて、署名した中身を、さらに暗号化の入れ物で包めるです。
+  > one encapsulation envelope can be nested inside another
+   出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+
+登場背景
+ CMS は、RSA Laboratories の PKCS #7 version 1.5 から来ているです。
+  PKCS #7 v1.5 は IETF の外で作られ、1993年11月に RSA Laboratories の Technical Note として出たです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+  1998年3月の RFC 2315 は、PKCS #7 v1.5 を写した Informational の文書です。
+  出典: [RFC 2315 https://www.rfc-editor.org/rfc/rfc2315.html]
+ そのあと IETF が引き取り、RFC 2630、RFC 3369、RFC 3852、RFC 5652 と版を重ねたです。
+  RFC 2630 で、鍵共有と、前もって配った対称鍵で包むやり方が足されたです。
+  RFC 3369 で、パスワードから作った鍵で包むやり方と、鍵管理を足すための拡張の道が足されたです。
+  RFC 3852 で、証明書と失効情報の別の形を載せる拡張の道が足されたです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+
+仕組み
+ 一番外は ContentInfo で、中身の種類を OID で示すです。
+  RFC 5652 が決める種類は data、signed-data、enveloped-data、digested-data、encrypted-data、authenticated-data の6つです。
+  実装が必ず持つのは ContentInfo、data、signed-data、enveloped-data です。
+  signed-data の OID は 1.2.840.113549.1.7.2 で、PKCS #7 の枝の下にあるです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ SignedData は、中身と、署名者ごとの SignerInfo を並べる形です。
+  証明書や CRL も、一緒に入れておけるです。
+  中身を入れずに署名だけを置く外部の署名も作れるです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ SignerInfo に署名つきの属性があるときは、content-type と message-digest の2つが必ず入るです。
+  そのときに署名されるのは、中身ではなく、属性の DER の符号化のダイジェストです。
+  中身は message-digest の属性を通して、間接に署名に結び付くです……と読んだです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ EnvelopedData は、中身を1つの鍵で暗号化し、その鍵を受け手ごとに RecipientInfo で包む形です。
+  包み方は ktri(鍵輸送)、kari(鍵共有)、kekri(前もって配った鍵)、pwri(パスワード)、ori(その他)の5つです。
+  必ず持つのは ktri、kari、kekri の3つです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ 符号化はふつう BER で、DER が求められるのは署名つきの属性と認証つきの属性だけです。
+  長さを決めずに書ける BER で、1回の読み通しで処理できるようにしているです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+
+使われている所
+ S/MIME 4.0 は、CMS の上にメールの形を決めたものです。
+  使う種類は Data、SignedData、EnvelopedData、AuthEnvelopedData、CompressedData に限られるです。
+  出典: [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+  AuthEnvelopedData は、2007年11月の RFC 5083 で足された、認証つき暗号のための種類です。
+  出典: [RFC 5083 https://www.rfc-editor.org/rfc/rfc5083.html]
+ Windows の Authenticode の署名は、PE ファイルの証明書の表に、PKCS#7 の SignedData として入っているです。
+  型の名前は WIN_CERT_TYPE_PKCS_SIGNED_DATA(0x0002)です。
+  出典: [PE Format https://learn.microsoft.com/en-us/windows/win32/debug/pe-format]
+  Authenticode の中身の細かい形は別の文書にあるそうで、まだ読んでいないです。
+
+似た概念との違い
+ PKCS #7 v1.5 と CMS は、同じ形の古い版と新しい版の関係です。
+  RFC 2630 は、PKCS #7 v1.5 との後方互換を保つ、と書いているです。
+  出典: [RFC 5652 https://www.rfc-editor.org/rfc/rfc5652.html]
+ JWS・JWE のような JSON の署名・暗号の形と、どう比べられているかは、まだ分からないです。
+
+出会った記事
+ [RFC 8551 https://www.rfc-editor.org/rfc/rfc8551.html]
+
+関連
+ [SMIME] [Authenticode]
