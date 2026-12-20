@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:07:20.831Z",
+  "updatedAt": "2026-12-20T08:37:21.962Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,16 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本の「分断」狙う中国の認知戦 標的は沖縄、中国製AIもリスクに：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html",
+      "published": "2026-12-20T01:56:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T08:37:21.962Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -585,16 +595,6 @@
       "title": "AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services",
       "url": "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
       "published": "2026-12-18T22:01:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T10:07:27.832Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "2026-12-19T08:04:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T10:07:27.832Z",
       "offered": true
