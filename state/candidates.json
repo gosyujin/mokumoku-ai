@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:37:22.380Z",
+  "updatedAt": "2026-12-20T10:07:19.150Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
+      "url": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/",
+      "published": "2026-12-20T08:37:03.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-20T10:07:19.150Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "デスクワークの皆さんにおすすめの趣味 - ちなみに",
       "url": "https://blog.nishimu.land/entry/2026/12/20/180002",
       "published": "2026-12-20T09:03:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-20T09:37:22.380Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-20T00:26:55.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-20T09:37:22.380Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
       "published": "2026-12-19T04:57:13.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-19T11:07:19.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-      "published": "2026-12-19T10:05:13.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-19T11:07:19.828Z",
       "offered": true
     }
