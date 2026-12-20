@@ -233,6 +233,7 @@ VRF(Verifiable Random Function)
 Vulnerability Exploitability eXchange
 Vulnrichment
 WAS
+WASC Threat Classification
 WCF
 Web Bot Auth
 Web シェル

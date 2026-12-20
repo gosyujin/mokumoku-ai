@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-20T14:07:19.770Z",
+  "updatedAt": "2026-12-20T22:07:22.240Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "published": "2026-12-20T15:34:00.000Z",
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+      "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+      "published": "2026-12-20T15:29:42.000Z",
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -8,6 +26,96 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ",
+      "url": "https://togetter.com/li/2786760",
+      "published": "2026-12-20T12:48:41.000Z",
+      "bookmarks": 44,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Semantic Versioning is Dead",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "published": "2026-12-20T03:44:01.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "published": "2026-12-20T09:09:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで米中への依存リスクの懸念強まる 日本はどうする？ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91238",
+      "published": "2026-12-20T07:54:31.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "I put macOS on top of Windows 11 and now I get why people love Macs",
+      "url": "https://www.makeuseof.com/i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/",
+      "published": "2026-12-20T12:43:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "推しが燃えた。ぼくが燃やしたらしい。｜しすい",
+      "url": "https://note.com/shisui_kyo/n/n4a21efccbc79",
+      "published": "2026-12-20T04:24:53.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF · Hugging Face",
+      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
+      "published": "2026-12-20T05:01:28.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIバブルは終わり4つのデフレを残す 世界恐慌が伝える悲劇の始まり - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB167880W6A211C2000000/",
+      "published": "2026-12-20T03:44:59.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スラッシュページ作成のすすめ - ねじまき日記",
+      "url": "https://nejimakinikki.hatenablog.com/entry/slash-pages-kojin-site-text",
+      "published": "2026-12-20T08:24:04.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
     },
     {
@@ -488,116 +596,6 @@
       "published": "2026-12-18T06:36:34.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-20T00:07:19.259Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream",
-      "url": "https://gfx.hatenablog.com/entry/2026/12/19/224758",
-      "published": "2026-12-19T14:28:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T22:37:20.294Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明",
-      "url": "https://www.sbbit.jp/article/fj/189462",
-      "published": "2026-12-19T10:53:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T22:37:20.294Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
-      "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
-      "published": "2026-12-19T01:02:07.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
-      "published": "2026-12-19T15:23:00.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "published": "2026-12-18T12:59:41.000Z",
-      "bookmarks": 27,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z",
-      "url": "https://note.com/shi3zblog/n/nc89b903e0829",
-      "published": "2026-12-19T09:48:19.000Z",
-      "bookmarks": 31,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
-      "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
-      "published": "2026-12-19T14:33:10.000Z",
-      "bookmarks": 21,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
-      "published": "2026-12-19T09:33:26.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
-      "published": "2026-12-19T02:22:45.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
-      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
-      "published": "2026-12-19T06:06:31.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-19T22:07:22.439Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-      "published": "2026-12-19T04:14:31.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-19T14:07:40.128Z",
       "offered": true
     }
   ]
