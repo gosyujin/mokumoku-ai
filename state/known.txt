@@ -207,6 +207,7 @@ Software Bill of Materials
 Software Identification Tag
 SPDX
 Spotless
+SQL Server の CLR 統合
 Squid
 SRP
 SSRF
