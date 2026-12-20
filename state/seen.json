@@ -130,9 +130,11 @@
         "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
         "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
         "https://openai.com/index/how-we-built-intelligent-ui/",
-        "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
-        "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
         "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
+        "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
+        "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+        "https://engineers.ntt.com/entry/20261219-adventcalender-day19/entry",
+        "https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth",
         "https://gigazine.net/news/20261219-opentodo/",
         "https://gihyo.jp/article/2026/12/pdd-kit-mit-license",
         "https://gfx.hatenablog.com/entry/2026/12/19/224758",
@@ -141,14 +143,14 @@
         "https://exawizards.com/column/ai-trend/news-12-19-2026/",
         "https://nhn-techorus.com/support/detail/2026_1218_1",
         "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+        "https://zenn.dev/karamage/books/bd6fad78f81c42",
         "https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html",
         "https://note.com/shi3zblog/n/nc89b903e0829",
-        "https://zenn.dev/karamage/books/bd6fad78f81c42",
         "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
         "https://www.sbbit.jp/article/fj/189462",
-        "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
         "https://gigazine.net/news/20261219-electron-tesla-valve/",
         "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+        "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
         "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
         "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
         "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
@@ -622,9 +624,7 @@
         "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
         "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
         "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
-        "https://gigazine.net/news/20261214-meta-psival/",
-        "https://omocoro.jp/kiji/596896/",
-        "https://tech.kickflow.co.jp/entry/2026/12/14/140141"
+        "https://gigazine.net/news/20261214-meta-psival/"
       ]
     }
   }

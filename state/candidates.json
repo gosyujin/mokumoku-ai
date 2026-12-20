@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:07:17.197Z",
+  "updatedAt": "2026-12-20T03:37:21.998Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,26 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Zero-Copy TCP(io_uring ZCRX)の概要と仕組み - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/20261219-adventcalender-day19/entry",
+      "published": "2026-12-18T23:03:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T03:37:21.998Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AgentCore Gatewayで考えるユーザーの権限でのOAuth連携",
+      "url": "https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth",
+      "published": "2026-12-19T11:58:12.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-20T03:37:21.998Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "published": "2026-12-18T02:10:23.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-19T02:07:35.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今年使ったGo周りの技術スタック",
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "published": "2026-12-17T09:31:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-19T01:37:42.454Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
-      "url": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
-      "published": "2026-12-18T10:01:46.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-19T01:07:41.733Z",
       "offered": true
     }
   ]
