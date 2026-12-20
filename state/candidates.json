@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:37:21.057Z",
+  "updatedAt": "2026-12-20T05:07:20.056Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ChatGPT 6.3Astraにはてブのコメントを全部読ませて、はてブ民に何か言いたいことはないか聞いてみた",
+      "url": "https://anond.hatelabo.jp/20261219180707",
+      "published": "2026-12-19T09:15:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-20T05:07:20.056Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
       "published": "2026-12-19T23:31:45.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-19T13:15:35.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -47,7 +57,7 @@
       "published": "2026-12-19T09:21:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -57,7 +67,7 @@
       "published": "2026-12-19T22:52:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://gadget.phileweb.com/post-140022/",
       "published": "2026-12-18T06:25:31.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-19T05:07:19.746Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『ぷよぷよ』は100年続くべきだ。いちファンから開発者となり、シリーズを20年担当してきた総合プロデューサー・細山田水紀氏が語る35年の歩みとこれから",
-      "url": "https://news.denfaminicogamer.jp/interview/261218h",
-      "published": "2026-12-19T00:46:34.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-19T05:07:19.746Z",
       "offered": true
     }
