@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:07:19.150Z",
+  "updatedAt": "2026-12-20T10:37:21.915Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,46 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - Tavotto/Tavotto: AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules b",
+      "url": "https://github.com/Tavotto/Tavotto",
+      "published": "2026-12-19T13:58:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T10:37:21.915Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki",
+      "url": "https://note.com/pogohopper8/n/n78de40126bde",
+      "published": "2026-12-20T03:00:24.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T10:37:21.915Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ガラケーのあのゲーム、また遊びたい…」中国史マニアの俺が「絶対に発売されない自分用歴史ゲーム」をAIで作ったら、めっちゃ幸せになった話 | 文春オンライン",
+      "url": "https://bunshun.jp/articles/-/94822",
+      "published": "2026-12-20T01:05:29.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T10:37:21.915Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Terraform 実行基盤にはどんなシークレットが入りうるのか — HACK The Nikkei",
+      "url": "https://hack.nikkei.com/blog/advent20261220/",
+      "published": "2026-12-20T06:12:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T10:37:21.915Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,46 +597,6 @@
       "published": "2026-12-19T09:57:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-19T13:07:19.424Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
-      "url": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
-      "published": "2026-12-18T06:34:11.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T12:07:20.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
-      "url": "https://gigazine.net/news/20261218-just-the-links/",
-      "published": "2026-12-18T12:02:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T12:07:20.591Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性 インプレス、山と渓谷社、リットーミュージックの会員サービスが影響",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166312.html",
-      "published": "2026-12-19T08:27:55.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T11:07:19.828Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
-      "published": "2026-12-19T04:57:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-19T11:07:19.828Z",
       "offered": true
     }
   ]

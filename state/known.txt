@@ -130,6 +130,7 @@ KEV
 Knip
 layered cyber deterrence
 Lean
+LFI
 localhost.run
 low assurance PP
 machine user
