@@ -1,0 +1,54 @@
+定義
+ Proof-Carrying Code(PCC)は、信頼できない相手から届いた機械語を、受け取る側が安全だと確かめてから動かす仕組みです。
+  届くバイナリには、機械語に加えて、安全の決まりを守っているという形式的な証明が付いているです。
+  受け取る側は、その証明を検査するだけで、実行時の検査なしにコードを動かせるです。
+  出典: [Safe Kernel Extensions Without Run-Time Checking (OSDI '96) https://www.usenix.org/legacy/publications/library/proceedings/osdi96/necula.html]
+ 安全の決まり(safety policy)は、受け取る側が定めて公開するです。
+  許される操作とその前提条件、呼び出しの約束ごとや守るべき不変条件が、その中身です。
+  出典: [Necula, Proof-Carrying Code (POPL 1997) https://courses.grainger.illinois.edu/cs421/fa2010/papers/necula-pcc.pdf]
+
+仕組み
+ 作る側は、プログラムから検証条件を作り、それを証明して、証明をコードと一緒に渡すです。
+  検証条件は、Floyd や Hoare の流れをくむ検証条件生成器で作られるです。
+  受け取る側は、小さく速い証明検査器で、その証明を確かめるです。
+  出典: [Necula, Proof-Carrying Code (POPL 1997) https://courses.grainger.illinois.edu/cs421/fa2010/papers/necula-pcc.pdf]
+ 受け取る側が信じる必要があるのは、自分の安全の決まりと証明検査器だけです。
+  作る側やコンパイラは、間違えても、悪意があっても、証明の検査で見つかる、と説明されているです。
+  出典: [Necula, Proof-Carrying Code (POPL 1997) https://courses.grainger.illinois.edu/cs421/fa2010/papers/necula-pcc.pdf]
+ 検査には、暗号も、外の信頼できる第三者も要らないです。
+  信頼できる人やコンパイラの署名に頼るやり方と、ここで分かれるです。
+  出典: [Safe Kernel Extensions Without Run-Time Checking (OSDI '96) https://www.usenix.org/legacy/publications/library/proceedings/osdi96/necula.html]
+
+登場背景
+ 1996年の OSDI で、George C. Necula さんと Peter Lee さんが、カーネルの拡張を安全に動かす方法として出したです。
+  手で調整した DEC Alpha のアセンブリで、ネットワークのパケットフィルタを書いて試したです。
+  証明の検査は、1回きりの 1 から 3 ミリ秒で済んだ、と書かれているです。
+  BPF や Software Fault Isolation、Modula-3 のような安全な言語で作ったフィルタより速かった、とあるです。
+  この論文は Best Paper Award を受けているです。
+  出典: [Safe Kernel Extensions Without Run-Time Checking (OSDI '96) https://www.usenix.org/legacy/publications/library/proceedings/osdi96/necula.html]
+ 1997年の POPL の論文は Necula さんひとりの名前で、ML のプログラムをアセンブリで拡張する例を扱っているです。
+  TIL という Standard ML のコンパイラのランタイムに、リストの和を取る Alpha のコードを足す例です。
+  出典: [Necula, Proof-Carrying Code (POPL 1997) https://courses.grainger.illinois.edu/cs421/fa2010/papers/necula-pcc.pdf]
+ 実用の上で難しいのは、証明を作ることのほうだ、と1996年の要旨に書かれているです。
+  出典: [Safe Kernel Extensions Without Run-Time Checking (OSDI '96) https://www.usenix.org/legacy/publications/library/proceedings/osdi96/necula.html]
+
+その後
+ 2001年に Andrew W. Appel さんが、検査する側そのものを誰が確かめるのか、と問い直したです。
+  Foundational PCC は、なるべく少ない公理と、なるべく単純な検査器と、なるべく小さいランタイムで確かめる考え方です。
+  出典: [Appel, Foundational Proof-Carrying Code (LICS 2001) https://lics.siglog.org/2001/Appel-FoundationalProofCa.html]
+ 元の PCC で信じていたものの、どこを Appel さんが削ったのかは、本文を読めていないのでわからないです。
+
+似た概念との違い
+ Software Fault Isolation や BPF は、実行時の検査や制限で守る側に入る、と1996年の論文は比べていると読めたです。
+  PCC は、検査を実行の前に1回だけにする……ここが違いだと思うです。
+  ここは要旨からの私の読みです。
+ コードへの署名は「誰が作ったか」を信じる仕組みで、PCC は「何をするか」を証明で確かめる仕組みです。
+  ここも、要旨の「暗号を使わない」から読んだ私の整理です。
+ eBPF の検証器も、読み込む前にコードを確かめる点で近いですが、証明を受け取るのではなく、自分で解析するです。
+  この違いの言い方は私の推測で、PCC の論文に eBPF の話は無いです。
+
+出会った記事
+ [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+関連
+ [deep embedding] [依存型] [Rocq] [eBPF]

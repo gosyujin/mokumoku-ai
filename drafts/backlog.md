@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Proof-Carrying Code
-  - 残した日: 2026-12-20
-  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
-  - メモ: 証明を付けたコードの考え方として出てきたです。元の論文(Necula さんの1997年ごろ、と思っているですが未確認)を当たるです。
 - relvar
   - 残した日: 2026-12-20
   - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
   - メモ: Lean で DB を作る話の中で出てきたです。リレーショナルモデルの用語として、出典を当たるです。
+- Foundational Proof-Carrying Code
+  - 残した日: 2026-12-20
+  - 出会った記事: https://lics.siglog.org/2001/Appel-FoundationalProofCa.html
+  - メモ: Proof-Carrying Code を掘ったときに、Appel さんの2001年の LICS の要旨だけ読めたです。元の PCC の何を信じずに済むようにしたかがわからないです。Princeton の PDF(fpcc.pdf、flit.pdf)は取得の道具で文字が取り出せなかったです。Flit の検査器の TCB が2,700行ほど、という話は検索の要約でしか見ていないです。
 
 - Commercial Solutions for Classified(CSfC)
   - 残した日: 2026-12-09
