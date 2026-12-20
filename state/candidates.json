@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:07:18.479Z",
+  "updatedAt": "2026-12-20T02:37:26.147Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,16 @@
       "published": "2026-12-17T22:38:54.000Z",
       "foundAt": "2026-12-17T23:07:32.391Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Recommended WAF Rule Order - AWS Security Services Best Practices",
+      "url": "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/",
+      "published": "2026-12-19T12:28:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-20T02:37:26.147Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-18T11:03:22.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-19T01:07:41.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
-      "published": "2026-12-18T23:15:29.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-19T00:37:28.849Z",
       "offered": true
     }
   ]
