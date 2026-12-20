@@ -1,0 +1,47 @@
+定義
+ 依存型(dependent type)は、型が値をパラメータに取って変わる仕組みです。
+  > The short explanation is that types can depend on parameters.
+   出典: [Theorem Proving in Lean 4: Dependent Type Theory https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html]
+ 例として、Lean の文書は、要素の型 α と長さ n で決まる Vector α n という型を挙げているです。
+  出典: https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html
+ 依存関数型 (a : α) → β a は、返す値の型が、受け取った値 a によって変わる関数の型です。
+  依存対の型 (a : α) × β a は、2つ目の要素の型が1つ目の値で決まる組で、sigma 型とも呼ばれるです。
+  出典: https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html
+
+登場背景
+ 依存型は、Per Martin-Löf さんの直観主義型理論で中心に置かれたです。
+  最初の版は1972年のもので、1975年の論文で同一性の型が足された、と書かれているです。
+  出典: [Intuitionistic Type Theory (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/type-theory-intuitionistic/]
+ この理論では、命題を「その証明の型」として読むです。
+  全称 ∀ が依存関数型 Π に、存在 ∃ が依存対の型 Σ に対応する、と説明されているです。
+  そのため、構成的な証明は、そのままプログラムとして読めるです。
+  出典: https://plato.stanford.edu/entries/type-theory-intuitionistic/
+ Lean は、Calculus of Constructions と呼ばれる依存型理論の一種を土台にしている、と書かれているです。
+  出典: https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html
+
+具体例
+ Idris では型が第一級の値で、Bool の値から型を計算する関数も書けるです。
+  出典: [Idris 2 tutorial: Types and Functions https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html]
+ Idris の Vect は「長さつきのリスト」で、連結の (++) は、結果の長さが入力の長さの和になると型に書くです。
+  定義が長さを間違えると、Idris は定義を受け付けないです。
+  出典: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html
+ Fin n は 0 から n - 1 までの整数の型で、Vect の要素を取る index の位置に使われるです。
+  位置が長さを超えないことを型検査が保証するので、実行時の範囲の確かめが要らないです。
+  空の Vect から要素を取ろうとすると、実行時ではなく、コンパイル時の型エラーになるです。
+  出典: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html
+ κeen さんの記事では、証明の道具とプログラミング言語が分かれているのは面倒で、依存型を持つ言語のほうが望ましい、と書かれていたです。
+  Idris と、Anthropic が出した rattle が、その例として挙がっていたです。
+  出典: [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+似た概念との違い
+ Lean の List α のように型を引数に取る型(多相)は、型が型に依存するものです。
+  依存型は、型が長さ n のような値にも依存できる点が違う……と私は読んでいるです。
+  ここは私のまとめ方で、Lean の文書が、この言い方で線を引いているわけではないです。
+ ふつうのテストは決まった入力で確かめるですが、依存型は「長さが合う」のような性質を、型検査で全部の入力について確かめるです。
+  この対比は私の推測です。
+
+出会った記事
+ [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+関連
+ [Lean] [deep embedding]
