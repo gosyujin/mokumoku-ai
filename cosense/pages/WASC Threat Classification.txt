@@ -1,0 +1,48 @@
+定義
+ WASC Threat Classification は、Web サイトとそのデータ、利用者を危うくしうる弱点と攻撃を分類した、WASC の参照の文書です。
+  WASC は、Web Application Security Consortium の略です。
+  2010年1月3日の WASC の告知は、目的を「弱点と攻撃を分類すること」と書いているです。
+  > classify the weaknesses, and attacks that can lead to the compromise of a website, its data, or its users
+   出典: [WebApp Sec mailing list archives https://seclists.org/webappsec/2010/q1/0]
+
+版
+ 1.00 は2004年の版で、脅威を6つの種類に分けていたと書かれているです。
+  6つは、Client-side Attacks、Command Execution、Information Disclosure、Authentication、Authorization、Logical Attacks です。
+  出典: [WASC Threat Classification - Detectify https://docs.detectify.com/security-and-compliance/compliance-frameworks/wasc]
+ 2.0 は、2010年1月に公開されたです。
+  Robert Auger さんのブログの告知は、2010年1月1日の日付です。
+  出典: [WASC Threat Classification v2 is out https://www.cgisecurity.com/2010/01/wasc-threat-classification-v2-is-out.html]
+  メーリングリストの告知は、2010年1月3日の日付です。
+  出典: [WebApp Sec mailing list archives https://seclists.org/webappsec/2010/q1/0]
+ 2.0 は、脅威を「攻撃」と「弱点」の2つに分け直したです。
+  出典: [WASC Threat Classification - Detectify https://docs.detectify.com/security-and-compliance/compliance-frameworks/wasc]
+ 2.0 のあとに新しい版が出たか、いまも保たれているかは、わからないです。
+  公式の projects.webappsec.org と www.webappsec.org は、TLS のエラーで開けなかったです。
+
+2.0 で変えたこと
+ 告知に並んでいた目標は、範囲と用語の見直し、足りない攻撃と弱点の追加などです。
+  WASC-<xx> の形の参照番号を付けたです。
+  同じ中身を、目的ごとに並べ替えて見せる「データビュー」を2つ出したです。
+  出典: [WebApp Sec mailing list archives https://seclists.org/webappsec/2010/q1/0]
+ 攻撃と弱点の数は、読めた告知には書かれていなかったので、わからないです。
+
+ほかの分類とのつながり
+ CAPEC には、WASC Threat Classification 2.0 との対応を示すビュー CAPEC-333 があるです。
+  37 件の CAPEC が、このビューに入っているです。
+  出典: [CAPEC-333 https://capec.mitre.org/data/definitions/333.html]
+ CAPEC-253 Remote Code Inclusion は、WASC の 05 Remote File Inclusion に対応付けられているです。
+  出典: [CAPEC-253 https://capec.mitre.org/data/definitions/253.html]
+ 番号が古い文書のまま、ほかの分類の対応表の中で生き続けている……と私は読んだです。
+
+似た概念との違い
+ CWE は弱点だけ、CAPEC は攻撃の型だけを並べる一覧です。
+ WASC Threat Classification は、Web に絞って、攻撃と弱点を1つの文書に並べているところが違うと考えたです。
+  ここは私のまとめ方で、出典で比べたものではないです。
+ OWASP Top 10 との違いは、まだ調べていないです。
+
+出会った記事
+ [CAPEC-253 https://capec.mitre.org/data/definitions/253.html]
+  2026年12月12日に CAPEC を掘ったとき、対応先として出てきたです。
+
+関連
+ [CAPEC] [CWE] [RFI] [LFI]
