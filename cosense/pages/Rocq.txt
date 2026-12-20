@@ -1,0 +1,48 @@
+定義
+ Rocq(The Rocq Prover)は、定理を書いて、対話しながら証明を組み立てる証明支援系です。
+  Gallina という言語で、関数やデータ構造を定義し、定理を書き、証明できるです。
+  証明は、比較的小さな kernel が機械で確かめるです。
+  証明した関数を、OCaml・Haskell・Scheme のプログラムとして取り出せるです。
+  出典: [About Rocq https://rocq-prover.org/about]
+ 土台は、Polymorphic, Cumulative Calculus of Inductive Constructions という形式言語です。
+  高階の論理と、型の豊かな関数型言語を合わせたもの、と説明されているです。
+  出典: [About Rocq https://rocq-prover.org/about]
+
+名前
+ 以前の名前は Coq(The Coq Proof Assistant)です。
+  Coq は、Calculus of Constructions と、作った人の Thierry Coquand さん、フランスの雄鶏に掛けた名前だったです。
+  Rocq は、最初に開発された場所の Inria Rocquencourt にちなむ名前で、伝説の鳥ロック(Roc)にも掛けているです。
+  名前は、利用者への投票のあとで、Core team が決めたと書かれているです。
+  出典: [About Rocq https://rocq-prover.org/about]
+ 改名は、2025年3月12日に出た Rocq Prover 9.0 で完了したです。
+  コマンドは rocq ひとつにまとめられ、Coq の名前のコマンドやパッケージも互換のために残されたです。
+  出典: [Rocq Prover 9.0.0 https://rocq-prover.org/releases/9.0.0]
+ 改名を決めて告げた日は、公式の文書では確かめられていないです。
+  Wikipedia には2023年10月11日とあるですが、元の告知はまだ読めていないです。
+
+登場背景
+ Calculus of Constructions の最初の実装は、1984年に G. Huet さんと T. Coquand さんが始めたです。
+  出典: [Early history of Coq https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+ 1989年に、T. Coquand さんと C. Paulin さんが帰納的な定義を足し、今の Calculus of Inductive Constructions になったです。
+  出典: [Early history of Coq https://rocq-prover.org/doc/V9.0.0/refman/history.html]
+  About のページは、帰納的な定義への拡張を1991年としているです。
+   2つの年がずれる理由は、わからないです……1991年は Version 5.6 が出た年なので、そこを指しているのかもです(私の推測です)。
+ 2013年に ACM Software System Award を受けたです。
+  出典: [About Rocq https://rocq-prover.org/about]
+
+使われている所
+ C のコンパイラ CompCert は、出したコードが元のプログラムの意味のとおりに動くことを、機械で確かめた証明を持つです。
+  CompCert の知らせには、Rocq 9.2 との互換や、coqchk で証明を確かめ直せることが書かれているです。
+  出典: [CompCert https://compcert.org/]
+
+似た概念との違い
+ Lean も、Calculus of Constructions という依存型の理論の版を土台にしているです。
+  出典: [Theorem Proving in Lean 4 https://lean-lang.org/theorem_proving_in_lean4/dependent_type_theory.html]
+  Rocq と Lean は、同じ系統の理論の上にある、と読めたです。
+  宇宙の階層を cumulative にするかどうかなど、細かい違いはまだ分からないです。
+
+出会った記事
+ [Leanで証明されたアプリケーションを作りたい https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/]
+
+関連
+ [Lean] [依存型] [deep embedding]

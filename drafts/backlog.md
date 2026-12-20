@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Rocq
-  - 残した日: 2026-12-20
-  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
-  - メモ: アプリの検証に向いていそうな老舗の道具として出てきたです。Coq からの改名の時期と理由を、公式のページで確かめるです。
 - Proof-Carrying Code
   - 残した日: 2026-12-20
   - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
