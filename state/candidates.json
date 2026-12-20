@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:37:18.567Z",
+  "updatedAt": "2026-12-20T13:07:19.449Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Volt MX Development Platform」の一時停止について | 法人のお客さま | ソフトバンク",
+      "url": "https://www.softbank.jp/business/news/2026/1218-01",
+      "published": "2026-12-20T12:02:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T13:07:19.449Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "immurok の価格・購入方法・対応OS｜Mac / Windows / Linux 用ワイヤレス指紋キー",
+      "url": "https://immurok.com/ja/",
+      "published": "2026-12-20T03:12:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-20T13:07:19.449Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）",
       "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
       "published": "2026-12-20T12:07:01.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-20T12:37:18.567Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +57,7 @@
       "published": "2026-12-18T12:22:16.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T12:37:18.567Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,26 +596,6 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
       "published": "2026-12-19T04:14:31.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-19T14:07:40.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
-      "published": "2026-12-19T11:08:11.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-19T14:07:40.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
-      "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
-      "published": "2026-12-19T08:07:43.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-19T14:07:40.128Z",
       "offered": true
     }
