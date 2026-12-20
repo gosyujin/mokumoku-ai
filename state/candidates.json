@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:37:26.147Z",
+  "updatedAt": "2026-12-20T03:07:17.197Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "What Comes After Agentic Coding",
+      "url": "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
+      "published": "2026-12-18T12:42:27.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-20T03:07:17.197Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Recommended WAF Rule Order - AWS Security Services Best Practices",
       "url": "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/",
       "published": "2026-12-19T12:28:10.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-20T02:37:26.147Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
       "published": "2026-12-18T10:01:46.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-19T01:07:41.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
-      "url": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
-      "published": "2026-12-18T11:03:22.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-19T01:07:41.733Z",
       "offered": true
     }

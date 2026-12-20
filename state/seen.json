@@ -132,11 +132,12 @@
         "https://openai.com/index/how-we-built-intelligent-ui/",
         "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
         "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
+        "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
         "https://gigazine.net/news/20261219-opentodo/",
-        "https://gfx.hatenablog.com/entry/2026/12/19/224758",
         "https://gihyo.jp/article/2026/12/pdd-kit-mit-license",
-        "https://japan.cnet.com/article/35256635/",
+        "https://gfx.hatenablog.com/entry/2026/12/19/224758",
         "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/",
+        "https://japan.cnet.com/article/35256635/",
         "https://exawizards.com/column/ai-trend/news-12-19-2026/",
         "https://nhn-techorus.com/support/detail/2026_1218_1",
         "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
@@ -150,8 +151,8 @@
         "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
         "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
         "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
-        "https://automaton-media.com/articles/newsjp/20261219-486107/",
         "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+        "https://automaton-media.com/articles/newsjp/20261219-486107/",
         "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
         "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
         "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
@@ -623,8 +624,7 @@
         "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
         "https://gigazine.net/news/20261214-meta-psival/",
         "https://omocoro.jp/kiji/596896/",
-        "https://tech.kickflow.co.jp/entry/2026/12/14/140141",
-        "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard"
+        "https://tech.kickflow.co.jp/entry/2026/12/14/140141"
       ]
     }
   }
