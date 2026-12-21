@@ -1,0 +1,61 @@
+定義
+ Vale は、形式検証された、速いアセンブリのコードを作るための道具です。
+  > Vale is a tool for constructing formally verified high-performance assembly language code
+  出典: [project-everest/vale https://github.com/project-everest/vale]
+ 主な対象は、暗号のコードです。
+  x86、x64、ARM と、Windows、Mac、Linux を扱えると README に書かれているです。
+  道具を変えずに、新しいアーキテクチャを足せる、とも書かれているです。
+  出典: [project-everest/vale https://github.com/project-everest/vale]
+ ライセンスは Apache です。
+  出典: [project-everest/vale https://github.com/project-everest/vale]
+
+登場背景
+ 速い暗号ライブラリは、高水準の言語のコードと、手で最適化したアセンブリを混ぜて作られることが多いです。
+  2019年の論文は、要旨の最初の文でそう書いているです。
+  出典: [Crossref 10.1145/3290376 https://api.crossref.org/works/10.1145/3290376]
+ 最初の論文は、2017年8月の USENIX Security で、Distinguished Paper Award を受けたです。
+  著者は Barry Bond さん、Chris Hawblitzel さん、Rustan Leino さん、Bryan Parno さんたち9人です。
+  出典: [USENIX Security '17 https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/bond]
+  出典: [Microsoft Research の論文のページ https://www.microsoft.com/en-us/research/publication/vale-verifying-high-performance-cryptographic-assembly-code/]
+ その論文では、SHA-256(x86 と ARM)、Poly1305(x64)、AES-CBC(x86)を検証したです。
+  検証していない最新のライブラリと、同じか、それより速いものもあったと書かれているです。
+  出典: [USENIX Security '17 https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/bond]
+ デジタルのサイドチャネルが無いことを確かめる、正しさの証明つきの taint analysis も作ったです。
+  出典: [USENIX Security '17 https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/bond]
+
+仕組み
+ 注釈を付けたアセンブリを、抽象構文木にして、その証明を作り、SMT ソルバで確かめるです。
+  出典: [USENIX Security '17 https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/bond]
+ 証明を確かめる土台には、Dafny と F* の2つが使われてきたです。
+  いまの暗号の仕事は HACL* の中の Vale/F* で、Vale/Dafny は legacy_dafny という枝に残っているです。
+  出典: [project-everest/vale https://github.com/project-everest/vale]
+ 2019年の POPL の論文は、x64 のアセンブリの一部を F* に埋め込んだです。
+  検証された検証条件の生成器を、型検査の中で動かし、残りを SMT で解くやり方です。
+  F* から作った C のコードと、アセンブリが一緒に動くことも確かめられるです。
+  この論文で、最適化した AES-GCM の正しさを初めて証明した、と要旨に書かれているです。
+  出典: [Crossref 10.1145/3290376 https://api.crossref.org/works/10.1145/3290376]
+ 論文は PACMPL 3巻 POPL 号で、2019年1月2日の公開です。
+  出典: [Crossref 10.1145/3290376 https://api.crossref.org/works/10.1145/3290376]
+
+HACL* との関係
+ HACL* のリポジトリには、Vale で作ったアセンブリの実装が ValeCrypt として入っているです。
+  > ValeCrypt provides formally verified high-performance cryptographic code for selected primitives in assembly language.
+  出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+ EverCrypt は、HACL* と ValeCrypt の実装を包み、その CPU でいちばん速いものを自動で選ぶ提供者です。
+  出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+ HACL* は Low* から C を作り、Vale はアセンブリを作る……同じ暗号を、2つの高さから守っている形です。
+
+似た概念との違い
+ Low* と KaRaMeL は、F* から C を作る道です。
+ Vale は、C を通さずに、アセンブリそのものを検証する道です。
+ Fiat-Crypto との違いは、まだ分からないです。
+
+分からないこと
+ 2020年の VSTTE の論文(Bosamiya さんたち)の中身は、まだ読んでいないです。
+ Vale という名前が何かの略かは、わからないです。
+
+出会った記事
+ [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+関連
+ [HACL*] [Low*] [KaRaMeL] [Dafny]

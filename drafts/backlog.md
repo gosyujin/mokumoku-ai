@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Vale(検証されたアセンブリ)
+- EverCrypt
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/hacl-star/hacl-star
-  - メモ: HACL* を掘ったときに、ValeCrypt(検証されたアセンブリの実装)を作る道具として出てきたです。EverCrypt も一緒に見るです。
+  - メモ: Vale を掘ったときに、HACL* と ValeCrypt の実装から CPU に合わせて速い方を選ぶ提供者として出てきたです。どう選ぶかと、選ぶ所まで検証されているかを確かめるです。
 - Fiat-Crypto
   - 残した日: 2026-12-21
   - 出会った記事: https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/
