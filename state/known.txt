@@ -108,6 +108,7 @@ Godzilla
 Groq
 gRPC
 GSI
+HACL*
 HAFNIUM
 High Value Asset
 host filtering(ASP.NET Core)

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:07:27.340Z",
+  "updatedAt": "2026-12-21T09:37:19.057Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,26 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/89991/",
+      "published": "2026-12-20T22:18:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T09:37:19.057Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能",
+      "url": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
+      "published": "2026-12-21T04:09:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T09:37:19.057Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "published": "2026-12-19T01:05:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-20T22:37:21.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
-      "url": "https://gigazine.net/news/20261220-onlook/",
-      "published": "2026-12-20T09:02:41.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T22:37:21.096Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ",
-      "url": "https://togetter.com/li/2786760",
-      "published": "2026-12-20T12:48:41.000Z",
-      "bookmarks": 44,
-      "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
     }
   ]
