@@ -199,6 +199,7 @@ SCVS
 SEP
 SHA1PRNG
 shadow traffic
+shallow embedding
 Signore
 sitecustomize.py
 Sizzle
