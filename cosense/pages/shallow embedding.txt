@@ -1,0 +1,52 @@
+定義
+ shallow embedding は、ある言語を別の言語 (ホスト) の中に埋め込むとき、項をすぐに意味として表す書き方です。
+  deep embedding は、項を構文の木として表し、意味はあとで別に与えるです。
+  Gibbons さんと Wu さんの ICFP 2014 の論文は、項が構文を作るか、意味を作るかで、deep と shallow を分けているです。
+  出典: [Folding Domain-Specific Languages: Deep and Shallow Embeddings https://www.cs.ox.ac.uk/publications/publication7584-abstract.html]
+ 証明支援系の中では、プログラムの言語、プログラム論理、表明の言語の3つを、それぞれ deep か shallow で形式化できるです。
+  shallow なプログラムの言語は、言語が持つ意味を、そのまま定義に使うです。
+  shallow な表明は、状態の集合を直接決める、メタ論理の述語です。
+  出典: [Verifying Programs with Logic and Extended Proof Rules: Deep Embedding v.s. Shallow Embedding https://arxiv.org/abs/2310.17616]
+
+仕組み
+ Coq (今の Rocq) で命令型の言語を shallow に埋め込むときは、Coq の言語そのものを使って構文を作るです。
+  状態を扱うプログラムは、Haskell と同じように、モナドで表すです。
+  ホストの言語の強みも弱みも、そのまま受け継ぐと書かれているです。
+  命令型のループは Gallina に無いので、そのままでは書けない……という例が挙げられているです。
+  出典: [CS 6115 の Hoare 論理の講義ノート https://www.cs.cornell.edu/courses/cs6115/2024fa/lectures/lec13_hoare.html]
+ Velvet は、プログラムを Lean のモナドの上に shallow に埋め込む検証器です。
+  使えるモナドは Id、Option、StateT、ExceptT と、その組み合わせです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+
+得失
+ shallow な表明は、deep な表明より表現力が高いことが多く、好まれると書かれているです。
+  出典: [arXiv 2310.17616 の HTML 版 https://arxiv.org/html/2310.17616]
+ プログラムの言語を shallow にすると、構文の木ではなく意味で表すので、構造についての帰納法が使いにくいです。
+  プログラムを書き換える規則も、shallow な言語の中では意味を持たなくなる、と書かれているです。
+  出典: [arXiv 2310.17616 の HTML 版 https://arxiv.org/html/2310.17616]
+ プログラム論理を shallow にすると、拡張した証明規則の証明が、deep のときより込み入るです。
+  同じ論文は、shallow な論理を deep な論理に持ち上げる方法を提案しているです。
+  出典: [arXiv 2310.17616 の HTML 版 https://arxiv.org/html/2310.17616]
+ DSL の側では、shallow embedding はモジュール性と再利用に弱い、と批判されてきたです。
+  Zhang さんと Oliveira さんの2019年の論文は、オブジェクト指向の継承や部分型を使うと、その弱さを補えると主張しているです。
+  出典: [Shallow EDSLs and Object-Oriented Programming https://arxiv.org/abs/1902.00548]
+
+使われ方の例
+ 2023年10月の論文の表では、Iris はプログラムの言語が deep で、論理 (WP) と表明が shallow です。
+  VST は、プログラムの言語が deep で、表明が shallow です。
+  FCSL は、3つとも shallow です。
+  出典: [arXiv 2310.17616 の HTML 版 https://arxiv.org/html/2310.17616]
+ 3つとも shallow という道具は、表の中では FCSL だけだったです……多くは、どこかで deep と混ぜているです。
+
+似た概念との違い
+ deep embedding とは対になる語です。
+  Gibbons さんと Wu さんは、2つの書き方は近い関係にあり、畳み込み (fold) と深くつながっていると書いているです。
+  出典: [Folding Domain-Specific Languages: Deep and Shallow Embeddings https://www.cs.ox.ac.uk/publications/publication7584-abstract.html]
+  「shallow は、deep の構文の木の上の fold にあたる」という形の説明は、検索の要約でしか見ておらず、論文の本文は PDF の文字が取り出せず読めていないです。
+ この2つの語を誰が最初に使ったかは、わからないです。
+
+出会った記事
+ [verse-lab/velvet https://github.com/verse-lab/velvet]
+
+関連
+ [deep embedding] [Velvet] [Lean] [Rocq]

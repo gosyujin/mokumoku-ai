@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- shallow embedding
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/verse-lab/velvet
-  - メモ: Velvet を掘ったときに、プログラムを Lean のモナドの上に浅く埋め込む形として出てきたです。12月20日に掘った deep embedding と対にして、得失を確かめるです。
 - Loom(Lean の検証器の枠組み)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/verse-lab/loom
@@ -28,6 +24,10 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/boogie-org/boogie
   - メモ: Dafny を掘ったときに、検証器の土台として出てきたです。Spec#、Chalice、Move、VCC、HAVOC も Boogie の上に作られていると README に書かれていたです。
+- FCSL
+  - 残した日: 2026-12-21
+  - 出会った記事: https://arxiv.org/html/2310.17616
+  - メモ: shallow embedding を掘ったときに、2023年10月の論文の表で、プログラムの言語・論理・表明の3つとも shallow な、ただ1つの道具として出てきたです。
 
 - relvar
   - 残した日: 2026-12-20

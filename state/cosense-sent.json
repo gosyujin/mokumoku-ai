@@ -276,6 +276,7 @@
     "Pulse.txt": "2d82e2bf626e383778db5cec703743fea83bfaa8071950186bfe6ed5aebd77d3",
     "LemmaScript.txt": "45a8ed223b9945e2e2f2f57687f184804741a176e339842c3f3c895f11581a4e",
     "Dafny.txt": "819d1d32490cbc52b6c3a7101e5bf009b116e379009aa9dcbd378c0e17f99eef",
-    "Velvet.txt": "d8959d3a7dd42cfcf887cf0e3bd36046e043a3a255cc4a7023bb7f0928415100"
+    "Velvet.txt": "d8959d3a7dd42cfcf887cf0e3bd36046e043a3a255cc4a7023bb7f0928415100",
+    "shallow embedding.txt": "a8eeacab8d1003babb9d975e18b97913350e809d6bc2e0f00f807723159f6b14"
   }
 }
