@@ -183,6 +183,7 @@ Proof-Carrying Code
 property-based testing
 PSIRT
 Public Suffix List
+Pulse
 QNAME minimization
 QROM(quantum random oracle model)
 Quantum-resistant Root Store
