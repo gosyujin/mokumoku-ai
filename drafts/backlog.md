@@ -8,14 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HACL*
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/hacl-star/hacl-star
-  - メモ: KaRaMeL を掘ったときに、Low* で書いて C にした暗号ライブラリとして出てきたです。今は保守だけの段階です。どこで使われているかは、README には書かれていなかったです。Low* のマニュアルは、Firefox や Linux カーネルで使われていると書いていたです。
 - EverParse
   - 残した日: 2026-12-21
   - 出会った記事: https://fstarlang.github.io/lowstar/html/Introduction.html
   - メモ: Low* を掘ったときに、バイナリの形式のための、コピーをしない検査器と直列化器として出てきたです。
+- Vale(検証されたアセンブリ)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/hacl-star/hacl-star
+  - メモ: HACL* を掘ったときに、ValeCrypt(検証されたアセンブリの実装)を作る道具として出てきたです。EverCrypt も一緒に見るです。
+- Fiat-Crypto
+  - 残した日: 2026-12-21
+  - 出会った記事: https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/
+  - メモ: HACL* を掘ったときに、検索の要約で、Firefox の32ビットの Curve25519 に使われたとして出てきたです(2020年の Mozilla の記事 https://blog.mozilla.org/security/2020/07/06/performance-improvements-via-formally-verified-cryptography-in-firefox/ 。本文は未確認です)。HACL* との作り方の違いを確かめるです。
 - Iris(並行分離論理)
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html

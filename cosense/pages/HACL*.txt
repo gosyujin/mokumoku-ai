@@ -1,0 +1,60 @@
+定義
+ HACL* は、F* で書いて C にした、形式検証された暗号ライブラリです。
+  F* の中でも Low* の部分集合で書かれ、KaRaMeL で C にされるです。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+  INRIA の Prosecco、Microsoft Research、Carnegie Mellon University が一緒に作り、Project Everest の一部です。
+   出典: [HACL* のサイト https://hacl-star.github.io/]
+ README は、検証の目標を3つ挙げているです。
+  メモリ安全、関数としての正しさ、秘密に依存しないこと(一部のタイミングのサイドチャネルへの強さ)です。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+中身
+ アルゴリズムは、Curve25519、Ed25519、AES-GCM、ChaCha20、Poly1305、SHA-2、SHA-3、HMAC、HKDF などです。
+  README は、これで NaCl の API 全体と、TLS 1.3 のいくつかの暗号スイートをまかなえる、と書いているです。
+ リポジトリには、HACL* のほかに ValeCrypt と EverCrypt が入っているです。
+  ValeCrypt は、Vale という道具で作った、検証されたアセンブリの実装です。
+  EverCrypt は、HACL* と ValeCrypt をまとめて、その CPU でいちばん速い実装を選ぶ提供者です。
+  EverCrypt は、SHA-2 から SHA-3 のようにアルゴリズムを替えやすい API も持つです。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+ 作られた C は、読める形で、ほかに頼らず単体で使えるです。
+  WebAssembly にもできるです。
+  リポジトリは Apache 2.0 で、作られた C のコードは MIT です。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+いまの状態
+ README は、HACL* を保守だけの段階にあると書いているです。
+  新しい機能や大きな変更は入れず、サイドチャネルの不具合の修正や証明の強化は受け付けるです。
+  Low* の道具が F* から外される前の、固定した版の F* で作るです。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+使われている所
+ サイトは、Firefox の NSS、Linux カーネル、mbedTLS、Tezos、ElectionGuard、WireGuard を挙げているです。
+  サイトは、どれもまだ研究の途中のものとして扱ってほしい、とも書いているです。
+   出典: [HACL* のサイト https://hacl-star.github.io/]
+ Firefox 57 では、HACL* の Curve25519 が入ると、Mozilla のブログが2017年9月13日に書いていたです。
+  64ビットでは、毎秒19,500回のスカラー倍で、前の NSS の15,100回より2割ほど速かったです。
+   出典: [Verified cryptography for Firefox 57 https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/]
+ Linux カーネルの lib/crypto/curve25519-hacl64.c は、HACL* から機械で作った Curve25519 の実装だと、ファイルの頭に書かれているです。
+  ただし、カーネルに合わせて手を入れてある、とも書かれているです。
+  検証されたのは元のコードで、手を入れたあとも証明が保たれるのかは……わからないです。
+   出典: [linux lib/crypto/curve25519-hacl64.c https://github.com/torvalds/linux/blob/master/lib/crypto/curve25519-hacl64.c]
+
+論文
+ 最初の論文は CCS 2017 の「HACL*: A Verified Modern Cryptographic Library」で、Zinzindohoué さんたち4人の著です。
+  2017年10月30日の公開で、頁は 1789–1806 です。
+   出典: [Crossref 10.1145/3133956.3134043 https://api.crossref.org/works/10.1145%2F3133956.3134043]
+  README は、その論文のコードはもう無いので、引用しないでほしいと書いているです。
+  今の HACL* を引くなら、SIMD の版を含む CCS 2020 の HACLxN の論文を、と書いているです。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+ HACLxN の論文は Polubelova さんたち7人の著で、頁は 899–918 です。
+  出典: [Crossref 10.1145/3372297.3423352 https://api.crossref.org/works/10.1145%2F3372297.3423352]
+
+似た概念との違い
+ 検索で Fiat-Crypto という名前も見かけたですが、まだ調べておらず、HACL* との違いはわからないです。
+
+出会った記事
+ [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+ [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+
+関連
+ [Low*] [KaRaMeL]
