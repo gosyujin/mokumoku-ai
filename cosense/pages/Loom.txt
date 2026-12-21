@@ -1,0 +1,56 @@
+定義
+ Loom は、Lean 4 の上で、土台から正しさを示せる検証器を作るための枠組みです。
+  README は、foundational multi-modal verifiers を作る枠組み、と書いているです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ プログラムの意味は、実行できる形のまま、Lean のモナドの上に浅く埋め込まれるです。
+  README の言い方では、monadic shallow embedding です。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ 作っているのは、National University of Singapore の VERSE Lab で、ライセンスは Apache 2.0 です。
+  出典: [Reservoir の Loom https://reservoir.lean-lang.org/@verse-lab/Loom]
+
+仕組み
+ 中心は、Monad Transformer Algebras という考え方です。
+  これを使って、最弱事前条件 (weakest precondition) を自動で作るです。
+  検証条件を作る仕組みが正しいことも、そこから自動で導かれる、と論文の要旨に書かれているです。
+  出典: [Foundational Multi-Modal Program Verifiers (POPL 2026) https://popl26.sigplan.org/details/POPL-2026-popl-research-papers/79/Foundational-Multi-Modal-Program-Verifiers]
+ 状態、停止しないこと、例外、非決定性といった作用を、モナド変換子の部品として持っているです。
+  README には、ExceptT、StateT、ReaderT の実例と、非決定性のモナドがあると書かれているです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ 作られた検証条件は、市販の SMT ソルバーで解けるです。
+  自動で解けないときは、Lean の対話的な証明に切り替えられるです……これが multi-modal の意味だと読んだです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145%2F3776719]
+ 検証条件を片付ける主な tactic は loom_solver で、使う人が中身を差し替えられるです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+
+登場背景
+ 論文は、検証器に2つの性質を同時に持たせることを目指しているです。
+  foundational は、検証器そのものの正しさが証明支援系の中で示されていることです。
+  multi-modal は、動的な手法と記号的な手法、自動と対話を組み合わせられることです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145%2F3776719]
+ 論文は、Gladshtein さん、Pîrlea さん、Zhao さん、Kurin さん、Sergey さんの5人の著です。
+  Proceedings of the ACM on Programming Languages の10巻 POPL 号で、2026年1月8日の公開、DOI は 10.1145/3776719 です。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145%2F3776719]
+  POPL 2026 では、2026年1月16日に発表されたです。
+  出典: [POPL 2026 のページ https://popl26.sigplan.org/details/POPL-2026-popl-research-papers/79/Foundational-Multi-Modal-Program-Verifiers]
+
+Loom の上に作られたもの
+ リポジトリの CaseStudies には、Velvet と Cashmere の2つが入っているです。
+  Velvet は、Dafny 風に命令型のプログラムを書いて検証するものです。
+  Cashmere は、Loom が扱える作用の幅を見せるもので、incorrectness reasoning も含むです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ 論文の要旨は、分散プロトコルの安全性と、Dafny 風の仕様の2つに当てはめた、と書いているです。
+  分散プロトコルの方が、どの道具のことかは、読んだページからはわからないです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145%2F3776719]
+
+似た概念との違い
+ Dafny の検証器は、Boogie と Z3 の上に作られているです。
+  出典: [boogie-org/boogie https://github.com/boogie-org/boogie]
+ Loom は、検証条件を作る仕組みの正しさまで Lean の中で示す、という所を売りにしているです。
+  Dafny の側の検証器の正しさがどう確かめられているかは、調べていないので、わからないです。
+ 論文の本文はまだ読めておらず、細かい比べ方は、まだ分からないです。
+
+出会った記事
+ [verse-lab/velvet https://github.com/verse-lab/velvet]
+
+関連
+ [Velvet] [shallow embedding] [Dafny] [Lean]

@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Loom(Lean の検証器の枠組み)
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/verse-lab/loom
-  - メモ: Velvet の土台です。「foundational multi-modal verifiers」を作る枠組みで、Monad Transformer Algebras で最弱事前条件を作るです。論文は POPL'26 と公式サイトに書かれていたです(velvetprover.dev のリンクは loom-popl26.pdf)。PDF は取得の道具で文字が取り出せないかもしれないので、POPL のプログラムのページを当たるです。
 - KaRaMeL
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html
@@ -24,6 +20,14 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/boogie-org/boogie
   - メモ: Dafny を掘ったときに、検証器の土台として出てきたです。Spec#、Chalice、Move、VCC、HAVOC も Boogie の上に作られていると README に書かれていたです。
+- 最弱事前条件(weakest precondition)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/verse-lab/loom
+  - メモ: Loom を掘ったときに、Monad Transformer Algebras で自動で作るものとして出てきたです。Dijkstra さんの述語変換子が元だと思うですが、確かめていないです。Hoare 論理との関係も見るです。
+- incorrectness reasoning(Incorrectness Logic)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/verse-lab/loom
+  - メモ: Loom の README で、Cashmere が見せる作用の1つとして出てきたです。O'Hearn さんの Incorrectness Logic のことかは、まだ確かめていないです。
 - FCSL
   - 残した日: 2026-12-21
   - 出会った記事: https://arxiv.org/html/2310.17616
