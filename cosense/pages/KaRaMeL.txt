@@ -1,0 +1,54 @@
+定義
+ KaRaMeL は、低水準で書いた F* のプログラムを、読める C のコードに抽出する道具です。
+  > KaRaMeL (formerly known as KReMLin) is a tool that extracts an F* program to readable C code: K&R meets ML!
+   出典: [FStarLang/karamel https://github.com/FStarLang/karamel]
+  名前は、C の K&R と ML を合わせたもの、と README に書かれているです。
+  前の名前は KReMLin です。
+ C にできるのは、条件を満たしたプログラムだけです。
+  スタックとヒープを扱う低水準のメモリモデルに対して検証が通っていることが、条件の1つです。
+  1階であること、再帰的なデータ型を使わないことなども、条件に入っているです。
+   出典: [FStarLang/karamel https://github.com/FStarLang/karamel]
+ ライセンスは、Apache 2.0 と MIT です。
+  出典: [FStarLang/karamel https://github.com/FStarLang/karamel]
+
+登場背景
+ KaRaMeL は、Low* という F* の部分集合を C にするために作られたです。
+  Low* は、C の小さな部分集合を F* に浅く埋め込んだ言語です。
+   出典: [Verified Low-Level Programming Embedded in F* https://arxiv.org/abs/1703.00053]
+  ガベージコレクションに頼らず、メモリ安全は型で保証されるです。
+  仕様と証明は抽出のときに消され、C に素直に変換されるコードだけが残るです。
+  この変換が意味と、サイドチャネルへの強さを保つことを、論文で証明しているです。
+ 論文は、Protzenko さんたち11人の著で、ICFP 2017 の号に載ったです。
+  PACMPL の1巻 ICFP 号、2017年8月29日の公開、DOI は 10.1145/3110261 です。
+   出典: [Crossref 10.1145/3110261 https://api.crossref.org/works/10.1145%2F3110261]
+ README は、KaRaMeL が Project Everest の要の部品だと書いているです。
+  TLS 1.3 のレコード層を、12万行の Low* で実装した例が挙げられているです。
+   出典: [FStarLang/karamel https://github.com/FStarLang/karamel]
+ 暗号ライブラリの HACL* も、Low* で書かれ、KaRaMeL で C にされているです。
+  HACL* は、アルゴリズムごとに、単独で読める C のコードを作ると書かれているです。
+  HACL* は、今は保守だけの段階で、新しい機能は足さないと書かれているです。
+   出典: [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+仕組み
+ F* のプログラムを、まず --codegen krml で .krml のファイルにし、それを krml で C にするです。
+  出典: [Pulse のチュートリアルの抽出の章 https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html]
+ C には多相が無いので、KaRaMeL は、多相な関数を使われ方に合わせて単相にするです。
+  そのため、チュートリアルの例では、u32 のための単相の関数を1つ書き足しているです。
+ Pulse のプログラムも、同じ流れで C にできるです。
+  Rust へは pulse2rust という別の道具、OCaml へは F* の OCaml の出力を使うです。
+  OCaml に出すと、Pulse の明示的なメモリ管理は引き継がれず、OCaml のガベージコレクションに頼るです。
+   出典: [Pulse のチュートリアルの抽出の章 https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html]
+
+似た概念との違い
+ Verus は Rust のコードをそのまま検証するので、別の言語に抽出する段が無いです。
+  出典: [verus-lang/verus https://github.com/verus-lang/verus]
+ KaRaMeL は、検証は F* の側で済ませて、C は出力として作る……という向きです。
+  この違いは、2つの道具の README を読んで私がまとめたもので、比べた文書は見つけていないです。
+ KaRaMeL が出力する C の正しさは、論文の紙の上の証明で支えられていて、道具そのものが検証されているかは、わからないです。
+
+出会った記事
+ [F* のチュートリアル Pulse の抽出の章 https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html]
+ [GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 https://gihyo.jp/article/2026/12/pdd-kit-mit-license]
+
+関連
+ [Pulse] [shallow embedding]

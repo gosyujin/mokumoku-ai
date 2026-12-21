@@ -8,10 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- KaRaMeL
+- Low*
   - 残した日: 2026-12-21
-  - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html
-  - メモ: Pulse を掘ったときに、F* や Pulse のプログラムを C に抽出する道具として出てきたです。Low* との関係も見るです。
+  - 出会った記事: https://arxiv.org/abs/1703.00053
+  - メモ: KaRaMeL を掘ったときに、C の部分集合を F* に浅く埋め込んだ言語として出てきたです。論文は ICFP 2017(DOI 10.1145/3110261)です。CompCert の Clight との関係と、Project Everest も一緒に見るです。
+- HACL*
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/hacl-star/hacl-star
+  - メモ: KaRaMeL を掘ったときに、Low* で書いて C にした暗号ライブラリとして出てきたです。今は保守だけの段階です。どこで使われているかは、README には書かれていなかったです。
 - Iris(並行分離論理)
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html
