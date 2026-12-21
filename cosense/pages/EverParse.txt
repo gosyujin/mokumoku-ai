@@ -1,0 +1,53 @@
+定義
+ EverParse は、データの形式の仕様から、検証されたパーサを作る枠組みです。
+  > EverParse is a framework for generating verified secure parsers and formatters
+  出典: [EverParse https://project-everest.github.io/everparse/]
+ Project Everest の一部で、ライセンスは Apache 2.0 です。
+  出典: [project-everest/everparse https://github.com/project-everest/everparse]
+ 作られるコードは、部品によって C、Rust、F* のどれかです。
+  出典: [project-everest/everparse https://github.com/project-everest/everparse]
+
+仕組み
+ 土台は LowParse で、F* と Low* と Pulse で書いて検証した、パーサの部品の集まりです。
+  出典: [project-everest/everparse https://github.com/project-everest/everparse]
+ 入口は、形式の書き方ごとに別々にあるです。
+  3D は、C の型の定義に似た書き方で、データの依存も書けるです。
+  QuackyDucky は、RFC に書かれる形の形式を受け付けて、TLS や QUIC に使われたです。
+  EverCDDL は、CDDL で書いた CBOR の形式から、C か Rust の型とパーサを作るです。
+  出典: [project-everest/everparse https://github.com/project-everest/everparse]
+ QuackyDucky そのものは、信じる側に入っていないです。
+  QuackyDucky が出した F* のコードを、F* が仕様と突き合わせて検証するためです。
+  出典: [USENIX Security '19 の論文のページ https://www.usenix.org/conference/usenixsecurity19/presentation/delignat-lavaud]
+
+保証すること
+ 2019年の論文の要旨は、メモリ安全、関数としての正しさ、非展性を挙げているです。
+  関数としての正しさは、パースが直列化の逆になっていることです。
+  非展性は、1つのメッセージに、バイト列の表し方が1つしか無いことです。
+  コピーをしない(zero-copy)実装になる、とも書かれているです。
+  出典: [USENIX Security '19 の論文のページ https://www.usenix.org/conference/usenixsecurity19/presentation/delignat-lavaud]
+ 3D で作るパーサは、同じ場所を2度読まない(double fetch が無い)ことも証明されているです。
+  検査した時と使う時で値が変わる……TOCTOU の誤りを防ぐためです。
+  出典: [PLDI 2022 の論文のページ https://www.microsoft.com/en-us/research/?p=845653]
+
+使われている所
+ 2019年の論文では、TLS 1.0 から 1.3 の形式(293の型)と、Bitcoin のブロックと取引の形式を作ったです。
+  TLS の形式は、F* で書かれた TLS の実装の miTLS に組み込まれたです。
+  出典: [USENIX Security '19 の論文のページ https://www.usenix.org/conference/usenixsecurity19/presentation/delignat-lavaud]
+ 主な使い先は、Hyper-V のネットワークの仮想化です。
+  PLDI 2022 の論文の要旨は、4つのプロトコルの100近いメッセージを 3D で書いて、手書きのパーサを置き換えたと書いているです。
+  出典: [PLDI 2022 の論文のページ https://www.microsoft.com/en-us/research/?p=845653]
+  2021年5月3日の Microsoft Research のブログは、Hyper-V の Virtual Switch で、約30,000行の検証された C ができたと書いているです。
+  目立つ遅さは無く、既存のコードの余分なコピーや検査を外せた所もあった、とも書かれているです。
+  出典: [EverParse のブログ https://www.microsoft.com/en-us/research/blog/everparse-hardening-critical-attack-surfaces-with-formally-proven-message-parsers/]
+
+似た概念との違い
+ HACL* が暗号の計算を検証するのに対して、EverParse は、その手前で入力の形を確かめる所を検証するです。
+  どちらも Low* で書いて、KaRaMeL で C にする流れに乗っているです。
+  出典: [Low* の Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+ ふつうのパーサ生成器との違いが、証明の有無のほかに何があるかは、まだ分からないです。
+
+出会った記事
+ [Low* の Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+
+関連
+ [Low*] [KaRaMeL] [HACL*] [Pulse] [TOCTOU]

@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- EverParse
-  - 残した日: 2026-12-21
-  - 出会った記事: https://fstarlang.github.io/lowstar/html/Introduction.html
-  - メモ: Low* を掘ったときに、バイナリの形式のための、コピーをしない検査器と直列化器として出てきたです。
 - Vale(検証されたアセンブリ)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/hacl-star/hacl-star
@@ -40,6 +36,14 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://arxiv.org/html/2310.17616
   - メモ: shallow embedding を掘ったときに、2023年10月の論文の表で、プログラムの言語・論理・表明の3つとも shallow な、ただ1つの道具として出てきたです。
+- 3D(EverParse の形式記述言語)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://www.microsoft.com/en-us/research/?p=845653
+  - メモ: EverParse を掘ったときに、Hyper-V の100近いメッセージを書いた、C の型の定義に似た言語として出てきたです。EverParse3D の PDF(microsoft.com/en-us/research/uploads/prod/2020/02/EverParse3D.pdf)は、まだ取得を試していないです。
+- CDDL
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/project-everest/everparse
+  - メモ: EverParse を掘ったときに、CBOR の形式を書く言語として出てきたです(EverCDDL の入口です)。RFC を当たるです。
 
 - relvar
   - 残した日: 2026-12-20
