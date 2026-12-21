@@ -1,0 +1,69 @@
+定義
+ 暗号アジリティ(crypto agility)は、暗号のアルゴリズムを取り替えたり、合わせ直したりするための能力です。
+  NIST の CSWP 39 は、そう定義しているです。
+  > Crypto agility describes the capabilities needed to replace and adapt cryptographic algorithms
+   出典: [NIST CSRC Crypto Agility https://csrc.nist.gov/Projects/crypto-agility]
+  対象は、プロトコル、アプリ、ソフトウェア、ハードウェア、ファームウェア、基盤まで広がるです。
+   セキュリティと、動いている運用を保ったまま替える、という条件が付いているです。
+   出典: [NIST CSWP 39upd1 https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final]
+ プロトコルの高さでは、RFC 7696 が algorithm agility を、別の組のアルゴリズムへ楽に移れることとしているです。
+  > Algorithm agility is achieved when a protocol can easily migrate from one algorithm suite to another
+   出典: [RFC 7696 https://www.rfc-editor.org/rfc/rfc7696.html]
+
+登場背景
+ RFC 7696 は、暗号は年を取り、時間とともに弱くなる、という前提から書き始めているです。
+  > Cryptographic algorithms age; they become weaker with time.
+   出典: [RFC 7696 https://www.rfc-editor.org/rfc/rfc7696.html]
+  例として、DES から Triple-DES、AES への移り変わりが、何十年もかかったと書かれているです。
+  SHA-1 から SHA-256 へは、広く使われるまでに5年より長くかかったそうです。
+  IEEE 802.11 の WEP は、プロトコルの細部が暗号に結び付いていて、替えにくかったです。
+  RFC 7696 は2015年11月の BCP 201 で、Russ Housley さんの著です。
+ NIST の CSWP 39 は、2025年12月19日に出て、2026年6月29日に upd1 で改められたです。
+  初めの案は2025年3月5日、2つ目の案は2025年7月17日で、2025年4月に Crypto Agility Workshop が開かれたです。
+   出典: [NIST のお知らせ https://www.nist.gov/news-events/news/2025/12/nist-publishes-cswp-39-considerations-achieving-crypto-agility]
+  PQC への移行で、アプリを新しい暗号に合わせる難しさが目立った……というのが、出したきっかけとして書かれているです。
+   出典: [NIST のお知らせ https://www.nist.gov/news-events/news/2025/12/nist-publishes-cswp-39-considerations-achieving-crypto-agility]
+  NIST は、PQC への移行を、次の移行を楽にする仕組みを作る機会としても見ているです。
+   出典: [NIST CSRC Crypto Agility https://csrc.nist.gov/Projects/crypto-agility]
+ Microsoft は2026年12月18日、PQCA の仲間と、暗号アジリティの業界標準を作る取り組みを立ち上げると書いたです。
+  アプリを書き直さず、設定の更新だけでアルゴリズムを替えられるようにすることが、目標です。
+  出典: [Microsoft Security Blog https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+仕組み
+ RFC 7696 は、プロトコルが使っているアルゴリズムを、識別子で示すことを求めているです。
+  識別子は IANA の登録簿に置き、一度足したら変えず消さず、非推奨の印だけを付けるです。
+  識別子の付け方は、組(スイート)ごとと、アルゴリズムごとの2通りがあるです。
+   TLS の cipher suite は組ごと、IKEv2 が運ぶ AH/ESP の識別子はアルゴリズムごとの例として挙がっているです。
+   組ごとは、組み合わせの数が増えすぎるのが弱みです。
+   アルゴリズムごとは、どの組み合わせが許されるかを、実装が動いているときに決めなければならないです。
+  必ず実装するアルゴリズム(MTI)は少なく保ち、別の文書に分けて、本体を改めずに替えられるようにするです。
+  出典: [RFC 7696 https://www.rfc-editor.org/rfc/rfc7696.html]
+ アルゴリズムを選ぶやり取りは、改ざんから守る必要があるです。
+  守られていないと、弱い暗号に落とされるダウングレード攻撃を受けるです。
+  出典: [RFC 7696 https://www.rfc-editor.org/rfc/rfc7696.html]
+
+逆の面
+ RFC 7696 は、選べる暗号が多すぎることも害だと書いているです。
+  > Support for many algorithm alternatives is also harmful.
+   出典: [RFC 7696 https://www.rfc-editor.org/rfc/rfc7696.html]
+  めったに通らないコードの道に、バグが隠れやすいからです。
+  一度配った暗号は消しにくく、弱い暗号がいつまでも残る、とも書かれているです。
+  そのため、実際に使われている暗号を測って、使われないものを非推奨にするよう勧めているです。
+ 替えやすくするほど、選び方の仕組みが複雑になり、攻める場所も増える……という、引っ張り合いがあると読めたです。
+
+似た概念との違い
+ EverCrypt の agility は、関数の引数を1つ変えて別の暗号に替えられる、という API の高さの話です。
+  出典: [HACL* の API の説明 https://hacl-star.github.io/API.html]
+ RFC 7696 の algorithm agility は、プロトコルの高さの話です。
+ Microsoft や NIST の言う暗号アジリティは、組織の運用や設定の高さまで含んでいるです。
+ 同じ言葉が、API、プロトコル、運用の3つの高さで使われている……というのが、いまの私の読みです。
+ ハイブリッド暗号は、従来の暗号と PQC を重ねて、1つが弱っても守るもので、取り替えるアジリティとは別の守り方だと思うです。
+  ここは私の推測です。
+ NIST の CSWP 39 の本文は、PDF から文字が取り出せず、まだ読めていないです。
+  API で暗号の実装を分ける話や、成熟度の考え方があるかは、わからないです。
+
+出会った記事
+ [窓の杜 Microsoft、ポスト量子暗号への移行を2年前倒し https://forest.watch.impress.co.jp/docs/news/2166541.html]
+
+関連
+ [EverCrypt] [ML-KEM] [HPKE]
