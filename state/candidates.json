@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-21T02:07:21.529Z",
+  "updatedAt": "2026-12-21T02:37:36.348Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "published": "2026-12-21T02:30:23.000Z",
+      "foundAt": "2026-12-21T02:37:36.348Z",
+      "offered": false
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -18,6 +27,26 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Sentry以外もあるよ！事前検出率を上げるアイデアメモ - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/21",
+      "published": "2026-12-21T01:59:56.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T02:37:36.348Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "月4,000コミット超のリリース基盤を、本番を止めずに GitOps へ[第1回] - ANDPAD Tech Blog",
+      "url": "https://tech.andpad.co.jp/entry/2026/12/21/100000",
+      "published": "2026-12-21T01:11:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T02:37:36.348Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +595,6 @@
       "url": "https://note.com/nyalra2/n/n6dc58e9759bf",
       "published": "2026-12-19T12:37:34.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-20T05:37:20.491Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年 世界中で海外端末を追い続けた歩み",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html",
-      "published": "2026-12-20T03:09:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T05:37:20.491Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
-      "url": "https://github.com/githubnext/pdd-kit",
-      "published": "2026-12-19T13:26:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T05:37:20.491Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三井住友銀行、iPhone版アプリの更新呼びかけ 前日に数百万円の不正出金報道",
-      "url": "https://japan.cnet.com/article/35256666/",
-      "published": "2026-12-20T04:36:26.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-20T05:37:20.491Z",
       "offered": true
     }
