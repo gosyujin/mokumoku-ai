@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:07:20.559Z",
+  "updatedAt": "2026-12-21T08:37:43.972Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,46 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「これさえあればもう困ることはなさそう」と感じるようなポート数多めのデカ充電器を外で使おうとしたらすぐ詰んだ「これ本当にあるあるなデメリット」",
+      "url": "https://togetter.com/li/2787165",
+      "published": "2026-12-21T07:20:43.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-21T08:37:43.972Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自作 MCP サーバーをデバッグしよう ~Claude Desktop の開発者ツールで MCP Apps を調 査！~ - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/mcp-apps-debugging",
+      "published": "2026-12-21T00:15:24.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T08:37:43.972Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はじめての MCP Apps ~チャット画面で ECHONET Lite 蓄電池を操作！~ - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/mcp-apps-intro",
+      "published": "2026-12-20T23:23:02.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-21T08:37:43.972Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ベスト・オブ・2026――今年のWirelessWire連載、そしていずれ来るその終焉について #2026AC2026 - YAMDAS現更新履歴",
+      "url": "https://yamdas.hatenablog.com/entry/20261221/best-of-2026",
+      "published": "2026-12-21T03:55:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T08:37:43.972Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
       "published": "2026-12-20T09:09:51.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで米中への依存リスクの懸念強まる 日本はどうする？ | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91238",
-      "published": "2026-12-20T07:54:31.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "I put macOS on top of Windows 11 and now I get why people love Macs",
-      "url": "https://www.makeuseof.com/i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/",
-      "published": "2026-12-20T12:43:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "推しが燃えた。ぼくが燃やしたらしい。｜しすい",
-      "url": "https://note.com/shisui_kyo/n/n4a21efccbc79",
-      "published": "2026-12-20T04:24:53.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF · Hugging Face",
-      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
-      "published": "2026-12-20T05:01:28.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
     }
