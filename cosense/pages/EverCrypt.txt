@@ -1,0 +1,66 @@
+定義
+ EverCrypt は、HACL* と Vale の暗号の実装を、1つの高水準の API の下にまとめた、暗号の提供者(provider)です。
+  > EverCrypt brings HACL* and Vale under an abstract, high-level API
+  出典: [HACL*, Vale, and EverCrypt https://hacl-star.github.io/HaclValeEverCrypt.html]
+ コードはすべて F* で検証され、C とアセンブリを混ぜた形に抽出されるです。
+  出典: [HACL*, Vale, and EverCrypt https://hacl-star.github.io/HaclValeEverCrypt.html]
+ 2019年4月2日の Microsoft Research のブログは、初めての完全に検証された暗号の提供者だと書いているです。
+  出典: [EverCrypt cryptographic provider offers developers greater security assurances https://www.microsoft.com/en-us/research/?p=570825]
+
+2つの柱
+ 1つ目は agility で、同じ働きの暗号(AEAD やハッシュ)を、同じ API のまま取り替えられることです。
+  ドキュメントは、関数の引数を1つ変えるだけで済む、と書いているです。
+  再コンパイルせずに、動いている間に選び直せる、とも書かれているです。
+  出典: [Which API to use https://hacl-star.github.io/API.html]
+  出典: [HACL*, Vale, and EverCrypt https://hacl-star.github.io/HaclValeEverCrypt.html]
+ 2つ目は multiplexing で、同じ暗号の複数の実装から、動いている機械に合うものを自動で選ぶことです。
+  CPU に合うときは最適化したアセンブリを、そうでないときは機械を選ばない C を使う、とブログに書かれているです。
+  出典: [EverCrypt cryptographic provider offers developers greater security assurances https://www.microsoft.com/en-us/research/?p=570825]
+ 論文のページは、API が agility を「provably」支えると書いているです。
+  > The API provably supports agility (choosing between multiple algorithms for the same functionality)
+  出典: [EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider https://www.microsoft.com/en-us/research/?p=619023]
+
+CPU の見分け方
+ CPU の機能は、EverCrypt_AutoConfig2 という部品で調べるです。
+  使う側が init を呼ばないと、どの暗号でも遅い予備の実装が選ばれる、とドキュメントに書かれているです。
+  出典: [CPU autodetection https://hacl-star.github.io/EverCryptAutoConfig.html]
+ 調べる機能は、AES-NI、PCLMULQDQ、AVX、AVX2、AVX-512、SHA の拡張、BMI2、ADX、RDRAND などです。
+  見分けた結果は、抽象化した領域の後ろに隠した、書き換えのできる大域変数に覚えておくです。
+  初めは、どの機能も無効になっていると書かれているです。
+  出典: [EverCrypt.AutoConfig2.fsti https://raw.githubusercontent.com/hacl-star/hacl-star/main/providers/evercrypt/EverCrypt.AutoConfig2.fsti]
+ init のあとで、disable_avx2 のような関数で、特定の機能を使わせないようにもできるです。
+  disable_hacl や disable_vale などは内部の試験のためのもので、使う側は呼ばないように、と書かれているです。
+  出典: [CPU autodetection https://hacl-star.github.io/EverCryptAutoConfig.html]
+ cpuid を調べる所そのものが検証されているのか、信じる側に置かれているのかは……読んだ所に書かれておらず、わからないです。
+
+論文
+ 論文は2020年5月の IEEE Symposium on Security and Privacy で、Jonathan Protzenko さん、Bryan Parno さんたち16人の著です。
+  出典: [EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider https://www.microsoft.com/en-us/research/?p=619023]
+ 規模は、検証された仕様・コード・証明が12万4千行あまり、C が2万9千行あまり、アセンブリが1万4千行です。
+  出典: [EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider https://www.microsoft.com/en-us/research/?p=619023]
+ 新しく検証したハッシュ、Curve25519、AES-GCM は、検証していない最良の実装と同じか、それより速いと書かれているです。
+  事例として、安全な通信のプロトコルと、本番のブロックチェーンで使う Merkle tree のライブラリが挙がっているです。
+  出典: [EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider https://www.microsoft.com/en-us/research/?p=619023]
+
+使われた所
+ 2019年のブログは、Firefox、WireGuard、Linux カーネル向けの Zinc、MirageOS、Tezos を挙げているです。
+  Microsoft の中では、QUIC の実装を支えるのに、EverCrypt の一部を1年以上使ってきたとも書いているです。
+  出典: [EverCrypt cryptographic provider offers developers greater security assurances https://www.microsoft.com/en-us/research/?p=570825]
+  ただし、この一覧が HACL* の部品を使った所なのか、EverCrypt の API を使った所なのかは、ブログの書き方からは区別できなかったです。
+
+似た概念との違い
+ HACL* の API は、決まった CPU 向けに作られ、選ぶための手間がかからない分だけ速いです。
+  Chacha-Poly を AES-GCM に替えるときは、コードを書き換える必要がある、とドキュメントに書かれているです。
+  出典: [Which API to use https://hacl-star.github.io/API.html]
+ EverCrypt の API は、選び替えやすさと、CPU に合わせた自動の選択を引き受ける側です。
+ HACL* と Vale が「実装」なら、EverCrypt は、その上に立つ「窓口」……と読めたです。
+
+分からないこと
+ CPU の見分けと、実装を選ぶ所の検証の範囲は、論文の本文が取得の道具で読めず、わからないです。
+ 暗号としての安全性(たとえば CTR モードが安全であること)の証明まで入っているかは、確かめていないです。
+
+出会った記事
+ [hacl-star/hacl-star https://github.com/hacl-star/hacl-star]
+
+関連
+ [HACL*] [Vale] [Low*] [KaRaMeL]

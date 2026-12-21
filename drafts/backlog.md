@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- EverCrypt
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/hacl-star/hacl-star
-  - メモ: Vale を掘ったときに、HACL* と ValeCrypt の実装から CPU に合わせて速い方を選ぶ提供者として出てきたです。どう選ぶかと、選ぶ所まで検証されているかを確かめるです。
 - Fiat-Crypto
   - 残した日: 2026-12-21
   - 出会った記事: https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/
@@ -44,6 +40,10 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/project-everest/everparse
   - メモ: EverParse を掘ったときに、CBOR の形式を書く言語として出てきたです(EverCDDL の入口です)。RFC を当たるです。
+- Project Everest
+  - 残した日: 2026-12-21
+  - 出会った記事: https://www.microsoft.com/en-us/research/?p=570825
+  - メモ: EverCrypt を掘ったときに、検証された HTTPS の通信の土台を作る、何年もの共同の企てとして出てきたです。HACL*、Vale、EverParse、EverCrypt がどう並ぶかの全体の地図になりそうです。
 
 - relvar
   - 残した日: 2026-12-20
