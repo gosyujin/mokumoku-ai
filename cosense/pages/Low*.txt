@@ -1,0 +1,53 @@
+定義
+ Low* は、F* の部分集合で、KaRaMeL という道具で C にできるものです。
+  > This manual documents Low*, a subset of F* that enjoys compilation to C through its companion compiler KaRaMeL.
+   出典: [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+ Low* は、C の小さな部分集合を F* に浅く埋め込んだもの、と論文の要旨に書かれているです。
+  > Low* is a shallow embedding of a small, sequential, well-behaved subset of C in F*
+   出典: [Verified Low-Level Programming Embedded in F* https://arxiv.org/abs/1703.00053]
+ Low* は言語の部分集合であると同時に、C の一部を写した F* のライブラリの集まりでもあるです。
+  C のメモリモデル、スタックとヒープの配列、機械の整数、C の文字列、標準ライブラリの一部の関数を写しているです。
+   出典: [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+
+登場背景
+ 論文は、速くて確かな暗号ライブラリを書くために Low* を作った、と書いているです。
+  ガベージコレクションにも、暗黙のヒープ確保にも頼らないです。
+  型が通れば、どの Low* のプログラムもメモリ安全です。
+  C への変換が、意味とサイドチャネルへの強さを保つことを証明しているです。
+  検証された暗号のコードは、およそ2万8千行で、検証されていない C のライブラリと並ぶ速さだったです。
+   出典: [Verified Low-Level Programming Embedded in F* https://arxiv.org/abs/1703.00053]
+ 論文は Protzenko さんたち11人の著で、arXiv の初版は2017年2月28日、今の版は2018年12月11日の v6 です。
+  出典: [Verified Low-Level Programming Embedded in F* https://arxiv.org/abs/1703.00053]
+  同じ論文は ICFP 2017 の号に載っていて、DOI は 10.1145/3110261 です。
+   出典: [Crossref 10.1145/3110261 https://api.crossref.org/works/10.1145%2F3110261]
+
+仕組み
+ コードは低水準ですが、仕様と証明には F* の力をすべて使えるです。
+  証明はコンパイルのときに消され、C に届くのは低水準のコードだけです。
+   出典: [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+ マニュアルの例は、スタックとヒープを写した HyperStack.St という作用の中で動くです。
+  スタックのフレームを積んで降ろすことを、F* の作用の仕組みで追っているです。
+  32ビットの符号なし整数は、C の決まりに合わせて写されているです。
+ 配列は Buffer のライブラリで扱い、時間と場所の両方の安全を守らせるです。
+  たとえば、元のポインタが生きていないと、ポインタの足し算はできないです。
+   出典: [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+
+使われている所
+ マニュアルは、Low* で書かれたものとして、HACL*、EverCrypt、EverQuic、EverParse を挙げているです。
+  HACL* は、Firefox や Linux カーネルなどで使われている、と書かれているです。
+  EverParse は、バイナリの形式のための、コピーをしない検査器と直列化器です。
+   出典: [Low* のマニュアル Introduction https://fstarlang.github.io/lowstar/html/Introduction.html]
+
+似た概念との違い
+ Pulse も F* の中の言語で、KaRaMeL で C にできるです。
+  出典: [Pulse のチュートリアルの抽出の章 https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html]
+  Pulse は分離論理で状態と並行処理を扱い、Low* は逐次の C の部分集合です。
+  この違いは、2つの説明を読んで私がまとめたもので、両方を比べた文書は見つけていないです。
+ 論文の要旨は、Low* の C への変換が意味を保つと書くですが、CompCert の Clight との関係は、本文が読めておらず、わからないです。
+
+出会った記事
+ [FStarLang/karamel https://github.com/FStarLang/karamel]
+ [Verified Low-Level Programming Embedded in F* https://arxiv.org/abs/1703.00053]
+
+関連
+ [KaRaMeL] [Pulse] [shallow embedding]

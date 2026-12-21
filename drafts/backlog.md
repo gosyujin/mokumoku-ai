@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Low*
-  - 残した日: 2026-12-21
-  - 出会った記事: https://arxiv.org/abs/1703.00053
-  - メモ: KaRaMeL を掘ったときに、C の部分集合を F* に浅く埋め込んだ言語として出てきたです。論文は ICFP 2017(DOI 10.1145/3110261)です。CompCert の Clight との関係と、Project Everest も一緒に見るです。
 - HACL*
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/hacl-star/hacl-star
-  - メモ: KaRaMeL を掘ったときに、Low* で書いて C にした暗号ライブラリとして出てきたです。今は保守だけの段階です。どこで使われているかは、README には書かれていなかったです。
+  - メモ: KaRaMeL を掘ったときに、Low* で書いて C にした暗号ライブラリとして出てきたです。今は保守だけの段階です。どこで使われているかは、README には書かれていなかったです。Low* のマニュアルは、Firefox や Linux カーネルで使われていると書いていたです。
+- EverParse
+  - 残した日: 2026-12-21
+  - 出会った記事: https://fstarlang.github.io/lowstar/html/Introduction.html
+  - メモ: Low* を掘ったときに、バイナリの形式のための、コピーをしない検査器と直列化器として出てきたです。
 - Iris(並行分離論理)
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html
