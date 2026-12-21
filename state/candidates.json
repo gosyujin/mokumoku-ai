@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:07:41.556Z",
+  "updatedAt": "2026-12-21T05:37:19.496Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,36 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Museとどこでも一緒。ローカル動作の「Muse Glimmer 1.5」無償公開",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2166375.html",
+      "published": "2026-12-21T01:17:11.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-21T05:37:19.496Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "不良セクターからの読み出し音まで再現。ハードディスクの動作音を完全再現したサイト【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166438.html",
+      "published": "2026-12-21T03:27:45.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T05:37:19.496Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "50歳を迎える古参ソフトウェアエンジニアの生きる道 - CADDi Tech Blog",
+      "url": "https://caddi.tech/2026/12/21/090010",
+      "published": "2026-12-21T02:19:03.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T05:37:19.496Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-20T01:05:29.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T10:37:21.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Terraform 実行基盤にはどんなシークレットが入りうるのか — HACK The Nikkei",
-      "url": "https://hack.nikkei.com/blog/advent20261220/",
-      "published": "2026-12-20T06:12:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T10:37:21.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
-      "url": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/",
-      "published": "2026-12-20T08:37:03.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-20T10:07:19.150Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デスクワークの皆さんにおすすめの趣味 - ちなみに",
-      "url": "https://blog.nishimu.land/entry/2026/12/20/180002",
-      "published": "2026-12-20T09:03:35.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T09:37:22.380Z",
       "offered": true
     }
   ]
