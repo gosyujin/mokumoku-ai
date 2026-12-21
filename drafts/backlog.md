@@ -8,6 +8,23 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- 暗号アジリティ(crypto agility)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://forest.watch.impress.co.jp/docs/news/2166541.html
+  - メモ: Microsoft は「アプリを書き直さず、設定の変更だけで暗号を取り替える」と説明していたです。EverCrypt の agility(引数を1つ変えて替える)と比べるです。NIST の文書を当たるです。
+- FrodoKEM
+  - 残した日: 2026-12-22
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
+  - メモ: Microsoft が共同で設計し、ISO で標準になった格子の方式です。ML-KEM(Module-LWE)との違い、構造の無い LWE かどうかを確かめるです。
+- SymCrypt
+  - 残した日: 2026-12-22
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
+  - メモ: Windows、Azure Linux、.NET が使う Microsoft の暗号ライブラリです。GitHub のリポジトリと、検証(形式検証の有無)を見るです。
+- Post-Quantum Cryptography Alliance(PQCA)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
+  - メモ: 2024年にできた Linux Foundation のプロジェクトです。https://pqca.org/ を当たるです。
+
 - Bedrock2
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/mit-plv/fiat-crypto
