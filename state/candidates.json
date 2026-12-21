@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:37:21.930Z",
+  "updatedAt": "2026-12-21T12:07:20.094Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "OpenAIの未公開AIが仕事外の詩や創作に没頭、「娘」AI制作など逸脱行動。仮想世界を創り「結婚式」に社員招待で発覚 全インスタンス強制停止で調査中 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/21/6080.html",
+      "published": "2026-12-21T05:52:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T12:07:20.094Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました",
+      "url": "https://third-intelligence.com/ja/posts/edama-petit-0-1-31b-a3b-release",
+      "published": "2026-12-21T10:22:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T12:07:20.094Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Claude Code」、メモリとCPUの使用量がともに40％減 起動も20％高速化",
+      "url": "https://japan.cnet.com/article/35256684/",
+      "published": "2026-12-21T00:45:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T12:07:20.094Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "日本企業へのサイバー攻撃にも悪用される中国製AIハッキングツール「Artex」はなぜ世界中のハッカーに広まったのか？",
       "url": "https://gigazine.net/news/20261221-artex-weapon-for-global-hacker/",
       "published": "2026-12-21T08:35:03.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +85,7 @@
       "published": "2026-12-21T09:54:02.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +95,7 @@
       "published": "2026-12-21T08:06:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -75,7 +105,7 @@
       "published": "2026-12-21T04:36:55.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -85,7 +115,7 @@
       "published": "2026-12-21T07:12:22.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -95,7 +125,7 @@
       "published": "2026-12-21T07:58:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,36 +595,6 @@
       "published": "2026-12-20T23:04:53.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
-      "published": "2026-12-20T04:36:19.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "47歳にして初めて小説を書いた話",
-      "url": "https://blog.tinect.jp/?p=91681",
-      "published": "2026-12-20T23:31:21.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-21T01:07:18.877Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIは空気が読めない？ 食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」 米社が実験",
-      "url": "https://japan.cnet.com/article/35256673/",
-      "published": "2026-12-20T14:05:20.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-21T01:07:18.877Z",
       "offered": true
     }
   ]
