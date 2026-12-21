@@ -1,0 +1,76 @@
+定義
+ LemmaScript は、TypeScript のための検証の道具一式です。
+  > A verification toolchain for TypeScript.
+   出典: [midspiral/LemmaScript https://github.com/midspiral/LemmaScript]
+ ふつうの TypeScript に、//@ で始まるコメントで仕様を書くです。
+  そのコードから、Dafny か Lean 4 で検証できるコードを作るです。
+  出典: [midspiral/LemmaScript https://github.com/midspiral/LemmaScript]
+ 作っているのは Midspiral で、ライセンスは MIT です。
+  README には Tech Preview と書かれていて、まだ試作の段階です。
+  出典: [midspiral/LemmaScript https://github.com/midspiral/LemmaScript]
+ Lean のパッケージの置き場 Reservoir では、2026年12月20日にも更新されているです。
+  出典: [Reservoir の LemmaScript https://reservoir.lean-lang.org/@midspiral/LemmaScript]
+
+仕組み
+ 仕様の注釈には、requires、ensures、invariant、decreases、type があるです。
+  type は、たとえば添字を nat として扱わせるための注釈です。
+  出典: [midspiral/LemmaScript https://github.com/midspiral/LemmaScript]
+ 注釈はコメントなので、tsc やバンドラ、実行時からは見えないです。
+  動かす TypeScript そのものは、書き換えないです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ Dafny が主な出力先で、Lean は2番目の出力先として説明されているです。
+  Dafny のほうが、いまは LLM に証明させやすいと書かれているです。
+  Lean は、帰納法の証明に強いですが、LLM による自動化は難しい、と書かれているです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ Lean の出力では、.types.lean と .def.lean を作り直せるファイルとして生成するです。
+  .spec.lean と .proof.lean は、人や LLM が書いて保つファイルです。
+  出典: [midspiral/LemmaScript https://github.com/midspiral/LemmaScript]
+ Lean の出力は Velvet 2 を使うです。
+  Velvet が何かは、まだ調べていないので、わからないです。
+ number は、ふだんは数学の整数として扱うです。
+  2^53 を超えるあふれは後回しにして、本番の値が範囲に収まると仮定しているです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+
+扱える範囲
+ 扱うのは TypeScript の一部だけです。
+  this とメソッドの呼び分け、継承のあるクラス、any や unknown、eval などは、設計として外しているです。
+  async と await は、まだ扱えないと書かれているです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ PDD Kit は、さらに、Node での動きと Lean の動きが一致する部分だけを受け付けるです。
+  可変の値を捕まえるクロージャなど、LemmaScript が健全でなく受け付ける4つの形を、PDD Kit の側で弾くと書かれているです。
+  出典: [PDD Kit の backends.md https://github.com/githubnext/pdd-kit/blob/main/docs/agent-guides/backends.md]
+
+何を信じるか
+ LemmaScript が信じるのは証明器で、LLM は信じないです。
+  > The prover checks the LLM's proposals — the LLM is not trusted, only the prover.
+   出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ ただし、TypeScript から Dafny や Lean への変換そのものも、信じる側に入っているです。
+  変換が元の動きを写せているかは、コードレビューと回帰テストで確かめる、と書かれているです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+
+登場背景
+ Midspiral は、前に Dafny から JavaScript を作るやり方を使っていたです。
+  作った JavaScript と、ほかのコードとのつなぎ目で手間があり、既存の TypeScript には合わなかった、と書かれているです。
+  そこで、TypeScript をそのまま検証する道具を作った、という流れです。
+  出典: [LemmaScript: a verification toolchain for TypeScript https://midspiral.com/blog/lemmascript-a-verification-toolchain-for-typescript/]
+ 新しい言語を作らずにコメントに書くのは、C の ACSL と Frama-C の形にならったものです。
+  > ACSL puts specs in C comments; Frama-C verifies them.
+   出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ Verus も、注釈と本番のコードが同居できる例として挙げられているです。
+  ただし LemmaScript は、仕様をコードの中ではなく、コメントとして横に置くです。
+  出典: [LemmaScript の DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ ブログの記事の日付は、読んだページに書かれておらず、わからないです。
+
+似た概念との違い
+ Verus は、仕様も証明も Rust の構文で書き、同じ言語の中で検証するです。
+  LemmaScript は、仕様だけを TypeScript のコメントに書き、証明は Dafny や Lean の側に書くです。
+  証明が別の言語に分かれる……のが、いちばん大きな違いだと私は読んだです。
+ Pulse は、F* の中の言語で書いたものを C などに抽出するので、向きが LemmaScript と逆です。
+  LemmaScript は、元の TypeScript から、検証のための模型を作る向きです。
+  ここは私のまとめで、どちらかの公式の比べ方ではないです。
+
+出会った記事
+ [GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 https://gihyo.jp/article/2026/12/pdd-kit-mit-license]
+
+関連
+ [Verus] [Pulse] [Lean] [deep embedding]

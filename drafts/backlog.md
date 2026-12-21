@@ -8,10 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- LemmaScript
+- Dafny
   - 残した日: 2026-12-21
-  - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
-  - メモ: PDD Kit で、TypeScript の仕様つきのコードを Lean に変換する道具として出てきたです。
+  - 出会った記事: https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md
+  - メモ: LemmaScript を掘ったときに、主な出力先の検証言語として出てきたです。Verus の論文でも比べられていたはずです。
+- Velvet(Lean の)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/midspiral/LemmaScript
+  - メモ: LemmaScript の Lean の出力に使われる「Velvet 2」です。前は Loom も要ったと README の古い版に書かれていたです。何かは、まだわからないです。
 - KaRaMeL
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html
