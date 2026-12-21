@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:37:32.404Z",
+  "updatedAt": "2026-12-21T02:07:21.529Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,72 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【やじうまミニレビュー】 HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html",
+      "published": "2026-12-20T23:04:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "朝会の議事録をAIに読ませたら、案件の8割が「実装とレビュー」だった話 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261221",
+      "published": "2026-12-21T00:40:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「あなたの敵ではありません」と伝えるためのコミュニケーション（趣 Advent Calendar 2026）｜さやなし雑記帳",
+      "url": "https://sayanashi-zakkichou.net/blog/essay/261218-0000/",
+      "published": "2026-12-20T14:10:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "構造化しないUI",
+      "url": "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI",
+      "published": "2026-12-20T12:22:54.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大AI時代に生まれ落ちた新卒エンジニアの働き方 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/new-grad-engineer-in-ai",
+      "published": "2026-12-15T00:55:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ",
+      "url": "https://gigazine.net/news/20261221-tp-link-arqorem/",
+      "published": "2026-12-21T01:39:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T02:07:21.529Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう",
       "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
       "published": "2026-12-18T02:55:54.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +97,7 @@
       "published": "2026-12-20T23:04:53.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -47,7 +107,7 @@
       "published": "2026-12-20T04:36:19.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -537,66 +597,6 @@
       "published": "2026-12-20T04:36:26.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-20T05:37:20.491Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPT 6.3Astraにはてブのコメントを全部読ませて、はてブ民に何か言いたいことはないか聞いてみた",
-      "url": "https://anond.hatelabo.jp/20261219180707",
-      "published": "2026-12-19T09:15:41.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T05:07:20.056Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
-      "published": "2026-12-19T23:31:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローカルLLMを学習なしで魔改造 日本の首都を大阪と答えるように",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/",
-      "published": "2026-12-19T13:15:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "published": "2026-12-19T09:21:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "published": "2026-12-19T22:52:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T04:37:21.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、アクセス制御などに使う式言語「CEL」のスキル集を紹介 ——CEL Skills v0.5.0で式の最適化と形式検証に対応 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/cel-skills",
-      "published": "2026-12-20T01:25:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T04:07:18.367Z",
       "offered": true
     }
   ]

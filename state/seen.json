@@ -1,8 +1,8 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"686d-66311b19d9a7b\"",
-      "lastModified": "Sun, 20 Dec 2026 14:38:25 GMT",
+      "etag": "W/\"686c-6631af4513667\"",
+      "lastModified": "Mon, 21 Dec 2026 01:41:19 GMT",
       "seen": [
         "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
         "https://www.publickey1.jp/blog/26/ipa_2.html",
@@ -129,26 +129,32 @@
       "seen": [
         "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
         "https://note.com/noz_app/n/nefff0f6cc9e8",
+        "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
         "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
         "https://azukiazusa.dev/blog/books-i-liked-in-2026",
-        "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
         "https://gigazine.net/news/20261220-onlook/",
+        "https://blog.tinect.jp/?p=91681",
         "https://togetter.com/li/2786760",
         "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-        "https://blog.tinect.jp/?p=91681",
         "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
-        "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-        "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
         "https://smhn.info/202612-heyany-iphone-side-button-ai",
-        "http://economist.cocolog-nifty.com/blog/2026/12/post-5c6126.html",
+        "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+        "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
         "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
         "https://japan.cnet.com/article/35256673/",
+        "http://economist.cocolog-nifty.com/blog/2026/12/post-5c6126.html",
         "https://japan.cnet.com/article/35256649/",
-        "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+        "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html",
         "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
         "https://hack.nikkei.com/blog/advent20261214/",
+        "https://tech-blog.tabelog.com/entry/advent-calendar-20261221",
+        "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+        "https://sayanashi-zakkichou.net/blog/essay/261218-0000/",
         "https://gigazine.net/news/20261221-problem-finding/",
         "https://note.com/shisui_kyo/n/n4a21efccbc79",
+        "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI",
+        "https://developers.freee.co.jp/entry/new-grad-engineer-in-ai",
+        "https://gigazine.net/news/20261221-tp-link-arqorem/",
         "https://news.web.nhk/newsweb/na/nd-20261214de91238",
         "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
         "https://www.makeuseof.com/i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/",
@@ -620,13 +626,7 @@
         "https://shuymn.me/posts/2026-12-14-homelab-network",
         "https://ymotongpoo.hatenablog.com/entry/2026/12/15/090000",
         "https://www.creationline.com/tech-blog/chatgpt-ai/ai/87714",
-        "https://japan.zdnet.com/article/35256298/",
-        "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
-        "https://gigazine.net/news/20261215-meta-book-scanning/",
-        "https://www.nikkei.com/article/DGXZQOUC109T20Q6A211C2000000/",
-        "https://forest.watch.impress.co.jp/docs/news/2164852.html",
-        "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
-        "https://github.com/facebookresearch/code-proof"
+        "https://japan.zdnet.com/article/35256298/"
       ]
     }
   }
