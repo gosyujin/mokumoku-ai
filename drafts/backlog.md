@@ -8,10 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Fiat-Crypto
+- Bedrock2
   - 残した日: 2026-12-21
-  - 出会った記事: https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/
-  - メモ: HACL* を掘ったときに、検索の要約で、Firefox の32ビットの Curve25519 に使われたとして出てきたです(2020年の Mozilla の記事 https://blog.mozilla.org/security/2020/07/06/performance-improvements-via-formally-verified-cryptography-in-firefox/ 。本文は未確認です)。HACL* との作り方の違いを確かめるです。
+  - 出会った記事: https://github.com/mit-plv/fiat-crypto
+  - メモ: Fiat-Crypto を掘ったときに、内部の構文木との意味の一致が証明された、ただ1つの出力先として出てきた研究用の言語です。BoringSSL の P-256 の点の計算も Bedrock2 から C にしたものです。
+- CryptOpt
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/google/boringssl/tree/main/third_party/fiat
+  - メモ: Fiat-Crypto を掘ったときに、BoringSSL の asm の下のアセンブリを作った道具として出てきたです。「翻訳の検証器」で確かめたと書かれていたです。Vale との違いを見るです。
 - Iris(並行分離論理)
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html

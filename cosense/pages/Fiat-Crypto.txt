@@ -1,0 +1,68 @@
+定義
+ Fiat-Crypto は、暗号の数の計算をするコードを、証明つきで機械に作らせる道具です。
+  GitHub の題は「Fiat-Crypto: Synthesizing Correct-by-Construction Code for Cryptographic Primitives」です。
+  作っているのは MIT の PLV で、証明は Coq(いまの名前は Rocq)で書かれているです。
+  README は、Coq 9.0 以上と、Rocq の標準ライブラリ 9.1 以上を求めているです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ ライセンスは MIT、Apache 2.0、BSD 1-Clause から選べるです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ 出力は C、Bedrock2/C、Go、Java、JSON、Rust、Zig です。
+  Java は保守されておらず、JSON は試しの段階だと書かれているです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+
+登場背景
+ 速い暗号のコードは、手で書いた低水準のコードでないと出せない……という思い込みに、挑んだ仕事です。
+  論文は、短い高水準のコードを部分評価するだけで、手書きと競える C ができると書いているです。
+  P-256 の、検証された速い実装として初めてのもの、とも書いているです。
+  出典: [Crossref 10.1145/3421473.3421477 https://api.crossref.org/works/10.1145/3421473.3421477]
+ 論文は Erbsen さん、Philipoom さん、Gross さん、Sloan さん、Chlipala さんの5人の著です。
+  題は「Simple High-Level Code for Cryptographic Arithmetic - With Proofs, Without Compromises」です。
+  2019年5月の IEEE S&P で、頁は1202から1219です。
+  出典: [Crossref 10.1109/SP.2019.00005 https://api.crossref.org/works/10.1109/SP.2019.00005]
+  2020年8月31日に、短くした版が ACM SIGOPS Operating Systems Review 54巻1号に載ったです。
+  出典: [Crossref 10.1145/3421473.3421477 https://api.crossref.org/works/10.1145/3421473.3421477]
+
+仕組み
+ 素数ごとに、計算のやり方(戦略)を選んで、その素数に合わせたコードを作るです。
+  README の例では、2^255-19 と 2^130-5(Poly1305)は unsaturated-solinas、NIST P-256 は word-by-word-montgomery です。
+  ほかに saturated-solinas、dettman-multiplication、solinas-reduction、base-conversion があるです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ 出力のうち、内部の構文木との意味の一致が証明されているのは Bedrock2 の出力だけです。
+  ほかの出力には、証明が無いと README に書かれているです。
+  C の型の変換が、その先のコンパイラにとって足りているかも、確かめていないと書かれているです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ 証明されているのは数の計算の部分で、出力の言語に移す所は、多くが信じる側に入っている……と読めたです。
+
+使われている所
+ BoringSSL の third_party/fiat には、Fiat-Crypto で作ったファイルが入っているです。
+  Curve25519 と P-256 の体の計算で、32ビットと64ビットの版があるです。
+  64ビットの飽和した計算の一部は、作ったあとに手で直し、「NOTE: edited after generation」の印を付けているです。
+  asm の下のアセンブリは、CryptOpt で作り、CryptOpt の翻訳の検証器で確かめたと書かれているです。
+  P-256 の点の足し算と2倍は、Bedrock2 で書いて C にしたものです。
+  出典: [google/boringssl third_party/fiat https://github.com/google/boringssl/tree/main/third_party/fiat]
+ curve25519-dalek(Rust)の試験と、Zig の標準ライブラリの P-256 にも使われているです。
+  出典: [mit-plv/fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ Firefox では、32ビットの Curve25519 を Fiat-Crypto の実装に替え、前より10倍近く速くなったです。
+  同じ記事で、64ビットの Curve25519 と ChaCha20-Poly1305 は HACL* の実装です。
+  2020年7月6日の Mozilla の Security Blog です。
+  出典: [Mozilla Security Blog 2020-07-06 https://blog.mozilla.org/security/2020/07/06/performance-improvements-via-formally-verified-cryptography-in-firefox/]
+
+似た概念との違い
+ HACL* は、Low* で書いた暗号の全体を、KaRaMeL で C にするです。
+ Fiat-Crypto は、体の上の数の計算(掛け算や剰余)を作ることに絞っているです。
+  曲線の点の計算や、暗号の組み立ては、使う側のライブラリに任されている形です。
+  ここは README と BoringSSL のファイルの並びから読んだもので、私の読みです。
+ Vale はアセンブリそのものを検証し、Fiat-Crypto はアセンブリを CryptOpt に任せる……という違いもあるです。
+ Firefox が32ビットと64ビットで2つを使い分けた理由は、記事に書かれておらず、わからないです。
+
+分からないこと
+ 論文の本文は、PDF から文字が取り出せず、読めていないです。
+  部分評価がどう証明されているかは、まだわからないです。
+ 「Fiat」という名前の由来は、わからないです。
+ Linux の HACL* のコードと同じく、BoringSSL で手で直した所の証明が、どう保たれているかはわからないです。
+
+出会った記事
+ [Mozilla Security Blog 2017-09-13 https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/]
+
+関連
+ [HACL*] [Vale] [P-256] [Rocq] [EverCrypt]
