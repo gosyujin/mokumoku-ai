@@ -130,6 +130,7 @@ KEV
 Knip
 layered cyber deterrence
 Lean
+LemmaScript
 LFI
 localhost.run
 low assurance PP

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:07:18.877Z",
+  "updatedAt": "2026-12-21T01:37:32.404Z",
   "items": [
     {
       "feed": "publickey",
@@ -18,6 +18,36 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう",
+      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
+      "published": "2026-12-18T02:55:54.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T01:37:32.404Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
+      "url": "https://gigazine.net/news/20261221-problem-finding/",
+      "published": "2026-12-20T23:04:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T01:37:32.404Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
+      "published": "2026-12-20T04:36:19.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-21T01:37:32.404Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -567,36 +597,6 @@
       "published": "2026-12-20T01:25:32.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-20T04:07:18.367Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "脅威を捉え、行動につなげる。SMBCグループのサイバーセキュリティ最前線 | DX-link（ディークロスリンク）- 三井住友フィナンシャルグループ",
-      "url": "https://www.smfg.co.jp/dx_link/article/0240.html",
-      "published": "2026-05-21T09:59:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T04:07:18.367Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Zero-Copy TCP(io_uring ZCRX)の概要と仕組み - NTT docomo Business Engineers' Blog",
-      "url": "https://engineers.ntt.com/entry/20261219-adventcalender-day19/entry",
-      "published": "2026-12-18T23:03:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T03:37:21.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AgentCore Gatewayで考えるユーザーの権限でのOAuth連携",
-      "url": "https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth",
-      "published": "2026-12-19T11:58:12.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-20T03:37:21.998Z",
       "offered": true
     }
   ]
