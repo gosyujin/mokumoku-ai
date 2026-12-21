@@ -1,0 +1,79 @@
+定義
+ Velvet は、Lean の中に埋め込まれた、命令型のプログラムを検証する道具です。
+  README は、自分のことを「a Dafny-style verifier」と呼んでいるです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ プログラムは、Lean のモナドの上に浅く埋め込まれる(shallow embedding)です。
+  Id、Option、StateT、ExceptT などのモナドが使えると書かれているです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ 証明が通ったメソッドは、ふつうの Lean の定理になるです。
+  定理の名前は「メソッド名.spec」の形です。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ 作っているのは、National University of Singapore の VERSE Lab です。
+  ライセンスは Apache 2.0 です。
+  出典: [Velvet https://velvetprover.dev/]
+
+仕組み
+ Velvet は、SMT ソルバーのような自動の証明と、Lean の対話的な証明を、1つの所で混ぜて使えるです。
+  自動で閉じなかった目標を、Lean の証明で手で閉じられる……という意味だと読んだです。
+  出典: [POPL 2026 Dafny 2026 https://popl26.sigplan.org/details/dafny-2026-papers/6/Velvet-A-Multi-Modal-Verifier-for-Effectful-Programs]
+ これを、Velvet の側では「multi-modal verification」と呼んでいるです。
+  コンパイルし、動かし、プロパティベースのテストで確かめ、証明する所までを、同じ環境でするです。
+  出典: [namin/velvet https://github.com/namin/velvet]
+ 契約から、プロパティベースのテストの検査器を作る `#derive_tester_for` があるです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ ghost の状態は仕様のためだけにあり、コンパイルしたプログラムからは消されるです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ Lean のライブラリとして作られているので、数学のライブラリ(Mathlib)を仕様と証明に使えるです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+
+Loom との関係
+ Velvet は、Loom という枠組みの上に作られたです。
+  Loom は、「foundational multi-modal verifiers」を作るための枠組みです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ Loom は、実行できるプログラムの意味を、Lean にモナドで浅く埋め込むことに基づいているです。
+  最弱事前条件を自動で作るのに、Monad Transformer Algebras を使うと書かれているです。
+  出典: [Loom Reservoir https://reservoir.lean-lang.org/@verse-lab/Loom]
+ Loom のリポジトリには、今も CaseStudies/Velvet の所に、例の1つとして Velvet が入っているです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+ 公式サイトは、Loom の論文を「Velvet foundations (POPL'26)」として載せているです。
+  出典: [Velvet https://velvetprover.dev/]
+
+登場背景
+ Velvet は、2026年1月11日に、POPL 2026 に併設された Dafny 2026 のワークショップで発表されたです。
+  題は「Velvet: A Multi-Modal Verifier for Effectful Programs」です。
+  著者は、Vladimir Gladshtein さん、George Pîrlea さん、Qiyuan Zhao さん、Vitaly Kurin さん、Ilya Sergey さんです。
+  出典: [POPL 2026 Dafny 2026 https://popl26.sigplan.org/details/dafny-2026-papers/6/Velvet-A-Multi-Modal-Verifier-for-Effectful-Programs]
+ 公式サイトには、CAV'26 の道具の論文も載っているです。
+  PDF は、取得の道具で文字が取り出せず、中身はまだ読めていないです。
+  出典: [Velvet https://velvetprover.dev/]
+ 2026年4月17日の arXiv の論文は、Velvet の上に LeetProof という、エージェントでプログラムを作る流れを組んだです。
+  仕様をランダムなテストで確かめてからコードを作り、残った証明は Lean 向けの AI の証明器に渡すと書かれているです。
+  1つの方式だけの比較の相手より、完全に証明された解の割合が高かった、と要旨にあるです。
+  出典: [arXiv 2604.16584 https://arxiv.org/abs/2604.16584]
+
+Velvet 2
+ LemmaScript は、Lean の出力に「Velvet 2」を使うです。
+  置き場は namin/velvet の lemma2 という枝で、namin/velvet は verse-lab/velvet のフォークです。
+  前の版の Velvet には、lemma という別の枝を使うと書かれているです。
+  出典: [LemmaScript README https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/README.md]
+  出典: [namin/velvet https://github.com/namin/velvet]
+ Velvet 2 は、Loom の checkout も、外の Z3 や cvc5 も要らない、と LemmaScript の README に書かれているです。
+  出典: [LemmaScript README https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/README.md]
+ verse-lab/velvet の今の README も、要るのは Lean 4 だけ、と書いているです。
+  出典: [verse-lab/velvet https://github.com/verse-lab/velvet]
+ 「Velvet 2」という名前が verse-lab の正式な版の名前なのか、LemmaScript の側の呼び名なのかは、わからないです。
+
+似た概念との違い
+ Dafny は、検証のための言語を新しく作り、検証器は Boogie と Z3 で動くです。
+  Velvet は、Dafny に似た書き方を、Lean の中のライブラリとして作ったものです。
+  自動の証明が通らなかったときに、Lean の対話的な証明に降りられるのが、Dafny との違いとして挙げられているです。
+  出典: [POPL 2026 Dafny 2026 https://popl26.sigplan.org/details/dafny-2026-papers/6/Velvet-A-Multi-Modal-Verifier-for-Effectful-Programs]
+ 2026年12月20日に掘った deep embedding は、プログラムを構文のデータとして持つ埋め込み方です。
+  Velvet と Loom は、反対の浅い埋め込み(shallow embedding)を選んでいるです……プログラムがそのまま Lean の関数として動く形だと理解しているです。
+  浅い埋め込みと深い埋め込みの得失を、Velvet の文書がどう書いているかは、まだ読んでいないです。
+
+出会った記事
+ [LemmaScript README https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/README.md]
+
+関連
+ [Lean] [Dafny] [LemmaScript] [deep embedding] [property-based testing] [Verus]

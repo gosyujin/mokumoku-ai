@@ -8,10 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Velvet(Lean の)
+- shallow embedding
   - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/midspiral/LemmaScript
-  - メモ: LemmaScript の Lean の出力に使われる「Velvet 2」です。前は Loom も要ったと README の古い版に書かれていたです。何かは、まだわからないです。
+  - 出会った記事: https://github.com/verse-lab/velvet
+  - メモ: Velvet を掘ったときに、プログラムを Lean のモナドの上に浅く埋め込む形として出てきたです。12月20日に掘った deep embedding と対にして、得失を確かめるです。
+- Loom(Lean の検証器の枠組み)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/verse-lab/loom
+  - メモ: Velvet の土台です。「foundational multi-modal verifiers」を作る枠組みで、Monad Transformer Algebras で最弱事前条件を作るです。論文は POPL'26 と公式サイトに書かれていたです(velvetprover.dev のリンクは loom-popl26.pdf)。PDF は取得の道具で文字が取り出せないかもしれないので、POPL のプログラムのページを当たるです。
 - KaRaMeL
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html
