@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:37:43.972Z",
+  "updatedAt": "2026-12-21T09:07:27.340Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。",
+      "url": "https://anond.hatelabo.jp/20261009092827",
+      "published": "2026-10-09T00:34:33.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-21T09:07:27.340Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html",
+      "published": "2026-12-20T22:51:00.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T09:07:27.340Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「これさえあればもう困ることはなさそう」と感じるようなポート数多めのデカ充電器を外で使おうとしたらすぐ詰んだ「これ本当にあるあるなデメリット」",
       "url": "https://togetter.com/li/2787165",
       "published": "2026-12-21T07:20:43.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -55,7 +75,7 @@
       "published": "2026-12-21T00:15:24.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -65,7 +85,7 @@
       "published": "2026-12-20T23:23:02.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -75,7 +95,7 @@
       "published": "2026-12-21T03:55:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "url": "https://togetter.com/li/2786760",
       "published": "2026-12-20T12:48:41.000Z",
       "bookmarks": 44,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Semantic Versioning is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "published": "2026-12-20T03:44:01.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
-      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "published": "2026-12-20T09:09:51.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
     }
