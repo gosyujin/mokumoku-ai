@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:07:22.266Z",
+  "updatedAt": "2026-12-21T06:37:22.210Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,36 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "三井住友銀行、古いOSなら銀行アプリ停止 不正送金騒動受け - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB2137B0R21C26A2000000/",
+      "published": "2026-12-21T06:06:17.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-21T06:37:22.210Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 ソフトバンクが販売するインド系開発基盤に脆弱性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+      "published": "2026-12-21T04:31:02.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-21T06:37:22.210Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI社員であってもCodexが一体どんな操作をしているのか把握していない場合が過半数",
+      "url": "https://gigazine.net/news/20261221-codex-ai-oversight/",
+      "published": "2026-12-21T05:06:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T06:37:22.210Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-20T12:07:01.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-20T12:37:18.567Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）｜SBIネオバンキングシステム株式会社",
-      "url": "https://www.sbineobanking.co.jp/news/20261218",
-      "published": "2026-12-18T12:22:16.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T12:37:18.567Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
-      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "published": "2026-12-20T11:07:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T12:07:46.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Issueの手順どおりに作っていた私が、完了条件を自分で決めて進め方を提案できるようになるまで - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/define-done-yourself",
-      "published": "2026-12-20T03:15:18.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T12:07:46.865Z",
       "offered": true
     }
   ]
