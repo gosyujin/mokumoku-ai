@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:07:20.094Z",
+  "updatedAt": "2026-12-21T12:37:25.787Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
+      "url": "https://gigazine.net/news/20261221-gemini-helium/",
+      "published": "2026-12-21T03:14:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T12:37:25.787Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
       "published": "2026-12-18T02:55:54.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-21T01:37:32.404Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
-      "url": "https://gigazine.net/news/20261221-problem-finding/",
-      "published": "2026-12-20T23:04:53.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-21T01:37:32.404Z",
       "offered": true
     }
