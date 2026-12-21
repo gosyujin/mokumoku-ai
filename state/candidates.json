@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:37:25.787Z",
+  "updatedAt": "2026-12-21T13:07:22.035Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
+      "published": "2026-12-21T02:44:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T13:07:22.035Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI活用ハッキングが半年で91倍に急増、ハッキング被害が増える中で「重要な記録は紙に印刷」で対策する経営陣も",
+      "url": "https://gigazine.net/news/20261221-ai-cyberattacks/",
+      "published": "2026-12-21T10:08:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T13:07:22.035Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
       "url": "https://gigazine.net/news/20261221-gemini-helium/",
       "published": "2026-12-21T03:14:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T12:37:25.787Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,26 +595,6 @@
       "published": "2026-12-15T00:55:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T02:07:21.529Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ",
-      "url": "https://gigazine.net/news/20261221-tp-link-arqorem/",
-      "published": "2026-12-21T01:39:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T02:07:21.529Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう",
-      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
-      "published": "2026-12-18T02:55:54.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-21T01:37:32.404Z",
       "offered": true
     }
   ]
