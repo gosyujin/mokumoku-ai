@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:37:28.824Z",
+  "updatedAt": "2026-12-21T14:07:38.815Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,12 +40,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "三井住友信託銀、最大３７７万人分情報漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/116be1de8b97c5f1bfa898bda42c78467735b76b",
+      "published": "2026-12-21T09:59:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T14:07:38.815Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39",
       "url": "https://note.com/howdy39/n/n03edc0e3f608",
       "published": "2026-12-20T15:28:56.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-21T13:37:28.824Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "url": "https://sayanashi-zakkichou.net/blog/essay/261218-0000/",
       "published": "2026-12-20T14:10:31.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-21T02:07:21.529Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "構造化しないUI",
-      "url": "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI",
-      "published": "2026-12-20T12:22:54.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-21T02:07:21.529Z",
       "offered": true
     }
