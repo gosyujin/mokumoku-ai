@@ -1,0 +1,52 @@
+定義
+ Pulse は、F* の中に埋め込まれた、新しいプログラミング言語です。
+  > Pulse is a new programming language embedded in F*, inheriting many of its features
+   出典: [Pulse: Proof-oriented Programming in Concurrent Separation Logic https://fstar-lang.org/tutorial/book/pulse/pulse.html]
+ 書き換えられる状態と並行処理を、言語として最初から扱えるです。
+  出典: [Pulse: Proof-oriented Programming in Concurrent Separation Logic https://fstar-lang.org/tutorial/book/pulse/pulse.html]
+ いまの Pulse は F* の中核の一部で、F* を作ると、既定で Pulse も入るです。
+  以前の Pulse のリポジトリには「Pulse is now a core part of F*!」と書かれているです。
+  出典: [FStarLang/pulse https://github.com/FStarLang/pulse]
+
+仕組み
+ Pulse の論理は Iris に似ているですが、PulseCore という論理の上に立っているです。
+  PulseCore は、全部が F* の中で形式化されているです。
+  出典: [Pulse: Proof-oriented Programming in Concurrent Separation Logic https://fstar-lang.org/tutorial/book/pulse/pulse.html]
+ PulseCore は、2025年6月の PLDI で発表された、並行分離論理です。
+  論文の題は「PulseCore: An Impredicative Concurrent Separation Logic for Dependently Typed Programs」です。
+  著者は Gabriel Ebner さん、Nikhil Swamy さんたち7人で、掲載は Proceedings of the ACM on Programming Languages の9巻 PLDI 号です。
+  出典: [Crossref 10.1145/3729311 https://api.crossref.org/works/10.1145%2F3729311]
+ 論文は、31,000行を超える検証済みのコードで評価した、と書いているです。
+  例には、タスクプールのライブラリや、DICE Protection Environment の実装が挙がっているです。
+  出典: [Microsoft Research の論文のページ https://www.microsoft.com/en-us/research/publication/pulsecore-an-impredicative-concurrent-separation-logic-for-dependently-typed-programs/]
+ Pulse のプログラムは、OCaml、C、Rust に抽出できるです。
+  C への抽出は、KaRaMeL という道具を使うです。
+  OCaml に抽出すると、Pulse で書いた明示的なメモリ管理は持ち越されないです。
+  出典: [Pulse の抽出の章 https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html]
+
+PDD Kit の中での使われ方
+ GitHub Next の PDD Kit は、C と C# のコードの証明に Pulse を使うです。
+  出典: [githubnext/pdd-kit https://github.com/githubnext/pdd-kit]
+ C は、PAL という Pulse の C の注釈を使って、元のファイルのまま証明するです。
+  PAL が受け付けない書き方の所だけ、Pulse で書き直し、KaRaMeL で C に戻すです。
+  出典: [PDD Kit の backends.md https://github.com/githubnext/pdd-kit/blob/main/docs/agent-guides/backends.md]
+ C# は、Requires と Ensures の属性が付いたコードを、palcs と F* で証明するです。
+  palcs は、Pulse のための C# のコンパイラと説明されているです。
+  出典: [PDD Kit の proof-backends.md https://github.com/githubnext/pdd-kit/blob/main/packages/core/docs/proof-backends.md]
+ Pulse が C と C# の両方を扱えるのは、言語ごとの入口(PAL と palcs)が別にあるからだ……と私は読んだです。
+  入口は別でも、その奥で証明を確かめるのは、同じ Pulse と F* です。
+  ここは、PDD Kit の文書からの私の読みで、Pulse の公式の説明ではないです。
+ PAL が何の略かは、読んだページに書かれておらず、わからないです。
+ PAL と palcs が、PDD Kit の外でどこに公開されているかも、まだ確かめていないです。
+
+似た概念との違い
+ Verus は Rust を直接検証する道具で、Pulse は F* の中の別の言語です。
+  Rust で書いたコードを、そのまま証明するのが Verus です。
+  Pulse は、Pulse で書いたものを C や Rust に抽出する使い方が、公式の章で説明されているです。
+ Verus と Pulse の、証明の力や書きやすさの違いは、まだ分からないです。
+
+出会った記事
+ [GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 https://gihyo.jp/article/2026/12/pdd-kit-mit-license]
+
+関連
+ [Verus] [Lean] [Proof-Carrying Code]

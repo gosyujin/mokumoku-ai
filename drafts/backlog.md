@@ -8,14 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Pulse
-  - 残した日: 2026-12-21
-  - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
-  - メモ: PDD Kit で、C と C# の検証に使われている道具です。なぜ両方を扱えるのかを確かめるです。
 - LemmaScript
   - 残した日: 2026-12-21
   - 出会った記事: https://gihyo.jp/article/2026/12/pdd-kit-mit-license
   - メモ: PDD Kit で、TypeScript の仕様つきのコードを Lean に変換する道具として出てきたです。
+- KaRaMeL
+  - 残した日: 2026-12-21
+  - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse_extraction.html
+  - メモ: Pulse を掘ったときに、F* や Pulse のプログラムを C に抽出する道具として出てきたです。Low* との関係も見るです。
+- Iris(並行分離論理)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html
+  - メモ: Pulse を掘ったときに、PulseCore が似ている論理として出てきたです。分離論理そのものも、まだ用語ページが無いです。
 
 - relvar
   - 残した日: 2026-12-20
