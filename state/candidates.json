@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:07:22.035Z",
+  "updatedAt": "2026-12-21T13:37:28.824Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39",
+      "url": "https://note.com/howdy39/n/n03edc0e3f608",
+      "published": "2026-12-20T15:28:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T13:37:28.824Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "url": "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI",
       "published": "2026-12-20T12:22:54.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-21T02:07:21.529Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大AI時代に生まれ落ちた新卒エンジニアの働き方 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/new-grad-engineer-in-ai",
-      "published": "2026-12-15T00:55:33.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-21T02:07:21.529Z",
       "offered": true
     }

@@ -93,6 +93,7 @@ EverParse
 exact conformance
 Executive Order 14412
 Fetch Metadata(Sec-Fetch-Site)
+Fiat-Crypto
 Fiat-Shamir with Aborts
 FIPS 140
 FIPS 199
