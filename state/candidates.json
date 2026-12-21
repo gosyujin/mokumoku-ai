@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:07:22.804Z",
+  "updatedAt": "2026-12-21T00:07:21.007Z",
   "items": [
     {
       "feed": "publickey",
@@ -20,12 +20,23 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "12月に修正されたPHPの脆弱性についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
-      "published": "2026-12-17T22:38:54.000Z",
-      "foundAt": "2026-12-17T23:07:32.391Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "published": "2026-12-20T22:41:46.000Z",
+      "bookmarks": 34,
+      "foundAt": "2026-12-21T00:07:21.007Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も",
+      "url": "https://japan.cnet.com/article/35256649/",
+      "published": "2026-12-19T10:38:01.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-21T00:07:21.007Z",
       "offered": true
     },
     {
@@ -585,16 +596,6 @@
       "url": "https://japan.cnet.com/article/35256635/",
       "published": "2026-12-19T02:00:59.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-20T00:37:36.118Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
-      "published": "2026-12-19T09:06:28.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-20T00:37:36.118Z",
       "offered": true
     }

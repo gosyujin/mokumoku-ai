@@ -228,6 +228,7 @@ unique-SVP
 use-after-free
 Verifiable Credentials
 VERS
+Verus
 ViewState
 VRF(Verifiable Random Function)
 Vulnerability Exploitability eXchange
