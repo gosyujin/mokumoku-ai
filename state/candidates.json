@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:07:24.358Z",
+  "updatedAt": "2026-12-21T03:37:18.547Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,36 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "published": "2026-12-21T02:29:37.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T03:37:18.547Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "published": "2026-12-21T02:46:07.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-21T03:37:18.547Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166286.html",
+      "published": "2026-12-20T23:51:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-21T03:37:18.547Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-19T07:08:03.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T08:07:20.831Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米Amazon、旧型FireタブレットでのAmazonアプリストアの提供を終了。日本はどうなる？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165922.html",
-      "published": "2026-12-18T08:57:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T08:07:20.831Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "onto-ts Documentation",
-      "url": "https://takeshy.github.io/onto-ts/",
-      "published": "2026-12-19T23:46:46.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T06:07:16.749Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限",
-      "url": "https://japan.cnet.com/article/35256655/",
-      "published": "2026-12-20T00:03:45.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T06:07:16.749Z",
       "offered": true
     }
   ]

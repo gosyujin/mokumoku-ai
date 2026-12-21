@@ -229,6 +229,7 @@ TTPs
 UNC5174
 unique-SVP
 use-after-free
+Velvet
 Verifiable Credentials
 VERS
 Verus
