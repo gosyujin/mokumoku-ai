@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:37:19.496Z",
+  "updatedAt": "2026-12-21T06:07:22.266Z",
   "items": [
     {
       "feed": "publickey",
@@ -31,12 +31,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "三井住友銀行アプリ、不具合修正と同日に不正出金報道でSNSざわつく…… 同行に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004227/",
+      "published": "2026-12-21T04:32:42.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-21T06:07:22.266Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI検索、元のサイトを訪れる人は「はるかに少ない」 Google担当者",
+      "url": "https://japan.cnet.com/article/35256692/",
+      "published": "2026-12-21T03:01:50.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T06:07:22.266Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本語文字起こしAI「Haas-ja-v1.5」が登場、認識精度が向上しリアルタイム文字起こしや特定話者の音声認識にも対応",
+      "url": "https://gigazine.net/news/20261221-haas-ja-v1-5-asr/",
+      "published": "2026-12-21T03:00:50.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-21T06:07:22.266Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Museとどこでも一緒。ローカル動作の「Muse Glimmer 1.5」無償公開",
       "url": "https://pc.watch.impress.co.jp/docs/news/2166375.html",
       "published": "2026-12-21T01:17:11.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-21T05:37:19.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -46,7 +76,7 @@
       "published": "2026-12-21T03:27:45.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-21T05:37:19.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -56,7 +86,7 @@
       "published": "2026-12-21T02:19:03.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T05:37:19.496Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "published": "2026-12-20T03:15:18.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-20T12:07:46.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Tavotto/Tavotto: AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules b",
-      "url": "https://github.com/Tavotto/Tavotto",
-      "published": "2026-12-19T13:58:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T10:37:21.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki",
-      "url": "https://note.com/pogohopper8/n/n78de40126bde",
-      "published": "2026-12-20T03:00:24.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T10:37:21.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ガラケーのあのゲーム、また遊びたい…」中国史マニアの俺が「絶対に発売されない自分用歴史ゲーム」をAIで作ったら、めっちゃ幸せになった話 | 文春オンライン",
-      "url": "https://bunshun.jp/articles/-/94822",
-      "published": "2026-12-20T01:05:29.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T10:37:21.915Z",
       "offered": true
     }
   ]
