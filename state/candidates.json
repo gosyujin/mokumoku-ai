@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:07:22.891Z",
+  "updatedAt": "2026-12-21T07:37:18.749Z",
   "items": [
     {
       "feed": "publickey",
@@ -27,6 +27,35 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
+      "published": "2026-12-21T07:09:20.000Z",
+      "foundAt": "2026-12-21T07:37:18.749Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
+      "published": "2026-12-21T03:19:33.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T07:37:18.749Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オンコールの一次対応を、AIに任せることにした｜PagerDutyとDevin Botsで作った仕組み - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/21/121409",
+      "published": "2026-12-21T05:14:54.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-21T07:37:18.749Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +595,6 @@
       "published": "2026-12-20T12:06:34.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-20T13:37:19.271Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Volt MX Development Platform」の一時停止について | 法人のお客さま | ソフトバンク",
-      "url": "https://www.softbank.jp/business/news/2026/1218-01",
-      "published": "2026-12-20T12:02:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T13:07:19.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "immurok の価格・購入方法・対応OS｜Mac / Windows / Linux 用ワイヤレス指紋キー",
-      "url": "https://immurok.com/ja/",
-      "published": "2026-12-20T03:12:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-20T13:07:19.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）",
-      "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
-      "published": "2026-12-20T12:07:01.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-20T12:37:18.567Z",
       "offered": true
     }
   ]
