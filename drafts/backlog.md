@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Dafny
-  - 残した日: 2026-12-21
-  - 出会った記事: https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md
-  - メモ: LemmaScript を掘ったときに、主な出力先の検証言語として出てきたです。Verus の論文でも比べられていたはずです。
 - Velvet(Lean の)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/midspiral/LemmaScript
@@ -24,6 +20,10 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html
   - メモ: Pulse を掘ったときに、PulseCore が似ている論理として出てきたです。分離論理そのものも、まだ用語ページが無いです。
+- Boogie(中間検証言語)
+  - 残した日: 2026-12-21
+  - 出会った記事: https://github.com/boogie-org/boogie
+  - メモ: Dafny を掘ったときに、検証器の土台として出てきたです。Spec#、Chalice、Move、VCC、HAVOC も Boogie の上に作られていると README に書かれていたです。
 
 - relvar
   - 残した日: 2026-12-20

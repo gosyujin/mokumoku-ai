@@ -1,0 +1,48 @@
+定義
+ Dafny は、仕様を書くための構文を、言語そのものに組み込んだプログラミング言語です。
+  公式サイトは、自分のことを「verification-aware programming language」と呼んでいるです。
+  出典: [Dafny https://dafny.org/]
+ 書ける仕様は、事前条件と事後条件、読み書きする範囲(frame)、停止を示す尺度などです。
+  出典: [Dafny Reference Manual https://dafny.org/latest/DafnyRef/DafnyRef]
+ 書いたコードは、静的な検証器で、仕様どおりかを確かめられるです。
+  出典: [Dafny https://dafny.org/]
+ ライセンスは MIT です。
+  出典: [dafny-lang/dafny https://github.com/dafny-lang/dafny]
+
+仕組み
+ 検証器は、Boogie と Z3 で動いているです。
+  出典: [Dafny Reference Manual https://dafny.org/latest/DafnyRef/DafnyRef]
+ Boogie は、ほかの言語の検証器を作るための土台になる、モデリング言語です。
+  Boogie の上には、Dafny のほか、Spec#、Chalice、Move などの検証器が作られているです。
+  Boogie が既定で使う SMT ソルバーは Z3 です。
+  出典: [boogie-org/boogie https://github.com/boogie-org/boogie]
+ 仕様と ghost の構文は、検証のときだけ使われ、実行するコードからは外されるです。
+  出典: [Dafny Reference Manual https://dafny.org/latest/DafnyRef/DafnyRef]
+ 検証したコードは、C#、Java、JavaScript、Go、Python に変換できるです。
+  出典: [Dafny https://dafny.org/]
+
+登場背景
+ Dafny は、Microsoft Research の Rustan Leino さんが作った言語です。
+  2010年4月の LPAR-16 で、論文「Dafny: An Automatic Program Verifier for Functional Correctness」が発表されたです。
+  出典: [Microsoft Research https://www.microsoft.com/en-us/research/publication/dafny-automatic-program-verifier-functional-correctness-2/]
+ 論文の要旨は、関数としての正しさの完全な検証が、紙と鉛筆や対話型の証明支援系で行われてきた……と書き出しているです。
+  SMT ソルバーと検証器の進歩で、その手間が減り始めた、というのが要旨の主張です。
+  出典: [Microsoft Research https://www.microsoft.com/en-us/research/publication/dafny-automatic-program-verifier-functional-correctness-2/]
+ Dafny 4.0 は、2023年2月に出たです。
+  出典: [Dafny Reference Manual https://dafny.org/latest/DafnyRef/DafnyRef]
+
+似た概念との違い
+ LemmaScript は、TypeScript の仕様から Dafny のコードを作り、証明を Dafny の側で書くです。
+  主な出力先が Dafny で、Lean は2番目と書かれているです。
+  出典: [LemmaScript DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+ Verus も SMT ソルバーの Z3 を使うですが、検証するのは Rust のコードです。
+  Dafny は、検証するための言語を新しく作り、ほかの言語に変換する形です。
+  Verus は、すでにある言語に、仕様と証明を足す形です……と私は読んだです。
+  出典: [Verus https://github.com/verus-lang/verus]
+ Lean のような対話型の証明支援系とどこまで違うか、細かい所はまだ分からないです。
+
+出会った記事
+ [LemmaScript DESIGN.md https://raw.githubusercontent.com/midspiral/LemmaScript/HEAD/DESIGN.md]
+
+関連
+ [LemmaScript] [Verus] [Lean] [Pulse]
