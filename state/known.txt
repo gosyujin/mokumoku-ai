@@ -235,6 +235,7 @@ TTPs
 UNC5174
 unique-SVP
 use-after-free
+Vale
 Velvet
 Verifiable Credentials
 VERS
