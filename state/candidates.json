@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:37:19.235Z",
+  "updatedAt": "2026-12-21T01:07:18.877Z",
   "items": [
     {
       "feed": "publickey",
@@ -22,12 +22,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "47歳にして初めて小説を書いた話",
+      "url": "https://blog.tinect.jp/?p=91681",
+      "published": "2026-12-20T23:31:21.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-21T01:07:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIは空気が読めない？ 食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」 米社が実験",
+      "url": "https://japan.cnet.com/article/35256673/",
+      "published": "2026-12-20T14:05:20.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-21T01:07:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
+      "published": "2026-12-20T21:14:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T01:07:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "継続的に改善できるメタデータ基盤とAIでの活用について — HACK The Nikkei",
+      "url": "https://hack.nikkei.com/blog/advent20261214/",
+      "published": "2026-12-20T04:30:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-21T01:07:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "染み出すのも、任せるのも課題解決の手段だった。「ビジネスサイドに染み出したプロジェクト」を振り返って - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/seep-into-biz-or-delegate",
+      "published": "2026-12-19T03:25:11.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-21T01:07:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "もう化石燃料に頼らなくてすむかも。画期的な技術が開発中 | ギズモード・ジャパン",
       "url": "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
       "published": "2026-12-20T20:14:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T00:37:19.235Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +87,7 @@
       "published": "2026-12-20T14:21:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T00:37:19.235Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -547,56 +597,6 @@
       "published": "2026-12-19T11:58:12.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-20T03:37:21.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "What Comes After Agentic Coding",
-      "url": "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
-      "published": "2026-12-18T12:42:27.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-20T03:07:17.197Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Recommended WAF Rule Order - AWS Security Services Best Practices",
-      "url": "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/",
-      "published": "2026-12-19T12:28:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T02:37:26.147Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
-      "url": "https://nhn-techorus.com/support/detail/2026_1218_1",
-      "published": "2026-12-18T14:40:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-20T02:07:18.479Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
-      "published": "2026-12-19T03:25:14.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-20T01:37:26.964Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/pdd-kit-mit-license",
-      "published": "2026-12-19T12:02:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-20T01:37:26.964Z",
       "offered": true
     }
   ]
