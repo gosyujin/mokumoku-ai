@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:37:27.218Z",
+  "updatedAt": "2026-12-22T03:07:37.595Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "2 年後自分の仕事はもうないかもしれない - kawasin73のブログ",
+      "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
+      "published": "2026-12-22T01:20:11.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-22T03:07:37.595Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供／2日でJavaScriptエンジンを構築、チップ設計やロボット制御でも大きな飛躍",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166712.html",
+      "published": "2026-12-21T23:09:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T03:07:37.595Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "published": "2026-12-21T23:53:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T03:07:37.595Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」",
       "url": "https://www.dtmstation.com/archives/82785.html",
       "published": "2026-12-21T07:36:57.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +103,7 @@
       "published": "2026-12-22T02:33:40.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +113,7 @@
       "published": "2026-12-21T23:09:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +123,7 @@
       "published": "2026-12-22T01:42:49.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -103,7 +133,7 @@
       "published": "2026-12-22T01:39:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "url": "https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f",
       "published": "2026-12-20T13:35:09.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIを安全に制御できるのはこのままだとあと1年」とGoogle DeepMindの研究チーム元リーダーが警告",
-      "url": "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/",
-      "published": "2026-12-21T04:37:14.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
-      "published": "2026-12-19T21:13:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "急拡大する「コメ兵」何がすごい？ 売上高は5年で4倍、他社と一線を画す“二刀流モデル“とは",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/21/news013.html",
-      "published": "2026-12-21T04:30:56.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
     }
