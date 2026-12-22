@@ -1,0 +1,64 @@
+定義
+ CBOM (Cryptography Bill of Materials) は、暗号の資産と、その依存を書き表すためのオブジェクトモデルです。
+  IBM の研究所が GitHub で公開し、ライセンスは Apache-2.0 です。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ SBOM の形式の CycloneDX を広げる形で作られ、CycloneDX の道具とそのまま使えることを目指したです。
+  部品の型に crypto-asset を足し、依存に種類を付ける項目を足したです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ 2024年4月9日に、CycloneDX 1.6 の仕様に取り込まれたです。
+  IBM のリポジトリは、いまは上流の CycloneDX の仕様を見るよう案内しているです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+  出典: [CycloneDX v1.6 Released https://cyclonedx.org/news/cyclonedx-v1.6-released/]
+
+登場背景
+ IBM のリポジトリは、暗号を見つけて管理することを、量子に耐える暗号へ移る最初の一歩だと書いているです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ CycloneDX の頁は、使い道に、古いアルゴリズムや期限切れの証明書を見つけることと、PQC への備えを挙げているです。
+  PQC への備えでは、アメリカの国家安全保障覚書に合わせることにも触れているです。
+  出典: [Cryptography Bill of Materials (CBOM) https://cyclonedx.org/capabilities/cbom/]
+
+4つの資産の型
+ CycloneDX 1.6 のスキーマでは、cryptoProperties の assetType が4つです。
+  algorithm、certificate、protocol、related-crypto-material の4つです。
+  related-crypto-material は、鍵やトークンのような、ほかの3つに関わる材料です。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ algorithm には、primitive という種類の項目があるです。
+  値は drbg、mac、block-cipher、signature、hash、pke、kdf、key-agree、kem、ae、combiner などです。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ protocol には、TLS の暗号スイートや IKEv2 の変換の種類を書くです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+
+量子への強さを書く項目
+ nistQuantumSecurityLevel は、NIST の安全性の強さのカテゴリを書く項目で、0 から 6 までの値です。
+  0 は、どのカテゴリも満たさないことを表すです。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+  上限が6である理由は、スキーマの説明には書かれておらず、わからないです。
+ classicalSecurityLevel は、従来の意味での安全性をビットで書く項目です。
+ oid は、暗号の資産のオブジェクト識別子を書く項目です。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+
+implements と uses
+ IBM の CBOM は、依存を implements と uses の2つに分けたです。
+  implements は部品の中で使える状態にあること、uses は実際に呼ばれていることです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ CycloneDX 1.6 の依存には provides の項目があり、暗号のライブラリがアルゴリズムを実装する、という例が書かれているです。
+  実装していても、使われているとは限らない、と念を押しているです。
+  出典: [bom-1.6.schema.json https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json]
+ ライブラリに入っているだけの暗号と、本当に使っている暗号を分けるのは……移行の手間を見積もるのに要る区別だと思うです。
+  ここは私の考えです。
+
+似た概念との違い
+ 暗号インベントリは、組織のどこでどの暗号を使っているかの一覧そのものです。
+  CBOM は、その一覧を機械で読める形に書くための形式です。
+ SBOM はソフトウェアの部品の一覧で、CBOM はその中の暗号に目を向けたものです。
+  ここは私のまとめです。
+
+まだ分からないこと
+ nistQuantumSecurityLevel の各値が、NIST のどの文書のカテゴリに当たるのかは、確かめていないです。
+ CycloneDX の CBOM の手引きの PDF は、文字が取り出せず、読めていないです。
+
+出会った記事
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [CycloneDX] [暗号インベントリ] [暗号アジリティ] [ML-KEM] [NIST IR 8547] [Post-Quantum Cryptography Alliance]

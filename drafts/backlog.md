@@ -8,14 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 有界モデル検査(Bounded Model Checking)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://www.cprover.org/cbmc/
-  - メモ: CBMC を掘ったときに、CBMC の土台の考え方として出てきたです。Biere さんたちの1999年の論文が元だと思うですが、確かめていないです。CBMC の元の論文(Clarke・Kroening・Lerda、TACAS 2004、DOI 10.1007/978-3-540-24730-2_15)の本文は読めていないです。
-- CBOM(Cryptography Bill of Materials)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://github.com/IBM/CBOM
-  - メモ: 暗号インベントリを掘ったときに、一覧を機械で読める形にしたものとして出てきたです。CycloneDX 1.6 の cryptoProperties の4つの型(algorithm、certificate、related-crypto-material、protocol)を、仕様の HTML の頁で確かめるです。CycloneDX の CBOM の手引きの PDF は、文字が取り出せなかったです。
 - KyberSlash
   - 残した日: 2026-12-22
   - 出会った記事: https://arxiv.org/html/2410.18042
