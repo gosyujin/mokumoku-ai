@@ -8,14 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Harvest Now, Decrypt Later
-  - 残した日: 2026-12-22
-  - 出会った記事: https://blog.asial.co.jp/7249/
-  - メモ: 「今盗んで、後で解く」攻撃です。NIST や CISA など、一次の出典で定義を当たるです。
-- CNSA 1.0
-  - 残した日: 2026-12-22
-  - 出会った記事: https://blog.google/security/keeping-https-connections-safe-in-chrome/
-  - メモ: Chrome のブログで、P-256 の代わりに望ましい CA の条件として出てきたです。NSA の基準で、CNSA 2.0 との違いも見るです。nsa.gov は 403 が多いので、ほかの置き場を探すです。
 - 暗号インベントリ(cryptographic inventory)
   - 残した日: 2026-12-22
   - 出会った記事: https://blog.asial.co.jp/7249/

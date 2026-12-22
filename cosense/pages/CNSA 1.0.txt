@@ -1,0 +1,57 @@
+定義
+ CNSA 1.0 は、NSA が決めた暗号の組 Commercial National Security Algorithm Suite の、量子より前の版です。
+  市販の製品で国家安全保障のシステムを守るときに使う、アルゴリズムと鍵の大きさの組です。
+  RFC 8603 は、NSA がベンダーと利用者に相互運用の柔軟さを与えるために CNSA Suite を定めた、と書いているです。
+   > The NSA has established the Commercial National Security Algorithm (CNSA) Suite
+    出典: [RFC 8603 https://www.rfc-editor.org/rfc/rfc8603.html]
+ Wikipedia は、1.0 を2015年の量子前の版、2.0 を2022年の耐量子の版と分けているです。
+  出典: [Commercial National Security Algorithm Suite - Wikipedia https://en.wikipedia.org/wiki/Commercial_National_Security_Algorithm_Suite]
+  ここは二次情報で、2015年の NSA の発表そのものは読めていないです。
+
+中身
+ RFC 9151 の4節に、TLS で使う CNSA Suite のアルゴリズムが並んでいるです。
+  共通鍵は、256ビットの鍵の AES を GCM で使うです。
+  楕円曲線は、ECDSA と ECDH のどちらも NIST P-384 だけです。
+  RSA と DH は、法の長さが3072ビットか4096ビットです。
+  ハッシュは SHA-384 です。
+  出典: [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+ RFC 9151 は2022年4月の Informational で、著者は NSA の Dorothy Cooley さんです。
+  使える曲線は P-384 だけで、secp384r1 を MUST と書いているです。
+  出典: [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+ 証明書の決まりは、2019年5月の RFC 8603 に書かれているです。
+  ECDSA は P-384 の鍵と ecdsa-with-SHA384、RSA は3072か4096ビットの鍵と sha384WithRSAEncryption です。
+  鍵の種類によらず、ハッシュは SHA-384 を使うです。
+  出典: [RFC 8603 https://www.rfc-editor.org/rfc/rfc8603.html]
+ どちらの RFC も、上の方針として CNSSP 15 (2016年10月) を参考文献に挙げているです。
+  CNSSP 15 の本文は、まだ読めていないです。
+
+名前
+ 2019年と2022年の RFC は、題で「CNSA Suite」と書き、「1.0」は付けていないです。
+  2022年に 2.0 が出て、前の版を 1.0 と呼ぶようになった……と思うですが、これは私の推測です。
+ Wikipedia は、CNSA が NSA Suite B の後継だと書いているです。
+  Suite B で暫定の扱いだった RSA が、CNSA では正式に使えるものになったそうです。
+  出典: [Commercial National Security Algorithm Suite - Wikipedia https://en.wikipedia.org/wiki/Commercial_National_Security_Algorithm_Suite]
+  Suite B の TLS の決まりだった RFC 6460 (2012年1月) は、いま Historic になっているです。
+   出典: [RFC 6460 https://www.rfc-editor.org/info/rfc6460]
+   Historic になった理由は、頁に書かれておらず、わからないです。
+
+似た概念との違い
+ CNSA 2.0 との大きな違いは、公開鍵の暗号です。
+  Wikipedia では、2.0 の鍵の確立は ML-KEM-1024、署名は ML-DSA-87 です。
+  AES-256 と SHA-384 は、1.0 からほぼそのまま残っているです。
+  出典: [Commercial National Security Algorithm Suite - Wikipedia https://en.wikipedia.org/wiki/Commercial_National_Security_Algorithm_Suite]
+ RFC 9151 も、暗号に意味のある量子計算機が出れば、耐量子の暗号に移る見込みだと書いているです。
+  出典: [RFC 9151 https://www.rfc-editor.org/rfc/rfc9151.html]
+ NSA の CNSA 2.0 の FAQ と表の PDF は、media.defense.gov が 403 で、読めていないです。
+  移行の期限は、一次の出典では確かめられていないです。
+
+出会った記事
+ Chrome のブログで、P-256 の代わりに望ましい CA の条件として出てきたです。
+  > The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant.
+   出典: [Chrome のブログ(2026年12月3日、12月11日に更新) https://blog.google/security/keeping-https-connections-safe-in-chrome/]
+  CNSA 1.0 の曲線は P-384 だけなので、P-256 を外せば、まず P-384 か RSA の CA になる……と読めたです。
+   ここは私の読みで、Chrome のブログに P-384 という語は出てこないです。
+ [耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用 https://blog.asial.co.jp/7249/]
+
+関連
+ [P-256] [ML-KEM] [ML-DSA] [NIST IR 8547] [Post-Quantum Cryptography Alliance] [CNSSP 11]
