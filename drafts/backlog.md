@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Post-Quantum Cryptography Alliance(PQCA)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
-  - メモ: 2024年にできた Linux Foundation のプロジェクトです。https://pqca.org/ を当たるです。
 - NIST IR 8547
   - 残した日: 2026-12-22
   - 出会った記事: https://blog.asial.co.jp/7249/
@@ -36,6 +32,14 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/
   - メモ: SymCrypt を掘ったときに、Rust の MIR から C を作る変換器として出てきたです。KaRaMeL との関係を見るです。
+- HOL Light
+  - 残した日: 2026-12-22
+  - 出会った記事: https://github.com/pq-code-package/mlkem-native
+  - メモ: PQCA を掘ったときに、mlkem-native のアセンブリの正しさと定数時間を機械語の高さで証明した道具として出てきたです。s2n-bignum の検証の仕組みも一緒に見るです。
+- CBMC
+  - 残した日: 2026-12-22
+  - 出会った記事: https://github.com/pq-code-package/mlkem-native
+  - メモ: PQCA を掘ったときに、mlkem-native の C のメモリ安全と整数のあふれが無いことを証明した道具として出てきたです。関数の契約とループ不変条件を使うそうです。
 
 - Bedrock2
   - 残した日: 2026-12-21
@@ -95,10 +99,6 @@
   - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
   - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
   - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
-- C4ISR Architecture Framework(DoDAF)
-  - 残した日: 2026-12-15
-  - 出会った記事: https://arxiv.org/abs/1011.5656
-  - メモ: C4ISR を掘ったときに、設計図の枠組みの名前として出てきたです。1.0(1996年6月)、2.0(1997年12月18日)、DoDAF 1.0(2003年8月30日)という日付は、検索の要約でしか見ていないです。dodcio.defense.gov、DTIC、MITRE はどれも 403 だったです。NATO の NAF(NATO Architecture Framework)との関係も見るです。JISR(Joint Intelligence, Surveillance and Reconnaissance。https://www.nato.int/cps/en/natohq/topics_111830.htm が読めたです)も一緒に見るです。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021

@@ -1,0 +1,50 @@
+定義
+ Post-Quantum Cryptography Alliance(PQCA)は、ポスト量子暗号を広めるための、Linux Foundation の下のオープンな集まりです。
+ > an open and collaborative initiative to drive the advancement and adoption of post-quantum cryptography
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-the-post-quantum-cryptography-alliance-pqca]
+ 目指すのは、標準になったアルゴリズムの、確かさの高い実装を作ることと、新しいアルゴリズムを作って評価することです。
+  出典: [PQCA https://pqca.org/]
+
+登場背景
+ 2024年2月6日に、Linux Foundation がサンフランシスコで立ち上げを発表したです。
+  立ち上げの仲間は、AWS、Cisco、Google、IBM、IntellectEU、Keyfactor、Kudelski IoT、NVIDIA、QuSecure、SandboxAQ、University of Waterloo の11です。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-the-post-quantum-cryptography-alliance-pqca]
+ NSA の CNSA 2.0 の期限に、組織が合わせられるよう助けることも、目的に挙げられているです。
+  同じ発表で、暗号アジリティを支えることも書かれているです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-the-post-quantum-cryptography-alliance-pqca]
+ 2026年12月18日に、Microsoft が PQCA に加わり、暗号アジリティの業界標準を作ると書いたです。
+  出典: [Microsoft のブログ https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+中のプロジェクト
+ 立ち上げのときのプロジェクトは、Open Quantum Safe と PQ Code Package の2つです。
+ Open Quantum Safe(OQS)は、2014年に University of Waterloo で始まったプロジェクトです。
+  2024年1月23日に Linux Foundation に入り、PQCA の立ち上げのプロジェクトになったです。
+  中心は liboqs で、量子に強い暗号のアルゴリズムを集めた C のライブラリです。
+  OpenSSL などに組み込んで、TLS、SSH、X.509 で試すための試作もあるです。
+  出典: [Open Quantum Safe https://openquantumsafe.org/]
+ PQ Code Package(PQCP)は、PQCA と一緒に始まった新しいプロジェクトで、ML-KEM から手を付けたです。
+  出典: [Linux Foundation の発表 https://www.linuxfoundation.org/press/announcing-the-post-quantum-cryptography-alliance-pqca]
+  いまは、mlkem-native(FIPS 203)と mldsa-native(FIPS 204)の C90 の実装が中心です。
+  ほかに、組み込み向けの ML-KEM、SLH-DSA の C、F* の hax で検証した Rust の libcrux も並んでいるです。
+  出典: [pq-code-package https://github.com/pq-code-package]
+ プロジェクトは、production track と experimental track の2つに分けられるです。
+  出典: [PQCA https://pqca.org/]
+
+検証
+ mlkem-native の C のコードは、CBMC で、メモリ安全と整数のあふれが無いことを証明しているです。
+ AArch64 と x86_64 のアセンブリは、HOL Light で、正しさ・メモリ安全・定数時間を、機械語の高さで証明しているです。
+  s2n-bignum の検証の仕組みを使っている、と README に書かれているです。
+ mlkem-native は、liboqs の 0.13.0 から既定の ML-KEM で、AWS-LC の v1.50.0 からも使われているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+似た概念との違い
+ NIST が標準を「決める」側なら、PQCA は標準になった方式を「実装して配る」側……と読めたです。
+  ここは私のまとめで、2つを比べた出典は見つけていないです。
+ HACL* や SymCrypt も検証つきの暗号ライブラリですが、PQCA はライブラリそのものではなく、いくつかのプロジェクトを置く場所です。
+ PQCA の中で、暗号アジリティの標準をどの形で作るのかは、まだわからないです。
+
+出会った記事
+ [Microsoft のブログ 2026年12月18日 https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+関連
+ [ML-KEM] [暗号アジリティ] [HACL*] [SymCrypt] [FrodoKEM]
