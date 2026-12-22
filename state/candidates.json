@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:07:20.373Z",
+  "updatedAt": "2026-12-22T06:37:19.201Z",
   "items": [
     {
       "feed": "publickey",
@@ -36,6 +36,15 @@
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
+      "published": "2026-12-22T06:28:09.000Z",
+      "foundAt": "2026-12-22T06:37:19.201Z",
+      "offered": false
     },
     {
       "feed": "piyolog",
@@ -582,16 +591,6 @@
       "url": "https://www.bk.mufg.jp/emeg/20_1873.html",
       "published": "2026-12-21T12:56:31.000Z",
       "bookmarks": 31,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apple Developer Programの年会費で、こんなに使える - Lento con forza",
-      "url": "https://kouki.hatenadiary.com/entry/2026/12/21/082631",
-      "published": "2026-12-21T10:38:53.000Z",
-      "bookmarks": 36,
       "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
     }
