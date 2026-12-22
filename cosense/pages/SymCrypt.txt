@@ -1,0 +1,63 @@
+定義
+ SymCrypt は、Windows の中心で使われている Microsoft の暗号ライブラリです。
+  > SymCrypt is the core cryptographic function library currently used by Windows.
+   出典: [microsoft/SymCrypt https://github.com/microsoft/SymCrypt]
+ リポジトリの説明には、Windows と Azure Linux とほかの製品の中心の暗号ライブラリ、と書かれているです。
+  出典: [microsoft/SymCrypt https://github.com/microsoft/SymCrypt]
+ ライセンスは MIT で、外からのコードの寄稿は、原則として受け付けていないです。
+  出典: [microsoft/SymCrypt https://github.com/microsoft/SymCrypt]
+ 2024年9月9日の Microsoft のブログは、Azure、Microsoft 365、Windows 11、Windows Server 2025、Azure Linux などで使われていると書いているです。
+  出典: [Microsoft's quantum-resistant cryptography is here https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsofts-quantum-resistant-cryptography-is-here/4238780]
+
+登場背景
+ 作り始めたのは2006年の終わりで、最初のソースは2007年2月に入ったと README に書かれているです。
+  初めは共通鍵の暗号だけで、それが名前の Sym の由来です。
+  Windows 8 から、共通鍵の暗号の主なライブラリになったです。
+  2015年に公開鍵の暗号が足され、Windows 10 の 1703 から、すべての暗号の主なライブラリになったです。
+  出典: [microsoft/SymCrypt https://github.com/microsoft/SymCrypt]
+ 目標には、Windows のすべての CPU で動くこと、速さ、FIPS 140 の認証を支えること、が並んでいるです。
+  README は、これらの目標が互いにぶつかる、とも書いているです。
+  出典: [microsoft/SymCrypt https://github.com/microsoft/SymCrypt]
+
+ポスト量子暗号
+ 2024年9月に ML-KEM と XMSS が入り、2024年12月の更新で LMS と ML-DSA が足されたです。
+  XMSS は状態の管理が要るので、ファームウェアの署名のような用途に向く、と書かれているです。
+  9月の記事は SLH-DSA も予定に挙げていたですが、12月の更新には出てこず、いまどうなったかはわからないです。
+  出典: [Microsoft's quantum-resistant cryptography is here https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsofts-quantum-resistant-cryptography-is-here/4238780]
+ Windows では CNG を通して、Linux では OpenSSL の provider の SymCrypt-OpenSSL を通して、アプリから使うです。
+  出典: [Microsoft's quantum-resistant cryptography is here https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsofts-quantum-resistant-cryptography-is-here/4238780]
+
+Rust への書き直しと検証
+ 2025年6月10日の Microsoft Research のブログで、SymCrypt を Rust で書き直すと発表されたです。
+  理由は、C のようなメモリ安全でない言語が、暗号ライブラリも危うくするからだと書かれているです。
+  Rust の所有権の決まりのおかげで、C のポインタよりも検証しやすい、とも書いているです。
+  > Users won't see any changes, as Rust runs underneath the existing C APIs.
+   出典: [Rewriting SymCrypt in Rust to modernize Microsoft's cryptographic library https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/]
+ 検証には、Rust のコードを Lean のモデルに移す Aeneas を使うです。
+  Aeneas は、Microsoft Azure Research と Inria が作ったものです。
+  検証した Rust から C を作るために、Eurydice という Rust から C への変換器も使うです。
+  出典: [Rewriting SymCrypt in Rust to modernize Microsoft's cryptographic library https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/]
+ 2026年7月13日のブログで、ML-KEM と SHA-3 の Rust のコードの、関数としての正しさの証明が公開されたです。
+  規格から書き起こした仕様と、同じ答えを返すことを証明しているです。
+  置き場は、GitHub の feature/verifiedcrypto のブランチです。
+  次は AES-GCM、FrodoKEM、ML-DSA に広げる、と書かれているです。
+  出典: [Verifying Rust cryptography in SymCrypt, from standards to code https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/]
+ 証明を書くのは AI のエージェントで、人は、規格を形式にした所と主な性質を見る、という分け方です。
+  エージェントは本番の Rust のコードは変えず、どの証明も Lean のカーネルが確かめるです。
+  > Instead, we verify the Rust code that engineers write, exactly as they write it.
+   出典: [Verifying Rust cryptography in SymCrypt, from standards to code https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/]
+
+似た概念との違い
+ HACL* は、検証のために F* の Low* で書いたものを、KaRaMeL で C にするです。
+  SymCrypt の新しいやり方は、技術者がふだん書く Rust を、そのまま検証の対象にするです。
+  検証のための言語で書くか、ふだんの言語を検証するか……向きが逆だと読めたです。
+  ここは私のまとめで、2つを比べた出典は、まだ見つけていないです。
+ Eurydice は、Rust から C を作る点で、KaRaMeL と同じ役に見えるです。
+  2つの関係は、まだわからないです。
+ C で書かれた昔の SymCrypt に、形式検証があったかどうかは、2025年のブログには書かれておらず、わからないです。
+
+出会った記事
+ [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+関連
+ [FIPS 140] [ML-KEM] [ML-DSA] [Lean] [HACL*] [KaRaMeL] [FrodoKEM] [暗号アジリティ]

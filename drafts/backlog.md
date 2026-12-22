@@ -8,14 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SymCrypt
-  - 残した日: 2026-12-22
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
-  - メモ: Windows、Azure Linux、.NET が使う Microsoft の暗号ライブラリです。GitHub のリポジトリと、検証(形式検証の有無)を見るです。
 - Post-Quantum Cryptography Alliance(PQCA)
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
   - メモ: 2024年にできた Linux Foundation のプロジェクトです。https://pqca.org/ を当たるです。
+- Aeneas
+  - 残した日: 2026-12-22
+  - 出会った記事: https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/
+  - メモ: SymCrypt を掘ったときに、Rust の MIR を Lean のモデルに移す検証の道具として出てきたです。Microsoft Azure Research と Inria が作ったです。arXiv 2609.15648 も当たるです。
+- Eurydice
+  - 残した日: 2026-12-22
+  - 出会った記事: https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/
+  - メモ: SymCrypt を掘ったときに、Rust の MIR から C を作る変換器として出てきたです。KaRaMeL との関係を見るです。
 
 - Bedrock2
   - 残した日: 2026-12-21
