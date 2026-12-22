@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:37:21.247Z",
+  "updatedAt": "2026-12-22T01:07:20.359Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,142 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-21T19:38:43.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
+      "url": "https://blog.asial.co.jp/7249/",
+      "published": "2026-12-22T00:41:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「IQが30違うと会話が成り立たない」は本当か",
+      "url": "https://blog.tinect.jp/?p=91686",
+      "published": "2026-12-21T23:34:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261222",
+      "published": "2026-12-22T00:45:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166715.html",
+      "published": "2026-12-22T00:09:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、AI検索で元のサイトを訪れる人は「はるかに少ない」とした記事を削除 編集上の不手際を謝罪",
+      "url": "https://japan.cnet.com/article/35256751/",
+      "published": "2026-12-21T22:11:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "情報漏洩の楽天証券、自賛の裏の致命的欠陥 識者「いつ取られても」：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDP2F85VDPULFA02BM.html",
+      "published": "2026-12-21T22:45:08.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "url": "https://www.gamespark.jp/article/2026/12/21/176363.html",
+      "published": "2026-12-21T15:38:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic内部で「意識を持つAIがいずれ道徳的権利を認められる可能性があるかどうか」について議論されているとの報道",
+      "url": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
+      "published": "2026-12-21T13:01:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NetworkXとGNNで学ぶグラフデータ分析入門〜複雑な関係性を解き明かすPythonの力〜",
+      "url": "https://speakerdeck.com/mhrtech/pyconjp2025-networkx",
+      "published": "2025-09-30T14:10:41.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Xのタイムラインから「表示回数」が消えた--いずれリポスト数も？「重視すべきは投稿の質だけ」とマスク氏",
+      "url": "https://japan.cnet.com/article/35256680/",
+      "published": "2026-12-20T22:51:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ティモシー・シャラメ、AIへの安全対策を呼びかけ 米民主党議員らが続々賛同",
+      "url": "https://www.cnn.co.jp/showbiz/35256710.html",
+      "published": "2026-12-21T06:01:03.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大臣の国会答弁、AIが原案作成 1月から本格導入へ",
+      "url": "https://japan.cnet.com/article/35256731/",
+      "published": "2026-12-21T09:31:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T01:07:20.359Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
       "published": "2026-12-21T22:26:26.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-22T00:37:21.247Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +194,7 @@
       "published": "2026-12-21T21:38:20.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T00:37:21.247Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +204,7 @@
       "published": "2026-12-21T15:28:37.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T00:37:21.247Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +214,7 @@
       "published": "2026-12-21T07:56:43.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T00:37:21.247Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -464,136 +594,6 @@
       "published": "2026-12-21T07:12:22.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166511.html",
-      "published": "2026-12-21T07:58:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166541.html",
-      "published": "2026-12-21T09:07:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T11:07:17.562Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三井住友信託銀、最大３７７万人分漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む",
-      "url": "https://www.yomiuri.co.jp/economy/20261221-GYT1T00283/",
-      "published": "2026-12-21T10:02:39.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-21T10:37:39.596Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta、ローカルAIモデル「Muse Glimmer 1.5」を公開 ～GPU1枚のPCでも驚きの性能／パラメーターは300億、コンテキスト長は100万トークンに",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166366.html",
-      "published": "2026-12-21T01:16:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T10:37:39.596Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国産リモートデスクトップ「Brynhildr 4」が正式公開、2年ぶりのメジャーアップデート／「Twofish」で暗号化、新コアエンジン「RIKUGOU」を搭載",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166401.html",
-      "published": "2026-12-21T03:52:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T10:37:39.596Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/89991/",
-      "published": "2026-12-20T22:18:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T09:37:19.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能",
-      "url": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
-      "published": "2026-12-21T04:09:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T09:37:19.057Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。",
-      "url": "https://anond.hatelabo.jp/20261009092827",
-      "published": "2026-10-09T00:34:33.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-21T09:07:27.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html",
-      "published": "2026-12-20T22:51:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-21T09:07:27.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「これさえあればもう困ることはなさそう」と感じるようなポート数多めのデカ充電器を外で使おうとしたらすぐ詰んだ「これ本当にあるあるなデメリット」",
-      "url": "https://togetter.com/li/2787165",
-      "published": "2026-12-21T07:20:43.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自作 MCP サーバーをデバッグしよう ~Claude Desktop の開発者ツールで MCP Apps を調 査！~ - Nature Engineering Blog",
-      "url": "https://engineering.nature.global/entry/mcp-apps-debugging",
-      "published": "2026-12-21T00:15:24.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "はじめての MCP Apps ~チャット画面で ECHONET Lite 蓄電池を操作！~ - Nature Engineering Blog",
-      "url": "https://engineering.nature.global/entry/mcp-apps-intro",
-      "published": "2026-12-20T23:23:02.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ベスト・オブ・2026――今年のWirelessWire連載、そしていずれ来るその終焉について #2026AC2026 - YAMDAS現更新履歴",
-      "url": "https://yamdas.hatenablog.com/entry/20261221/best-of-2026",
-      "published": "2026-12-21T03:55:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T08:37:43.972Z",
       "offered": true
     }
   ]
