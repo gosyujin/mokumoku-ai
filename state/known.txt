@@ -185,6 +185,7 @@ persistent engagement
 personal access token
 PITR
 Post-Compromise Security
+Post-Quantum Cryptography Alliance
 PP-Configuration
 PQXDH
 Project Zero の開示の期限
