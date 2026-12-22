@@ -22,7 +22,7 @@
 見つける道具
  NIST の NCCoE は、SP 1800-38 の B 巻を「Quantum Readiness: Cryptographic Discovery」という題で書いているです。
   2023年12月19日の初めの草案で、暗号を見つける道具の基本の力を試す計画が入っているです。
-  出典: [NIST SP 1800-38 initial preliminary draft https://csrc.nist.gov/pubs/sp/1800/38/iprd-(1)]
+  出典: [NIST SP 1800-38 initial preliminary draft https://csrc.nist.gov/pubs/sp/1800/38/iprd-%281%29]
   確定版が出たかは、わからないです。
  Microsoft は、証明書、アルゴリズム、ライブラリ、依存を見つけて、1つの暗号インベントリにまとめる取り組みを予告しているです。
   出典: [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
