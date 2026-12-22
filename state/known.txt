@@ -35,6 +35,7 @@ clickjacking
 closed shadow root(Shadow DOM)
 CMS
 CNA(CVE Numbering Authority)
+CNSA 1.0
 CNSSP 11
 CNSSP 15
 Cobalt Strike
