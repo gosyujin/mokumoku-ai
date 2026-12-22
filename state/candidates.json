@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:07:20.917Z",
+  "updatedAt": "2026-12-22T04:37:17.090Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,26 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "居酒屋にて…店員「スマホ注文お願いします」私「店名のFree Wi-Fiありますね、パスどこかに貼ってます？」店員「それは店員用のFree Wi-Fiです」",
+      "url": "https://togetter.com/li/2787484",
+      "published": "2026-12-22T02:01:14.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-22T04:37:17.090Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
+      "published": "2026-12-22T03:01:03.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-22T04:37:17.090Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "url": "https://japan.cnet.com/article/35256708/",
       "published": "2026-12-21T07:05:30.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でオープンソースのAIコーディングエージェント「omp」、IDE相当のコード解析・デバッグ機能を内蔵しWSL不要のWindowsネイティブで動作",
-      "url": "https://gigazine.net/news/20261221-omp/",
-      "published": "2026-12-21T14:01:58.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Doop — AI Design Canvas & Design MCP for Claude Code",
-      "url": "https://doop.design/",
-      "published": "2026-11-01T09:18:00.000Z",
-      "bookmarks": 17,
       "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
     }

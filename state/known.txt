@@ -165,6 +165,7 @@ NATO D32
 NATO Integrated Cyber Defence Centre
 NCIA(NATO Communications and Information Agency)
 NIAP
+NIST IR 8547
 NRBG(Non-deterministic Random Bit Generator)
 NSPM-13
 NTRU
