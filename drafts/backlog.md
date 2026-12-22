@@ -8,6 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- omega(Lean のタクティク)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://qiita.com/shosy/items/dd68340ea6cc9a30afc6
+  - メモ: Mリーグのルールを Lean 4 で形式化した記事で、点数の計算の証明に使われていたです。整数と自然数の線形な式を解く決定手続きだと思うですが、Lean の公式の説明を当たるです。
+- 部分型(Subtype)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://qiita.com/shosy/items/dd68340ea6cc9a30afc6
+  - メモ: 同じ記事で、点数を100の倍数に限る { p : Nat // 100 ∣ p } として出てきたです。この型にしたら往復の証明が通ったそうです。known.txt の「依存型」とつながるはずです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
