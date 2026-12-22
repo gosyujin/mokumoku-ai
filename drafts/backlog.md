@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Aeneas
-  - 残した日: 2026-12-22
-  - 出会った記事: https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/
-  - メモ: SymCrypt を掘ったときに、Rust の MIR を Lean のモデルに移す検証の道具として出てきたです。Microsoft Azure Research と Inria が作ったです。arXiv 2609.15648 も当たるです。
 - Eurydice
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/
   - メモ: SymCrypt を掘ったときに、Rust の MIR から C を作る変換器として出てきたです。KaRaMeL との関係を見るです。
+- Charon
+  - 残した日: 2026-12-22
+  - 出会った記事: https://github.com/AeneasVerif/aeneas
+  - メモ: Aeneas を掘ったときに、Rust の MIR を LLBC という中間の表現にする前段の道具として出てきたです。Eurydice も Charon を使うかを、一緒に確かめるです。
 - HOL Light
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/pq-code-package/mlkem-native

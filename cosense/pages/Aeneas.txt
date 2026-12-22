@@ -1,0 +1,67 @@
+定義
+ Aeneas は、Rust のプログラムを検証するための道具の一式です。
+  > Aeneas (pronunced [Eh-nee-as]) is a verification toolchain for Rust programs.
+   出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+ Rust のコードを、副作用の無い関数の形のモデルに移し、そのモデルを定理証明支援系で証明する、という流れです。
+  出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+ 移した先は、F*、Coq、HOL4、Lean の4つから選べるです。
+  README は、いちばん育っているのは Lean と HOL4 だと書いているです。
+  Isabelle への出力にも関心がある、と書かれているです。
+  出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+ ライセンスは Apache-2.0 です。
+  出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+
+仕組み
+ 先に Charon という道具が、Rust の MIR を LLBC という中間の表現にするです。
+  Charon は、cargo と同じように crate の中で動かし、できた .llbc のファイルを Aeneas に渡すです。
+  出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+ LLBC は Low-Level Borrow Calculus の略で、値と所有権を中心にした意味づけを持つです。
+  Aeneas は、LLBC を純粋なラムダ計算に訳すです。
+  出典: [Aeneas: Rust Verification by Functional Translation https://arxiv.org/abs/2206.07185]
+ Rust の型の決まりが別名とメモリを抑えているので、証明する人がメモリのことを考えずに済む、というのが中心の考えです。
+  内部の可変性や unsafe の無いプログラムが対象です。
+  出典: [Aeneas: Rust Verification by Functional Translation https://arxiv.org/abs/2206.07185]
+ 書き換えのできる借用は、値を受け取って新しい値を返す関数に変わるです。
+  配列をその場で書き換える Rust の関数は、配列を受け取って返す Lean の関数になるです。
+  Rust の関数が panic しうることは、Lean の側では Result の型で表されるです。
+  出典: [Verifying Rust cryptography in SymCrypt, from standards to code https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/]
+ 借用が関数の呼び出しをまたいで終わる所は、「backward functions」という工夫で扱うです。
+  出典: [Aeneas: Rust Verification by Functional Translation https://arxiv.org/abs/2206.07185]
+
+登場背景
+ 最初の論文は、Son Ho さんと Jonathan Protzenko さんの「Aeneas: Rust Verification by Functional Translation」です。
+  arXiv には2022年6月14日に出て、PACMPL の ICFP の号(第6巻、2022年8月)に載ったです。
+  出典: [Aeneas: Rust Verification by Functional Translation https://arxiv.org/abs/2206.07185]
+ 2024年の論文「Sound Borrow-Checking for Rust via Symbolic Semantics」で、訳すときの記号実行が借用検査として正しいことを証明したです。
+  同じ論文で、ループを扱えるようにしたです。
+  出典: [Sound Borrow-Checking for Rust via Symbolic Semantics (Long Version) https://arxiv.org/abs/2404.02680]
+ 2025年6月10日の Microsoft Research のブログは、Aeneas を Microsoft Azure Research と Inria が作ったものとしているです。
+  出典: [Rewriting SymCrypt in Rust to modernize Microsoft's cryptographic library https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/]
+
+使われている所
+ SymCrypt の Rust で書き直した暗号は、Aeneas で Lean に移して検証されているです。
+  2026年7月13日のブログで、ML-KEM と SHA-3 の正しさの証明が公開されたです。
+  rustc の出力は対象の CPU ごとに違うので、対象ごとに訳してから、モデルを合わせるそうです。
+  CPU の命令(intrinsics)の所は、人が小さな Lean の仕様を書いて置くです……ここが信頼する部分として残るです。
+  出典: [Verifying Rust cryptography in SymCrypt, from standards to code https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/]
+ 2026年9月14日の arXiv の論文は、証明を AI のエージェントが書き、Lean のカーネルが別に確かめる作りだと書いているです。
+  出典: [Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean https://arxiv.org/abs/2609.15648]
+
+できないこと
+ README は、扱えるのは安全な Rust の一部だと書いているです。
+  入れ子のループの中の return や、外のループへの break と continue は、まだ扱えないです。
+  README は、これを根本の問題ではなく、技術の上の制限だと書いているです。
+  ジェネリックな型に、書き換えのできる参照を入れることも、まだできないです。
+  unsafe と並行は扱えず、分離論理を使って扱えるようにする仕事が進んでいるそうです。
+  出典: [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+
+似た概念との違い
+ HACL* は検証のための言語で書いてから C にするですが、Aeneas はふだん書いた Rust の方を検証の対象にするです。
+  ここは私のまとめで、2つを並べて比べた出典は、まだ見つけていないです。
+ 同じ Rust の検証の道具の Verus と、どう違うのかは、まだ分からないです。
+
+出会った記事
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [Lean] [SymCrypt] [ML-KEM] [HACL*] [Rocq]
