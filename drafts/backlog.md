@@ -8,10 +8,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- KyberSlash
+- FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
-  - 出会った記事: https://arxiv.org/html/2410.18042
-  - メモ: Charon を掘ったときに、論文の暗号の taint 解析が、検証される前の古い ML-KEM の版で見つけ直したものとして出てきたです。定数時間を破る、割り算の時間の差の話だと思うですが、確かめていないです。
+  - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
+  - メモ: KyberSlash を掘ったときに、復号の中でもう一度暗号化するので、暗号化の側の割り算も秘密に関わる、という理由として出てきたです。IND-CCA2 のページとつながるはずです。
+- plaintext-checking oracle
+  - 残した日: 2026-12-22
+  - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
+  - メモ: KyberSlash2 でできる攻撃として、Ravi さんの投稿に出てきたです。選んだ暗号文で、平文が何かを確かめる問い合わせの形だと思うですが、確かめていないです。
+- SUPERCOP
+  - 残した日: 2026-12-22
+  - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
+  - メモ: KyberSlash の論文が、直した Valgrind を1000を超える実装に当てた先として出てきたです。Bernstein さんの暗号の速さを測る仕組みだと思うですが、確かめていないです。
+- Valgrind(秘密の値の検査)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
+  - メモ: KyberSlash の論文が、秘密の値に時間の変わる命令を使っていないかを見つけるよう直した道具として出てきたです。pq-crystals の runtests.sh でも valgrind を走らせていたです。
 - Stable MIR
   - 残した日: 2026-12-22
   - 出会った記事: https://arxiv.org/html/2410.18042
@@ -103,10 +115,6 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021
   - メモ: IND-CCA2 を掘ったときに、1998年の論文で識別不能性と比べられていた定義です。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)も一緒に見るです(HPKE を掘った回では見ていないです)。
-- access broker(Initial Access Broker)
-  - 残した日: 2026-12-12
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/
-  - メモ: ransomware-as-a-service を掘ったときに、侵入済みの入口を売る役として出てきたです。管理者のアカウントつきだと値が上がる、と書かれていたです。
 - Ring-LWE
   - 残した日: 2026-12-14
   - 出会った記事: https://arxiv.org/abs/2105.03219

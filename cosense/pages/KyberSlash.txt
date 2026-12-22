@@ -1,0 +1,77 @@
+定義
+ KyberSlash は、Kyber の実装にあった、秘密に依る割り算の時間の差の弱点です。
+  Kyber は、のちに ML-KEM として標準になった鍵カプセル化の仕組みです。
+  公式の参照実装にも、この弱点があったです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+ 割っていたのは、Kyber の素数 q = 3329 で、コードでは /KYBER_Q と書かれていたです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+
+KyberSlash1 と KyberSlash2
+ KyberSlash1 は、復号で使う poly_tomsg の中の割り算です。
+ KyberSlash2 は、暗号化で使う poly_compress と polyvec_compress の中の割り算です。
+  2つの名前は、Bernstein さんが pqc-forum のスレッドで付けたです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+ 暗号化の側の割り算は、暗号文が公開のものだと見なされて、見落とされていたそうです。
+  FO 変換の復号は、中でもう一度暗号化するので、そこで秘密に関わる値を割ることになるです。
+  選んだ暗号文で、平文を確かめる問い合わせのような攻撃ができる、と書かれていたです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+
+なぜ時間に差が出るのか
+ 割り算の命令や、割り算を代わりにする関数は、入力の値によってかかる時間が変わることがあるです。
+  Bernstein さんは、gcc の -Os が、ソフトウェアの割り算の divsi3 を呼び、分子が3329以上かで時間が跳ぶと書いているです。
+  RISC-V の SiFive U74 では、小さな分子のときに、割り算が60サイクルほど多くかかったそうです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+ ソースに割り算があっても、どの命令になるかはコンパイラと CPU 次第です……だから、ソースを読むだけでは見落としやすいのだと思うです。
+  ここは私の考えです。
+
+見つかった経緯
+ 2023年12月30日に、Prasanna Ravi さんが pqc-forum で、暗号化の側の割り算を知らせたです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+ poly_tomsg の修正のコミットは、Cryspen の Goutam Tamvada さん、Karthikeyan Bhargavan さん、Franziskus Kiefer さんが指摘した、と書いているです。
+  出典: [pq-crystals/kyber dda29cc https://github.com/pq-crystals/kyber/commit/dda29cc63af721981ee2c831cf00822e69be3220]
+ poly_compress と polyvec_compress の修正のコミットは、Prasanna Ravi さんと Matthias Kannwischer さんに礼を書いているです。
+  出典: [pq-crystals/kyber 272125f https://github.com/pq-crystals/kyber/commit/272125f6acc8e8b6850fd68ceb901a660ff48196]
+ 修正のコミットの日付は、コミットの頁から取れず、わからないです。
+
+鍵は取れたのか
+ Bernstein さんは、Raspberry Pi 2 の上で、復号の時間から Kyber-512 の鍵をまるごと取り出す実演を見せたです。
+  3回のうち2回成功した、と書いているです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+ 論文は、Raspberry Pi 2 と Arm Cortex-M4 で攻撃を見せたです。
+  鍵を取るのに、KyberSlash2 は数分、KyberSlash1 は数時間かかったそうです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+
+直し方
+ 参照実装は、割り算を、決まった定数を掛けて右にずらす計算に置き換えたです。
+  poly_tomsg では、1665 を足し、80635 を掛けて、28ビット右にずらしているです。
+  出典: [pq-crystals/kyber dda29cc https://github.com/pq-crystals/kyber/commit/dda29cc63af721981ee2c831cf00822e69be3220]
+ 80635、40318、645084、1290167 は、2のべき乗を KYBER_Q で割って丸めた値だ、と Bas Westerbaan さんが説明しているです。
+  出典: [pqc-forum のスレッド https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+ 元の割り算の行は、消されずにコメントとして残されているです。
+  出典: [pq-crystals/kyber 272125f https://github.com/pq-crystals/kyber/commit/272125f6acc8e8b6850fd68ceb901a660ff48196]
+
+論文
+ 論文は「KyberSlash: Exploiting secret-dependent division timings in Kyber implementations」です。
+  著者は Bernstein さん、Bhargavan さん、Ravi さん、Tamvada さんたち10人です。
+  IACR TCHES の2025年の2号、209〜234頁に載ったです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+ 論文は、秘密の値に時間の変わる命令を使っていないかを見つけるよう、Valgrind を直したそうです。
+  それを SUPERCOP の1000を超える実装に当て、命令が無いことを保証する形式手法の道も示しているです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+ ePrint と TCHES の頁、kyberslash.cr.yp.to は、取得できず、本文は読めていないです。
+
+検証とのつながり
+ Charon の論文は、Charon の上の暗号の taint 解析で、検証される前の古い ML-KEM の版の KyberSlash を見つけ直した、と書いているです。
+  出典: [Charon の論文 https://arxiv.org/html/2410.18042]
+ KyberSlash1 を指摘した Cryspen の人たちは、Charon や hax の流れに近い人たちだと思うですが、確かめていないです。
+  ここは私の推測です。
+
+似た概念との違い
+ 正しさの証明は、答えが合うことを示すだけで、かかる時間までは示さないです……KyberSlash は、その隙間に落ちた例だと思うです。
+  ここは私の考えです。
+
+出会った記事
+ [Charon の論文 https://arxiv.org/html/2410.18042]
+
+関連
+ [ML-KEM] [Charon] [IND-CCA2]
