@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- FrodoKEM
-  - 残した日: 2026-12-22
-  - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
-  - メモ: Microsoft が共同で設計し、ISO で標準になった格子の方式です。ML-KEM(Module-LWE)との違い、構造の無い LWE かどうかを確かめるです。
 - SymCrypt
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/

@@ -1,0 +1,60 @@
+定義
+ FrodoKEM は、ポスト量子暗号の鍵カプセル化方式(KEM)の一族です。
+  構造の無い、ふつうの LWE(learning with errors)の問題に安全性を置いているです。
+  出典: [About FrodoKEM https://frodokem.org/]
+ > designed to be conservative yet practical post-quantum constructions
+  出典: [About FrodoKEM https://frodokem.org/]
+ IETF の Internet-Draft は、IND-CCA2 安全な KEM だと書いているです。
+  出典: [draft-longa-cfrg-frodokem https://datatracker.ietf.org/doc/draft-longa-cfrg-frodokem/]
+
+パラメータ
+ FrodoKEM-640、976、1344 の3つがあり、それぞれ NIST のレベル1、3、5 を狙っているです。
+  レベル1は AES-128、レベル3は AES-192、レベル5は AES-256 と同じか、それより上の強さだと書かれているです。
+  出典: [About FrodoKEM https://frodokem.org/]
+ 公開の行列を作るのに、AES-128 を使う版と SHAKE128 を使う版があるです。
+  出典: [About FrodoKEM https://frodokem.org/]
+ 鍵を使い捨てにする eFrodoKEM という版もあるです。
+  およそ2^8回使ったら、新しい鍵の組に替える前提です。
+  出典: [About FrodoKEM https://frodokem.org/]
+ 公開鍵の大きさは、640 で 9,616 バイト、976 で 15,632 バイト、1344 で 21,520 バイトです。
+  暗号文は、640 で 9,752 バイト、976 で 15,792 バイト、1344 で 21,696 バイトです。
+  出典: [draft-longa-cfrg-frodokem https://datatracker.ietf.org/doc/draft-longa-cfrg-frodokem/]
+
+標準になるまで
+ NIST の PQC の公募には、2017年11月30日に出されたです。
+  2020年7月22日に第3ラウンドの alternate candidate に選ばれたです。
+  2022年7月5日に、NIST の標準には選ばれず、第4ラウンドにも進まなかったです。
+  出典: [About FrodoKEM https://frodokem.org/]
+ ISO では、ISO/IEC 18033-2:2006/Amd 2:2026 の一部として標準になったと書かれているです。
+  作業は2022年10月に始まったです。
+  出典: [About FrodoKEM https://frodokem.org/]
+ 同じ Amendment 2 には、ML-KEM と Classic McEliece も入る予定だと、2025年5月27日の Microsoft のブログに書かれていたです。
+  出典: [FrodoKEM: a conservative quantum-safe cryptographic algorithm https://microsoft.com/en-us/research/blog/frodokem-a-conservative-quantum-safe-cryptographic-algorithm]
+ ISO の目録の頁は 403 で、自分では確かめられていないです。
+ IETF では、CFRG に Internet-Draft が出ていて、2026年12月5日の -04 が最新です。
+  IETF が認めたものではなく、個人の draft で、狙う位置は Informational です。
+  著者は Microsoft、NXP、BSI、Waterloo 大学の4人です。
+  出典: [draft-longa-cfrg-frodokem https://datatracker.ietf.org/doc/draft-longa-cfrg-frodokem/]
+ ドイツの BSI はレベル3と5で勧めていて、EU の ENISA も勧めていると書かれているです。
+  出典: [About FrodoKEM https://frodokem.org/]
+
+似た概念との違い
+ ML-KEM は、Module-LWE という、代数の構造を持たせた LWE を使うです。
+ FrodoKEM は、その構造をわざと持たないです……そこが「conservative」と呼ばれる理由です。
+  構造を減らすと、まだ知られていない弱点を避けられるかもしれない、という考え方です。
+  構造つきの格子の推奨パラメータに、いま知られた弱点は無いとも、ブログは書いているです。
+  出典: [FrodoKEM: a conservative quantum-safe cryptographic algorithm https://microsoft.com/en-us/research/blog/frodokem-a-conservative-quantum-safe-cryptographic-algorithm]
+ その代わりに、鍵が大きく、遅いです。
+  FrodoKEM-640-AES と ML-KEM-512 では、速さも鍵の大きさも、10倍より大きな差があると書かれているです。
+  出典: [FrodoKEM: a conservative quantum-safe cryptographic algorithm https://microsoft.com/en-us/research/blog/frodokem-a-conservative-quantum-safe-cryptographic-algorithm]
+ Classic McEliece と比べると、公開鍵はずっと小さく、鍵を作るのも軽いそうです。
+  出典: [FrodoKEM: a conservative quantum-safe cryptographic algorithm https://microsoft.com/en-us/research/blog/frodokem-a-conservative-quantum-safe-cryptographic-algorithm]
+ Microsoft は、FrodoKEM を ML-KEM の置き換えではなく、補うものとして置いている、と読めたです。
+ 構造の無い LWE が、Ring-LWE や Module-LWE と比べて、どの問題からどう帰着されるのかは、まだ読めていないです。
+
+出会った記事
+ [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+  2026年12月22日に読んだ、Microsoft の PQC への移行を前倒しする記事で出てきたです。
+
+関連
+ [ML-KEM] [Module-LWE] [IND-CCA2] [暗号アジリティ]
