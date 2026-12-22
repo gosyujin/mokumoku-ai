@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:37:17.090Z",
+  "updatedAt": "2026-12-22T05:07:16.558Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正／「macOS」や「watchOS」、「Safari」などにも一斉セキュリティアップデート",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166739.html",
+      "published": "2026-12-22T02:25:55.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T05:07:16.558Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "居酒屋にて…店員「スマホ注文お願いします」私「店名のFree Wi-Fiありますね、パスどこかに貼ってます？」店員「それは店員用のFree Wi-Fiです」",
       "url": "https://togetter.com/li/2787484",
       "published": "2026-12-22T02:01:14.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-22T04:37:17.090Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +83,7 @@
       "published": "2026-12-22T03:01:03.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-22T04:37:17.090Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -581,16 +591,6 @@
       "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
       "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
       "published": "2026-12-21T11:53:28.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのAIエージェントたち、仕事を後回しに「結婚式」を開催 「娘」まで誕生",
-      "url": "https://japan.cnet.com/article/35256708/",
-      "published": "2026-12-21T07:05:30.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
