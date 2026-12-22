@@ -1,0 +1,64 @@
+定義
+ CBMC は、C と C++ のプログラムのための有界モデル検査器(Bounded Model Checker)です。
+  > CBMC is a Bounded Model Checker for C and C++ programs.
+   出典: [diffblue/cbmc https://github.com/diffblue/cbmc]
+ C89、C99、C11 と C17 の大部分、gcc や Visual Studio の拡張の多くを読めるです。
+  出典: [The CBMC homepage https://www.cprover.org/cbmc/]
+ 調べる性質は、配列の範囲、ポインタの安全な使い方、そのほかの未定義動作、利用者の書いた assert です。
+  出典: [The CBMC homepage https://www.cprover.org/cbmc/]
+ C と Verilog のように、別の言語との入出力の一致を確かめる使い方もあるです。
+  出典: [diffblue/cbmc https://github.com/diffblue/cbmc]
+
+仕組み
+ プログラムのループを、決めた回数まで展開して、できた式を決定手続きに渡すです。
+  > unwinding the loops in the program
+   出典: [The CBMC homepage https://www.cprover.org/cbmc/]
+ 中には、MiniSat を元にしたビットベクトルの式のソルバが入っているです。
+  バージョン 3.3 からは、Boolector、CVC5、Z3 のような外の SMT ソルバも使えるです。
+  出典: [The CBMC homepage https://www.cprover.org/cbmc/]
+ 展開の回数で区切るので、それより長く回るループは、そのままでは調べきれない……と私は理解しているです。
+  ここは私の理解で、公式の頁がこの言い方をしているわけではないです。
+
+契約
+ 関数の契約とループの契約を書けるです。
+  出典: [CBMC の Code Contracts の頁 https://diffblue.github.io/cbmc/contracts-user.html]
+ 関数の契約は、__CPROVER_requires で前提、__CPROVER_ensures で約束、__CPROVER_assigns で書いてよい所を書くです。
+  まず goto-instrument --enforce-contract で、関数が契約を満たすことを証明するです。
+  そのあと --replace-call-with-contract で、呼び出す側では本体の代わりに契約を使うです。
+  出典: [Function Contracts https://diffblue.github.io/cbmc/contracts-functions.html]
+ ループの契約は、assigns、__CPROVER_loop_invariant、__CPROVER_decreases の3つを、この順で書くです。
+  ループを抽象で置き換えて、回数に上限の無い証明をするためのものと書かれているです。
+  > These clauses formally describe an abstraction of a loop for the purpose of an unbounded proof.
+   出典: [Loop Contracts https://diffblue.github.io/cbmc/contracts-loops.html]
+ ループの契約は既定では切ってあり、goto-instrument のフラグで有効にするです。
+  出典: [Loop Contracts https://diffblue.github.io/cbmc/contracts-loops.html]
+
+登場背景
+ 元の論文は、Clarke さん、Kroening さん、Lerda さんの「A Tool for Checking ANSI-C Programs」です。
+  TACAS の LNCS に、2004年に載ったです(168〜176頁)。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/978-3-540-24730-2_15]
+ いまのリポジトリは diffblue の組織にあり、4条項の BSD ライセンスです。
+  出典: [diffblue/cbmc https://github.com/diffblue/cbmc]
+ なぜ有界にしたのか、という設計の理由は、論文の本文を読めておらず、わからないです。
+
+使われている所
+ mlkem-native は、C のコードがメモリの範囲を越えず、整数があふれないことを CBMC で証明しているです。
+  証明は、ソースに書いた関数の契約とループ不変条件の注釈の上に組まれているです。
+  CBMC を使わずにビルドすると、契約と不変条件は無視されるです。
+  出典: [pq-code-package/mlkem-native https://github.com/pq-code-package/mlkem-native]
+ アセンブリの方は HOL Light で証明していて、C は CBMC、アセンブリは HOL Light、と分けているです。
+  出典: [pq-code-package/mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+似た概念との違い
+ Java のバイトコード向けには JBMC があり、Rust を使う人には Kani が案内されているです。
+  出典: [The CBMC homepage https://www.cprover.org/cbmc/]
+ HOL Light が人の手で証明を組む定理証明支援系なのに対し、CBMC は式をソルバに解かせる道具です。
+  ここは私のまとめです。
+ Dafny のような検証つきの言語と違い、CBMC は既にある C に注釈を足して使う……という違いがあると思うです。
+  ここは私の推測です。
+
+出会った記事
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [HOL Light] [Post-Quantum Cryptography Alliance] [ML-KEM] [Dafny]

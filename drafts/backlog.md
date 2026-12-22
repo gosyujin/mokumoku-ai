@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CBMC
+- 有界モデル検査(Bounded Model Checking)
   - 残した日: 2026-12-22
-  - 出会った記事: https://github.com/pq-code-package/mlkem-native
-  - メモ: PQCA を掘ったときに、mlkem-native の C のメモリ安全と整数のあふれが無いことを証明した道具として出てきたです。関数の契約とループ不変条件を使うそうです。
+  - 出会った記事: https://www.cprover.org/cbmc/
+  - メモ: CBMC を掘ったときに、CBMC の土台の考え方として出てきたです。Biere さんたちの1999年の論文が元だと思うですが、確かめていないです。CBMC の元の論文(Clarke・Kroening・Lerda、TACAS 2004、DOI 10.1007/978-3-540-24730-2_15)の本文は読めていないです。
 - CBOM(Cryptography Bill of Materials)
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/IBM/CBOM
