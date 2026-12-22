@@ -1,0 +1,79 @@
+定義
+ Charon は、Rust のプログラムを解析する道具のための、土台になる枠組みです。
+  README の最初の文は、次のとおりです。
+  > Charon (pronounced "Ka-ron") is a powerful MIR extractor that fills in the gaps left in the representations of the compiler.
+   出典: [AeneasVerif/charon https://github.com/AeneasVerif/charon]
+ crate の中で charon cargo を走らせると、crate_name.llbc という1つのファイルができるです。
+  中には、crate の MIR、依存先、型とトレイトの定義、トレイトの実装などの意味の情報が入るです。
+  出典: [AeneasVerif/charon https://github.com/AeneasVerif/charon]
+ 見るのは意味の解析で、多くの lint のような構文の解析は狙っていないです。
+  スコープや、while と loop の区別のような構文の細かい所は残さない、とマニュアルに書かれているです。
+  出典: [The Charon Manual https://aeneasverif.github.io/charon/manual/]
+ 出力は、Rust の charon-lib か、OCaml の charon-ml で読み込むです。
+  README の例は、serde_json で CrateData として読む形だったです。
+   JSON だと思うですが、README に JSON とは書かれていないです……ここは推測です。
+  出典: [AeneasVerif/charon https://github.com/AeneasVerif/charon]
+
+登場背景
+ Rust の解析の道具は、それぞれが rustc と Cargo につなぐ仕組みを作り直してきた、というのが論文の出発点です。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/abs/2410.18042]
+ rustc の中間表現は、解析ではなくコンパイルの速さに合わせて作られているです。
+  情報は大域の表や、遅れて計算される問い合わせに散らばっているそうです。
+  トレイトの解決では、実装があることは分かっても、どう導いたかは返ってこない、という例が挙がっているです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ トレイトの実装を取り出すだけで、rustc に面した側のコードが600行を超えた、と書かれているです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ 元々は、Aeneas のために作られたものです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+
+仕組み
+ Charon は、MIR から ULLBC と LLBC の2つの表現を作るです。
+  ULLBC(Unstructured Low-Level Borrow Calculus)は、制御フローグラフの形です。
+  LLBC(Low-Level Borrow Calculus)は、ULLBC からループと条件分岐を組み直した、構文木の形です。
+   組み直しは、Emscripten の Relooper に似たやり方だと書かれているです。
+  どちらも、MIR の明示的な move、copy、借用をそのまま残すです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ トレイトのメソッドの呼び出しには、どの実装が選ばれたかの印が付くです。
+  印は、トップレベルの impl、手元の where 節、関連型から導かれた節、の3つのどれかです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+
+使われている所
+ 論文の例は、Aeneas、Eurydice、暗号のコードの taint 解析、Rudra の作り直しの4つです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/abs/2410.18042]
+ Eurydice は、LLBC を受け取る5,000行ほどの OCaml で書かれているそうです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ taint 解析は、LLBC の上で、定数時間を破る所を探すものです。
+  RustCrypto、HACL* の Rust 版、libcrux の ML-KEM の、合わせて8万8千行ほどに当てて、違反は見つからなかったそうです。
+  検証される前の古い ML-KEM の版では、KyberSlash を見つけ直した、と書かれているです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ Rudra の作り直しは、ULLBC の上で1日ほどでできた、と書かれているです。
+  元の論文の6つの crate で、前に見つかった脆弱性を見つけ直したそうです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ Kani は、制御フローの組み直しを使うために、ULLBC を出す口を足したそうです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+
+今の様子
+ README は、Charon をベータのソフトウェアだとしているです。
+  翻訳の正しさはよく試されている一方、文書が足りず、API を壊す変更も予定されているそうです。
+  出典: [AeneasVerif/charon https://github.com/AeneasVerif/charon]
+ マニュアルは、async 以外のすべての Rust の機能に対応している、と書いているです。
+  専任の開発者は1人だそうです。
+  出典: [The Charon Manual https://aeneasverif.github.io/charon/manual/]
+ 置き場は AeneasVerif の組織で、ライセンスは Apache-2.0 です。
+  出典: [AeneasVerif/charon https://github.com/AeneasVerif/charon]
+
+似た概念との違い
+ 論文がいちばん近いとしているのは、Stable MIR です。
+  Stable MIR は rustc の内部を薄く包むもので、構文木への組み直し、定数の簡約、トレイトの解決はしない、と比べられているです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ hax とは、トレイトの解決と定数の簡約の部品を分け合っているそうです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/html/2410.18042]
+ Aeneas と Eurydice は、どちらも Charon の後ろに付く側です……Charon は、その前段の共通の入口です。
+  ここは私のまとめです。
+
+出会った記事
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+ [AeneasVerif/aeneas https://github.com/AeneasVerif/aeneas]
+
+関連
+ [Aeneas] [Eurydice] [SymCrypt] [ML-KEM] [Lean]

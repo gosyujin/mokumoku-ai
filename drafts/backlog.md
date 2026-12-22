@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Charon
-  - 残した日: 2026-12-22
-  - 出会った記事: https://github.com/AeneasVerif/aeneas
-  - メモ: Aeneas を掘ったときに、Rust の MIR を LLBC という中間の表現にする前段の道具として出てきたです。Eurydice も Charon を使うことは、Eurydice を掘ったときに確かめたです。論文は arXiv 2410.18042(Charon: An Analysis Framework for Rust、v3 は2025年5月30日)で、Aeneas、Eurydice、暗号のコードの taint checker、Rudra の作り直しが例に挙がっているです。
 - HOL Light
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/pq-code-package/mlkem-native
@@ -24,6 +20,26 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/IBM/CBOM
   - メモ: 暗号インベントリを掘ったときに、一覧を機械で読める形にしたものとして出てきたです。CycloneDX 1.6 の cryptoProperties の4つの型(algorithm、certificate、related-crypto-material、protocol)を、仕様の HTML の頁で確かめるです。CycloneDX の CBOM の手引きの PDF は、文字が取り出せなかったです。
+- KyberSlash
+  - 残した日: 2026-12-22
+  - 出会った記事: https://arxiv.org/html/2410.18042
+  - メモ: Charon を掘ったときに、論文の暗号の taint 解析が、検証される前の古い ML-KEM の版で見つけ直したものとして出てきたです。定数時間を破る、割り算の時間の差の話だと思うですが、確かめていないです。
+- Stable MIR
+  - 残した日: 2026-12-22
+  - 出会った記事: https://arxiv.org/html/2410.18042
+  - メモ: Charon の論文が、いちばん近い企てとして挙げていたです。rustc の内部を薄く包む、rustc driver を書くための道具だそうです。今の名前(rustc_public かもしれない)も確かめるです。
+- Rudra
+  - 残した日: 2026-12-22
+  - 出会った記事: https://arxiv.org/html/2410.18042
+  - メモ: Charon の論文で、ULLBC の上に1日ほどで作り直された、Rust の unsafe のバグを探す解析として出てきたです。元の論文(SOSP 2021 と思うですが未確認です)を当たるです。
+- hax
+  - 残した日: 2026-12-22
+  - 出会った記事: https://arxiv.org/html/2410.18042
+  - メモ: Charon の論文で、トレイトの解決と定数の簡約の部品を Charon と分け合っている道具として出てきたです。何をする道具かは、まだ見ていないです。
+- Kani
+  - 残した日: 2026-12-22
+  - 出会った記事: https://arxiv.org/html/2410.18042
+  - メモ: Charon の論文で、制御フローの組み直しを使うために ULLBC を出す口を足した、と書かれていた Rust の検証の道具です。
 
 - Bedrock2
   - 残した日: 2026-12-21
