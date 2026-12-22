@@ -148,18 +148,21 @@
         "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
         "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
         "https://tech.mntsq.co.jp/entry/2026/12/22/090347",
+        "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
         "https://tech.speee.jp/entry/ai-delegate-human-own",
-        "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-        "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
         "https://www.nikkei.com/article/DGXZQOUA222XP0S6A221C2000000/",
+        "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+        "https://pc98.info/pc100-the-windows-machine/",
+        "https://aws.amazon.com/jp/blogs/news/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+        "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
         "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
         "https://qiita.com/shosy/items/dd68340ea6cc9a30afc6",
-        "https://product.st.inc/entry/2026/12/22/100811",
-        "https://aws.amazon.com/jp/blogs/news/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
         "https://tech.kickflow.co.jp/entry/kata-for-ai-driven-terraform",
+        "https://product.st.inc/entry/2026/12/22/100811",
         "https://zenn.dev/moshjp/articles/95942e48e245bf",
         "https://togetter.com/li/2787484",
         "https://www.gamespark.jp/article/2026/12/21/176364.html",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html",
         "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
         "https://news.web.nhk/newsweb/na/nd-20261222de95509",
         "https://forest.watch.impress.co.jp/docs/news/2166715.html",
@@ -629,10 +632,7 @@
         "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
         "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
         "https://www.techno-edge.net/article/2026/12/16/6039.html",
-        "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
-        "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
-        "https://gigazine.net/news/20261216-hotd0g-ios/",
-        "https://automaton-media.com/articles/newsjp/20261216-485361/"
+        "https://gigazine.net/news/20261216-jensen-huang-more-affairs/"
       ]
     }
   }

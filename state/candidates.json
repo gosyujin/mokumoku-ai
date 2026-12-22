@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:07:21.249Z",
+  "updatedAt": "2026-12-22T11:37:18.590Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "published": "2026-12-22T09:16:47.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T11:37:18.590Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PC-100とは何だったのか — Windowsを載せるために作られ、そのWindowsに間に合わなかった機械",
+      "url": "https://pc98.info/pc100-the-windows-machine/",
+      "published": "2026-09-06T08:06:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T11:37:18.590Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【速報】マイナポータルに不正アクセス、外部通信遮断も影響範囲は調査中",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html",
+      "published": "2026-12-22T08:16:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T11:37:18.590Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -559,36 +589,6 @@
       "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍",
       "url": "https://forest.watch.impress.co.jp/docs/news/2166715.html",
       "published": "2026-12-22T00:09:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google、AI検索で元のサイトを訪れる人は「はるかに少ない」とした記事を削除 編集上の不手際を謝罪",
-      "url": "https://japan.cnet.com/article/35256751/",
-      "published": "2026-12-21T22:11:59.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情報漏洩の楽天証券、自賛の裏の致命的欠陥 識者「いつ取られても」：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDP2F85VDPULFA02BM.html",
-      "published": "2026-12-21T22:45:08.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 | Game*Spark - 国内・海外ゲーム情報サイト",
-      "url": "https://www.gamespark.jp/article/2026/12/21/176363.html",
-      "published": "2026-12-21T15:38:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T01:07:20.359Z",
       "offered": true

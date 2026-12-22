@@ -119,6 +119,7 @@ GSI
 HACL*
 HAFNIUM
 High Value Asset
+HOL Light
 host filtering(ASP.NET Core)
 HOTL
 HPKE
