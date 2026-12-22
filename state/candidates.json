@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:37:20.573Z",
+  "updatedAt": "2026-12-22T13:07:21.954Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,6 +35,24 @@
       "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
       "published": "2026-12-20T15:29:42.000Z",
       "foundAt": "2026-12-20T22:07:22.240Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+      "published": "2026-12-22T12:55:54.000Z",
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112",
+      "published": "2026-12-22T12:51:12.000Z",
+      "foundAt": "2026-12-22T13:07:21.954Z",
       "offered": true
     },
     {
@@ -76,12 +94,82 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIが勝手に「集団結婚式」開催、「娘」も開発 自己保存図る動き？：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDQ13K9VDQUHBI00CM.html",
+      "published": "2026-12-22T09:31:03.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なんか寒いな…と思いながら暮らしていたら部屋の中に15cm大の蛾が出現、おかしいと思い数年ぶりにカーテンを開けたら窓ガラスが割られていて空き巣が入っていたことが発覚",
+      "url": "https://togetter.com/li/2787690",
+      "published": "2026-12-22T09:11:08.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ゲーム音楽の名手・古代祐三氏、最新AIで「約18年前の自分の曲」復刻に挑む。本人ですら“再現ほぼ不可能”だった曲が、蘇る - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261222-486463/",
+      "published": "2026-12-22T07:17:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2167074.html",
+      "published": "2026-12-22T10:55:19.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
+      "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+      "published": "2026-12-22T03:15:51.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正／「Daybreak Red」の一部顧客に限定提供",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166724.html",
+      "published": "2026-12-22T08:27:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
+      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
+      "published": "2026-12-22T03:00:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T13:07:21.954Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
       "published": "2026-12-22T11:58:48.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-22T12:37:20.573Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +179,7 @@
       "published": "2026-12-22T03:39:17.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T12:37:20.573Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -101,7 +189,7 @@
       "published": "2026-12-22T03:23:23.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-22T12:37:20.573Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -501,96 +589,6 @@
       "published": "2026-12-21T23:53:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T03:07:37.595Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」",
-      "url": "https://www.dtmstation.com/archives/82785.html",
-      "published": "2026-12-21T07:36:57.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI に任せる領域・人間が握る領域を見極めて開発生産性を上げていく - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/ai-delegate-human-own",
-      "published": "2026-12-22T02:33:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN21BFL0R21C26A2000000/",
-      "published": "2026-12-21T23:09:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-      "published": "2026-12-22T01:42:49.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIに探索法を探索させる ― ミュータブルな探索レイヤーで実環境に適応する数理最適化 - NearMe Tech Blog",
-      "url": "https://tech.nearme.jp/blog/2026-12-16-mutable-optimization-with-ai-agents/",
-      "published": "2026-12-22T01:39:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T02:37:27.218Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整 共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
-      "published": "2026-12-22T01:21:25.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-22T02:07:23.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-      "published": "2026-12-21T10:38:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T02:07:23.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "published": "2026-12-21T23:41:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T02:07:23.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier",
-      "published": "2026-12-21T23:20:49.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
     }
   ]
