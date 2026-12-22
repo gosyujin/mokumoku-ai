@@ -52,9 +52,9 @@ export async function listPages(): Promise<{ title: string; updated: number }[]>
   return out;
 }
 
-/** ページを読む(公開 API)。無ければ null */
+/** ページを読む(公開 API)。無ければ null。v2 を使う(v2 の付かない URL は、2026-12-18 ごろから実在するページにも 404 を返す) */
 export async function readPage(title: string): Promise<Page | null> {
-  const { status, data } = await getJson(`${COSENSE_ORIGIN}/api/pages/${COSENSE_PROJECT}/${encodeTitle(title)}`);
+  const { status, data } = await getJson(`${COSENSE_ORIGIN}/api/pages/v2/${COSENSE_PROJECT}/${encodeTitle(title)}`);
   if (status === 404 || data === null) return null;
   const d = data as { id?: unknown; title?: unknown; updated?: unknown; persistent?: unknown; lines?: unknown };
   if (d.persistent === false || typeof d.id !== "string" || typeof d.title !== "string" || !Array.isArray(d.lines)) return null;
