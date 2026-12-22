@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:07:22.090Z",
+  "updatedAt": "2026-12-22T10:30:27.784Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した - Qiita",
+      "url": "https://qiita.com/shosy/items/dd68340ea6cc9a30afc6",
+      "published": "2026-12-21T16:58:40.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-22T10:30:27.784Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -580,16 +590,6 @@
       "url": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
       "published": "2026-12-21T13:01:15.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NetworkXとGNNで学ぶグラフデータ分析入門〜複雑な関係性を解き明かすPythonの力〜",
-      "url": "https://speakerdeck.com/mhrtech/pyconjp2025-networkx",
-      "published": "2025-09-30T14:10:41.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-22T01:07:20.359Z",
       "offered": true
     }
