@@ -1,0 +1,78 @@
+定義
+ Eurydice は、Rust のプログラムを C に変換するコンパイラです。
+  > Eurydice is a compiler from Rust to C.
+   出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+ README は、Rust の「まともな一部」を C にする、と書いているです。
+  出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+ 置き場は、Aeneas と同じ AeneasVerif の組織です。
+  ライセンスは Apache-2.0 と MIT の2つです。
+  出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+
+保証
+ README の保証は、形式的なものではない、と断られているです。
+  Rust のプログラムが panic せずに終わるなら、変換した C も同じ結果を、未定義動作なしに計算する、という中身です。
+  panic するときの C の振る舞いは、何も保証しないそうです。
+  出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+ 整数のあふれで panic する所は、C では再現しないです。
+  入力の Rust が検証済みだと仮定しているからだ、と説明されているです。
+  出典: [Eurydice: a Rust to C compiler (yes) https://jonathan.protzenko.fr/2025/10/28/eurydice.html]
+
+仕組み
+ Rust のプログラムは、Charon を通して受け取るです。
+  Charon は、Aeneas と同じ、rustc のプラグインと前段の道具です。
+  出典: [Rust verification and backwards compatibility https://jonathan.protzenko.fr/2024/01/05/eurydice.html]
+ rustc の中に直接つながず、MIR の高さで受け取るです。
+  Rust の意味に忠実になり、変換する構文も少なくて済む、と書かれているです。
+  出典: [Eurydice: a Rust to C compiler (yes) https://jonathan.protzenko.fr/2025/10/28/eurydice.html]
+ 受け取ったものを、型に沿って KaRaMeL の内部の構文木に移すです。
+  そこから30ほどの小さな変換(nano-passes)を重ねて、C にするです。
+  変換の半分ほどは KaRaMeL のものを使い回し、残りは Eurydice のために書いたそうです。
+  出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+ C に無い形は、型ごとに置き換えるです。
+  enum はタグつきの union に、配列は値として扱えるよう構造体に包み、イテレータは for ループにするです。
+  ジェネリクスは、型と const の引数ごとに単相化するです。
+  出典: [Eurydice: a Rust to C compiler (yes) https://jonathan.protzenko.fr/2025/10/28/eurydice.html]
+ Charon の論文(arXiv 2410.18042)は、Charon の上に作った例の1つとして Eurydice を挙げているです。
+  出典: [Charon: An Analysis Framework for Rust https://arxiv.org/abs/2410.18042]
+
+登場背景
+ Rust への移行は少しずつしか進まず、Rust のツールチェーンを使えない所が残る、というのが出発点です。
+  古い Unix、独自の C のツールチェーンしかない組み込み、まだ移れない組織が例に挙がっているです。
+  検証した新しい Rust のコードを、そういう所にも C で届けるため、と書かれているです。
+  出典: [Rust verification and backwards compatibility https://jonathan.protzenko.fr/2024/01/05/eurydice.html]
+ Protzenko さんの2024年1月5日のブログでは、Kyber の実装を丸ごと Rust から C にできた、と書かれているです。
+  性能の差は測れるほど無かったそうです。
+  出典: [Rust verification and backwards compatibility https://jonathan.protzenko.fr/2024/01/05/eurydice.html]
+ KaRaMeL が Low* を C にするのと、向きが逆です。
+  同じブログは、HACL* から Rust を作る hacl-rs を、反対向きの試みとして並べているです。
+  出典: [Rust verification and backwards compatibility https://jonathan.protzenko.fr/2024/01/05/eurydice.html]
+
+使われている所
+ README の代表の例は Kyber で、出力した C は Mozilla の NSS 向けにビルドされているです。
+  この例は「late 2023」の時点の様子だ、と断られているです。
+  出典: [AeneasVerif/eurydice https://github.com/AeneasVerif/eurydice]
+ 2025年6月10日の Microsoft Research のブログは、Eurydice を Microsoft Azure Research が作った Rust から C へのコンパイラとしているです。
+  SymCrypt では、検証した Rust から作った C を、元の Rust と並べてリポジトリに置く予定だと書かれているです。
+  Rust のコンパイラなしで、ソースからビルドする人のためです。
+  出典: [Rewriting SymCrypt in Rust to modernize Microsoft's cryptographic library https://www.microsoft.com/research/blog/rewriting-symcrypt-in-rust-to-modernize-microsofts-cryptographic-library/]
+ 2025年10月28日のブログでは、SymCrypt と Google の BoringSSL に出力を組み込む仕事が進んでいる、と書かれているです。
+  2026年のうちに、Rust の標準ライブラリ全体を変換できるようにするのが目標だそうです。
+  出典: [Eurydice: a Rust to C compiler (yes) https://jonathan.protzenko.fr/2025/10/28/eurydice.html]
+
+できないこと
+ 2025年10月の時点で、dyn のトレイトはまだ扱えず、vtable で扱うのが次の仕事だそうです。
+  Rust と C の間で、データの並び方が同じになる保証は無いです。
+  利用者が定義した DST では strict aliasing を破るので、-fno-strict-aliasing を勧めているです。
+  cfg で切り替えた後のコードしか見えないので、複数の環境向けのコードには工夫が要るです。
+  出典: [Eurydice: a Rust to C compiler (yes) https://jonathan.protzenko.fr/2025/10/28/eurydice.html]
+
+似た概念との違い
+ Aeneas は Rust を証明のためのモデルに移し、Eurydice は同じ Rust を C に移すです……前段の Charon は共通です。
+  ここは私のまとめで、2つを並べて比べた出典は、まだ見つけていないです。
+ ほかの Rust から C への道具とどう違うのかは、まだ分からないです。
+
+出会った記事
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [Aeneas] [KaRaMeL] [SymCrypt] [HACL*] [ML-KEM]
