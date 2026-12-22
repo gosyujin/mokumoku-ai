@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:07:17.433Z",
+  "updatedAt": "2026-12-22T07:37:15.085Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+      "published": "2026-12-22T06:45:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T07:37:15.085Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "published": "2026-12-22T04:40:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T07:37:15.085Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+      "published": "2026-12-21T23:33:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T07:37:15.085Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +592,6 @@
       "published": "2026-12-21T08:39:37.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-21T23:07:44.660Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘、複数のベンチマークの欠陥例はこんな感じ",
-      "url": "https://gigazine.net/news/20261221-ai-benchmark-lies/",
-      "published": "2026-12-21T10:08:29.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-21T23:07:44.660Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166361.html",
-      "published": "2026-12-21T14:13:06.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog",
-      "url": "https://developers.cyberagent.co.jp/blog/archives/68521/",
-      "published": "2026-12-21T12:08:08.000Z",
-      "bookmarks": 48,
-      "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
     }
   ]
