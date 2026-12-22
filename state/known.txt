@@ -100,6 +100,7 @@ FIPS 199
 FOFA
 forward secrecy
 Foundational Proof-Carrying Code
+FrodoKEM
 Full Disclosure(メーリングリスト)
 GAC
 GapSVP

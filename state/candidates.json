@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:07:22.481Z",
+  "updatedAt": "2026-12-22T00:37:21.247Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,46 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "published": "2026-12-21T22:26:26.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-22T00:37:21.247Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN21BJO0R21C26A2000000/",
+      "published": "2026-12-21T21:38:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T00:37:21.247Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "三菱UFJ銀行、スマホの不正プログラム感染へ注意喚起 口座から不正送金の恐れ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/21/news081.html",
+      "published": "2026-12-21T15:28:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T00:37:21.247Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1Passwordの不正アクセスは「偽の採用面接」による悪意あるコード注入が原因だったことが判明、対策として社内でのLinuxデバイス使用を全面禁止",
+      "url": "https://gigazine.net/news/20261221-1password-incident/",
+      "published": "2026-12-21T07:56:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T00:37:21.247Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-21T03:55:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-21T08:37:43.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166414.html",
-      "published": "2026-12-21T04:31:03.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-21T08:07:20.559Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
-      "url": "https://gigazine.net/news/20261221-openai-unexpected-goal-drift/",
-      "published": "2026-12-21T06:47:14.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-21T08:07:20.559Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【エンタメGO】 キューブリックのムチャぶりに翻弄された作家たち。初4Kブルーレイ化『A.I.』の知られざる脚本開発史",
-      "url": "https://av.watch.impress.co.jp/docs/series/entamego/2164723.html",
-      "published": "2026-12-21T03:05:12.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-21T08:07:20.559Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
-      "published": "2026-12-21T03:19:33.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
     }
   ]
