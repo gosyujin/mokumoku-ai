@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HOL Light
-  - 残した日: 2026-12-22
-  - 出会った記事: https://github.com/pq-code-package/mlkem-native
-  - メモ: PQCA を掘ったときに、mlkem-native のアセンブリの正しさと定数時間を機械語の高さで証明した道具として出てきたです。s2n-bignum の検証の仕組みも一緒に見るです。
 - CBMC
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/pq-code-package/mlkem-native
@@ -40,6 +36,18 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://arxiv.org/html/2410.18042
   - メモ: Charon の論文で、制御フローの組み直しを使うために ULLBC を出す口を足した、と書かれていた Rust の検証の道具です。
+- s2n-bignum
+  - 残した日: 2026-12-22
+  - 出会った記事: https://github.com/awslabs/s2n-bignum
+  - メモ: HOL Light を掘ったときに、オブジェクトファイルそのものを ARM と x86 の形式モデルの上で証明する仕組みとして出てきたです。README は定数時間を「機械で検査していない」と書いていて、mlkem-native の「秘密に依らない時間を証明した」と食い違って見えるです。どちらが新しいかを確かめるです。
+- LCF(LCF approach)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml
+  - メモ: HOL Light を掘ったときに、定理を抽象型にして小さなカーネルだけが作れるようにする作り方として出てきたです。Milner さんの Edinburgh LCF が元だと思うですが、一次の出典は確かめていないです。Harrison さんの論文の PDF は文字が取り出せなかったです。
+- Flyspeck
+  - 残した日: 2026-12-22
+  - 出会った記事: https://hol-light.github.io/
+  - メモ: HOL Light を掘ったときに、Hales さんのケプラー予想の証明を機械で検査した企てとして出てきたです。
 
 - Bedrock2
   - 残した日: 2026-12-21
@@ -103,14 +111,6 @@
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021
   - メモ: IND-CCA2 を掘ったときに、1998年の論文で識別不能性と比べられていた定義です。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)も一緒に見るです(HPKE を掘った回では見ていないです)。
-- Agrius
-  - 残した日: 2026-12-12
-  - 出会った記事: https://attack.mitre.org/groups/G1030/
-  - メモ: ASPXSpy を掘ったときに、ASPXSpy の変種を置くイランのグループとして出てきたです。別名に Pink Sandstorm、Agonizing Serpens、BlackShadow があるです。ワイパーからランサムウェアへの流れを確かめるです。
-- ANTAK
-  - 残した日: 2026-12-12
-  - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/apt39-iranian-cyber-espionage-group-focused-on-personal-information
-  - メモ: ASPXSpy を掘ったときに、APT39 が ASPXSPY と並べて置いた Web シェルとして出てきたです。どこで公開された道具かを確かめるです。
 - access broker(Initial Access Broker)
   - 残した日: 2026-12-12
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/

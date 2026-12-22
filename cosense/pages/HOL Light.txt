@@ -1,0 +1,74 @@
+定義
+ HOL Light は、対話的に使う定理証明支援系で、証明の検査器です。
+  > HOL Light is an interactive theorem prover and proof checker.
+   出典: [jrh13/hol-light https://github.com/jrh13/hol-light]
+ 作ったのは John Harrison さんで、高階論理の上で、数学の定理を完全に形式的に証明するための道具だと説明されているです。
+  出典: [HOL Light https://hol-light.github.io/]
+ OCaml で書かれていて、OCaml の対話環境(toplevel)をそのまま入口に使うです。
+  出典: [jrh13/hol-light https://github.com/jrh13/hol-light]
+
+登場背景
+ HOL の系統は、1980年代の初めの Mike Gordon さんの仕事にさかのぼるです。
+  HOL Light は、ほかの HOL の版より論理の芯が単純で、古いコードが少ない、と書かれているです。
+  出典: [HOL Light https://hol-light.github.io/]
+ Wikipedia も、HOL Light を HOL の一族の1つで、土台を比べて単純にしたものとしているです。
+  ここは二次情報です。
+  出典: [HOL Light - Wikipedia https://en.wikipedia.org/wiki/HOL_Light]
+ HOL Light がいつ最初に出たか、昔は何の言語で書かれていたかは、一次の出典で確かめられず、わからないです。
+
+仕組み
+ カーネルは fusion.ml という1つのファイルで、型・項・定理のすべてが入っているです。
+  先頭の注釈は「Complete HOL kernel of types, terms and theorems.」です。
+  出典: [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+ 定理の型 thm は、モジュールの外から中身が見えない抽象型です。
+  定理を作れるのは、カーネルの中の推論規則だけ……という形で、正しさをカーネルに閉じ込めているです。
+  出典: [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+ 基本の推論規則は10個です。
+  REFL、TRANS、MK_COMB、ABS、BETA、ASSUME、EQ_MP、DEDUCT_ANTISYM_RULE、INST_TYPE、INST です。
+  出典: [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+  等号だけを基本の概念にした型理論の上に立っている、と Wikipedia に書かれているです。
+   出典: [HOL Light - Wikipedia https://en.wikipedia.org/wiki/HOL_Light]
+ 定義を足す口は、new_basic_definition と new_basic_type_definition です。
+  公理を足す new_axiom もカーネルにあるです。
+  出典: [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+ 標準の読み込みで足される公理は、3つ見つけたです。
+  ETA_AX(η)と SELECT_AX(選択、選択公理にあたる)は class.ml にあるです。
+   出典: [class.ml https://raw.githubusercontent.com/jrh13/hol-light/master/class.ml]
+  INFINITY_AX(無限の個体がある)は nums.ml にあるです。
+   出典: [nums.ml https://raw.githubusercontent.com/jrh13/hol-light/master/nums.ml]
+  ほかのファイルに new_axiom が無いかは、全部は見ていないです。
+ 推論の道具は、その上にプログラムとして積み上げるです。
+  新しい規則を足しても、健全さは損なわれない、と説明されているです。
+  出典: [HOL Light https://hol-light.github.io/]
+
+使われている所
+ Tom Hales さんのケプラー予想の証明を機械で検査した Flyspeck に使われたです。
+  Intel での浮動小数点のアルゴリズムの検証にも使われたです。
+  出典: [HOL Light https://hol-light.github.io/]
+ AWS の s2n-bignum は、関数ごとに HOL Light の証明を付けているです。
+  証明は、ビルドで作られた実際のオブジェクトファイルが、数学の仕様を満たすことを示すものです。
+  ARM と x86 が命令をどう実行するかを形式的なモデルにして、その上で証明しているです。
+   モデルには、単純にしたり理想化したりした所がある、と README に書かれているです。
+  出典: [awslabs/s2n-bignum https://github.com/awslabs/s2n-bignum]
+ s2n-bignum の README は、定数時間は設計の決まりで、今は機械で厳密に検査していない、と書いているです。
+  出典: [awslabs/s2n-bignum https://github.com/awslabs/s2n-bignum]
+ mlkem-native は、AArch64 と x86_64 のアセンブリのすべてを、HOL Light と s2n-bignum の仕組みで証明しているです。
+  示したのは、機能の正しさ、メモリ安全、秘密に依らない時間の3つです。
+  秘密に依る分岐、メモリの読み方、時間の変わる命令が無いこと、として書かれているです。
+  出典: [pq-code-package/mlkem-native https://github.com/pq-code-package/mlkem-native]
+ s2n-bignum では定数時間が証明の外で、mlkem-native では証明の中……この違いが、どこで埋まったのかは、わからないです。
+  s2n-bignum の README が古いままなのか、mlkem-native が足した仕組みなのかは、確かめていないです。
+
+似た概念との違い
+ 同じ HOL の一族の HOL4 との細かい違いは、まだ分からないです。
+ Lean や Coq は依存型の型理論に立つのに対して、HOL Light は単純型の高階論理に立つです。
+  ここは私の理解で、Lean と Coq の側の出典は、このページでは当たっていないです。
+ Aeneas は Rust のソースから証明のモデルを作るのに対して、s2n-bignum は機械語の高さで証明するです。
+  同じ暗号のコードの検証でも、見る高さが違うです……ここは私のまとめです。
+
+出会った記事
+ [pq-code-package/mlkem-native https://github.com/pq-code-package/mlkem-native]
+ [2026年12月22日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [Post-Quantum Cryptography Alliance] [ML-KEM] [Aeneas] [Lean]
