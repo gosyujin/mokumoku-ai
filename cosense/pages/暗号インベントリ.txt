@@ -1,0 +1,54 @@
+定義
+ 暗号インベントリは、組織のどこで、どの暗号が使われているかを書き出した一覧です。
+  英語では cryptographic inventory と書かれるです。
+ ポスト量子暗号への移行は、この一覧を作るところから始まる、と説明されているです。
+  > Preparing for post-quantum cryptography starts with knowing where existing cryptography is used across your digital estate.
+   出典: [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+ Microsoft のブログは、一度作って終わりではなく、生きている一覧を作り続けるよう勧めているです。
+  一覧に入れるのは、プロトコル、システム、アルゴリズムだと書かれているです。
+  出典: [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+登場背景
+ アメリカでは、2022年5月4日の国家安全保障覚書 NSM-10 が、政府機関に暗号の一覧を求めたです。
+  OMB は180日以内に、いま使っている暗号のシステムを一覧にする決まりを作ることになったです。
+  各機関は1年以内に、そのあとは毎年、量子計算機に弱いままのシステムの一覧を出すことになったです。
+  一覧には、いま使っている暗号の方式や、署名を新しくする必要のあるファームウェアなどを入れるそうです。
+  出典: [National Security Memorandum on Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems/]
+ その決まりが OMB の M-23-02 だと検索の結果には出たですが、本文の PDF は文字が取り出せず、確かめていないです。
+ 2023年8月21日には、CISA と NSA と NIST が、役に立つ一覧の作り方を含む手引きを出したです。
+  出典: [Quantum-Readiness: Migration to Post-Quantum Cryptography https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography]
+  手引きの本文は PDF で、まだ読めていないです。
+
+見つける道具
+ NIST の NCCoE は、SP 1800-38 の B 巻を「Quantum Readiness: Cryptographic Discovery」という題で書いているです。
+  2023年12月19日の初めの草案で、暗号を見つける道具の基本の力を試す計画が入っているです。
+  出典: [NIST SP 1800-38 initial preliminary draft https://csrc.nist.gov/pubs/sp/1800/38/iprd-(1)]
+  確定版が出たかは、わからないです。
+ Microsoft は、証明書、アルゴリズム、ライブラリ、依存を見つけて、1つの暗号インベントリにまとめる取り組みを予告しているです。
+  出典: [Accelerating the transition to stronger cryptography https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/]
+
+書き表す形 (CBOM)
+ 一覧を機械で読める形にしたものに、CBOM (Cryptography Bill of Materials) があるです。
+  IBM が、SBOM の CycloneDX を広げる形で作ったです。
+  暗号の資産を、アルゴリズム、証明書、関わる鍵などの材料、プロトコルの4つに分けて書くです。
+  出典: [IBM/CBOM https://github.com/IBM/CBOM]
+ CBOM は、2024年4月9日の CycloneDX 1.6 に取り込まれたです。
+  IBM の人は、組織の暗号の一覧を書く初めてのオープンな標準だ、と言っていたです。
+  出典: [CycloneDX v1.6 Released https://cyclonedx.org/news/cyclonedx-v1.6-released/]
+
+似た概念との違い
+ 暗号アジリティは、暗号を取り替えられる力のことです。
+  暗号インベントリは、何を取り替えるべきかを知るための一覧です。
+  一覧が無いと、替えられる仕組みがあっても、どこを替えるか分からない……順は一覧が先だ、と私は読んだです。
+  ここは私のまとめで、2つの順を書いた出典は、まだ見つけていないです。
+ SBOM はソフトウェアの部品の一覧で、CBOM はその中の暗号に絞った一覧です。
+
+まだ分からないこと
+ OMB M-23-02 が、一覧にどんな項目を求めているかは、わからないです。
+ 道具で見つけられない暗号 (機器の中に焼き込まれたものなど) を、どう一覧にするのかは、わからないです。
+
+出会った記事
+ [耐量子暗号、うちの会社は何をすればいい? 〜 PQC 移行の期限・手順・費用 https://blog.asial.co.jp/7249/]
+
+関連
+ [暗号アジリティ] [CycloneDX] [NIST IR 8547] [store now, decrypt later] [Post-Quantum Cryptography Alliance]

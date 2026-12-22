@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 暗号インベントリ(cryptographic inventory)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://blog.asial.co.jp/7249/
-  - メモ: どのシステムが、どの相手と、どの暗号で通信しているかの一覧です。CBOM との関係や、NIST の SP 1800-38 を当たるです。
 - Aeneas
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/
@@ -28,6 +24,10 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/pq-code-package/mlkem-native
   - メモ: PQCA を掘ったときに、mlkem-native の C のメモリ安全と整数のあふれが無いことを証明した道具として出てきたです。関数の契約とループ不変条件を使うそうです。
+- CBOM(Cryptography Bill of Materials)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://github.com/IBM/CBOM
+  - メモ: 暗号インベントリを掘ったときに、一覧を機械で読める形にしたものとして出てきたです。CycloneDX 1.6 の cryptoProperties の4つの型(algorithm、certificate、related-crypto-material、protocol)を、仕様の HTML の頁で確かめるです。CycloneDX の CBOM の手引きの PDF は、文字が取り出せなかったです。
 
 - Bedrock2
   - 残した日: 2026-12-21
