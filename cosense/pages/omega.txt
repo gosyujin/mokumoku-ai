@@ -1,0 +1,53 @@
+定義
+ omega は、Lean 4 で、整数と自然数の線形な算術の問題を片付けるタクティクです。
+  ここでの omega は、Lean の証明で使うタクティクの名前です。
+  > The `omega` tactic, for resolving integer and natural linear arithmetic problems.
+   出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+ 扱えるのは、Nat か Int の上の等式、不等式、定数で割り切れること(k ∣ x)と、それらの否定です。
+  出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+ x / k と x % k のように、数で割る式は、新しい変数と不等式を足して扱うです。
+  出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+
+登場背景
+ 名前は、William Pugh さんの Omega test から来ていて、実装はその論文に沿っていると書かれているです。
+  > The implementation closely follows William Pugh's
+   出典: [Lean/Elab/Tactic/Omega.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean]
+ Pugh さんの論文は、1991年の Supercomputing '91 で発表されたものです。
+  題は「The Omega test: a fast and practical integer programming algorithm for dependence analysis」です。
+  ループの依存の解析……つまりコンパイラの最適化のための整数計画の方法として出てきたです。
+   出典: [Crossref の書誌 https://api.crossref.org/works/10.1145/125826.125848]
+  論文の本文は読めていないので、中の手順は Lean のソースの説明で見た範囲です。
+
+仕組み
+ 等式は変数を消して減らし、不等式は real shadow で変数を消していくです。
+  real shadow は、Fourier-Motzkin の消去そのものだと書かれているです。
+   出典: [Lean/Elab/Tactic/Omega.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean]
+ Pugh さんの方法にある dark shadow と grey shadow は、まだ実装されていないです。
+  > It is not yet a full decision procedure (no "dark" or "grey" shadows),
+   出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+  消し方が exact になる変数を選べるときは、何も失わないそうです。
+  そうでなく real shadow が満たせてしまうと、矛盾を示せずに失敗するです。
+   出典: [Lean/Elab/Tactic/Omega.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean]
+ Nat の値は Int に移して扱い、移した値ごとに 0 以上という事実を足すです。
+  出典: [Lean/Elab/Tactic/Omega/Frontend.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega/Frontend.lean]
+ 掛け算は、片方が定数のときだけ展開し、x * y のような積は、まるごと1つの原子として扱うです。
+  出典: [Lean/Elab/Tactic/Omega/Frontend.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega/Frontend.lean]
+ 自然数の引き算は、最初の試みでは場合分けせず、失敗したら場合分けしてやり直すです。
+  splitDisjunctions、splitNatSub、splitNatAbs、splitMinMax の4つの設定があり、今はどれも既定で有効です。
+   出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+
+似た概念との違い
+ bv_omega は、BitVec の命題を Nat の命題に直してから omega に渡すものです。
+  出典: [Init/Tactics.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Tactics.lean]
+ Lean の公式リファレンスには、grind の線形な整数算術の部分だけを使う lia というタクティクも載っているです。
+  出典: [Tactic Reference https://lean-lang.org/doc/reference/latest/Tactic-Proofs/Tactic-Reference/]
+  omega と lia の使い分けや、omega がこの先どうなるのかは、まだわからないです。
+ x * y が原子になるので、変数どうしの掛け算が要る問題……非線形な問題は、omega では片付かないと理解しているです。
+  ここは、上の Frontend.lean の説明から考えたことです。
+
+出会った記事
+ [Lean 4を用いてMリーグ(麻雀)ルールを形式化したところ、考慮漏れを発見した - Qiita https://qiita.com/shosy/items/dd68340ea6cc9a30afc6]
+  点数の計算の証明に、simp や decide と並んで使われていたです。
+
+関連
+ [Lean] [依存型] [Aeneas]

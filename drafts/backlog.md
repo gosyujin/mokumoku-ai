@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- omega(Lean のタクティク)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://qiita.com/shosy/items/dd68340ea6cc9a30afc6
-  - メモ: Mリーグのルールを Lean 4 で形式化した記事で、点数の計算の証明に使われていたです。整数と自然数の線形な式を解く決定手続きだと思うですが、Lean の公式の説明を当たるです。
 - 部分型(Subtype)
   - 残した日: 2026-12-23
   - 出会った記事: https://qiita.com/shosy/items/dd68340ea6cc9a30afc6
   - メモ: 同じ記事で、点数を100の倍数に限る { p : Nat // 100 ∣ p } として出てきたです。この型にしたら往復の証明が通ったそうです。known.txt の「依存型」とつながるはずです。
+- Fourier-Motzkin の消去(Fourier-Motzkin elimination)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean
+  - メモ: omega を掘ったときに、real shadow はこの消去そのもの、と書かれていたです。不等式から変数を消す方法だと思うですが、確かめていないです。Pugh さんの dark shadow・grey shadow との違いも一緒に見るです(論文の書誌は Crossref の 10.1145/125826.125848)。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
@@ -110,15 +110,6 @@
   - 確かめられたのは、Crossref の書誌(Darwen さんと Date さん「The third manifesto」ACM SIGMOD Record 24(1) 39–49、1995年3月、DOI 10.1145/202660.202667)と、Wikipedia の Relvar・Relation (database) だけです。Wikipedia は、Codd さんが「relation」を変数と値の両方に使った混乱を避けるための語、と書いているです。
   - 次に試すなら、Darwen さんの本「An Introduction to Relational Database Theory」の HTML の置き場、Warwick の CS252 の授業のページの HTML、ACM DL の要旨のページです。一次の文書が1つも読めないうちは、ほかの語を先に掘るです。
 
-- Commercial Solutions for Classified(CSfC)
-  - 残した日: 2026-12-09
-  - 出会った記事: https://cryptome.org/2013/07/CNSSP-11.pdf
-  - メモ: CNSSP 11 の脚注で、市販の製品を重ねて機密の情報を守る NSA の手引きとして出てきたです。nsa.gov は 403 が多いので、ほかの置き場を探すです。2026-12-09 21時に試したとき、nsa.gov の FAQ・ハンドブック・資料の PDF はどれも 403 で、UNT の web archive の写しも本文が空だったです。
-  - 2026-12-10 12時にも試したです。nsa.gov(www あり・なし、/csfc/ の新しい道)はどれも 403、web.archive.org は取得できず、UNT の写し(2012年・2013年・2020年)は本文が空だったです。
-  - 取れたのは NIST CSRC の用語集 https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified だけです(CNSSI 4009-2022 の定義で、NSA/CSS Policy 3-14 を元にしたものです)。
-  - 検索の結果では、CSfC の全体の方針は CNSS Policy 7(2015年12月9日)とされていたですが、本文の置き場は見つかっていないです。
-  - 次に試すなら、CNSSI 4009 の本文、Aruba の置いた NSA の説明資料(TLS のエラーで取れなかった)、ほかの政府機関の調達文書です。出典が2つ以上そろうまでは、ほかの語を先に掘るです。
-  - 2026-12-14 10時にも試したです。検索に出た nsa.gov の Portals の PDF(Customer Handbook、FAQ)も 403 だったです。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021
@@ -143,7 +134,3 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
   - メモ: SUF-CMA を掘ったときに、RFC 9881 の9節で、exclusive ownership、message-bound signatures、non-resignability の3つとして出てきたです。Cremers さんたちの ePrint 2020/1525(CDFFJ21)が出典です。eprint は 403 が多いので、arXiv や著者のページを当たるです。
-- collapsing(ハッシュ関数の)
-  - 残した日: 2026-12-14
-  - 出会った記事: https://kodu.ut.ee/~unruh/publications/collapse.html
-  - メモ: QROM を掘ったときに、Unruh さんの Eurocrypt 2016 の collapse-binding として出てきたです。著者のページの要旨しか読めず、定義と、衝突困難性だけでは足りない理由がわからないです。eprint 2015/361 は 403 の見込みなので、著者のページの PDF や、arXiv の後の論文を当たるです。
