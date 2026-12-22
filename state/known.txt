@@ -89,6 +89,7 @@ embargo(脆弱性の開示)
 ENS(Esquema Nacional de Seguridad)
 environment (GitHub Actions)
 ESC1
+Eurydice
 Evaluation Assurance Level
 EverCrypt
 EverParse

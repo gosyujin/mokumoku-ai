@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:07:40.680Z",
+  "updatedAt": "2026-12-22T09:37:19.536Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,6 +40,15 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+      "published": "2026-12-22T09:23:40.000Z",
+      "foundAt": "2026-12-22T09:37:19.536Z",
+      "offered": false
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
       "published": "2026-12-22T06:28:09.000Z",
@@ -63,6 +72,26 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIなら『GTA6』級のゲームを数か月で作れる」と述べたEpicのCOOが発言の真意を説明―今度は“3～4か月”と具体的な期間を提示 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "url": "https://www.gamespark.jp/article/2026/12/21/176364.html",
+      "published": "2026-12-22T00:59:55.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T09:37:19.536Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166911.html",
+      "published": "2026-12-22T05:58:03.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T09:37:19.536Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -562,36 +591,6 @@
       "published": "2026-12-21T06:01:03.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大臣の国会答弁、AIが原案作成 1月から本格導入へ",
-      "url": "https://japan.cnet.com/article/35256731/",
-      "published": "2026-12-21T09:31:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-      "published": "2026-12-21T22:26:26.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-22T00:37:21.247Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN21BJO0R21C26A2000000/",
-      "published": "2026-12-21T21:38:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T00:37:21.247Z",
       "offered": true
     }
   ]
