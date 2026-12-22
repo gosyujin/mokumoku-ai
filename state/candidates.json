@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:37:22.516Z",
+  "updatedAt": "2026-12-22T23:07:20.785Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "さよなら Dev Containers｜TechRacho by BPS株式会社",
+      "url": "https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344",
+      "published": "2026-12-22T08:46:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T23:07:20.785Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
       "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
       "published": "2026-12-22T05:04:35.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-22T22:37:22.516Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "url": "https://aws.amazon.com/jp/blogs/news/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
       "published": "2026-12-21T02:55:22.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-22T08:37:18.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
-      "published": "2026-12-22T03:18:53.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-22T08:37:18.209Z",
       "offered": true
     }
