@@ -142,6 +142,7 @@ KCI 耐性(Key Compromise Impersonation)
 Kestrel
 KEV
 Knip
+KyberSlash
 layered cyber deterrence
 Lean
 LemmaScript
