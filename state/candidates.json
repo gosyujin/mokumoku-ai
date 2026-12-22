@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:07:23.209Z",
+  "updatedAt": "2026-12-22T02:37:27.218Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,56 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」",
+      "url": "https://www.dtmstation.com/archives/82785.html",
+      "published": "2026-12-21T07:36:57.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T02:37:27.218Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI に任せる領域・人間が握る領域を見極めて開発生産性を上げていく - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-delegate-human-own",
+      "published": "2026-12-22T02:33:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T02:37:27.218Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN21BFL0R21C26A2000000/",
+      "published": "2026-12-21T23:09:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T02:37:27.218Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+      "published": "2026-12-22T01:42:49.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-22T02:37:27.218Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIに探索法を探索させる ― ミュータブルな探索レイヤーで実環境に適応する数理最適化 - NearMe Tech Blog",
+      "url": "https://tech.nearme.jp/blog/2026-12-16-mutable-optimization-with-ai-agents/",
+      "published": "2026-12-22T01:39:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T02:37:27.218Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,56 +593,6 @@
       "published": "2026-12-21T04:30:56.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが船長に？ 「釣り人の課題」が生んだシステムは「船のOS」になれるのか",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
-      "published": "2026-12-20T22:50:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三井住友信託銀、最大３７７万人分情報漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む（読売新聞オンライン） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/116be1de8b97c5f1bfa898bda42c78467735b76b",
-      "published": "2026-12-21T09:59:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T14:07:38.815Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39",
-      "url": "https://note.com/howdy39/n/n03edc0e3f608",
-      "published": "2026-12-20T15:28:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-21T13:37:28.824Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録 - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
-      "published": "2026-12-21T02:44:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T13:07:22.035Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI活用ハッキングが半年で91倍に急増、ハッキング被害が増える中で「重要な記録は紙に印刷」で対策する経営陣も",
-      "url": "https://gigazine.net/news/20261221-ai-cyberattacks/",
-      "published": "2026-12-21T10:08:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-21T13:07:22.035Z",
       "offered": true
     }
   ]
