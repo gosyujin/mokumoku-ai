@@ -12,6 +12,22 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
   - メモ: 2024年にできた Linux Foundation のプロジェクトです。https://pqca.org/ を当たるです。
+- NIST IR 8547
+  - 残した日: 2026-12-22
+  - 出会った記事: https://blog.asial.co.jp/7249/
+  - メモ: RSA と楕円曲線暗号を2030年に非推奨、2035年に使用不可にする出典として挙がっていたです。記事の参考文献は https://csrc.nist.gov/pubs/ir/8547/final(2026年10月)です。
+- Harvest Now, Decrypt Later
+  - 残した日: 2026-12-22
+  - 出会った記事: https://blog.asial.co.jp/7249/
+  - メモ: 「今盗んで、後で解く」攻撃です。NIST や CISA など、一次の出典で定義を当たるです。
+- CNSA 1.0
+  - 残した日: 2026-12-22
+  - 出会った記事: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+  - メモ: Chrome のブログで、P-256 の代わりに望ましい CA の条件として出てきたです。NSA の基準で、CNSA 2.0 との違いも見るです。nsa.gov は 403 が多いので、ほかの置き場を探すです。
+- 暗号インベントリ(cryptographic inventory)
+  - 残した日: 2026-12-22
+  - 出会った記事: https://blog.asial.co.jp/7249/
+  - メモ: どのシステムが、どの相手と、どの暗号で通信しているかの一覧です。CBOM との関係や、NIST の SP 1800-38 を当たるです。
 - Aeneas
   - 残した日: 2026-12-22
   - 出会った記事: https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/
