@@ -26,6 +26,7 @@ Calculus of Constructions
 CAPEC
 CBC のパディングオラクル攻撃
 CBMC
+CBOM
 CCADB
 CCN(Centro Criptológico Nacional)
 Certificate Transparency

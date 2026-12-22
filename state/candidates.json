@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:07:21.954Z",
+  "updatedAt": "2026-12-22T13:37:20.398Z",
   "items": [
     {
       "feed": "publickey",
@@ -90,6 +90,46 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能",
+      "url": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+      "published": "2026-12-22T01:54:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T13:37:20.398Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
+      "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+      "published": "2026-12-22T01:59:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T13:37:20.398Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "携帯、「6回線目」から契約拒否も 正当な用途を確認できない場合 総務省が省令案",
+      "url": "https://japan.cnet.com/article/35256808/",
+      "published": "2026-12-22T10:44:47.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T13:37:20.398Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+      "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+      "published": "2026-12-22T02:23:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T13:37:20.398Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -549,46 +589,6 @@
       "published": "2026-12-22T02:00:13.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-22T03:37:20.626Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テックリード3年目、理想とのギャップと生成AIで見えたこれから - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/techlead-without-el",
-      "published": "2026-12-22T03:01:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T03:37:20.626Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2 年後自分の仕事はもうないかもしれない - kawasin73のブログ",
-      "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
-      "published": "2026-12-22T01:20:11.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-22T03:07:37.595Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供／2日でJavaScriptエンジンを構築、チップ設計やロボット制御でも大きな飛躍",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166712.html",
-      "published": "2026-12-21T23:09:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T03:07:37.595Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "published": "2026-12-21T23:53:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T03:07:37.595Z",
       "offered": true
     }
   ]
