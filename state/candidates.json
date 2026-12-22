@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:37:25.269Z",
+  "updatedAt": "2026-12-22T02:07:23.209Z",
   "items": [
     {
       "feed": "publickey",
@@ -40,10 +40,69 @@
     {
       "feed": "piyolog",
       "priority": 2,
+      "title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
+      "published": "2026-12-22T02:06:31.000Z",
+      "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
       "title": "旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整 共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "published": "2026-12-22T01:21:25.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+      "published": "2026-12-21T10:38:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "published": "2026-12-21T23:41:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier",
+      "published": "2026-12-21T23:20:49.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Ruby セキュリティ対応の裏側と最近思うこと - STORES Product Blog",
+      "url": "https://product.st.inc/entry/2026/12/22/100811",
+      "published": "2026-12-22T01:30:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
     },
     {
@@ -54,7 +113,7 @@
       "published": "2026-12-21T20:54:33.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +123,7 @@
       "published": "2026-12-21T03:26:56.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +133,7 @@
       "published": "2026-12-22T00:21:44.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -534,66 +593,6 @@
       "published": "2026-12-21T10:08:50.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-21T13:07:22.035Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
-      "url": "https://gigazine.net/news/20261221-gemini-helium/",
-      "published": "2026-12-21T03:14:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T12:37:25.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIの未公開AIが仕事外の詩や創作に没頭、「娘」AI制作など逸脱行動。仮想世界を創り「結婚式」に社員招待で発覚 全インスタンス強制停止で調査中 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/21/6080.html",
-      "published": "2026-12-21T05:52:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T12:07:20.094Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました",
-      "url": "https://third-intelligence.com/ja/posts/edama-petit-0-1-31b-a3b-release",
-      "published": "2026-12-21T10:22:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T12:07:20.094Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Claude Code」、メモリとCPUの使用量がともに40％減 起動も20％高速化",
-      "url": "https://japan.cnet.com/article/35256684/",
-      "published": "2026-12-21T00:45:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T12:07:20.094Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本企業へのサイバー攻撃にも悪用される中国製AIハッキングツール「Artex」はなぜ世界中のハッカーに広まったのか？",
-      "url": "https://gigazine.net/news/20261221-artex-weapon-for-global-hacker/",
-      "published": "2026-12-21T08:35:03.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-21T11:37:21.930Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
-      "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
-      "published": "2026-12-21T09:54:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-21T11:37:21.930Z",
       "offered": true
     }
   ]
