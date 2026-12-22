@@ -181,6 +181,7 @@ NVD
 NVLAP
 Office of the National Cyber Director
 OGNL インジェクション
+omega
 ONS(Oficina Nacional de Seguridad)
 OpenCRE
 OpenTofu
