@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:37:24.190Z",
+  "updatedAt": "2026-12-22T00:07:22.481Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Pi Roam: craft anything, with anyone, anywhere",
+      "url": "https://pi.dev/roam",
+      "published": "2026-12-21T22:22:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T00:07:22.481Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アップル、「iOS 27.3.1」配信開始 iPhoneで不正プログラムが実行される脆弱性修正",
+      "url": "https://japan.cnet.com/article/35256748/",
+      "published": "2026-12-21T21:51:01.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-22T00:07:22.481Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "実装が速くなったから考え直したい。1週間スプリントよりも速いサイクルを目指した話。 - X Mile Engineer Blog",
+      "url": "https://tech.xmile.co.jp/entry/faster-than-weekly-sprint",
+      "published": "2026-12-21T10:00:32.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-22T00:07:22.481Z",
       "offered": true
     },
     {
@@ -564,36 +594,6 @@
       "published": "2026-12-21T03:19:33.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-21T07:37:18.749Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オンコールの一次対応を、AIに任せることにした｜PagerDutyとDevin Botsで作った仕組み - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/21/121409",
-      "published": "2026-12-21T05:14:54.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-21T07:37:18.749Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三井住友銀行、古いOSなら銀行アプリ停止 不正送金騒動受け - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2137B0R21C26A2000000/",
-      "published": "2026-12-21T06:06:17.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-21T06:37:22.210Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 ソフトバンクが販売するインド系開発基盤に脆弱性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
-      "published": "2026-12-21T04:31:02.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-21T06:37:22.210Z",
       "offered": true
     }
   ]
