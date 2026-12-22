@@ -25,6 +25,7 @@ CAA
 Calculus of Constructions
 CAPEC
 CBC のパディングオラクル攻撃
+CBMC
 CCADB
 CCN(Centro Criptológico Nacional)
 Certificate Transparency

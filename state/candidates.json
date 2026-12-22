@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:07:19.975Z",
+  "updatedAt": "2026-12-22T12:37:20.573Z",
   "items": [
     {
       "feed": "publickey",
@@ -72,6 +72,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+      "published": "2026-12-22T11:58:48.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-22T12:37:20.573Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "複数の銀行が古いバージョンのiOSや不正プログラムに注意喚起、アプリ・OSの最新版へのアップデートを",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166766.html",
+      "published": "2026-12-22T03:39:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T12:37:20.573Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「応用情報」と高度試験は2026年度で終了、経産省が情報処理技術者試験を再編 後継の3試験は2027年秋以降に開始 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6098.html",
+      "published": "2026-12-22T03:23:23.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T12:37:20.573Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -561,36 +591,6 @@
       "published": "2026-12-21T23:20:49.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T02:07:23.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Ruby セキュリティ対応の裏側と最近思うこと - STORES Product Blog",
-      "url": "https://product.st.inc/entry/2026/12/22/100811",
-      "published": "2026-12-22T01:30:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T02:07:23.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Getting the most out of Opus 5.6 / claude.dev Blog",
-      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-      "published": "2026-12-21T20:54:33.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MacBookで打鍵時の振動からキー入力内容を推定する手法が開発される【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166430.html",
-      "published": "2026-12-21T03:26:56.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T01:37:25.269Z",
       "offered": true
     }
   ]
