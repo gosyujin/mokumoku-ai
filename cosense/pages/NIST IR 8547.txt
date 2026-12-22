@@ -1,0 +1,53 @@
+定義
+ NIST IR 8547 は、量子計算機に弱い暗号から、ポスト量子暗号の標準へ移る道筋を書いた NIST の報告書です。
+  題は「Transition to Post-Quantum Cryptography Standards」です。
+  出典: https://csrc.nist.gov/pubs/ir/8547/final
+ 著者は Dustin Moody さん、Ray Perlner さん、Andrew Regenscheid さん、Angela Robinson さん、David Cooper さんの5人です。
+  出典: https://csrc.nist.gov/pubs/ir/8547/final
+ 量子に弱い今の標準と、移る先の量子に強い標準を、並べて示すものだと説明されているです。
+  出典: https://csrc.nist.gov/pubs/ir/8547/final
+
+経緯
+ 初めの公開草案は2024年11月12日に出て、意見の受付は2025年1月10日までだったです。
+  出典: https://csrc.nist.gov/pubs/ir/8547/ipd
+ 確定版は2026年10月27日に出たです。
+  出典: https://csrc.nist.gov/pubs/ir/8547/final
+ 確定版は、大統領令 14412 と OMB の M-26-15 の実施を支えるもの、と要旨に書かれているです。
+  どちらも、連邦機関に、いちばん大事なシステムから先に PQC へ移るよう求めるものです。
+  出典: https://csrc.nist.gov/pubs/ir/8547/final
+
+期限
+ NIST は、量子に弱いアルゴリズムを、2035年までに非推奨にし、標準から外すと書いているです。
+  > will deprecate and ultimately remove quantum-vulnerable algorithms from its standards by 2035
+   出典: https://csrc.nist.gov/projects/post-quantum-cryptography
+  危険の高いシステムは、それよりずっと早く移るべきだ、とも書かれているです。
+ NIST のニュースは、大統領令 14412 が、重要なシステムの移行を前倒ししたと書いているです。
+  鍵の確立は2030年まで、デジタル署名は2031年までです。
+  出典: https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography
+ アルゴリズムごとの年(2030年に非推奨、2035年に使用不可)は、報告書の PDF の本文にあるはずです。
+  PDF は、取得の道具で文字が取り出せず、自分では確かめられていないです。
+  出典: https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+
+草案からの変更(二次情報)
+ Cloud Security Alliance の2026年10月30日のノートは、確定版の表2と表4を引いて、次のように書いているです。
+  出典: https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ir8547-pqc-transition-20261030-csa-st/
+  量子に弱い公開鍵のアルゴリズムは、鍵の長さによらず、2030年より後は非推奨、2035年より後は使用不可になったそうです。
+  草案では、2030年に非推奨になるのは112ビットの強さのものだけで、RSA-3072 や P-256 の ECDSA は2035年まで使えるように見えていたそうです。
+  鍵の確立のハイブリッド(ML-KEM と ECDH を重ねるもの)は、SP 800-56C の組み合わせ方で認められる、と書かれているです。
+ ここは二次情報で、NIST の本文とは突き合わせていないです。
+
+似た概念との違い
+ 暗号アジリティは「取り替えられる力」で、NIST IR 8547 は「いつまでに取り替えるか」を書いたもの……と読んだです。
+  ここは私のまとめです。
+ 「非推奨」は、使ってもよいが、持ち主が危険を見て決めるもの、と CSA のノートは NIST の言葉を説明しているです。
+  「使用不可」との違いを NIST の SP 800-131A の本文で確かめるのは、まだです。
+
+まだ分からないこと
+ 表2と表4の中身を、NIST の本文で読めていないです。
+ 署名のハイブリッドを、確定版がどう扱っているかは、わからないです。
+
+出会った記事
+ [耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用 https://blog.asial.co.jp/7249/]
+
+関連
+ [暗号アジリティ] [ML-KEM] [ML-DSA]

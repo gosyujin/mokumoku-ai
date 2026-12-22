@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NIST IR 8547
-  - 残した日: 2026-12-22
-  - 出会った記事: https://blog.asial.co.jp/7249/
-  - メモ: RSA と楕円曲線暗号を2030年に非推奨、2035年に使用不可にする出典として挙がっていたです。記事の参考文献は https://csrc.nist.gov/pubs/ir/8547/final(2026年10月)です。
 - Harvest Now, Decrypt Later
   - 残した日: 2026-12-22
   - 出会った記事: https://blog.asial.co.jp/7249/
