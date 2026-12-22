@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:37:18.590Z",
+  "updatedAt": "2026-12-22T12:07:19.975Z",
   "items": [
     {
       "feed": "publickey",
@@ -76,12 +76,72 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "旧規格のETC車載器、2031年度末から順次使用不可に 見分け方は先頭の数字",
+      "url": "https://japan.cnet.com/article/35256803/",
+      "published": "2026-12-22T09:39:03.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Claude Code」「Codex」の偽スキルが人気1位に Windowsからパスワード盗む",
+      "url": "https://japan.cnet.com/article/35256802/",
+      "published": "2026-12-22T09:28:54.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「QAが最後の砦」になっているチームへ ── 不具合を上流で見つけるための品質スコアの作り方 - ZOZO TECH BLOG",
+      "url": "https://techblog.zozo.com/entry/measuring-quality-with-score",
+      "published": "2026-12-22T02:29:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AI検索の普及で、情報元のサイトへアクセスする人は減少している」とのブログ記事をGoogleが掲載するも即削除【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166795.html",
+      "published": "2026-12-22T03:40:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なんのためのデザインシステム？ — HACK The Nikkei",
+      "url": "https://hack.nikkei.com/blog/advent20261221/",
+      "published": "2026-12-22T01:23:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視／日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166719.html",
+      "published": "2026-12-22T09:01:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-22T12:07:19.975Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
       "published": "2026-12-22T09:16:47.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-22T11:37:18.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -91,7 +151,7 @@
       "published": "2026-09-06T08:06:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T11:37:18.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -101,7 +161,7 @@
       "published": "2026-12-22T08:16:18.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T11:37:18.590Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -531,66 +591,6 @@
       "published": "2026-12-21T03:26:56.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-      "published": "2026-12-22T00:21:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T01:37:25.269Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "published": "2026-12-21T19:38:43.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
-      "url": "https://blog.asial.co.jp/7249/",
-      "published": "2026-12-22T00:41:41.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「IQが30違うと会話が成り立たない」は本当か",
-      "url": "https://blog.tinect.jp/?p=91686",
-      "published": "2026-12-21T23:34:54.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261222",
-      "published": "2026-12-22T00:45:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T01:07:20.359Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166715.html",
-      "published": "2026-12-22T00:09:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T01:07:20.359Z",
       "offered": true
     }
   ]
