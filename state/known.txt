@@ -231,6 +231,7 @@ store now, decrypt later
 Strong Certificate Mapping
 strong name
 SUF-CMA
+SymCrypt
 test oracle
 TOCTOU
 TPM
