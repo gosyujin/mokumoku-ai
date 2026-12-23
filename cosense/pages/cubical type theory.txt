@@ -1,0 +1,63 @@
+定義
+ cubical type theory は、n 次元の立方体を直接扱えるようにした、依存型の型理論です。
+  Cohen さん、Coquand さん、Huber さん、Mörtberg さんの論文が、2016年11月7日に arXiv に出ているです。
+  題は「Cubical Type Theory: a constructive interpretation of the univalence axiom」です。
+  出典: [arXiv 1611.02108 https://arxiv.org/abs/1611.02108]
+ この体系では、関数の外延性と、Voevodsky さんの univalence の公理が、公理を置かずに証明できる、と要旨に書かれているです。
+  型理論の意味は、cubical set のモデルでの解釈が元になっているです。
+  出典: [arXiv 1611.02108 https://arxiv.org/abs/1611.02108]
+ 4人の頭文字から、この体系は CCHM と呼ばれているです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+
+仕組み
+ 区間の型 I があり、空の文脈での値は、両端の i0 と i1 だけです。
+  I の上には、∧ (min)、∨ (max)、~ (反転) があり、De Morgan 代数の性質が定義の上で成り立つです。
+  I は特別な種類 IUniv に属し、transp や hcomp は使えないです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ 道 (path) は、区間 I からの関数として扱うです。
+  だから、道は λ で作り、ふつうの関数適用で使うです。
+  refl は λ i → x で、x にとどまる道です。
+  関数の外延性は、funExt p i x = p x i という1行で証明されるです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ transp は、A i0 の値を A i1 へ運ぶ操作です。
+  Agda の J は transport から定義されるので、J の計算の規則は、定義の上ではなく道としてしか成り立たないです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ hcomp は、開いた箱の側面と底を受け取り、欠けた反対の面を返す操作です。
+  道をつなぐ compPath は、hcomp で定義されているです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ Glue 型は、型を、部分的に与えた同値に沿って貼り合わせる型です。
+  ua e は、i0 の側に (A , e)、i1 の側に (B , idEquiv B) を置いた Glue 型として定義されるです。
+  uaβ で、ua e に沿った transport が e そのものになることが示されるので、univalence が計算するです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+
+登場背景
+ HoTT book の体系では、univalence の公理は公理として置かれていて、計算しないです。
+  公理のままだと、閉じた自然数の項が数字に簡約されるとは限らない……というのが動機だと思うです。
+  これは私の理解で、CCHM の論文の本文では確かめていないです。
+ Huber さんは、cubical type theory の canonicity を証明しているです。
+  名前の変数だけの文脈にある自然数は、どれも数字と定義の上で等しい、という結果です。
+  2016年7月14日に出て、2017年10月30日に改訂されているです。
+  出典: [arXiv 1607.04156 Canonicity for Cubical Type Theory https://arxiv.org/abs/1607.04156]
+
+実装
+ Cubical Agda は、CCHM の変種を実装していて、Kan の合成を hcomp と一般化した transport に分けているです。
+  円 S¹ やトーラスのような higher inductive types も使えるです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ Cubical Agda の論文は、Vezzosi さん、Mörtberg さん、Abel さんが、2021年に Journal of Functional Programming の31巻に出しているです。
+  出典: [Crossref 10.1017/S0956796821000034 https://api.crossref.org/works/10.1017/S0956796821000034]
+ --cubical=no-glue では Glue 型が無くなり、UIP か univalence のどちらかなら公理に置けるです……両方は置けないです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+
+似た概念との違い
+ HoTT book の型理論は univalence を公理に置き、cubical type theory はそれを Glue 型で証明する、という違いです。
+  これは、出典を並べた私のまとめです。
+ Axiom K のある型理論とは、Glue 型があるかぎり両立しないです。
+  no-glue の説明から読んだ私のまとめです。
+
+わからないこと
+ cubical set のモデルの中身と、CCHM の論文の本文は、読めていないです。
+ Sterling さんたちの「A Cubical Language for Bishop Sets」(XTT) との違いは、確かめていないです。
+ 単体的集合のモデルと、cubical set のモデルの関係も、まだわからないです。
+
+関連
+ [univalence の公理] [Axiom K] [依存型]
