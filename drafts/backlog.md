@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- univalence の公理(HoTT)
+- cubical type theory(Cubical Agda、Glue 型)
   - 残した日: 2026-12-23
-  - 出会った記事: https://ncatlab.org/nlab/show/axiom+K+(type+theory)
-  - メモ: Axiom K を掘ったときに、K と両立しない公理として nLab に出てきたです。Agda の --without-K が合わせる先の HoTT も、まだ用語ページが無いです。Hofmann さんと Streicher さんの1994年の亜群のモデルとのつながりも見るです。
+  - 出会った記事: https://agda.readthedocs.io/en/latest/language/cubical.html
+  - メモ: univalence の公理を掘ったときに、公理を置かずに Glue 型で univalence を証明する型理論として出てきたです。関数の外延性(funExt p i x = p x i)と、区間の変数 i の意味も一緒に見るです。HoTT と単体的集合のモデルも、まだ用語ページが無いです。
 - System U-(System U)
   - 残した日: 2026-12-23
   - 出会った記事: https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html

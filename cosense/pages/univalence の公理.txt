@@ -1,0 +1,58 @@
+定義
+ univalence の公理は、2つの型の等しさと、2つの型の同値を、同じものとみなす公理です。
+  型の等しさ p : A = B からは、p に沿った transport で、同値 A ≃ B を作れるです。
+  この関数は idtoeqv と呼ばれ、p が refl のときは恒等関数になる、と帰納法で定めるです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+ 公理の中身は、どの A, B についても、この idtoeqv が同値である、という1文です。
+  逆向きの関数は ua と書かれ、同値から型の等しさを作るです。
+  ua に沿った transport が元の同値に戻る、という計算の規則は、定義の上ではなく、命題としての等しさで書かれているです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+ univalence は、特定の宇宙の性質で、これを満たす宇宙を univalent と呼ぶです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+
+登場背景
+ HoTT book は、univalence の公理を Voevodsky さんによる新しい寄与だと書いているです。
+  もとは、単体的集合のモデルでの、意味論の上の考察から来た、と注に書かれているです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+ なぜ公理なのかは、それまでの型理論の規則では、idtoeqv が同値だと証明できないためです。
+  関数の外延性 (happly が同値であること) と同じ事情だと書かれているです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+ Hofmann さんと Streicher さんの亜群のモデルにも「universe extensionality」があったです。
+  ただ、同値の代わりに quasi-inverse を使っていたので、1-型の宇宙でしか正しくない、と注にあるです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+
+帰結
+ univalence の公理からは、関数の外延性が出る、と HoTT book は書いているです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+ univalence の下では、宇宙は集合ではない、と示されているです。
+  Bool の true と false を入れ替える関数は同値なので、ua で Bool = Bool の道 p ができるです。
+  p が refl と等しいなら、入れ替えが恒等関数と等しくなり、true = false が出てしまうです。
+  だから p は refl と違い、宇宙の中の等しさの証明は、ただ1つとは限らないです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ そのため、UIP と同じ強さの Axiom K とは両立しない、と nLab に書かれているです。
+  出典: [axiom K (type theory) - nLab https://ncatlab.org/nlab/show/axiom+K+(type+theory)]
+ 等しさの反映 (外延的な型理論の reflection rule) も、すべての型を集合にするので、univalence と両立しない、と HoTT book の注にあるです。
+  出典: [HoTT book basics.tex https://raw.githubusercontent.com/HoTT/book/master/basics.tex]
+
+計算する univalence
+ Cubical Agda では、univalence を公理として置かずに、Glue 型を使って証明するです。
+  ua は同値から道 A ≡ B を作り、ua が同値であることは、ua の計算の規則から出る、と書かれているです。
+  関数の外延性も、funExt p i x = p x i という短い定義で証明されるです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ --cubical=no-glue では、UIP か univalence のどちらかを公理に置いても健全ですが、両方は置けない、と書かれているです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+
+似た概念との違い
+ Axiom K は、x = x の証明はすべて refl と同じに振る舞う、と言う側です。
+  univalence の公理は、型の宇宙に refl ではない x = x の証明を持ち込む側で、向きが逆です。
+  これは、出典を並べた私のまとめです。
+ Lean は証明の無関係性と K に似た簡約を持つので、univalence の公理とは両立しないと思うです……ただ、これは推測で、Lean の出典では確かめていないです。
+
+わからないこと
+ Voevodsky さんがいつ、どの文献で公理を出したかは、一次の出典で確かめていないです。
+ 単体的集合のモデル (Kapulkin さん、Lumsdaine さんとの論文と思うです) の中身は、読めていないです。
+ nLab の univalence axiom の頁は長く、前半しか読めていないです。
+  出典: [univalence axiom - nLab https://ncatlab.org/nlab/show/univalence+axiom]
+
+関連
+ [Axiom K] [証明の無関係性] [Girard のパラドックス] [依存型]
