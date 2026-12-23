@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:37:18.230Z",
+  "updatedAt": "2026-12-23T08:07:21.262Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
+      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
+      "published": "2026-12-23T06:40:03.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-23T08:07:21.262Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
       "published": "2026-12-22T22:20:12.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-23T01:07:35.335Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【大原雄介の半導体業界こぼれ話】 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？",
-      "url": "https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html",
-      "published": "2026-12-22T21:43:17.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-23T01:07:35.335Z",
       "offered": true
     }
