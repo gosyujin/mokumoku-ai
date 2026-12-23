@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- η 等価性(η-equality)
+- 非可述性(impredicativity)
   - 残した日: 2026-12-23
-  - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
-  - メモ: 部分型を掘ったときに、証明の無関係性と並んで出てきたです。structure の η(組を分けて組み直すと元に戻る)のことだと思うですが、確かめていないです。
+  - 出会った記事: https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/
+  - メモ: η 等価性を掘ったときに、非可述的な型は射影を持てないので structure の η を持たない、と出てきたです。Prop が非可述的であることと、Exists が large elimination をできない理由がつながるはずです。
 - linarith(Mathlib のタクティク)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean
