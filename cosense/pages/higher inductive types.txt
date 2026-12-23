@@ -1,0 +1,60 @@
+定義
+ higher inductive types (HIT) は、点だけでなく、道やもっと高い次元の道も構成子として持てる帰納型です。
+  ふつうの帰納型は点を作る構成子しか持たないので、そこが違うです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+ いちばん小さな例は円 S¹ で、点 base と、道 loop : base = base で生成されるです。
+  loop は、はじめから refl と等しいとは決まっていないので、S¹ は 1 点の型 unit とは違うです。
+  HoTT book は、loop が refl と等しくないことを証明しているです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+
+登場背景
+ HoTT book の Notes は、この考えが2011年の Oberwolfach の会合で、Bauer さん、Lumsdaine さん、Shulman さん、Warren さんの議論から生まれたと書いているです。
+  そのあと Brunerie さんと Licata さんが、証明支援系での表し方を見つけて、一般の理論に大きく寄与したと書かれているです。
+  命題の切り詰めを HIT として書いたのは、Lumsdaine さんだそうです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+ Notes には、ふつうの帰納型は自由なモナドを、HIT はモナドの表示を記述する、という標語も載っているです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+
+計算の規則
+ HoTT book では、点の構成子の計算の規則は定義の上の等しさで、道の構成子の規則は道 (命題としての等しさ) です。
+  S¹ の再帰なら、f(base) ≡ b は定義の上で成り立ち、ap f loop = ℓ は道として成り立つです。
+  理由として、ap が型理論の基本の部品ではなく導かれた操作であることなどが挙げられているです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+ HoTT book の Notes は、Coq や Agda にはふつうの帰納型はあるが HIT はまだ無い、と書いているです。
+  公理で足すと、計算の規則は命題としてのものだけになるです。
+  Licata さんの private な型を使う工夫でも、定義の上で計算するのは点の構成子だけだと書かれているです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+ Coquand さん、Huber さん、Mörtberg さんは、2018年2月4日に、cubical type theory に HIT を足す論文を arXiv に出したです。
+  球面、トーラス、懸垂、切り詰め、押し出しのような HIT が、高い次元の構成子も含めて、すべて定義の上で計算するです。
+  cubical set に着想を得た前層トポスで、構成的な意味論を与えているです。
+  4月30日に改訂されているです。
+  出典: [arXiv 1802.01170 On Higher Inductive Types in Cubical Type Theory https://arxiv.org/abs/1802.01170]
+
+Cubical Agda での例
+ Cubical Agda では、道の構成子を持つ data として、HIT を直接書けるです。
+  S¹ は、base : S¹ と loop : base ≡ base の2つの構成子で書くです。
+  トーラスは、点 point、道 line1 と line2、それに正方形 square を持つです。
+  命題の切り詰め ∥ A ∥ は、∣_∣ : A → ∥ A ∥ と、どの2つの元も等しいという squash で書くです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ HIT からの関数は、t2c (square i j) = (loop i , loop j) のように、道の構成子にもパターンマッチで書くです。
+  そのときは、境界を正しい所へ写しているかが検査され、line1 と line2 を取り違えた例は通らないです。
+  パターンマッチで定義した関数は、すべての構成子について定義の上で計算する、と書かれているです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ Kan の合成を hcomp と一般化した transport に分けたことが、HIT の一般のスキーマを動かしている、と説明されているです。
+  パラメータを持つ HIT や、再帰的な HIT も使えるです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+
+似た概念との違い
+ ふつうの帰納型との違いは、道の構成子があることです……型の中に、点と点の「つながり方」まで書き込めるです。
+ HoTT book は、HIT は自由に生成されるので、技術的には公理を課すことにはならない、と書いているです。
+  出典: [HoTT book hits.tex https://raw.githubusercontent.com/HoTT/book/master/hits.tex]
+ HoTT book の Notes の「Coq や Agda には HIT がまだ無い」は、本が書かれた時点の話で、いまの Cubical Agda には HIT があるです。
+  これは2つの出典を並べた私の読みです。
+
+わからないこと
+ HIT の一般の定義は、HoTT book でも「微妙な問題で、研究中」とされていて、いまどこまで決まったかは確かめていないです。
+ Lean や Rocq の今の版で HIT がどう扱われているかは、確かめていないです。
+ hcomp が HIT の計算でどう働くかの中身は、CHM の論文の本文を読んでいないので、わからないです。
+
+関連
+ [cubical type theory] [univalence の公理] [Axiom K] [依存型]
