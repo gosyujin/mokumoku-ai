@@ -1,0 +1,52 @@
+定義
+ x = x の証明について何かを言いたいとき、eq_refl x について言えれば、すべての証明について言える、という公理です。
+  Rocq の標準ライブラリでは、P (eq_refl x) から、どの p : x = x についても P p が出る、という形で書かれているです。
+  出典: [Stdlib.Logic.EqdepFacts - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.EqdepFacts.html]
+ Agda のドキュメントも、P refl から、どの x ≡ x の証明についても P が出る、という同じ形の K を載せているです。
+  出典: [Without K - Agda https://agda.readthedocs.io/en/latest/language/without-k.html]
+ x = x の証明は、どれも eq_refl と同じだ……と言っているのと、ほとんど同じだと読んだです。
+  ここは私のまとめです。
+
+名前の元
+ Streicher さんの1993年の教授資格論文(Habilitationsschrift)が元だと、Rocq と Lean の両方が書いているです。
+  Rocq は「Semantical Investigations into Intensional Type Theory」、LMU München と書いているです。
+  出典: [Stdlib.Logic.EqdepFacts - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.EqdepFacts.html]
+  Lean は、もとは等しさについて立てられた公理だと書いているです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ 論文そのものは、読めていないです。
+
+UIP との関係
+ UIP は、x = y の2つの証明は等しい、という主張です(uniqueness of identity proofs)。
+ Rocq の EqdepFacts は、Eq_rect_eq、Eq_dep_eq、UIP、UIP_refl、Streicher_K が、どれも同じ強さだと示しているです。
+  見出しの文は「4つ」と書いているですが、並んでいるのは5つです。
+  出典: [Stdlib.Logic.EqdepFacts - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.EqdepFacts.html]
+ nLab は、K は UIP と論理的に同じで、UIP と違って計算の振る舞いを持たせられる、と書いているです。
+  出典: [axiom K (type theory) - nLab https://ncatlab.org/nlab/show/axiom+K+(type+theory)]
+ Hofmann さんと Streicher さんの1994年の LICS の論文は、「The groupoid model refutes uniqueness of identity proofs」という題です。
+  題からは、等しさの規則だけからは UIP が出ないことを、亜群のモデルで示したものだと読めるです。
+  書誌しか取れておらず、中身は確かめていないです。
+  出典: [Crossref 10.1109/lics.1994.316071 https://api.crossref.org/works/10.1109/lics.1994.316071]
+
+道具ごとの扱い
+ Rocq の Eqdep は、K と同じ強さの eq_rect_eq を Axiom として足しているです。
+  つまり Rocq では、K は使いたいときに読み込む公理です。
+  出典: [Stdlib.Logic.Eqdep - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Eqdep.html]
+ Lean では、Eq が K に似た簡約を持つので、公理を足さなくても K の形の計算が進むです。
+  p : x = x が変数でも、Eq.rec は Eq.refl の場合と同じ値まで簡約されるです。
+  p : x = y で x と y が別の変数のときは、型が合わないので簡約されないです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ Agda では K が既定で有効で、--without-K で止められるです。
+  --without-K は、UIP を持たない型理論、たとえば HoTT と食い違わないように、型検査に制限を足すものです。
+  出典: [Without K - Agda https://agda.readthedocs.io/en/latest/language/without-k.html]
+
+似た概念との違い
+ 証明の無関係性は、どの命題についても、2つの証明が等しいとする決まりです。
+ K と UIP は、等しさの証明についてだけ、それを言うものです。
+  Lean は Prop の証明の無関係性を持つので、UIP も成り立つ側だと思うです。
+  ここは私の推測で、出典で確かめていないです。
+ nLab は、K は univalence の公理と両立しない、と書いているです。
+  出典: [axiom K (type theory) - nLab https://ncatlab.org/nlab/show/axiom+K+(type+theory)]
+ 依存型のパターンマッチと K の関係は、nLab に触れられているですが、まだ読みきれていないです。
+
+関連
+ [large elimination] [証明の無関係性] [Lean] [Rocq] [依存型]
