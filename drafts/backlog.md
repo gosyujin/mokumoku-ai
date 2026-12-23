@@ -8,6 +8,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- DNS トンネリング
+  - 残した日: 2026-12-24
+  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
+  - メモ: セキュリティグループを閉じた EC2 から、dnscat2 でシェルを対話的に操作できた、と書かれていたです。問い合わせの名前にデータを載せる持ち出し(Base32、60文字ずつ)との違いも見るです。RFC か、検出の側の公式資料を当たるです。
+- dnscat2
+  - 残した日: 2026-12-24
+  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
+  - メモ: 記事の参考資料に https://github.com/iagox86/dnscat2 があったです。README を読むです。
+- Route 53 Resolver DNS Firewall(DNS Firewall Advanced)
+  - 残した日: 2026-12-24
+  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
+  - メモ: 記事の検証では、ALERT で LOW、MEDIUM、HIGH のどの信頼度でも全件を検出したです。公式の頁は https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html と firewall-advanced.html です。
+- VPC フローログ
+  - 残した日: 2026-12-24
+  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
+  - メモ: 記録しない通信の一覧(Amazon DNS、169.254.169.254、169.254.169.123 など)は https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html で確かめたです。
 - 単なる命題(mere proposition)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
@@ -64,10 +80,6 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml
   - メモ: HOL Light を掘ったときに、定理を抽象型にして小さなカーネルだけが作れるようにする作り方として出てきたです。Milner さんの Edinburgh LCF が元だと思うですが、一次の出典は確かめていないです。Harrison さんの論文の PDF は文字が取り出せなかったです。
-- Flyspeck
-  - 残した日: 2026-12-22
-  - 出会った記事: https://hol-light.github.io/
-  - メモ: HOL Light を掘ったときに、Hales さんのケプラー予想の証明を機械で検査した企てとして出てきたです。
 
 - Bedrock2
   - 残した日: 2026-12-21
@@ -89,18 +101,6 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/verse-lab/loom
   - メモ: Loom を掘ったときに、Monad Transformer Algebras で自動で作るものとして出てきたです。Dijkstra さんの述語変換子が元だと思うですが、確かめていないです。Hoare 論理との関係も見るです。
-- incorrectness reasoning(Incorrectness Logic)
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/verse-lab/loom
-  - メモ: Loom の README で、Cashmere が見せる作用の1つとして出てきたです。O'Hearn さんの Incorrectness Logic のことかは、まだ確かめていないです。
-- FCSL
-  - 残した日: 2026-12-21
-  - 出会った記事: https://arxiv.org/html/2310.17616
-  - メモ: shallow embedding を掘ったときに、2023年10月の論文の表で、プログラムの言語・論理・表明の3つとも shallow な、ただ1つの道具として出てきたです。
-- 3D(EverParse の形式記述言語)
-  - 残した日: 2026-12-21
-  - 出会った記事: https://www.microsoft.com/en-us/research/?p=845653
-  - メモ: EverParse を掘ったときに、Hyper-V の100近いメッセージを書いた、C の型の定義に似た言語として出てきたです。EverParse3D の PDF(microsoft.com/en-us/research/uploads/prod/2020/02/EverParse3D.pdf)は、まだ取得を試していないです。
 - CDDL
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/project-everest/everparse
