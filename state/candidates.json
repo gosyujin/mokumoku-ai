@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:07:24.209Z",
+  "updatedAt": "2026-12-23T12:37:20.998Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【速報】ジャックスで免許証やマイナカード画像流出",
+      "url": "https://www.47news.jp/15423359.html",
+      "published": "2026-12-23T12:09:16.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-23T12:37:20.998Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWSセキュリティサービスを用途別に図解で整理してみた（SCS-C03合格後の学習メモ） | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-aws-security-scs-c03-study/",
+      "published": "2026-12-23T03:06:46.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T12:37:20.998Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "インプレス、不正アクセスで情報漏えいの可能性 「Watch+」や「インプレスID」も",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167449.html",
+      "published": "2026-12-23T09:35:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T12:37:20.998Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Security incident of 19–20 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "published": "2026-12-22T17:26:48.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T12:37:20.998Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167248.html",
+      "published": "2026-12-23T04:56:28.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T12:37:20.998Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "全国銀行協会、スマホの不正利用に注意喚起 iPhoneは広告、Androidは偽アプリに警戒",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2167246.html",
       "published": "2026-12-23T05:24:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T12:07:24.209Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +195,7 @@
       "published": "2026-12-23T05:39:58.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-23T12:07:24.209Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -535,56 +585,6 @@
       "published": "2026-12-23T02:01:50.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-23T04:07:19.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全国銀行協会、iPhoneで広告を表示しただけで不正プログラムに感染する恐れ 注意喚起",
-      "url": "https://japan.cnet.com/article/35256797/",
-      "published": "2026-12-22T08:49:49.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T04:07:19.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本のユーザーの平均睡眠は6時間26分で世界最短 Oura調査",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167035.html",
-      "published": "2026-12-22T23:55:08.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T03:37:18.066Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
-      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-      "published": "2026-12-22T16:22:51.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-23T03:37:18.066Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CCoEが挑む「セキュリティレビュー仕組み化の壁」 - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/adventcalendar-261223-1",
-      "published": "2026-12-23T03:08:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T03:37:18.066Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "published": "2026-12-23T02:46:27.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T03:37:18.066Z",
       "offered": true
     }
   ]
