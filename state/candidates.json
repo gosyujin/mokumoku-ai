@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T13:37:21.381Z",
+  "updatedAt": "2026-12-23T14:07:24.146Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "published": "2026-12-23T15:37:03.000Z",
+      "foundAt": "2026-12-23T14:07:24.146Z",
+      "offered": false
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -126,6 +135,46 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI、正直つらいです",
+      "url": "https://www.youtube.com/watch?v=OgRggyJ8aak",
+      "published": "2026-12-23T10:46:53.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T14:07:24.146Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止 口座を削除しないよう呼びかけ",
+      "url": "https://japan.cnet.com/article/35256882/",
+      "published": "2026-12-23T09:57:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T14:07:24.146Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIを使わず書いた」どう証明する？ 文学界を揺るがすAI検出ツール「Pangram」",
+      "url": "https://japan.cnet.com/article/35256860/",
+      "published": "2026-12-23T06:46:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T14:07:24.146Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について | カバー株式会社",
+      "url": "https://cover-corp.com/news/detail/c2026122301",
+      "published": "2026-12-23T08:31:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T14:07:24.146Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -535,56 +584,6 @@
       "published": "2026-12-22T22:54:51.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T07:07:43.387Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "打ち間違いもAIが補正！ 独自の小型AIモデルを採用した無料の日本語IME「shunti IME」／『よろしくおねぎあします』のような打ち間違いも正しく補正可能。Android版も【レビュー】",
-      "url": "https://forest.watch.impress.co.jp/docs/review/2165465.html",
-      "published": "2026-12-22T23:21:40.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-23T06:37:20.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、重力と量子力学の統一目指す「M理論」で新たな宇宙モデル構築 Astra超えの「GPT-Ada」活用",
-      "url": "https://japan.cnet.com/article/35256836/",
-      "published": "2026-12-23T01:26:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T06:37:20.298Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ロシアの間接支配とハイブリッド戦略の限界 - 今日もAIと話している",
-      "url": "https://aiokita.hatenablog.com/entry/2026/12/23/125117",
-      "published": "2026-12-23T04:18:56.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T06:07:21.271Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "形式手法を小さく始める —— 「UnitTest を増やせば堅牢になる」の次の一手 - 出前館 Tech Blog",
-      "url": "https://techblog.demae-can.co.jp/entry/20261223/1797987600",
-      "published": "2026-12-23T01:06:17.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-23T06:07:21.271Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜAnthropicはClaudeに独自の価値観を与えるのか？ - プププなテクブ",
-      "url": "https://blog.inorinrinrin.com/entry/88e3e4cc-f337-ce43-f0ef-c8ea4b51f03f",
-      "published": "2026-12-22T07:34:19.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-23T06:07:21.271Z",
       "offered": true
     }
   ]
