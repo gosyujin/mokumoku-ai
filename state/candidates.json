@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:07:20.860Z",
+  "updatedAt": "2026-12-23T02:29:31.155Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,56 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【情報更新】パイオニア、天童事業所での生産を終了へ。カーオーディオ／ホームオーディオのスピーカー開発・製造拠点 - PHILE WEB",
+      "url": "https://www.phileweb.com/news/audio/202612/22/28551.html",
+      "published": "2026-12-22T07:40:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T02:29:31.155Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1Password はどうやって侵害されたのか、そこから学ぶこと | blog.jxck.io",
+      "url": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
+      "published": "2026-12-22T23:48:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T02:29:31.155Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Google Antigravity」にスマホアプリ登場、エージェントを指揮、開発可能／PCを閉じてもクラウドでタスクを実行、PC上のエージェントにも遠隔で指示",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166713.html",
+      "published": "2026-12-22T09:01:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T02:29:31.155Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "published": "2026-12-22T18:26:51.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T02:29:31.155Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "このケース、どの Lambdaを使う？ ―現地で議論したユースケースで考える使い分け― @ AWS re:Invent 2026 re:Cap with KAG",
+      "url": "https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap",
+      "published": "2026-12-19T12:36:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T02:29:31.155Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -534,56 +584,6 @@
       "url": "https://togetter.com/li/2787690",
       "published": "2026-12-22T09:11:08.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-22T13:07:21.954Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ゲーム音楽の名手・古代祐三氏、最新AIで「約18年前の自分の曲」復刻に挑む。本人ですら“再現ほぼ不可能”だった曲が、蘇る - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261222-486463/",
-      "published": "2026-12-22T07:17:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T13:07:21.954Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2167074.html",
-      "published": "2026-12-22T10:55:19.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-22T13:07:21.954Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
-      "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
-      "published": "2026-12-22T03:15:51.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T13:07:21.954Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正／「Daybreak Red」の一部顧客に限定提供",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166724.html",
-      "published": "2026-12-22T08:27:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T13:07:21.954Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
-      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
-      "published": "2026-12-22T03:00:00.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-22T13:07:21.954Z",
       "offered": true
     }
