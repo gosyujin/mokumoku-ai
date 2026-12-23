@@ -2,7 +2,8 @@
 // このスクリプトが動かない所(iOS の「ファイル」アプリのプレビューなど)では、全部の記事が縦に並んだ1ページのままになる。
 //   - 一覧と記事を切り替える(#d-日付 で記事、それ以外は一覧)。記事は、開いたものから下へ、古い順 → 新しい順に並ぶ
 //   - 記事の下に近づいたら、次の日の記事を継ぎ足す
-//   - 自動スクロール(下の帯の ▶)。動かしている間は、画面が自動でロックされないように頼む(Wake Lock。使えない環境がある)
+//   - 自動スクロール(下の帯の ▶)。動かしている間は、画面が自動でロックされないように頼む(Wake Lock。使えない環境がある)。
+//     DocTycoon(自作のビューア)で開いているときは、アプリにも頼む(合図の形は、アプリの側と揃える。下の tellApp)
 //   - 読んでいた場所を覚えて、一覧に「続きから読む」を出す(localStorage。使えない環境では出ない)
 // 通信はしない。HTML を組み立てるときは textContent だけを使い、style 属性は書かない(CSP で止まる)。
 (function () {
@@ -261,11 +262,31 @@
 
   // ---- 画面の自動ロックを止める ----
 
+  /**
+   * DocTycoon で開いているときに、アプリへ「ロックを止めて(true)・戻して(false)」と伝える。伝えられたら true を返す。
+   * アプリが WebView に用意する窓口(名前は doctycoon、中身は { wakeLock: 真偽 })を使う。通信ではない。ほかの所では何もしない。
+   */
+  function tellApp(on) {
+    try {
+      var app = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.doctycoon;
+      if (!app || typeof app.postMessage !== "function") return false;
+      app.postMessage({ wakeLock: on });
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
   function acquireLock() {
+    // アプリと Wake Lock の両方に頼む(片方しか無い環境と、あっても効かない環境がある)
+    var viaApp = tellApp(true);
+    var LOCKED = "画面の自動ロックを止めています";
+    var UNAVAILABLE = "この環境では、画面の自動ロックを止められません";
     if (!navigator.wakeLock || !navigator.wakeLock.request) {
-      setNote("この環境では、画面の自動ロックを止められません");
+      setNote(viaApp ? LOCKED : UNAVAILABLE);
       return;
     }
+    if (viaApp) setNote(LOCKED);
     navigator.wakeLock.request("screen").then(
       function (l) {
         if (!playing) {
@@ -273,18 +294,19 @@
           return;
         }
         lock = l;
-        setNote("画面の自動ロックを止めています");
+        setNote(LOCKED);
         l.addEventListener("release", function () {
           if (lock === l) lock = null;
         });
       },
       function () {
-        setNote("この環境では、画面の自動ロックを止められません");
+        if (playing) setNote(viaApp ? LOCKED : UNAVAILABLE);
       },
     );
   }
 
   function releaseLock() {
+    tellApp(false);
     var l = lock;
     lock = null;
     if (l) l.release();
@@ -343,9 +365,11 @@
       },
       { passive: true },
     );
-    // ロックの頼みは、画面が裏に回ると外れる。戻ってきたら頼み直す
+    // ロックの頼みは、画面が裏に回ると外れる(アプリの側も外す)。戻ってきたら頼み直す
     document.addEventListener("visibilitychange", function () {
-      if (playing && !lock && document.visibilityState === "visible") acquireLock();
+      if (!playing || document.visibilityState !== "visible") return;
+      if (lock) tellApp(true);
+      else acquireLock();
     });
 
     route(true);

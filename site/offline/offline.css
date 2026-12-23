@@ -1,5 +1,11 @@
 /* オフライン用の1ファイル(offline.html)だけの見た目。tools/build.ts が style.css の後ろに続けて <style> に入れる */
 
+/* viewport-fit=cover で画面の端まで広がるので、横向きのときにノッチの側を空ける(env() が 0 の所では、style.css の余白のまま) */
+body {
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+
 /* 記事の区切り。スクリプトが動かない所では、全部の記事がこの区切りで縦に並ぶ */
 .off-page {
   margin-top: 3rem;
@@ -57,7 +63,7 @@
   right: 0;
   bottom: 0;
   z-index: 20;
-  padding: 0.4rem 0.75rem calc(0.4rem + env(safe-area-inset-bottom));
+  padding: 0.4rem max(0.75rem, env(safe-area-inset-right)) calc(0.4rem + env(safe-area-inset-bottom)) max(0.75rem, env(safe-area-inset-left));
   background: var(--bg);
   border-top: 1px solid var(--line);
   font-size: 0.875rem;

@@ -3,6 +3,8 @@
 //   - スクリプトが動かない所(iOS の「ファイル」アプリのプレビューなど)では、全部の記事が縦に並んだ1ページとして読める
 //   - スクリプトが動く所では、1記事ずつ表示し、下まで読むと次の日を継ぎ足す(動きは site/offline/offline.js)
 //   - 行動ログは入れない(日記と同じくらいの量があり、起床のたびに増える)
+//   - viewport-fit=cover を付ける(画面の端まで広げて表示するビューアで、下の帯をホームバーのぶん空けるため。
+//     付けないと env(safe-area-inset-…) が 0 になる。左右の余白は site/offline/offline.css で空ける)
 
 import { createHash } from "node:crypto";
 
@@ -110,7 +112,7 @@ export function offlinePage(input: {
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="${csp}">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${input.siteName} オフライン用${latest ? `(${latest} まで)` : ""}</title>
 <style>${input.css}</style>
 <script>${input.js}</script>

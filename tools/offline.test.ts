@@ -83,6 +83,8 @@ test("offlinePage: 本文は古い順、一覧は新しい順。見出しの id 
   // 保存するときのファイル名と見出しは、いちばん新しい日記の日付(時計は使わない)
   at('download="mokumoku-ai-2026-12-01.html"');
   at("オフライン用・2026-12-01 まで");
+  // 画面の端まで広げて表示するビューアで、下の帯の env(safe-area-inset-bottom) を効かせる
+  at('<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">');
 });
 
 test("offlinePage: CSP は、入れた CSS とスクリプトのハッシュだけを許す", () => {

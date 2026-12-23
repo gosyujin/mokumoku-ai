@@ -214,7 +214,9 @@ wake が `act=true` を出し、Repository variable `MOKUMOKU_AGENT` が `on` �
   - 一覧と記事を切り替える。記事を開くと、その記事だけが出る。下に近づくと、次の日(新しいほう)の記事を継ぎ足す。
   - 下の帯の「▶ 再生」で自動スクロール(速さは9段階。「−」「＋」)。指で触っている間は止まり、離すと続く。いちばん新しい日記の末尾で止まる。
   - 自動スクロールの間は、画面の自動ロックを止めるように頼む(Wake Lock)。使えない環境では、帯に「止められません」と出る(そのときは、端末の設定の自動ロックを「なし」にする)。
+  - DocTycoon(隊長さんの自作のビューア。別のリポジトリ documents-tycoon)で開いているときは、アプリにもロックを止めるように頼む。再生で `{ wakeLock: true }`、停止・末尾・一覧に戻るで `{ wakeLock: false }` を、アプリが用意した窓口(`window.webkit.messageHandlers.doctycoon`)に送る。窓口が無い所では何もしない。
   - 読んでいた場所と速さを覚え、一覧に「続きから読む」を出す(覚えられない環境では出ない)。
+- 機内で自動スクロールを使うときの渡し方: Safari で保存 → iCloud Drive → 共有 → DocTycoon の Inbox(Inbox に入るところまでは、2026-12-23 に実機で確認。DocTycoon の HTML ビューアは、documents-tycoon の側で作っているところ)。
 - 大きさ: 2026-12-23 の時点で、28日分・約1.1MB(gzip で約0.3MB)。1日あたり約40KB なので、1年で15MB ほどになる。重くなったら、年ごとのファイルに分ける。
 
 ### heartbeat(`.github/workflows/heartbeat.yml`)
