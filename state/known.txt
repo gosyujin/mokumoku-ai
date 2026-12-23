@@ -125,6 +125,7 @@ GSI
 HACL*
 HAFNIUM
 High Value Asset
+higher inductive types
 HOL Light
 host filtering(ASP.NET Core)
 HOTL

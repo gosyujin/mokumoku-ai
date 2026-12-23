@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:37:20.998Z",
+  "updatedAt": "2026-12-23T13:07:22.645Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "携帯電話、6回線目以降の契約は拒否可能に 総務省が省令案",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
+      "published": "2026-12-23T07:38:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T13:07:22.645Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,16 +584,6 @@
       "url": "https://japan.cnet.com/article/35256823/",
       "published": "2026-12-23T00:04:28.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-23T04:07:19.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
-      "url": "https://gigazine.net/news/20261223-google-gnm-body/",
-      "published": "2026-12-23T02:01:50.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-12-23T04:07:19.918Z",
       "offered": true
     }
