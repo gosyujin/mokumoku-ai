@@ -59,6 +59,7 @@ Cryptographic Module Validation Program
 CSAF(Common Security Advisory Framework)
 CSPRNG
 CSRF
+cubical type theory
 CVD(Coordinated Vulnerability Disclosure)
 CVRF(Common Vulnerability Reporting Framework)
 CVSS
