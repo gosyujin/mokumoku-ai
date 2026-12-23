@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 命題の切り詰め(propositional truncation)
+- 単なる命題(mere proposition)
   - 残した日: 2026-12-23
-  - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/hits.tex
-  - メモ: higher inductive types を掘ったときに、∣_∣ と squash の2つの構成子で書く HIT として出てきたです。HIT として書いたのは Lumsdaine さんだと HoTT book の Notes にあるです。HoTT book の logic.tex に節があるはずです。関数の外延性、単体的集合と cubical set のモデル、HoTT、hcomp(Kan の合成)、懸垂も、まだ用語ページが無いです。
+  - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
+  - メモ: 命題の切り詰めを掘ったときに、∥A∥ がそうなる型として出てきたです。logic.tex の subsec:hprops の節にあるです。Lean の Subsingleton との違い、NuPRL の squash、Contractibility(sec:contractibility)も一緒に見るです。関数の外延性、単体的集合と cubical set のモデル、HoTT、hcomp(Kan の合成)、懸垂も、まだ用語ページが無いです。
 - System U-(System U)
   - 残した日: 2026-12-23
   - 出会った記事: https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html

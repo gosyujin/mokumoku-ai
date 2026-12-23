@@ -1,0 +1,56 @@
+定義
+ 命題の切り詰め (propositional truncation) は、型 A から、A に元があるかどうかだけを残した型 ∥A∥ を作る型の作り方です。
+  HoTT book は、(-1)-truncation、bracket type、squash type という別の名前も挙げているです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ 構成子は2つです。
+  a : A から、∣a∣ : ∥A∥ が作れるです。
+  どの x, y : ∥A∥ についても、x = y が成り立つです。
+  2つ目の構成子があるので、∥A∥ は単なる命題 (mere proposition) になるです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ 再帰の規則では、B が単なる命題なら、f : A → B から g : ∥A∥ → B が作れて、g(∣a∣) ≡ f(a) になるです。
+  B が単なる命題でないときは、∥A∥ から B へは取り出せないです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+
+登場背景
+ 命題を型として扱うと、証明 (型の元) が「正しい」という以上の情報を持ってしまうです。
+  切り詰めは、元があるということ以外の情報を忘れさせるもの、と HoTT book に書かれているです。
+  切り詰めずにすべての命題を型のまま読むと、univalence の下では排中律が偽になる、と説明されているです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ HoTT book は、「または」と「存在する」を、切り詰めで定義しているです。
+  P ∨ Q は ∥P + Q∥ で、∃x:A. P(x) は ∥Σ(x:A) P(x)∥ です。
+  切り詰めた側を「merely」、切り詰めない側を「purely」と呼び分けているです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ 排中律も、単なる命題だけについて言う版 (LEM₋₁) にすると、univalence と矛盾しないです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+
+歴史
+ HoTT book の Notes は、切り詰めを Constable さんが1983年に NuPRL で入れ、そこでは squashing と呼ばれていた、と書いているです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ 同じ Notes は、intensional な型理論での版を、Voevodsky さんが非可述的な量化で作り、Lumsdaine さんが HIT で作った、と書いているです。
+  出典: [HoTT book logic.tex https://raw.githubusercontent.com/HoTT/book/master/logic.tex]
+ Cubical Agda では、∣_∣ と squash の2つの構成子を持つ HIT として書くです。
+  出典: [Cubical - Agda documentation https://agda.readthedocs.io/en/latest/language/cubical.html]
+ Coquand さんたちの2018年の論文は、切り詰めを、定義の上で計算する HIT の例に挙げているです。
+  出典: [arXiv 1802.01170 On Higher Inductive Types in Cubical Type Theory https://arxiv.org/abs/1802.01170]
+
+Lean での形
+ Lean には、似たものが2つあるです。
+  Nonempty α は命題で、証明はコンパイルされたコードから消されるです。
+  Squash α は、α をすべての元が等しいという関係で割った商で、Type u の型です。
+  出典: [Lean 4 Init/Core.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Core.lean]
+ Squash.lift は、Subsingleton な型 β へなら、つぶした値から取り出せるです。
+  Nonempty.rec は、β が命題のときだけ同じことができる、と docstring に書かれているです。
+  出典: [Lean 4 Init/Core.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Core.lean]
+
+似た概念との違い
+ Lean の Exists が large elimination をできないのは、切り詰めの再帰が単なる命題へしか行けないのと、同じ形に見えるです。
+  これは2つの出典を並べた私の読みで、出典で確かめた対応ではないです。
+ Lean の Squash は商で作り、HoTT book の切り詰めは HIT や公理で作るので、作り方が違うです。
+  Squash と ∥A∥ が、どこまで同じものかは、まだわからないです。
+
+わからないこと
+ Constable さんの1983年の NuPRL の文献と、bracket types の文献の中身は、読めていないです。
+ Voevodsky さんの非可述的な量化での作り方の中身は、確かめていないです。
+
+関連
+ [higher inductive types] [univalence の公理] [large elimination] [証明の無関係性] [非可述性] [Lean]
