@@ -1,0 +1,40 @@
+定義
+ 同じ命題の2つの証明は、どれも区別されない……という性質です。
+  英語では proof irrelevance と書かれているです。
+ Lean の型システムでは、同じ命題の2つの証明は、定義の上で等しいとされているです。
+  出典: [The Type System https://lean-lang.org/doc/reference/latest/The-Type-System/]
+ Lean のリファレンスは、命題の性質の1つとして、同じ命題の証明は完全に取り替えがきく、と書いているです。
+  出典: [Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions/]
+
+出会った場面
+ 部分型を掘ったときに、2つの部分型の値が、証明が違っても等しくなる理由として出てきたです。
+  Lean のリファレンスは、その理由に、証明の無関係性と η 等価性を挙げていたです。
+  出典: [Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ { p : Nat // 100 ∣ p } の値なら、中の数が同じなら、割り切れることをどう証明したかは問われないです。
+
+計算との関係
+ Lean のリファレンスは、Lean の証明は計算の上で意味を持たない、と説明しているです。
+  プログラムが、どの証明を受け取ったかで振る舞いを変えられないようにするためです。
+  出典: [Inductive Types https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ そのため、証明が何通りもありうる命題は、場合分けしても、別の命題しか作れないです。
+  Or は構成子が2つあるので、Or の証明から Type の値を作ることはできないです。
+  Exists も、非可述的で structure の η を持たないので、同じくできないです。
+  出典: [Inductive Types https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ 証明が高々1つしかない命題だけは、どの宇宙の値も作れるです(large elimination と呼ばれているです)。
+  構成子の無い False、structure の η を持つ And、K に似た簡約を持つ Eq が、その例です。
+  出典: [Inductive Types https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ 証明を区別しないことと、証明から取り出せるものを絞ることが、組になっているのだ……と読めたです。
+  ここは私の考えです。
+
+似た概念との違い
+ Rocq では、ふつうの Prop とは別に、SProp という種類が用意されているです。
+  SProp の型の要素は、すべて互いに変換できる(convertible)とされているです。
+  SProp は既定で有効で、-disallow-sprop で切れるです。
+  SProp で定義した帰納型の多くは、別の SProp の証明を作るためにしか場合分けできないです。
+  出典: [SProp (proof irrelevant propositions) https://rocq-prover.org/doc/V9.1.0/refman/addendum/sprop.html]
+ Lean では Prop そのものが定義の上で無関係なのに対して、Rocq では SProp を別に立てている……という違いに見えるです。
+  Rocq の Prop で、証明の無関係性を公理として足す使い方があるかは、まだ確かめていないです。
+ 計算の意味が無いことと、定義の上で等しいことが、どこまで同じ話なのかは、まだよく分からないです。
+
+関連
+ [部分型] [Lean] [Rocq] [依存型]

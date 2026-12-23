@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 証明の無関係性(proof irrelevance)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
-  - メモ: 部分型を掘ったときに、2つの部分型の値が、証明が違っても等しくなる理由として出てきたです。Lean の Prop の性質だと思うですが、確かめていないです。
 - η 等価性(η-equality)
   - 残した日: 2026-12-23
   - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
@@ -20,6 +16,14 @@
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean
   - メモ: Fourier-Motzkin の消去を掘ったときに、この消去を oracle の1つに持つタクティクとして出てきたです。既定は単体法(Bland の規則)で、稠密な順序の上では決定手続きだそうです。omega との違いを見るです。
+- large elimination(subsingleton elimination)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/
+  - メモ: 証明の無関係性を掘ったときに、証明が高々1つの命題だけが Type の値を作れる決まりとして出てきたです。K に似た簡約(K-like reduction)と、Acc の扱いはまだ読んでいないです。ページは長く、offset 100000 から先に節があるです。
+- SProp(Rocq の strict propositions)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/addendum/sprop.html
+  - メモ: 証明の無関係性を掘ったときに、Rocq で定義の上の無関係性を持つ種類として出てきたです。Prop との違いと、squashed types の意味を見るです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
@@ -126,7 +130,3 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/2009.12118
   - メモ: Fiat-Shamir with Aborts を掘ったときに、格子の署名のもう1つの作り方として違いを確かめたかった語です。Falcon(FN-DSA)と GPV の trapdoor も一緒に見るです。論文の書誌は Crossref の API(api.crossref.org/works/DOI)で取れるです。
-- BUFF(Beyond UnForgeability Features)
-  - 残した日: 2026-12-14
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9881.html
-  - メモ: SUF-CMA を掘ったときに、RFC 9881 の9節で、exclusive ownership、message-bound signatures、non-resignability の3つとして出てきたです。Cremers さんたちの ePrint 2020/1525(CDFFJ21)が出典です。eprint は 403 が多いので、arXiv や著者のページを当たるです。
