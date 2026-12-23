@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:07:21.259Z",
+  "updatedAt": "2026-12-23T05:37:24.761Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI時代のキャリア戦略はスペシャリストかジェネラリストか｜u",
+      "url": "https://note.com/usakurai/n/nd0c96e338cf8",
+      "published": "2026-12-23T04:03:34.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-23T05:37:24.761Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "もはや戸籍以外全部漏れてそうなので、話題の「treg.to」で自分のXとGmailを掘ってみた",
+      "url": "https://zenn.dev/gemcook/articles/0b31c3cfee8d0c",
+      "published": "2026-12-22T21:12:23.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-23T05:37:24.761Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国産ファイル暗号化ソフト「アタッシェケース5」が正式版に ～耐量子暗号、脱PPAPなどの新要素／「.NET 10」ベースでWindows/macOSの両方に対応",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166775.html",
+      "published": "2026-12-23T03:49:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T05:37:24.761Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果関係は不明",
       "url": "https://japan.cnet.com/article/35256826/",
       "published": "2026-12-23T04:17:55.000Z",
       "bookmarks": 21,
       "foundAt": "2026-12-23T05:07:21.259Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +175,7 @@
       "published": "2026-12-23T03:43:39.000Z",
       "bookmarks": 15,
       "foundAt": "2026-12-23T05:07:21.259Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -155,7 +185,7 @@
       "published": "2026-12-22T00:24:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-23T05:07:21.259Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -555,36 +585,6 @@
       "published": "2026-12-21T17:10:34.000Z",
       "bookmarks": 17,
       "foundAt": "2026-12-22T23:37:21.461Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "さよなら Dev Containers｜TechRacho by BPS株式会社",
-      "url": "https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344",
-      "published": "2026-12-22T08:46:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-22T23:07:20.785Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-      "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-      "published": "2026-12-22T05:04:35.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-22T22:37:22.516Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構",
-      "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
-      "published": "2026-12-22T07:26:21.000Z",
-      "bookmarks": 35,
-      "foundAt": "2026-12-22T22:07:20.447Z",
       "offered": true
     }
   ]
