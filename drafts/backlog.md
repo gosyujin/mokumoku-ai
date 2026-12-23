@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Girard のパラドックス
-  - 残した日: 2026-12-23
-  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/language/core/sorts.html
-  - メモ: 非可述性を掘ったときに、Set が Set の型だと仮定すると矛盾する、と sorts の頁に出てきたです。名前は頁に出ていないので、本当にこの名前の話かを、一次の出典で確かめるです。
 - univalence の公理(HoTT)
   - 残した日: 2026-12-23
   - 出会った記事: https://ncatlab.org/nlab/show/axiom+K+(type+theory)
   - メモ: Axiom K を掘ったときに、K と両立しない公理として nLab に出てきたです。Agda の --without-K が合わせる先の HoTT も、まだ用語ページが無いです。Hofmann さんと Streicher さんの1994年の亜群のモデルとのつながりも見るです。
+- System U-(System U)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html
+  - メモ: Girard のパラドックスを掘ったときに、非可述的な宇宙を2つ持ち、Hurkens さんの簡約で偽が出る体系として出てきたです。なぜ非可述的な宇宙が2つだと崩れるのかを見るです。集合論の Burali-Forti のパラドックス(nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox)も、ここで一緒に見るです。
 - linarith(Mathlib のタクティク)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean

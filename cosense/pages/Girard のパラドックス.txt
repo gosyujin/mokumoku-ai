@@ -1,0 +1,53 @@
+定義
+ Girard のパラドックスは、型の全体を1つの型として持つ型理論で、偽の証明が作れてしまうことです。
+  集合論の Burali-Forti のパラドックスを、型理論で書いたものが、Jean-Yves Girard さんの名前で呼ばれているです。
+  > When formulated in type theory, it is often called Girard’s paradox after Jean-Yves Girard
+   出典: [Burali-Forti's paradox in nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox]
+ Burali-Forti のパラドックスは、すべての順序数の集合があると、その順序型が自分より小さくなる、という矛盾です。
+  出典: [Burali-Forti's paradox in nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox]
+
+登場背景
+ Per Martin-Löf さんの型理論の最初の版は、型の型(Type : Type)を認めていて、矛盾していたです。
+  nLab は、停止しない偽の証明を含む、という意味で矛盾している、と書いているです。
+  出典: [Burali-Forti's paradox in nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox]
+ 同じ証明を作り変えると、止まらない組み合わせ子が作れて、型の検査が決定できなくなるです。
+  出典: [Burali-Forti's paradox in nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox]
+ nLab は、Martin-Löf さんの1974年の論文と、Thierry Coquand さんの1986年の LICS の論文「An analysis of Girard’s paradox」を挙げているです。
+  出典: [Burali-Forti's paradox in nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox]
+ Girard さん自身の元の仕事(年、論文)は、読めた範囲の出典には出てこなかったので、わからないです。
+
+いまの道具での扱い
+ Rocq は、Set が Set の型だと仮定すると矛盾するので、種類(sort)を無限に積み上げているです。
+  Sorts の頁は、ここで Coquand さんの「An Analysis of Girard's Paradox」を挙げているです。
+  利用者からは Type : Type に見えるですが、裏では宇宙の変数の制約が、輪にならないよう検査されているです。
+  出典: [Sorts - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/core/sorts.html]
+ Agda は、宇宙のレベルの検査を外す --type-in-type を持っているですが、使うと矛盾すると書いているです。
+  > Ignore universe levels (this makes Agda inconsistent; see type-in-type).
+   出典: [Command-line options - Agda https://agda.readthedocs.io/en/latest/tools/command-line-options.html]
+  宇宙のレベルの頁も、Set : Set から矛盾が出るので、階層を持つ、と説明しているです。
+  出典: [Universe Levels - Agda https://agda.readthedocs.io/en/latest/language/universe-levels.html]
+  --type-in-type は、--safe と一緒には使えないです。
+  出典: [Universe Levels - Agda https://agda.readthedocs.io/en/latest/language/universe-levels.html]
+
+Hurkens さんの簡約
+ Antonius J. C. Hurkens さんは、1995年の TLCA で「A simplification of Girard's paradox」を出したです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/bfb0014058]
+ Rocq の標準ライブラリの Hurkens は、この簡約を、非可述的な宇宙を2つ持つ System U- の上で証明しているです。
+  > System U- has two impredicative universes.
+   出典: [Stdlib.Logic.Hurkens - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html]
+ 同じファイルは、そこから、いくつもの「矛盾する前提」を導いているです。
+  非可述的な Set に古典論理を足すと、矛盾すると書かれているです。
+  Prop に古典論理を足すと、証明の無関係性が出る、と書かれているです。
+  Type は、それより小さいどの型とも等しくない、という定理もあるです。
+  出典: [Stdlib.Logic.Hurkens - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html]
+ Hurkens さんの論文の中身は、書誌しか取れておらず、読めていないです。
+
+似た概念との違い
+ Russell のパラドックスとの違いは、出典で確かめていないので、まだ分からないです。
+ 非可述性があること自体は、矛盾ではないです。
+  Lean の Prop や Rocq の Prop は非可述的ですが、宇宙は1つだけ非可述的で、その上は可述的な階層になっているです。
+  非可述的な宇宙が2つになる System U- では、Hurkens さんの簡約で偽が出るです。
+  ここは、Hurkens のファイルと非可述性のページからの私のまとめで、1つの出典がそう書いているわけではないです。
+
+関連
+ [Rocq] [Lean] [依存型] [非可述性] [証明の無関係性] [Calculus of Constructions]
