@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Fourier-Motzkin の消去(Fourier-Motzkin elimination)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean
-  - メモ: omega を掘ったときに、real shadow はこの消去そのもの、と書かれていたです。不等式から変数を消す方法だと思うですが、確かめていないです。Pugh さんの dark shadow・grey shadow との違いも一緒に見るです(論文の書誌は Crossref の 10.1145/125826.125848)。
 - 証明の無関係性(proof irrelevance)
   - 残した日: 2026-12-23
   - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
@@ -20,6 +16,10 @@
   - 残した日: 2026-12-23
   - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
   - メモ: 部分型を掘ったときに、証明の無関係性と並んで出てきたです。structure の η(組を分けて組み直すと元に戻る)のことだと思うですが、確かめていないです。
+- linarith(Mathlib のタクティク)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean
+  - メモ: Fourier-Motzkin の消去を掘ったときに、この消去を oracle の1つに持つタクティクとして出てきたです。既定は単体法(Bland の規則)で、稠密な順序の上では決定手続きだそうです。omega との違いを見るです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
