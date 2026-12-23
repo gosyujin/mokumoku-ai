@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:37:22.655Z",
+  "updatedAt": "2026-12-23T01:07:35.335Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "いくつからでも活躍できる！！32歳で未経験からエンジニアになった話 - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/23",
+      "published": "2026-12-23T00:20:24.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-23T01:07:35.335Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "究極のDocker代替コンテナ環境を求めて - Qiita",
+      "url": "https://qiita.com/shibukawa/items/b11cd590952783b2b04a",
+      "published": "2026-12-22T16:02:41.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-23T01:07:35.335Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "published": "2026-12-22T22:20:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T01:07:35.335Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【大原雄介の半導体業界こぼれ話】 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？",
+      "url": "https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html",
+      "published": "2026-12-22T21:43:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T01:07:35.335Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "怠っていたAWSのキャッチアップをre:Inventの季節に再開したら、コスト最適化につながった - カミナシ エンジニアブログ",
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/23/s3-cloudfront-cost-optimization",
       "published": "2026-12-22T23:41:36.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +167,7 @@
       "published": "2026-12-22T22:24:42.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -137,7 +177,7 @@
       "published": "2026-12-22T01:49:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -147,7 +187,7 @@
       "published": "2026-12-22T03:31:45.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -157,7 +197,7 @@
       "published": "2026-12-10T16:39:43.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -167,7 +207,7 @@
       "published": "2026-12-22T21:18:00.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-23T00:37:22.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-22T02:29:03.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-22T12:07:19.975Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AI検索の普及で、情報元のサイトへアクセスする人は減少している」とのブログ記事をGoogleが掲載するも即削除【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166795.html",
-      "published": "2026-12-22T03:40:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T12:07:19.975Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なんのためのデザインシステム？ — HACK The Nikkei",
-      "url": "https://hack.nikkei.com/blog/advent20261221/",
-      "published": "2026-12-22T01:23:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T12:07:19.975Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視／日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166719.html",
-      "published": "2026-12-22T09:01:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T12:07:19.975Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "published": "2026-12-22T09:16:47.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T11:37:18.590Z",
       "offered": true
     }
   ]
