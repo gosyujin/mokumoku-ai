@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:07:24.146Z",
+  "updatedAt": "2026-12-23T22:07:24.384Z",
   "items": [
     {
       "feed": "publickey",
@@ -8,7 +8,7 @@
       "url": "https://www.publickey1.jp/blog/26/ai3040.html",
       "published": "2026-12-23T15:37:03.000Z",
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "publickey",
@@ -35,24 +35,6 @@
       "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
       "published": "2026-12-21T02:30:23.000Z",
       "foundAt": "2026-12-21T02:37:36.348Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
-      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-      "published": "2026-12-20T15:34:00.000Z",
-      "foundAt": "2026-12-20T22:07:22.240Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
-      "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
-      "published": "2026-12-20T15:29:42.000Z",
-      "foundAt": "2026-12-20T22:07:22.240Z",
       "offered": true
     },
     {
@@ -139,12 +121,172 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
+      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+      "published": "2026-12-23T14:14:57.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
+      "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+      "published": "2026-12-23T14:40:29.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ METRが指摘",
+      "url": "https://japan.cnet.com/article/35256899/",
+      "published": "2026-12-23T12:56:21.000Z",
+      "bookmarks": 51,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167367.html",
+      "published": "2026-12-23T08:33:50.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
+      "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
+      "published": "2026-12-23T11:46:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html",
+      "published": "2026-12-23T12:24:55.000Z",
+      "bookmarks": 32,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン まずは“探してます”的な新サービスなどを提供",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167299.html",
+      "published": "2026-12-23T06:01:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人間の脳はロボット製の「第3の親指」にほぼ瞬時に適応できることが判明",
+      "url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
+      "published": "2026-12-23T13:05:41.000Z",
+      "bookmarks": 26,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+      "published": "2026-12-23T02:02:08.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
+      "url": "https://japan.cnet.com/article/35256880/",
+      "published": "2026-12-23T10:51:34.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google Cloud の FDE について紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "published": "2026-12-23T07:01:06.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+      "url": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+      "published": "2026-12-23T07:09:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に",
+      "url": "https://japan.cnet.com/article/35256859/",
+      "published": "2026-12-23T06:46:47.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261223-486607/",
+      "published": "2026-12-23T04:52:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
+      "published": "2026-12-23T03:16:33.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）｜ジャックス",
+      "url": "https://www.jaccs.co.jp/information/emerge/page_01242.html",
+      "published": "2026-12-23T13:15:56.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-23T22:07:24.384Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI、正直つらいです",
       "url": "https://www.youtube.com/watch?v=OgRggyJ8aak",
       "published": "2026-12-23T10:46:53.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -154,7 +296,7 @@
       "published": "2026-12-23T09:57:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -164,7 +306,7 @@
       "published": "2026-12-23T06:46:58.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -174,7 +316,7 @@
       "published": "2026-12-23T08:31:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -444,146 +586,6 @@
       "published": "2026-12-23T00:06:30.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T10:37:22.588Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル",
-      "url": "https://gigazine.net/news/20261223-iris-360-image-generative-ai/",
-      "published": "2026-12-23T03:58:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T10:07:38.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「形式検証の最前線」に行ってきたメモ - ashiato45の日記",
-      "url": "https://ashiato45.hatenablog.jp/entry/2026/12/23/022808",
-      "published": "2026-12-22T22:35:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T10:07:38.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
-      "published": "2026-12-23T07:22:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T09:07:22.316Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "どの年より爆速で過ぎた2026年。AIによって疲れたけどこれからも楽しくやっていけそう - ブログ - 株式会社JADE",
-      "url": "https://blog.ja.dev/entry/blog/2026/12/23/fastest-year-with-ai",
-      "published": "2026-12-23T00:58:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T08:37:21.604Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
-      "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
-      "published": "2026-12-23T02:40:55.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-23T08:37:21.604Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
-      "published": "2026-12-23T02:06:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T08:37:21.604Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
-      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "published": "2026-12-23T06:40:03.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-23T08:07:21.262Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ",
-      "url": "https://tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test",
-      "published": "2026-12-23T06:14:07.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5680503",
-      "published": "2026-12-23T05:30:24.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167293.html",
-      "published": "2026-12-23T05:08:17.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-      "published": "2026-12-23T05:55:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Claude」、別のプロジェクトに質問できるように 回答をその場で表示",
-      "url": "https://japan.cnet.com/article/35256819/",
-      "published": "2026-12-23T00:05:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「えきねっと」で新たに2022人分の「JRE ID」流出 18日公表分とは異なる手口",
-      "url": "https://japan.cnet.com/article/35256856/",
-      "published": "2026-12-23T05:19:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T07:37:18.230Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "“場所の意味”をAIに理解させるための新技術も。地理空間データ活用の近未来、TomTomのCEOらが語る【地図と位置情報】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/chizu3/2166533.html",
-      "published": "2026-12-22T22:54:51.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T07:07:43.387Z",
       "offered": true
     }
   ]
