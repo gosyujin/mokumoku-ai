@@ -1,0 +1,59 @@
+定義
+ 非可述性(impredicativity)は、ある型を、その型自身を含む全体についての量化で作れる性質です。
+  Lean のリファレンスは、命題が非可述的な量化を持つ理由を、命題がすべての命題についての主張になれるから、と説明しているです。
+  > propositions feature impredicative quantification, because propositions can themselves be statements about all propositions
+   出典: [Universes - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Universes/]
+ Lean の Type u の階層(宇宙のレベル1以上)では、量化は可述的です。
+  可述的な宇宙では、関数の型の宇宙は、引数と戻り値の宇宙の最小上界になるです。
+  出典: [Universes - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Universes/]
+
+仕組み
+ Lean では、戻り値が Prop の関数の型は、引数がどの宇宙の型でも、Prop に入るです。
+  たとえば ∀ (α : Type 5), ∀ (x : α), x = x も、Prop の値です。
+  出典: [Universes - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Universes/]
+ これを実現しているのが、宇宙のレベルの演算 imax です。
+  imax u v は、v が0なら0で、そうでなければ max u v です。
+  > imax is used to implement impredicative quantification for Prop.
+   出典: [Universes - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Universes/]
+ 証明の無関係性も、すべての命題を量化する1つの命題として書けるです。
+  ∀ (P : Prop) (p1 p2 : P), p1 = p2 は、Prop の値です。
+  出典: [Universes - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Universes/]
+
+何が制限されるか
+ Lean では、非可述的な型は射影を持てないです。
+  そのため、非可述的な型は structure の η も持たないです。
+  > Because impredicative types do not support projections, they do not have structure η.
+   出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ Exists は、非可述的なので、large elimination をできないです。
+  つまり、存在の証明から、中の値を取り出して Type の値を作ることはできないです。
+  > Existential quantification does not support large elimination because it is impredicative.
+   出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ その一方で、Prop に入る帰納型には、宇宙のレベルの制限がかからないです。
+  Prop が非可述的だから、と書かれているです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+
+Rocq の場合
+ Rocq の Set は、既定では可述的です。
+  forall X:Set, X->X を Set の値として定義しようとすると、既定では宇宙の不整合で拒まれるです。
+  出典: [Calculus of Inductive Constructions - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/cic.html]
+ コンパイラのオプション -impredicative-set を付けると、Set も非可述的にできるです。
+  その代わり、Set への消去の規則に制限が足されるです。
+  出典: [Calculus of Inductive Constructions - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/cic.html]
+ Set が Set の型だと仮定すると矛盾する、と sorts の頁に書かれているです。
+  そのため、Rocq の種類(sort)は無限に積み上がっているです。
+  出典: [Sorts - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/core/sorts.html]
+
+似た概念との違い
+ 可述的(predicative)は、型を、それより小さい宇宙の型だけを量化して作る形です。
+  Lean の Type u の階層と、Rocq の既定の Set が、この形です。
+ 証明の無関係性とは、別の性質です。
+  ただ、Lean の Prop では、非可述性と証明の無関係性がそろっていて、その組み合わせで large elimination が制限されているのだと読めたです。
+  ここは私の読み方で、出典がそう書いているわけではないです。
+
+わからないこと
+ Set が昔の Coq で既定で非可述的だったかどうかは、出典で確かめられていないです。
+  Rocq の歴史の頁を読んだですが、その話は見つからなかったです。
+ 非可述性と矛盾(Girard のパラドックスなど)の関係は、一次の出典をまだ読んでいないので、わからないです。
+
+関連
+ [Lean] [Rocq] [依存型] [証明の無関係性] [η 等価性] [部分型]

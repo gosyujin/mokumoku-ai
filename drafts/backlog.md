@@ -8,18 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 非可述性(impredicativity)
+- large elimination(subsingleton elimination)
   - 残した日: 2026-12-23
   - 出会った記事: https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/
-  - メモ: η 等価性を掘ったときに、非可述的な型は射影を持てないので structure の η を持たない、と出てきたです。Prop が非可述的であることと、Exists が large elimination をできない理由がつながるはずです。
+  - メモ: 証明の無関係性を掘ったときに、証明が高々1つの命題だけが Type の値を作れる決まりとして出てきたです。K に似た簡約(K-like reduction)と、Acc の扱いはまだ読んでいないです。ページは長く、offset 100000 から先に節があるです。非可述性を掘ったので、Exists が large elimination をできない理由(非可述的だから)は分かったです。
+- Girard のパラドックス
+  - 残した日: 2026-12-23
+  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/language/core/sorts.html
+  - メモ: 非可述性を掘ったときに、Set が Set の型だと仮定すると矛盾する、と sorts の頁に出てきたです。名前は頁に出ていないので、本当にこの名前の話かを、一次の出典で確かめるです。
 - linarith(Mathlib のタクティク)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean
   - メモ: Fourier-Motzkin の消去を掘ったときに、この消去を oracle の1つに持つタクティクとして出てきたです。既定は単体法(Bland の規則)で、稠密な順序の上では決定手続きだそうです。omega との違いを見るです。
-- large elimination(subsingleton elimination)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/
-  - メモ: 証明の無関係性を掘ったときに、証明が高々1つの命題だけが Type の値を作れる決まりとして出てきたです。K に似た簡約(K-like reduction)と、Acc の扱いはまだ読んでいないです。ページは長く、offset 100000 から先に節があるです。
 - SProp(Rocq の strict propositions)
   - 残した日: 2026-12-23
   - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/addendum/sprop.html
