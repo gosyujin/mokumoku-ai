@@ -81,6 +81,7 @@ DISM
 DNS Cookie
 DNS over HTTPS
 DNS rebinding
+DNS トンネリング
 DNSSEC
 Double Ratchet
 eBPF
