@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:07:24.384Z",
+  "updatedAt": "2026-12-23T22:37:22.372Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ブラックフライデーセールで｢Google AI Pro｣に加入した一部ユーザーで突然解約される問題が発生中 | 気になる、記になる…",
+      "url": "https://taisy0.com/2026/12/24/232402.html",
+      "published": "2026-12-23T16:07:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T22:37:22.372Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
       "published": "2026-12-23T00:37:55.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-23T10:37:22.588Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-      "published": "2026-12-23T00:06:30.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-23T10:37:22.588Z",
       "offered": true
     }
