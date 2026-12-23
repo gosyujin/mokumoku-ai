@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:37:22.372Z",
+  "updatedAt": "2026-12-23T23:07:18.231Z",
   "items": [
     {
       "feed": "publickey",
@@ -35,6 +35,15 @@
       "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
       "published": "2026-12-21T02:30:23.000Z",
       "foundAt": "2026-12-21T02:37:36.348Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
+      "published": "2026-12-23T22:42:22.000Z",
+      "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
     },
     {
@@ -121,12 +130,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
+      "url": "https://japan.cnet.com/article/35256868/",
+      "published": "2026-12-23T08:19:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T23:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
+      "published": "2026-12-23T22:43:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T23:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "published": "2026-12-23T07:11:28.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T23:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ブラックフライデーセールで｢Google AI Pro｣に加入した一部ユーザーで突然解約される問題が発生中 | 気になる、記になる…",
       "url": "https://taisy0.com/2026/12/24/232402.html",
       "published": "2026-12-23T16:07:02.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T22:37:22.372Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -546,46 +585,6 @@
       "published": "2026-12-22T11:06:22.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-23T11:37:22.276Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Apple、iOS 26のセキュリティアップデートを終了した模様 - こぼねみ",
-      "url": "https://www.kobonemi.com/entry/2026/12/23/iOS-26-Updates",
-      "published": "2026-12-23T00:25:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T11:37:22.276Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!",
-      "url": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
-      "published": "2026-12-23T06:25:16.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-23T10:37:22.588Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スペースXが「スターシップ」第16回飛行試験でブースターに続き宇宙船のキャッチに成功 初の完全回収を達成",
-      "url": "https://sorae.info/space/20261223-starship-16.html",
-      "published": "2026-12-23T04:48:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T10:37:22.588Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
-      "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
-      "published": "2026-12-23T00:37:55.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T10:37:22.588Z",
       "offered": true
     }
   ]
