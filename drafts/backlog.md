@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNS トンネリング
-  - 残した日: 2026-12-24
-  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
-  - メモ: セキュリティグループを閉じた EC2 から、dnscat2 でシェルを対話的に操作できた、と書かれていたです。問い合わせの名前にデータを載せる持ち出し(Base32、60文字ずつ)との違いも見るです。RFC か、検出の側の公式資料を当たるです。
 - dnscat2
   - 残した日: 2026-12-24
   - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
-  - メモ: 記事の参考資料に https://github.com/iagox86/dnscat2 があったです。README を読むです。
+  - メモ: 記事の参考資料に https://github.com/iagox86/dnscat2 があったです。README を読むです。MITRE ATT&CK の T1071.004 では、Ember Bear が dnscat/2 と Iodine を C2 に使ったと書かれていたです。
+- iodine(DNS で IPv4 を通す道具)
+  - 残した日: 2026-12-24
+  - 出会った記事: https://github.com/yarrick/iodine
+  - メモ: DNS トンネリングを掘ったときに、下りのレコードの種類と速さの出典として使ったです。dnscat2 との違い(IP を通すか、シェルを通すか)を見るです。
 - Route 53 Resolver DNS Firewall(DNS Firewall Advanced)
   - 残した日: 2026-12-24
   - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000

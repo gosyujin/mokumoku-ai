@@ -1,0 +1,60 @@
+定義
+ DNS トンネリングは、DNS の問い合わせと答えの中に、別のデータや通信を包んで通すことです。
+  MITRE ATT&CK は、DNS を使った C2 の技法 T1071.004 の説明で、この呼び名を挙げているです。
+  > Often known as DNS tunneling, adversaries may abuse DNS to communicate with systems under their control
+   出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+ DNS のパケットには多くの欄があり、そこにデータを隠せる、と書かれているです。
+  命令は、TXT や A のような、いろいろなレコードに埋め込まれることがあるそうです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+
+なぜ通ってしまうか
+ DNS はネットワークの管理の役目を持つので、どの環境でもよく流れている通信です。
+  ネットワークの認証が終わる前から、DNS だけは許されていることもある、と書かれているです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+ iodine の README も、インターネットへの通信は閉じているが DNS の問い合わせは許されている場面で使う、と書いているです。
+  出典: [iodine https://github.com/yarrick/iodine]
+ 手元のリゾルバが再帰的に問い合わせてくれるので、攻撃者が権威を持つドメインに問い合わせれば、データが攻撃者のサーバーまで届くです。
+  これは、日記で読んだ NTT西日本の記事の検証の説明を、私がまとめたものです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+仕組み
+ 送る側(上り)は、データを符号にして、問い合わせる名前のラベルに入れるです。
+  RFC 1035 は、ラベルは63オクテット以下、名前は255オクテット以下と決めているです。
+  出典: [RFC 1035 https://www.rfc-editor.org/rfc/rfc1035]
+  iodine は、上りのデータを gzip してから Base32 にし、使えるなら Base64 や Base128 に切り替えるです。
+  出典: [iodine https://github.com/yarrick/iodine]
+ 受ける側(下り)は、答えのレコードにデータを入れるです。
+  iodine では、NULL と PRIVATE がいちばん多く運べて、TXT、SRV、MX、CNAME、A の順に少なくなるそうです。
+  出典: [iodine https://github.com/yarrick/iodine]
+ iodine の README の測定では、有線で NULL を使うと、上りが約677 kbit/s、下りが約2464 kbit/s だったです。
+  作者は、これはベンチマークではない、と断っているです。
+  出典: [iodine https://github.com/yarrick/iodine]
+
+持ち出しとの違い
+ 問い合わせの名前にデータを載せて一方向に送るだけでも、データは外へ出るです。
+  NTT西日本の記事では、IAM ロールの一時認証情報が43回の問い合わせで外へ出たです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+ トンネリングは、答えの側も使って、行き来のある通信(シェルや IP の通信)を通すものだと、私は読んでいるです。
+  同じ記事では、dnscat2 で被害側のシェルを対話的に操作でき、約9分で1,141件の問い合わせがあったです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+ ただ、AWS の頁は DNS tunneling を「データを持ち出すために使われる」と説明していて、2つの呼び名の境目は出典によって違うです。
+  出典: [Advanced DNS Protections https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/firewall-advanced-protections.html]
+
+見つけ方と止め方
+ MITRE ATT&CK の検出の項目は、長いサブドメインや多すぎる問い合わせ、符号にしたようなサブドメインを手がかりに挙げているです。
+  ブラウザやシステムではないプロセスからの、多すぎる問い合わせも挙げられているです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+ Route 53 Resolver DNS Firewall Advanced は、問い合わせの時刻、頻度、文字列、長さや種類を見て、DNS tunneling を検出するです。
+  出典: [Advanced DNS Protections https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/firewall-advanced-protections.html]
+ MITRE ATT&CK の緩和策は、知らないドメインや悪いと分かっているドメインへの問い合わせを絞ることを勧めているです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+
+わからないこと
+ 誰がいつ最初にこの手口を示したのかは、一次の出典を見つけられていないので、わからないです。
+ ゆっくり少しずつ送られたときに、頻度や長さを見る検出がどこまで効くのかも、まだわからないです。
+
+出会った記事
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [C2] [IMDSv2] [DNS Cookie] [EDNS(0)]
