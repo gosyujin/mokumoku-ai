@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:37:18.066Z",
+  "updatedAt": "2026-12-23T04:07:19.918Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Yahoo!知恵袋、「自分で調べてください」の回答を削除 AIで検知",
+      "url": "https://japan.cnet.com/article/35256823/",
+      "published": "2026-12-23T00:04:28.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-23T04:07:19.918Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
+      "url": "https://gigazine.net/news/20261223-google-gnm-body/",
+      "published": "2026-12-23T02:01:50.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-23T04:07:19.918Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "全国銀行協会、iPhoneで広告を表示しただけで不正プログラムに感染する恐れ 注意喚起",
+      "url": "https://japan.cnet.com/article/35256797/",
+      "published": "2026-12-22T08:49:49.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-23T04:07:19.918Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
       "published": "2026-12-22T09:00:09.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-22T22:07:20.447Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？",
-      "url": "https://togetter.com/li/2787735",
-      "published": "2026-12-22T12:31:10.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-22T22:07:20.447Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国交省など、2031年度末にETCセキュリティ規格を変更へ 旧規格のETC車載器は順次利用不可に",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166926.html",
-      "published": "2026-12-22T08:00:35.000Z",
-      "bookmarks": 26,
-      "foundAt": "2026-12-22T22:07:20.447Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが作曲で人間を超えた!? 混乱する音楽制作の現場",
-      "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2166081.html",
-      "published": "2026-12-22T01:06:18.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-22T22:07:20.447Z",
       "offered": true
     }
