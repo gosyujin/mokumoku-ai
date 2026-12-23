@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:37:21.461Z",
+  "updatedAt": "2026-12-23T00:07:22.106Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
+      "url": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
+      "published": "2026-12-22T03:16:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T00:07:22.106Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTに「Excel方眼紙」を読ませるスキル、デンキヤギが無償公開 罫線やセル結合も手がかりに",
+      "url": "https://japan.cnet.com/article/35256810/",
+      "published": "2026-12-22T10:44:05.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T00:07:22.106Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自動採番されたIDを業務ロジックに埋め込まない - コード日進月歩",
+      "url": "https://shinkufencer.hateblo.jp/entry/2026/12/22/000000",
+      "published": "2026-12-22T04:08:46.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-23T00:07:22.106Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
+      "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
+      "published": "2026-12-22T07:57:10.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-23T00:07:22.106Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AIこんな感じで使ってます】 コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html",
+      "published": "2026-12-22T00:20:48.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-23T00:07:22.106Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "侵入の9段階を、AWSの対策と並べて整理した - Qiita",
       "url": "https://qiita.com/yama3133/items/da39f5416fb19e529fa4",
       "published": "2026-12-21T17:10:34.000Z",
       "bookmarks": 17,
       "foundAt": "2026-12-22T23:37:21.461Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -537,56 +587,6 @@
       "published": "2026-12-21T22:35:44.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-22T10:07:22.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIなら『GTA6』級のゲームを数か月で作れる」と述べたEpicのCOOが発言の真意を説明―今度は“3～4か月”と具体的な期間を提示 | Game*Spark - 国内・海外ゲーム情報サイト",
-      "url": "https://www.gamespark.jp/article/2026/12/21/176364.html",
-      "published": "2026-12-22T00:59:55.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-22T09:37:19.536Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166911.html",
-      "published": "2026-12-22T05:58:03.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-22T09:37:19.536Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知",
-      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
-      "published": "2026-12-22T08:42:52.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-22T09:07:40.680Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "不確実性の高いプロジェクトをAIで支える「SSoT駆動開発」 - MNTSQ Techブログ",
-      "url": "https://tech.mntsq.co.jp/entry/2026/12/22/090347",
-      "published": "2026-12-22T01:34:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-22T09:07:40.680Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Docs の Markdown サポートで変わる執筆環境 | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html",
-      "published": "2026-12-21T08:34:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-22T09:07:40.680Z",
       "offered": true
     }
   ]
