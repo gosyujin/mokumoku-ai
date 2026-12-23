@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:07:21.262Z",
+  "updatedAt": "2026-12-23T08:37:21.604Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "どの年より爆速で過ぎた2026年。AIによって疲れたけどこれからも楽しくやっていけそう - ブログ - 株式会社JADE",
+      "url": "https://blog.ja.dev/entry/blog/2026/12/23/fastest-year-with-ai",
+      "published": "2026-12-23T00:58:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T08:37:21.604Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
+      "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
+      "published": "2026-12-23T02:40:55.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-23T08:37:21.604Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
+      "published": "2026-12-23T02:06:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-23T08:37:21.604Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
       "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
       "published": "2026-12-23T06:40:03.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-23T08:07:21.262Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -555,36 +585,6 @@
       "published": "2026-12-22T22:47:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T01:37:37.708Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いくつからでも活躍できる！！32歳で未経験からエンジニアになった話 - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/23",
-      "published": "2026-12-23T00:20:24.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-23T01:07:35.335Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "究極のDocker代替コンテナ環境を求めて - Qiita",
-      "url": "https://qiita.com/shibukawa/items/b11cd590952783b2b04a",
-      "published": "2026-12-22T16:02:41.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-23T01:07:35.335Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "published": "2026-12-22T22:20:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T01:07:35.335Z",
       "offered": true
     }
   ]
