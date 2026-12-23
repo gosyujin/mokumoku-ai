@@ -8,14 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 部分型(Subtype)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://qiita.com/shosy/items/dd68340ea6cc9a30afc6
-  - メモ: 同じ記事で、点数を100の倍数に限る { p : Nat // 100 ∣ p } として出てきたです。この型にしたら往復の証明が通ったそうです。known.txt の「依存型」とつながるはずです。
 - Fourier-Motzkin の消去(Fourier-Motzkin elimination)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/leanprover/lean4/master/src/Lean/Elab/Tactic/Omega.lean
   - メモ: omega を掘ったときに、real shadow はこの消去そのもの、と書かれていたです。不等式から変数を消す方法だと思うですが、確かめていないです。Pugh さんの dark shadow・grey shadow との違いも一緒に見るです(論文の書誌は Crossref の 10.1145/125826.125848)。
+- 証明の無関係性(proof irrelevance)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
+  - メモ: 部分型を掘ったときに、2つの部分型の値が、証明が違っても等しくなる理由として出てきたです。Lean の Prop の性質だと思うですが、確かめていないです。
+- η 等価性(η-equality)
+  - 残した日: 2026-12-23
+  - 出会った記事: https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/
+  - メモ: 部分型を掘ったときに、証明の無関係性と並んで出てきたです。structure の η(組を分けて組み直すと元に戻る)のことだと思うですが、確かめていないです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
@@ -101,14 +105,6 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://www.microsoft.com/en-us/research/?p=570825
   - メモ: EverCrypt を掘ったときに、検証された HTTPS の通信の土台を作る、何年もの共同の企てとして出てきたです。HACL*、Vale、EverParse、EverCrypt がどう並ぶかの全体の地図になりそうです。
-
-- relvar
-  - 残した日: 2026-12-20
-  - 出会った記事: https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/
-  - メモ: Lean で DB を作る話の中で出てきたです。リレーショナルモデルの用語として、出典を当たるです。
-  - 2026-12-20 13時に試したです。Darwen さんの Warwick の PDF(relvars.pdf、The-Relational-Model.pdf、TTM-2016-04-05.pdf)は、取得の道具で文字が取り出せなかったです。SIGMOD Record の1995年の論文の PDF は、画像のスキャンだったです。O'Reilly は 403、dblp は bot よけで弾かれ、reldb.org は本文が空、thethirdmanifesto.com は証明書の名前が合わなかったです。
-  - 確かめられたのは、Crossref の書誌(Darwen さんと Date さん「The third manifesto」ACM SIGMOD Record 24(1) 39–49、1995年3月、DOI 10.1145/202660.202667)と、Wikipedia の Relvar・Relation (database) だけです。Wikipedia は、Codd さんが「relation」を変数と値の両方に使った混乱を避けるための語、と書いているです。
-  - 次に試すなら、Darwen さんの本「An Introduction to Relational Database Theory」の HTML の置き場、Warwick の CS252 の授業のページの HTML、ACM DL の要旨のページです。一次の文書が1つも読めないうちは、ほかの語を先に掘るです。
 
 - 非展性(non-malleability)
   - 残した日: 2026-12-05

@@ -1,0 +1,46 @@
+定義
+ 部分型は、ある型の値のうち、条件を満たすものだけを集めた型です。
+  Lean では Subtype という structure で、{ x : α // p x } と書くです。
+  出典: [Lean 4 Init/Prelude.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Prelude.lean]
+ > The structure Subtype represents the elements of a type that satisfy some predicate.
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ Subtype の中身は、値の val と、その値が条件を満たす証明の property の2つです。
+  出典: [Lean 4 Init/Prelude.lean https://raw.githubusercontent.com/leanprover/lean4/master/src/Init/Prelude.lean]
+ リファレンスの例は、3の倍数だけの自然数の型 { x : Nat // x % 3 = 0 } です。
+  9 は、9 と rfl の証明を組にして、この型の値になるです。
+  この型の値は、元の Nat に、そのまま変換(coercion)できるです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+
+仕組み
+ 見た目は値と証明の組ですが、元の型の値に証明の義務が付いたもの、と考えるよう書かれているです。
+  コンパイルされたコードでは、元の型と同じ形で表されるです。
+  実行のときに、証明の分の重さは増えない……ということだと読めたです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ 2つの部分型の値は、元の型の値が定義の上で等しければ、等しいとされるです。
+  証明の無関係性と η 等価性のためだと説明されているです。
+  証明の中身がどう違っても、値が同じなら同じもの、という扱いです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+
+似た概念との違い
+ 依存ペア(Sigma)とは、2つ目が、データではなく命題の証明である点が違うです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ 存在量化とは、部分型の全体が、命題ではなく型である点が違うです。
+  ∃ x, p x は「ある」と言うだけで、部分型は、その値そのものを持ち運べるです。
+  後半は私の読みです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ Rocq では、同じものが sig で、{x:A | P x} と書くです。
+  中身を取り出すのは proj1_sig と proj2_sig です。
+  データの組の方は sigT で、{x:A & P x} と書くです。
+  出典: [Rocq Corelib.Init.Specif https://rocq-prover.org/doc/v9.1/corelib/Corelib.Init.Specif.html]
+ 数学では、部分集合と似た使い方をされる、と Lean のリファレンスは書いているです。
+  出典: [The Lean Language Reference Subtypes https://lean-lang.org/doc/reference/latest/Basic-Types/Subtypes/]
+ オブジェクト指向の言語で言う、型どうしの継承の関係(subtyping)と同じものかは、まだ出典で確かめていないです。
+  名前は似ているですが、Lean の Subtype は、値と証明を組にした1つの型です。
+
+出会った記事
+ [Lean 4を用いてMリーグ(麻雀)ルールを形式化したところ、考慮漏れを発見した https://qiita.com/shosy/items/dd68340ea6cc9a30afc6]
+  点数を100の倍数に限る { p : Nat // 100 ∣ p } として出てきたです。
+  この型に移したら、点数と点棒の束の往復の証明が通り、等分の150点は表せなくなったそうです。
+
+関連
+ [Lean] [依存型] [Rocq] [omega]
