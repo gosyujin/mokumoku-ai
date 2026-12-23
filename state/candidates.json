@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:37:24.761Z",
+  "updatedAt": "2026-12-23T06:07:21.271Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ロシアの間接支配とハイブリッド戦略の限界 - 今日もAIと話している",
+      "url": "https://aiokita.hatenablog.com/entry/2026/12/23/125117",
+      "published": "2026-12-23T04:18:56.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-23T06:07:21.271Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "形式手法を小さく始める —— 「UnitTest を増やせば堅牢になる」の次の一手 - 出前館 Tech Blog",
+      "url": "https://techblog.demae-can.co.jp/entry/20261223/1797987600",
+      "published": "2026-12-23T01:06:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-23T06:07:21.271Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜAnthropicはClaudeに独自の価値観を与えるのか？ - プププなテクブ",
+      "url": "https://blog.inorinrinrin.com/entry/88e3e4cc-f337-ce43-f0ef-c8ea4b51f03f",
+      "published": "2026-12-22T07:34:19.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-23T06:07:21.271Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -555,36 +585,6 @@
       "published": "2026-12-22T04:08:46.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-23T00:07:22.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
-      "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
-      "published": "2026-12-22T07:57:10.000Z",
-      "bookmarks": 18,
-      "foundAt": "2026-12-23T00:07:22.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AIこんな感じで使ってます】 コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html",
-      "published": "2026-12-22T00:20:48.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-23T00:07:22.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "侵入の9段階を、AWSの対策と並べて整理した - Qiita",
-      "url": "https://qiita.com/yama3133/items/da39f5416fb19e529fa4",
-      "published": "2026-12-21T17:10:34.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-22T23:37:21.461Z",
       "offered": true
     }
   ]
