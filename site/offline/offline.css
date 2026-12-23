@@ -1,0 +1,123 @@
+/* オフライン用の1ファイル(offline.html)だけの見た目。tools/build.ts が style.css の後ろに続けて <style> に入れる */
+
+/* 記事の区切り。スクリプトが動かない所では、全部の記事がこの区切りで縦に並ぶ */
+.off-page {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 3px double var(--line);
+}
+
+.off-sources,
+.off-terms,
+.off-back,
+.off-end,
+.off-save,
+.off-resume {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.off-sources {
+  margin-top: 2rem;
+}
+
+.off-sources summary {
+  cursor: pointer;
+}
+
+.off-save,
+.off-resume {
+  margin: 0.75rem 0;
+}
+
+.off-end {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+/* ここから下は、スクリプトが動く所だけ(offline.js が html に js を付ける)。
+   一覧と記事を切り替え、記事は開いたもの(shown)だけを出す */
+.js .off-page:not(.shown),
+.js.reading .off-index,
+.js:not(.tail) .off-end {
+  display: none;
+}
+
+/* 開いた最初の記事は、ページの頭に来るので区切りを付けない */
+.js .off-page.first {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* 下に固定する操作の帯(自動スクロール)。記事を読んでいる間だけ出す */
+.off-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.4rem 0.75rem calc(0.4rem + env(safe-area-inset-bottom));
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.off-bar-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.off-bar button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--note-bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.off-bar button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.off-bar .off-play {
+  flex: 1 1 auto;
+  max-width: 14rem;
+  font-weight: 600;
+}
+
+.off-bar .off-play[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.off-speed {
+  min-width: 3.5rem;
+  color: var(--muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.off-note {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+/* 帯に隠れないように、ページの下を空ける */
+.js.reading body {
+  padding-bottom: 7rem;
+}

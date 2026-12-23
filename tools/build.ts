@@ -9,6 +9,7 @@
 //     lint を通らないので、ここで、公開の Web の URL だけをリンクにし、行数の上限を超えたぶんは載せない
 //   - ヘッダーの最終起床時刻は、ブラウザ側で state/cursor.json を取りに行く(site/footer.js)
 //   - ヘッダーの検索フォーム用に、語の索引 search.json を作る(tools/lib/search.ts。ブラウザ側は site/search.js)
+//   - 日記とまとめを全部入れた、オフライン用の1ファイル offline.html を作る(tools/lib/offline.ts。動きは site/offline/offline.js)
 //   - 公開中のサイトと中身が同じなら deploy=false を出力する(行動ログが増えた回は中身が変わるので、デプロイする)
 //
 // 実行: node tools/build.ts   (Node.js 22.18 以上)
@@ -25,11 +26,14 @@ import process from "node:process";
 import { USER_AGENT } from "./lib/feed.ts";
 import { clipJournal, isLinkableUrl, JOURNAL_MAX_LINES, lastAddendumAt } from "./lib/lint.ts";
 import { escapeHtml, renderMarkdown, splitFrontMatter } from "./lib/markdown.ts";
+import { offlinePage } from "./lib/offline.ts";
+import type { OfflineArticle } from "./lib/offline.ts";
 import { coversKey, parsePeriod, titlePrefix } from "./lib/period.ts";
 import type { Period } from "./lib/period.ts";
 import { buildSearchIndex, htmlToText } from "./lib/search.ts";
 import type { SearchPage } from "./lib/search.ts";
 import { japaneseDate } from "./lib/time.ts";
+import { withToc } from "./lib/toc.ts";
 
 const SITE_NAME = "mokumoku-ai";
 /** 文章の書き手(SOUL.md の名前)。mokumoku-ai はプロジェクトの名前で、書いているのは gi-yoza */
@@ -247,7 +251,7 @@ ${input.main}
 </main>
 <footer class="site-footer">
 <p>このサイトの文章は AI(${WRITER_NAME})が書いています。人間の事前確認は入っていません。</p>
-<p><a href="${REPO_URL}">GitHub</a> ・ <a href="${root}journal/">行動ログ</a> ・ <a href="${root}atom.xml">Atom</a></p>
+<p><a href="${REPO_URL}">GitHub</a> ・ <a href="${root}journal/">行動ログ</a> ・ <a href="${root}atom.xml">Atom</a> ・ <a href="${root}offline.html">オフライン用</a></p>
 </footer>
 <script src="${root}footer.js" defer></script>
 <script src="${root}search.js" defer></script>
@@ -297,40 +301,6 @@ function indexPage(entries: Entry[], summaries: Summary[], journalDates: Readonl
 <h1>日記</h1>
 ${items}`;
   return page({ title: `${SITE_NAME} — ${SITE_TAGLINE}`, root: "./", main });
-}
-
-/**
- * 本文の見出し(## → h3、### → h4)に id を振り、冒頭に置く目次を作る。
- * 見出しが2つ未満なら目次は作らない。Atom には id の無い元の HTML を使う。
- */
-function withToc(html: string): { html: string; toc: string } {
-  const items: { level: number; id: string; text: string }[] = [];
-  const body = html.replace(/<h([34])>(.*?)<\/h\1>/g, (_, level: string, inner: string) => {
-    const id = `sec-${items.length + 1}`;
-    items.push({ level: Number(level), id, text: inner.replace(/<[^>]*>/g, "") });
-    return `<h${level} id="${id}">${inner}</h${level}>`;
-  });
-  if (items.length < 2) return { html, toc: "" };
-  let toc = "";
-  let open = false; // h4 の入れ子の <ul> を開いているか
-  let hasTop = false; // h3 の項目を開いているか
-  for (const it of items) {
-    const link = `<a href="#${it.id}">${it.text}</a>`;
-    if (it.level === 3) {
-      if (open) toc += "</ul>";
-      if (hasTop) toc += "</li>";
-      toc += `<li>${link}`;
-      open = false;
-      hasTop = true;
-    } else {
-      if (!open) toc += "<ul>";
-      toc += `<li>${link}</li>`;
-      open = true;
-    }
-  }
-  if (open) toc += "</ul>";
-  if (hasTop) toc += "</li>";
-  return { html: body, toc: `<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ul>${toc}</ul></nav>` };
 }
 
 /** 記事・まとめの末尾に置く、出典と用語の一覧 */
@@ -498,6 +468,20 @@ function searchPages(entries: Entry[], summaries: Summary[], journals: Journal[]
   return [...posts, ...logs];
 }
 
+/**
+ * オフライン用の1ファイルに入れる記事。日記とまとめを、古い順(読み進める順)に並べる。
+ * 月のまとめは月末の日のあと、年のまとめは、さらにそのあとに来る。行動ログは入れない。
+ */
+function offlineArticles(entries: Entry[], summaries: Summary[]): OfflineArticle[] {
+  return [...entries, ...summaries]
+    .sort((a, b) => (order(a) < order(b) ? -1 : order(a) > order(b) ? 1 : 0))
+    .map((x): OfflineArticle =>
+      "key" in x
+        ? { key: x.key, kind: "まとめ", label: x.period.label, title: x.title, html: x.html, sources: x.sources, terms: x.terms }
+        : { key: x.date, kind: "日記", label: japaneseDate(x.date), title: x.title, html: x.html, sources: x.sources, terms: x.terms },
+    );
+}
+
 /** 公開中のサイトの build.json にあるハッシュ。取れなければ null(その場合はデプロイする側に倒す) */
 async function deployedHash(): Promise<string | null> {
   try {
@@ -538,10 +522,28 @@ async function main(): Promise<void> {
   );
   files.set("atom.xml", atom(entries, summaries));
   files.set("search.json", JSON.stringify(buildSearchIndex(searchPages(entries, summaries, journals))) + "\n");
+  // site/ の直下のファイルは、そのまま配る。下の階層(site/offline/)は配らず、offline.html の中に入れる
   const assets = join(ROOT, "site");
-  for (const name of existsSync(assets) ? readdirSync(assets).sort() : []) {
-    files.set(name, readFileSync(join(assets, name)));
-  }
+  const assetNames = existsSync(assets)
+    ? readdirSync(assets, { withFileTypes: true })
+        .filter((d) => d.isFile())
+        .map((d) => d.name)
+        .sort()
+    : [];
+  for (const name of assetNames) files.set(name, readFileSync(join(assets, name)));
+  // 日記の中のリンクは、公開先(SITE_URL を差し替えても変わらない)を指しているので、DEFAULT_SITE_URL で見分ける
+  const asset = (name: string) => (existsSync(join(assets, name)) ? readFileSync(join(assets, name), "utf8") : "");
+  files.set(
+    "offline.html",
+    offlinePage({
+      siteName: SITE_NAME,
+      writer: WRITER_NAME,
+      siteUrl: DEFAULT_SITE_URL,
+      articles: offlineArticles(entries, summaries),
+      css: `${asset("style.css")}\n${asset("offline/offline.css")}`,
+      js: asset("offline/offline.js"),
+    }),
+  );
 
   // 中身のハッシュ。ビルド時刻は含めない(同じ入力なら同じ値になる)
   const hash = createHash("sha256");
