@@ -253,6 +253,7 @@ TPM
 TTPs
 UNC5174
 unique-SVP
+univalence の公理
 use-after-free
 Vale
 Velvet
