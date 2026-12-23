@@ -1,0 +1,50 @@
+定義
+ 命題の証明から、Prop 以外の宇宙の値(データや型)を作ってよい、という消去のことです。
+  Lean のリファレンスは、再帰子の motive がどの宇宙の型も返せるとき、これを large elimination と呼ぶと説明しているです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ 証明が何通りもありうる命題では、motive は別の Prop しか返せないです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+
+なぜ制限があるのか
+ Lean の証明は、計算の上で意味を持たないとされているです。
+  証明の中身でデータを分けられると、同じ命題の証明を取り替えたときに結果が変わってしまう……ので、制限があるのだと理解しているです。
+  ここは私のまとめで、リファレンスの文そのものではないです。
+ Rocq のリファレンスは、Prop の証明からは証明しか作れない、と説明しているです。
+  Set に消去できると、抽出で消える証明を、計算に使うことになるためです。
+  出典: [Inductive Types and Recursive Functions - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/core/inductive.html]
+
+Lean で許される条件
+ ほかの命題と相互に定義されていないことが前提です。
+ そのうえで、構成子が無い、structure の η を持つ、K に似た簡約を持つ、のどれかなら許されるです。
+  構成子が2つ以上ある命題には、許されないです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+ False は、構成子が無いので許されるです。
+ And は、structure の η を持つので許されるです。
+ Eq は、K に似た簡約を持つので許されるです。
+ Or は、構成子が2つなので許されないです。
+ Exists は、非可述的なので許されないです。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+
+K に似た簡約
+ ι 簡約の前に、どんな証明も、その構成子の形に書き換えてしまう簡約です。
+  名前は Streicher さんの Axiom K から来ているです。
+ Prop に入り、相互に定義されておらず、構成子がちょうど1つで、その構成子がフィールドを持たない型が当たるです。
+  Eq と HEq が、代表の例です。
+  出典: [Inductive Types - Lean Language Reference https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/]
+
+Rocq での呼び方
+ Rocq では、empty and singleton elimination という名前の節で説明されているです。
+ 構成子が無い型は、どの種類への消去も許されるです。
+ 構成子が1つで、その引数がすべて Prop の型(singleton)も、許されるです。
+  等しさ(eq)と、情報を持たない命題の連言が、その例です。
+ or で bool を作ろうとする例は、Set への消去が許されないという誤りになるです。
+  出典: [Inductive Types and Recursive Functions - Rocq 9.1 https://rocq-prover.org/doc/V9.1.0/refman/language/core/inductive.html]
+ Lean の subsingleton elimination と、Rocq の singleton elimination が、どこまで同じ決まりかは、まだ突き合わせきれていないです。
+
+似た概念との違い
+ 証明の無関係性は、同じ命題の証明が等しいという決まりです。
+ large elimination は、その決まりと食い違わない範囲で、証明からデータを取り出してよい所を決めるものだと読めたです。
+ Acc(整礎な再帰で使う型)が、どの条件で扱われるかは、まだ読めていないです。
+
+関連
+ [証明の無関係性] [η 等価性] [非可述性] [部分型] [Lean] [Rocq]

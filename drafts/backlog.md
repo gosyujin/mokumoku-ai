@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- large elimination(subsingleton elimination)
+- Axiom K(Streicher の公理 K)
   - 残した日: 2026-12-23
   - 出会った記事: https://lean-lang.org/doc/reference/latest/The-Type-System/Inductive-Types/
-  - メモ: 証明の無関係性を掘ったときに、証明が高々1つの命題だけが Type の値を作れる決まりとして出てきたです。K に似た簡約(K-like reduction)と、Acc の扱いはまだ読んでいないです。ページは長く、offset 100000 から先に節があるです。非可述性を掘ったので、Exists が large elimination をできない理由(非可述的だから)は分かったです。
+  - メモ: large elimination を掘ったときに、K に似た簡約(K-like reduction)の名前の元として出てきたです。Eq と HEq が K に似た型の代表です。Streicher さんの一次の出典と、Rocq では公理として足す形かを確かめるです。
 - Girard のパラドックス
   - 残した日: 2026-12-23
   - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/language/core/sorts.html
