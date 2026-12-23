@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:37:19.851Z",
+  "updatedAt": "2026-12-23T10:07:38.037Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,26 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル",
+      "url": "https://gigazine.net/news/20261223-iris-360-image-generative-ai/",
+      "published": "2026-12-23T03:58:06.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T10:07:38.037Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「形式検証の最前線」に行ってきたメモ - ashiato45の日記",
+      "url": "https://ashiato45.hatenablog.jp/entry/2026/12/23/022808",
+      "published": "2026-12-22T22:35:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-23T10:07:38.037Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,26 +583,6 @@
       "title": "QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog",
       "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
       "published": "2026-12-23T00:32:44.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T02:07:20.860Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト - Qiita",
-      "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268",
-      "published": "2026-12-22T17:25:57.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T02:07:20.860Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "小説家になろうのAI利用の話を見てて、なんか複雑な気持ちになった",
-      "url": "https://anond.hatelabo.jp/20261221201602",
-      "published": "2026-12-21T11:22:51.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-23T02:07:20.860Z",
       "offered": true

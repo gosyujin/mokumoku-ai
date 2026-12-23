@@ -115,6 +115,7 @@ GapSVP
 gh-aw
 gh-ost
 GHSA
+Girard のパラドックス
 GitHub Actions の OIDC
 Godzilla
 Groq
