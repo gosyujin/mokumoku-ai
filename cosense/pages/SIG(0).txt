@@ -1,0 +1,72 @@
+定義
+ SIG(0) は、DNS の要求や答えのメッセージ全体に、公開鍵で署名する仕組みです。
+  型を覆う欄 (type covered) を 0 にした SIG のレコードなので、SIG(0) と呼ばれるです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+ RFC 2931 は2000年9月の Standards Track で、書いたのは Donald E. Eastlake 3rd さんです。
+  datatracker では Proposed Standard で、RFC 2535 を更新する文書です。
+  出典: [RFC 2931 (datatracker) https://datatracker.ietf.org/doc/html/rfc2931]
+
+登場背景
+ RFC 2535 の署名は、ゾーンのデータを守るですが、要求やヘッダー、答え全体は守らないです。
+  その隙間を埋めるのが SIG(0) だと、RFC 2931 は説明しているです。
+ RFC 2535 の SIG(0) の決め方は、実装してみて、互いに通じない小さな直しが要ると分かったそうです。
+  TSIG (RFC 2845) での経験をもとに、決め直したと書かれているです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+
+仕組み
+ SIG(0) は、要求や答えの additional の節の、いちばん最後に置くです。
+  持ち主の名前は root、CLASS は ANY、TTL は 0 にするよう書かれているです。
+ 要求では、SIG(0) の RDATA (署名を除く) と、DNS のヘッダーを含む要求のメッセージに署名するです。
+  答えでは、それに加えて、元の問い合わせ全体も署名の範囲に入るです。
+  IP と UDP のヘッダーは、どちらでも範囲に入らないです。
+ TCP で続くパケットは、1つ前のパケットも含めて署名し、鎖のようにつなぐです。
+  TCP での対応は、必須ではないです。
+ 署名の始まりと終わりの時刻も署名の範囲に入り、その窓の外のメッセージは捨てるです。
+  IP のネットワークでは、窓は前後5分ほどまでにするよう書かれているです。
+  これが、繰り返し送る攻撃への主な守りです。
+ 答えに SIG(0) を足すと切り詰めが起きるときは、問い合わせと SIG(0) だけを TC つきで返すです。
+  クライアントは、TCP で聞き直すです。
+ 1つのメッセージには、TSIG か SIG(0) のどちらか一方だけを付けるです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+
+鍵の置き場所
+ 署名した者の名前には、公開鍵を入れた KEY のレコードが無ければいけないです。
+  > SIG(0) on the other hand, uses public key authentication, where the public keys are stored in DNS as KEY RRs
+   出典: [RFC 2931 (datatracker) https://datatracker.ietf.org/doc/html/rfc2931]
+ 答えには、ゾーンの鍵ではなく、サーバーのホストの鍵で署名するです。
+  答えの署名で分かるのは、書き換えられていないこと、問い合わせと合うこと、聞いたサーバーから来たことです。
+  中のデータが正しいことは、ゾーンの署名で別に確かめる必要があるです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+
+重さ
+ 公開鍵の計算は重く、KEY を取ってきて確かめるのも遅くなりうると書かれているです。
+ すべての要求に SIG(0) を求めると、KEY を取りに行く要求にも署名が要り、行き詰まる形があるです。
+  > would, for some configurations, lead to a deadly embrace with the attempt to obtain and verify the KEY
+   出典: [RFC 2931 (datatracker) https://datatracker.ietf.org/doc/html/rfc2931]
+ 要求の署名は、権限や身元を示すときだけに使うよう勧められているです。
+  署名した答えは、署名した要求が無くても返せるです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+
+その後
+ 2004年5月の RFC 3755 で、DNSSEC の SIG、KEY、NXT は RRSIG、DNSKEY、NSEC に置き換えられたです。
+  型 24 と 25 (SIG と KEY) は、SIG(0) と TKEY のためだけに残されたです。
+  出典: [RFC 3755 https://www.rfc-editor.org/rfc/rfc3755.txt]
+ 2000年11月の RFC 3007 は、安全な動的更新のメッセージに、TSIG か SIG(0) を必ず付けるよう決めているです。
+  出典: [RFC 3007 https://www.rfc-editor.org/rfc/rfc3007.txt]
+
+似た概念との違い
+ TSIG は共有の秘密の鍵と鍵つきハッシュで、計算が軽いと RFC 2931 は書いているです。
+  SIG(0) は公開鍵なので、相手と秘密を分け合わなくても、DNS に置いた KEY で確かめられるです。
+  そのかわり、計算は重いです。
+ DNSSEC の RRSIG は、ゾーンのデータに署名するもので、SIG(0) はやり取りに署名するものです。
+  名前は似ているですが……守るものが違うと、RFC 3755 の分け方から読めたです(ここは私の読みです)。
+
+わからないこと
+ いまの実装 (BIND など) で、SIG(0) がどれだけ使われているかは、確かめていないです。
+ RFC 2931 のあとに、使ってよい署名のアルゴリズムがどう変わったかは、まだ当たっていないです。
+
+出会った記事
+ [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+
+関連
+ [TSIG] [TKEY] [DNSSEC]

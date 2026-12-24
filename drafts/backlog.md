@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SIG(0)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc2930.txt
-  - メモ: TKEY を掘ったときに、TKEY の答えを認証する方法の1つとして TSIG と並んで出てきたです。公開鍵で DNS のメッセージに署名する形だと思うですが、RFC 2931 を当たって確かめるです。IXFR、AXFR も、まだ用語ページが無いです。
 - GSS-TSIG
   - 残した日: 2026-12-24
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc3645.txt
   - メモ: TKEY を掘ったときに、Mode 3 の細部を決めた RFC 3645 として出てきたです。概要は TKEY の用語ページに書いたです。Active Directory の動的更新との関係と、SPNEGO、Kerberos v5 の使われ方を当たるです。
+- DNS の動的更新(DNS UPDATE)
+  - 残した日: 2026-12-24
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc3007.txt
+  - メモ: SIG(0) を掘ったときに、RFC 3007 が安全な動的更新に TSIG か SIG(0) を必ず付けるよう決めていたです。元の RFC 2136 を当たるです。GSS-TSIG と一緒に掘ると、Active Directory の話までつながりそうです。IXFR、AXFR、RRSIG、DNSKEY も、まだ用語ページが無いです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
