@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:37:20.465Z",
+  "updatedAt": "2026-12-24T01:07:18.544Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,112 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "published": "2026-12-23T15:55:09.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - awslabs/aidlc-workflows: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+      "url": "https://github.com/awslabs/aidlc-workflows",
+      "published": "2025-12-20T05:20:53.000Z",
+      "bookmarks": 22,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "published": "2026-12-24T00:38:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167434.html",
+      "published": "2026-12-23T21:49:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "三菱UFJ銀行、iOS 18未満のiPhoneで振り込みなど順次停止 1月めどにアプリも利用不可に",
+      "url": "https://japan.cnet.com/article/35256894/",
+      "published": "2026-12-23T14:01:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「コナミスタイル」で顧客の登録情報2557件、配送情報延べ9784件が流出",
+      "url": "https://japan.cnet.com/article/35256895/",
+      "published": "2026-12-23T13:42:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+      "published": "2026-12-23T05:33:48.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI エージェントを何体も同時に動かして、爆速の開発と返信でチームメンバーをびびらせよう！",
+      "url": "https://zenn.dev/mixi/articles/0c2e03581ff7cb",
+      "published": "2026-12-23T11:49:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/23/6109.html",
+      "published": "2026-12-22T22:52:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+      "published": "2026-12-23T03:08:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T01:07:18.544Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "A Language Model Built by Hand | Vals AI",
       "url": "https://www.vals.ai/research/hand-built-language-model",
       "published": "2026-12-22T07:46:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T00:37:20.465Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -485,106 +585,6 @@
       "published": "2026-12-23T05:00:16.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1枚の画像から3D世界を生成するAI「Martel」が登場、動画ではなく立方体の集まりとして世界を表現",
-      "url": "https://gigazine.net/news/20261223-martel/",
-      "published": "2026-12-23T07:09:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている",
-      "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
-      "published": "2026-12-23T06:19:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "携帯電話、6回線目以降の契約は拒否可能に 総務省が省令案",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
-      "published": "2026-12-23T07:38:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T13:07:22.645Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【速報】ジャックスで免許証やマイナカード画像流出",
-      "url": "https://www.47news.jp/15423359.html",
-      "published": "2026-12-23T12:09:16.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T12:37:20.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWSセキュリティサービスを用途別に図解で整理してみた（SCS-C03合格後の学習メモ） | DevelopersIO",
-      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-aws-security-scs-c03-study/",
-      "published": "2026-12-23T03:06:46.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-23T12:37:20.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インプレス、不正アクセスで情報漏えいの可能性 「Watch+」や「インプレスID」も",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167449.html",
-      "published": "2026-12-23T09:35:42.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-23T12:37:20.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Security incident of 19–20 December 2026",
-      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-      "published": "2026-12-22T17:26:48.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-23T12:37:20.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167248.html",
-      "published": "2026-12-23T04:56:28.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T12:37:20.998Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "全国銀行協会、スマホの不正利用に注意喚起 iPhoneは広告、Androidは偽アプリに警戒",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167246.html",
-      "published": "2026-12-23T05:24:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T12:07:24.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-      "published": "2026-12-23T05:39:58.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-23T12:07:24.209Z",
       "offered": true
     }
   ]
