@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:07:22.195Z",
+  "updatedAt": "2026-12-24T08:37:19.947Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,46 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+      "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+      "published": "2026-12-24T03:01:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T08:37:19.947Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
+      "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
+      "published": "2026-12-24T03:32:06.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T08:37:19.947Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も AIの助けもあり「予測より40年先行」 ハーバード大教授",
+      "url": "https://japan.cnet.com/article/35256919/",
+      "published": "2026-12-24T01:11:21.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-24T08:37:19.947Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
+      "published": "2026-12-24T05:37:45.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T08:37:19.947Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-22T07:46:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T00:37:20.465Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
-      "published": "2026-12-23T23:07:05.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T00:07:24.246Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "画面ロックもエージェントの sudo も、immurok で指紋認証にしてみた",
-      "url": "https://zenn.dev/dress_code/articles/2af5ca8a8f2618",
-      "published": "2026-12-23T05:11:25.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T00:07:24.246Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "published": "2026-12-23T07:46:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T00:07:24.246Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
-      "url": "https://japan.cnet.com/article/35256868/",
-      "published": "2026-12-23T08:19:35.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
     }
   ]
