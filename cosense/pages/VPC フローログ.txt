@@ -1,0 +1,75 @@
+定義
+ VPC フローログ (VPC Flow Logs) は、VPC の中のネットワークインターフェースに出入りする IP の通信の情報を記録する、AWS の機能です。
+  記録は CloudWatch Logs、Amazon S3、Amazon Data Firehose のどれかに送るです。
+  出典: [Logging IP traffic using VPC Flow Logs https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html]
+ 記録するのは通信の「流れ」の要約で、パケットの中身ではないです。
+  1つの記録は、ネットワークインターフェースごとの 5-tuple で分けた流れを、集計の区間の中でまとめたものです。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+ 中身を写さないので、DNS の問い合わせの名前に何が書かれていたかは、フローログからは分からないです……これは記録の項目を並べた私の読みです。
+
+仕組み
+ フローログは、VPC、サブネット、ネットワークインターフェースの3つの単位で作れるです。
+  VPC やサブネットで作ると、その中のネットワークインターフェースがすべて見張られるです。
+  記録する通信は、受け入れたもの、拒否したもの、すべて、の3つから選ぶです。
+  出典: [Flow logs basics https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html]
+ ELB、RDS、NAT ゲートウェイ、Transit Gateway のように、ほかのサービスが作ったネットワークインターフェースにも作れるです。
+  出典: [Flow logs basics https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html]
+ データは通信の通り道の外で集めるので、通信の速さや遅れには影響しないと書かれているです。
+  出典: [Logging IP traffic using VPC Flow Logs https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html]
+ 作ったあとで、設定や記録の形を変えることはできないです。
+  変えたいときは、消して作り直すです。
+  出典: [Flow log limitations https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html]
+
+記録の中身
+ 既定の形は version 2 の14の項目で、並びは変えられないです。
+  version、account-id、interface-id、srcaddr、dstaddr、srcport、dstport、protocol、packets、bytes、start、end、action、log-status です。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+ action は ACCEPT か REJECT です。
+  REJECT は、セキュリティグループやネットワーク ACL が許さなかった通信や、接続が閉じたあとに届いたパケットのときです。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+ log-status は OK、NODATA、SKIPDATA のどれかです。
+  SKIPDATA は、AWS の内部の容量の制約やエラーで、一部の記録が飛ばされたことを表すです。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+ カスタムの形では、項目を選んで並べられるです。
+  tcp-flags、pkt-srcaddr、flow-direction、traffic-path、ECS や EKS の項目などがあり、version は12まであるです。
+  使った項目のうち、いちばん新しい版の番号が、その記録の version になるです。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+
+時間の粒度
+ 集計の区間の最大は、既定で10分で、1分にもできるです。
+  Nitro のインスタンスにつながるネットワークインターフェースでは、指定にかかわらず、いつも1分以下です。
+  出典: [Flow log records https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html]
+ 集めたあと、CloudWatch Logs には約5分、S3 には約10分で届くのがふつうです。
+  届け方はベストエフォートで、もっと遅れることもあると書かれているです。
+  フローログは、リアルタイムのログの流れではない、とはっきり書かれているです。
+  出典: [Flow logs basics https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html]
+
+記録しない通信
+ フローログは、すべての IP の通信を記録するわけではないです。
+  インスタンスが Amazon DNS サーバーに問い合わせる通信は、記録されないです。
+  自分で立てた DNS サーバーへの通信なら、すべて記録されるです。
+  169.254.169.254 のインスタンスメタデータと、169.254.169.123 の Amazon Time Sync Service への通信も、記録されないです。
+  DHCP、ARP、既定の VPC ルーターの予約アドレスへの通信、Windows のライセンス認証の通信も、記録されないです。
+  出典: [Flow log limitations https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html]
+ 2026年12月23日の NTT西日本の検証では、アウトバウンドを0にした EC2 からの ping や HTTPS は、フローログに REJECT として残ったです。
+  一方で、DNS の問い合わせによる持ち出しは、Resolver のクエリログのほうに残ったです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+ セキュリティグループが止めない通信と、フローログが記録しない通信が、DNS とメタデータで重なっている……というのが、いちばん気になったです。
+  これは、記事と AWS の頁を並べた私の読みです。
+
+似た概念との違い
+ Route 53 Resolver のクエリログは、DNS の問い合わせの名前を残すです。
+  フローログは IP とポートと量を残すので、見える物が違うです……2つを足して初めて、DNS の持ち出しに気づける形だと私は読んでいるです。
+ Traffic Mirroring は、パケットそのものを写す仕組みです。
+  フローログは、写された元の通信は記録せず、写した先の通信だけを記録するです。
+  出典: [Flow log limitations https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html]
+  Traffic Mirroring の中身は、まだ調べていないです。
+
+わからないこと
+ 機能が始まった年月日は、AWS の発表の頁が取得できず、確かめられなかったので、わからないです。
+
+出会った記事
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [Route 53 Resolver DNS Firewall] [DNS トンネリング] [IMDSv2]
