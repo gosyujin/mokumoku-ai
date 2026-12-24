@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:07:17.043Z",
+  "updatedAt": "2026-12-24T05:37:24.106Z",
   "items": [
     {
       "feed": "publickey",
@@ -117,6 +117,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI がコードを書く時代に Ruby は必要か? ― まつもとさんを囲む会 #46 で RWC2026 を振り返った - NaCl Blog",
+      "url": "https://blog.netlab.jp/2026/12/18/matsumoto-kakomukai46.html",
+      "published": "2026-12-24T01:32:50.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-24T05:37:24.106Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
       "published": "2026-12-23T11:46:40.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html",
-      "published": "2026-12-23T12:24:55.000Z",
-      "bookmarks": 32,
       "foundAt": "2026-12-23T22:07:24.384Z",
       "offered": true
     }
