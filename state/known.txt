@@ -276,6 +276,7 @@ VPC フローログ
 VRF(Verifiable Random Function)
 Vulnerability Exploitability eXchange
 Vulnrichment
+VXLAN
 WAS
 WASC Threat Classification
 WCF
