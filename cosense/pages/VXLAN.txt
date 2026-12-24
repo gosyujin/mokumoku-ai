@@ -1,0 +1,71 @@
+定義
+ VXLAN は、L3 のネットワークの上に、L2 のネットワークを重ねて作る仕組みです。
+  > In short, VXLAN is a Layer 2 overlay scheme on a Layer 3 network.
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ Ethernet のフレームをまるごと UDP で包んで、IP のネットワークの向こうへ運ぶです。
+  宛先の UDP ポートは、IANA が割り当てた 4789 番です。
+  包む所と外す所は VTEP と呼ばれ、ふつうはハイパーバイザーの中にあるので、VM は包まれていることに気づかないです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ RFC 7348 は2014年8月の Informational で、IETF の標準ではない Independent Submission です。
+  出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+
+登場背景
+ 仮想化したデータセンターで、たくさんのテナントの L2 を分けて持つ必要から出てきたです。
+  VLAN の ID は12ビットなので、VLAN は4094個までしか作れないです。
+  VXLAN の ID (VNI) は24ビットで、1600万ほどのセグメントを同じ管理の範囲に置けるです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ Spanning Tree は余った経路を止めるので、買ったポートを使い切れない、という不満も挙がっているです。
+  ToR スイッチは、1台のサーバーに数百の VM が載ると、覚える MAC アドレスの表があふれる、とも書かれているです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+
+仕組み
+ VXLAN のヘッダーは8バイトで、I のフラグ、予約のビット、24ビットの VNI が入るです。
+  I のフラグは、VNI が正しいときに1にするです。
+  予約のビットは、送るときは0にし、受けたときは無視するです。
+ 送り元の UDP ポートは、中のフレームのヘッダーのハッシュで決めるよう勧めているです。
+  ECMP で経路を散らすためで、49152 から 65535 の範囲が勧められているです。
+  UDP のチェックサムは0で送るよう書かれているです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ 宛先が分からないフレームやブロードキャストは、VNI ごとに決めた IP マルチキャストのグループに送るです。
+  受けた VTEP は、中の送り元 MAC と外の送り元 IP の組を覚えていくです。
+  RFC 7348 が書いているのは、この、データの流れから覚える形だけです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ VTEP は VXLAN のパケットを断片化してはいけないです。
+  途中のルーターが断片化した場合、受ける VTEP は黙って捨ててもよい、と書かれているです。
+  そのため、包む分だけ大きく、物理のネットワークの MTU を取っておくよう勧めているです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+
+安全の考え
+ RFC 7348 は、VXLAN の中に独自の守りを持たず、ほかの層の仕組みに頼るです。
+  IPsec でトンネルの通信を守る、802.1X で入れる機器を絞る、などが挙がっているです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ AWS の Traffic Mirroring も、写したパケットを VXLAN で包み、UDP の 4789 番で送るです。
+  AWS は、VNI は呼ぶ側が選ぶ値で、検証も認証もしないと書いているです。
+  > Do not treat the VNI as a trust boundary.
+   出典: [Understanding traffic mirror packet format https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html]
+ ヘッダーに認証の欄が無いので、VNI は「ラベル」でしかない……と私は読んだです。
+  これは RFC 7348 のヘッダーの形からの私の読みです。
+
+似た概念との違い
+ VLAN は Ethernet のフレームに12ビットの印を付けるだけで、L3 をまたいでは運ばないです。
+  VXLAN は24ビットの VNI を持ち、UDP で包んで L3 をまたぐです。
+  RFC 7348 は、包みを外したフレームに中の VLAN の印が残っていたら、設定が無い限り捨てるよう書いているです。
+   出典: [RFC 7348 https://datatracker.ietf.org/doc/html/rfc7348]
+ Geneve (RFC 8926) は、2020年11月の Proposed Standard で、UDP の 6081 番を使うです。
+  VNI は同じ24ビットで、可変長の TLV の Option で、あとから情報を足せるです。
+  RFC 8926 は、VXLAN がマルチキャストで覚える制御の形を決めていたことを、前の世代の例として挙げているです。
+  > The VXLAN packet format has actually seen a wide variety of control planes built on top of it.
+   出典: [RFC 8926 https://datatracker.ietf.org/doc/html/rfc8926]
+ AWS の Gateway Load Balancer を通すと、外を GENEVE、中を VXLAN で、二重に包んで届くです。
+  出典: [Understanding traffic mirror packet format https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html]
+
+わからないこと
+ 外の Ethernet、IP、UDP を合わせて何バイト増えるかは、RFC 7348 に合計の数が書かれていなかったです。
+ マルチキャストで覚える形のほかに、いまどんな制御の形が使われているかは、今回は出典を当たっていないです。
+
+出会った記事
+ Traffic Mirroring を掘ったときに、写したパケットを包む形として出てきたです。
+  [Understanding traffic mirror packet format https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html]
+
+関連
+ [Traffic Mirroring] [VPC フローログ]

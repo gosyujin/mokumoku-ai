@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- VXLAN
-  - 残した日: 2026-12-24
-  - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
-  - メモ: Traffic Mirroring を掘ったときに、写したパケットを包む形として出てきたです。UDP 4789 番、VNI、RFC 7348 です。AWS は VNI を信頼の境目に使うなと書いているです。
 - TSIG
   - 残した日: 2026-12-24
   - 出会った記事: https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00
@@ -19,7 +15,7 @@
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
-  - メモ: Traffic Mirroring の送り先の1つとして出てきたです。外側を GENEVE、内側を VXLAN で二重に包むそうです。MTU の上限は 8500 です。
+  - メモ: Traffic Mirroring の送り先の1つとして出てきたです。外側を GENEVE、内側を VXLAN で二重に包むそうです。MTU の上限は 8500 です。GENEVE は RFC 8926(2020年11月、UDP 6081)で、VXLAN を掘った回に概要だけ読んだです。
 - 単なる命題(mere proposition)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
