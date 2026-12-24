@@ -142,18 +142,19 @@
     },
     "hatebu": {
       "seen": [
-        "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
-        "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
-        "https://www.bekkoame.jp/support/oshirase_20261223.html",
         "https://zenn.dev/route06/articles/ada3490bde22a4",
+        "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+        "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
+        "https://www.bekkoame.jp/support/oshirase_20261223.html",
         "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+        "https://kotokata.makery.co.jp/modeling",
         "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-        "https://www.onamae.com/news/article/11744/",
         "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
         "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-        "https://kotokata.makery.co.jp/modeling",
-        "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
         "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+        "https://www.onamae.com/news/article/11744/",
+        "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
+        "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
         "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
         "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
         "https://speakerdeck.com/cyberagentdevelopers/2026-public",
@@ -166,9 +167,9 @@
         "https://gigazine.net/news/20261224-blood-language/",
         "https://asumikam.com/entry/2026/12/24/205711",
         "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+        "https://forest.watch.impress.co.jp/docs/news/2167512.html",
         "https://tech.every.tv/entry/2026/12/22/201913",
         "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-        "https://forest.watch.impress.co.jp/docs/news/2167512.html",
         "https://gigazine.net/news/20261224-supergif/",
         "https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
         "https://ai.watch.impress.co.jp/docs/news/2167692.html",
@@ -640,8 +641,7 @@
         "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
         "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
         "https://japan.cnet.com/article/35256632/",
-        "https://internet.watch.impress.co.jp/docs/news/2166312.html",
-        "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html"
+        "https://internet.watch.impress.co.jp/docs/news/2166312.html"
       ]
     }
   }

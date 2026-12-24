@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:07:20.231Z",
+  "updatedAt": "2026-12-24T22:37:24.606Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,15 +26,6 @@
       "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "published": "2026-12-22T15:27:01.000Z",
       "foundAt": "2026-12-22T22:07:20.447Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
-      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-      "published": "2026-12-21T15:05:17.000Z",
-      "foundAt": "2026-12-21T22:07:23.039Z",
       "offered": true
     },
     {
@@ -117,6 +108,16 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
+      "url": "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
+      "published": "2026-12-24T20:46:07.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T22:37:24.606Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
