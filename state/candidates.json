@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:07:21.263Z",
+  "updatedAt": "2026-12-24T23:37:22.349Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,36 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
+      "url": "https://gigazine.net/news/20261225-svt-av2/",
+      "published": "2026-12-24T22:06:31.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T23:37:22.349Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト",
+      "url": "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/",
+      "published": "2026-12-24T04:38:27.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T23:37:22.349Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "教えて先輩！ ラムダノート鹿野さん、高尾さんインタビュー —— テックブログの編集パートナーとして、ラムダノートさんに加わっていただきました！ - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/12/24/110932",
+      "published": "2026-12-24T21:21:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T23:37:22.349Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
       "published": "2026-12-24T03:01:59.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-24T08:37:19.947Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
-      "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
-      "published": "2026-12-24T03:32:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T08:37:19.947Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も AIの助けもあり「予測より40年先行」 ハーバード大教授",
-      "url": "https://japan.cnet.com/article/35256919/",
-      "published": "2026-12-24T01:11:21.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-24T08:37:19.947Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
-      "published": "2026-12-24T05:37:45.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-24T08:37:19.947Z",
       "offered": true
     }
