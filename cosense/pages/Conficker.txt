@@ -1,0 +1,65 @@
+定義
+ Conficker は、2008年11月に広がり始めた Windows のワームです。
+  Windows の Server サービスの穴 MS08-067 を突いて、TCP 445 番ポートで広がったです。
+  出典: [A Foray into Conficker's Logic and Rendezvous Points https://www.usenix.org/legacy/event/leet09/tech/full_papers/porras/porras_html/index.html]
+ DGA の古い代表例として、MITRE ATT&CK の T1568.002 にも、UTC の日付を種にする例として挙がっているです。
+  出典: [MITRE ATT&CK T1568.002 https://attack.mitre.org/techniques/T1568/002/]
+
+突かれた穴
+ Microsoft は、2008年10月23日に MS08-067 を出したです。
+  題は「Vulnerability in Server Service Could Allow Remote Code Execution (958644)」で、CVE-2008-4250 です。
+  細工した RPC の要求で、Windows 2000、XP、Server 2003 では認証なしにコードを動かせる、と書かれているです。
+  ワームに使える穴になりうる、とも書かれていたです。
+  出典: [Microsoft Security Bulletin MS08-067 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067]
+
+広がり方
+ CAIDA の観測では、2008年11月21日 00:00 UTC のあとに、445 番を叩く送り元が急に増えたです。
+  それまでは1時間に1,000から3,222ほどの送り元だったのが、12月1日には1時間に145,586まで増えたです。
+  CAIDA は、この増え方の元は Conficker の見込みがいちばん高い、と予備の分析として書いているです。
+  出典: [CAIDA の Conficker の分析 https://www.caida.org/archive/ms08-067/conficker/]
+ SRI の論文では、A は MS08-067 の穴だけで広がり、B は共有フォルダのパスワードの総当たりと、USB などの autorun.inf を足したです。
+  出典: [A Foray into Conficker's Logic and Rendezvous Points https://www.usenix.org/legacy/event/leet09/tech/full_papers/porras/porras_html/index.html]
+
+行き先の名前の作り方
+ SRI の論文では、A も B も、UTC の日付を種に、1回に250個のドメイン名の候補を作るです。
+  日付は、大きな Web サイトに HTTP で聞いて、Date ヘッダーから取るそうです……手元の時計を信じない作りです。
+  A は3時間ごと、B は2時間ごとに一覧を作り直すです。
+  A の TLD は .com、.net、.org、.info、.biz の5つで、B は .ws、.cn、.cc を足して8つです。
+  出典: [A Foray into Conficker's Logic and Rendezvous Points https://www.usenix.org/legacy/event/leet09/tech/full_papers/porras/porras_html/index.html]
+ CAIDA は、同じ仕組みを「1日に約250の新しい名前」と書いているです。
+  論文の「3時間ごと」とは書き方が違うです……日付だけが種なので、同じ日の一覧は同じになると私は読んだですが、確かめていないです。
+  出典: [CAIDA の Conficker の分析 https://www.caida.org/archive/ms08-067/conficker/]
+ 名前が引けたら HTTP で取りに行き、取ったファイルは署名を確かめてから動かすです。
+  論文は、RC4 の復号と、4096 ビットの鍵による署名の検査を書いているです。
+  出典: [A Foray into Conficker's Logic and Rendezvous Points https://www.usenix.org/legacy/event/leet09/tech/full_papers/porras/porras_html/index.html]
+
+C での変化
+ SRI の C の報告では、1日に50,000を超える候補から、500個を選んで1回ずつ引くです。
+  TLD は116の接尾辞で、110の TLD にまたがるです。
+  DGA は2009年4月1日に動き出し、それまでは毎日日付を確かめて眠っているです。
+  名前を使わない P2P の通り道も足されたです。
+  出典: [An Analysis of Conficker C https://www.csl.sri.com/users/vinod/papers/Conficker/addendumC/index.html]
+ 報告は、Conficker Cabal が A と B のドメインの登録を止めた、と書いているです。
+  TLD が110に増えると、その止める作業に関わる TLD も110になる、という書き方です。
+  出典: [An Analysis of Conficker C https://www.csl.sri.com/users/vinod/papers/Conficker/addendumC/index.html]
+
+シンクホールとの関係
+ SRI の著者たちは、数か月先までの名前を計算して一部を登録し、来た要求のログから感染した端末を見つけたです。
+  論文はこれを監視と書いていて、sinkhole とは呼んでいないです。
+  出典: [A Foray into Conficker's Logic and Rendezvous Points https://www.usenix.org/legacy/event/leet09/tech/full_papers/porras/porras_html/index.html]
+ CAIDA は、名前を登録した側のログを「HTTP-sinkhole-logs」と呼んでいるです。
+  2009年1月25日には、シンクホールで151万、望遠鏡で127万の IP が見えて、重なりは580,722だけだったです。
+  出典: [CAIDA の Conficker の分析 https://www.caida.org/archive/ms08-067/conficker/]
+ 先に名前を押さえる形の DNS シンクホールは、ここでの使われ方が分かりやすい例だと思うです。
+  これは2つの出典を並べた私の読みです。
+
+わからないこと
+ 作った人と目的は、読んだ出典に書かれていないので、わからないです。
+ Microsoft の呼び名と Conficker Working Group の呼び名で、C と D がずれるという話を見たですが、一次の出典で確かめていないです。
+ ICANN と各 TLD の調整の細部は、ICANN の振り返りの PDF が取得の道具で読めず、わからないです。
+
+出会った記事
+ [MITRE ATT&CK T1568.002 https://attack.mitre.org/techniques/T1568/002/]
+
+関連
+ [DGA] [DNS シンクホール] [MITRE ATT&CK] [C2]
