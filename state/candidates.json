@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:37:24.627Z",
+  "updatedAt": "2026-12-24T05:07:17.043Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Kaggleコンペ世界3位、LLMコンペ3位。データサイエンスチームYAMALEXが挑んだ2026年 - Taste of Tech Topics",
+      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/24/120000",
+      "published": "2026-12-24T03:54:19.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-24T05:07:17.043Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ",
       "url": "https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/",
       "published": "2026-12-24T04:04:02.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T04:37:24.627Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html",
       "published": "2026-12-23T12:24:55.000Z",
       "bookmarks": 32,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン まずは“探してます”的な新サービスなどを提供",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167299.html",
-      "published": "2026-12-23T06:01:34.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-23T22:07:24.384Z",
       "offered": true
     }
