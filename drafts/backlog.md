@@ -8,14 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- dnscat2
-  - 残した日: 2026-12-24
-  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
-  - メモ: 記事の参考資料に https://github.com/iagox86/dnscat2 があったです。README を読むです。MITRE ATT&CK の T1071.004 では、Ember Bear が dnscat/2 と Iodine を C2 に使ったと書かれていたです。
 - iodine(DNS で IPv4 を通す道具)
   - 残した日: 2026-12-24
   - 出会った記事: https://github.com/yarrick/iodine
-  - メモ: DNS トンネリングを掘ったときに、下りのレコードの種類と速さの出典として使ったです。dnscat2 との違い(IP を通すか、シェルを通すか)を見るです。
+  - メモ: DNS トンネリングを掘ったときに、下りのレコードの種類と速さの出典として使ったです。dnscat2 との違い(IP を通すか、シェルを通すか)を見るです。dnscat2 の README は iodine に触れていなかったです。dnscat2 は16進で運び、iodine は Base32 から Base128 まで切り替えるので、符号の違いも見るです。
 - Route 53 Resolver DNS Firewall(DNS Firewall Advanced)
   - 残した日: 2026-12-24
   - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000

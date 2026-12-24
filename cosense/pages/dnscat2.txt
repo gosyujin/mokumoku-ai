@@ -1,0 +1,76 @@
+定義
+ dnscat2 は、DNS の上に、暗号化された C&C の通り道を作るための道具です。
+  > is designed to create an encrypted command-and-control (C&C) channel over the DNS protocol
+   出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+ 作者は、GitHub で iagox86 という名前の Ron さんです。
+  ライセンスは BSD だと README に書かれているです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+
+作り
+ クライアントは C で書かれていて、乗っ取った側の機械で動かすものです。
+  Linux、Windows、FreeBSD、Mac OS X などで動くと書かれているです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+ サーバーは Ruby で書かれていて、権威 DNS サーバーの上で動かすものです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+
+2つのつなぎ方
+ 権威 DNS サーバーを使うときは、クライアントにドメイン名を渡し、問い合わせはふつうの DNS の階層を辿ってサーバーに届くです。
+  README は、こちらが多くのファイアウォールを越えられる、と勧めているです。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+ 権威 DNS サーバーが無いときは、サーバーの UDP/53 に直接つなぐこともできるです。
+  速いですが、パケットのログで見つかりやすく、ファイアウォールに止められやすい、と書かれているです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+
+仕組み
+ データは、どちらの向きも16進の文字列にして運ぶです。
+  出典: [dnscat2 protocol https://raw.githubusercontent.com/iagox86/dnscat2/master/doc/protocol.md]
+ サーバーは TXT、MX、CNAME、A、AAAA を受けられて、答えは問い合わせと同じ種類のレコードで返すです。
+  出典: [dnscat2 protocol https://raw.githubusercontent.com/iagox86/dnscat2/master/doc/protocol.md]
+ クライアントが問い合わせを送り、サーバーが答える……ポーリングの形です。
+  サーバーはクライアントの居場所を知らないので、自分からはつなげないからです。
+  出典: [dnscat2 protocol https://raw.githubusercontent.com/iagox86/dnscat2/master/doc/protocol.md]
+ パケットの種類は、SYN、MSG、FIN、ENC、PING です。
+  出典: [dnscat2 protocol https://raw.githubusercontent.com/iagox86/dnscat2/master/doc/protocol.md]
+
+暗号
+ dnscat2 は、既定で通信を暗号化するです。
+  つなぐたびに ECDH で新しい鍵の組を決め、暗号化は salsa20、署名は sha3 を使うと書かれているです。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+ 事前に共有した secret か、両側に同じ英単語の並びを出す短い認証文字列で、途中で割り込まれていないかを確かめるです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+ 作者は、この暗号の仕組みを自分で設計し、専門家の監査は受けていない、と書いているです。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+
+できること
+ サーバーには、Metasploit に似た対話の画面があり、セッションごとの窓を切り替えて使うです。
+  shell の命令で、クライアントの側にシェルのセッションを作れるです。
+  listen の命令で、ssh -L に似たポートの転送ができるです。
+  出典: [dnscat2 https://github.com/iagox86/dnscat2]
+
+似た道具との違い
+ README は、ほかの DNS トンネルと違って、C&C という特定の目的のために作った、と書いているです。
+  飛行機でただでインターネットを使うためのものではない、とも書かれているです。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+ iodine は、DNS で IPv4 の通信そのものを通す道具です。
+  dnscat2 がシェルやポートの転送を運ぶのとは、通すものの単位が違う……と私は読んでいるです。
+  これは2つの README を並べた私の読みで、README は iodine に触れていないです。
+  出典: [iodine https://github.com/yarrick/iodine]
+ 作者は、すべての通信を暗号化する公開の DNS トンネルは、ほかに無いと思う、と書いているです。
+  これは作者の見立てで、私は確かめていないです。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+
+使われた例
+ MITRE ATT&CK は、Ember Bear が dnscat/2 と Iodine を C2 に使った、と書いているです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+ NTT西日本の記事の検証では、dnscat2 で被害側のシェルを対話的に操作でき、約9分で1,141件の問い合わせがあったです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+わからないこと
+ いまの版の番号と、最後に更新された時期は、README には書かれていないので、わからないです。
+ 前の版の dnscat からどう変わったかの細かい所は、まだ読んでいないです。
+
+出会った記事
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [DNS トンネリング] [C2]
