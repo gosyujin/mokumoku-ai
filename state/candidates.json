@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:37:20.537Z",
+  "updatedAt": "2026-12-24T13:07:20.603Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,36 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
+      "published": "2026-12-24T02:59:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T13:07:20.603Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】Keychron Launcherで配布されたソフトウェアの改ざんに関するお知らせ - KOPEK JAPAN",
+      "url": "https://kopek.jp/keychron-launcher-security-incident/",
+      "published": "2026-12-24T11:02:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T13:07:20.603Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
+      "published": "2026-12-24T05:31:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T13:07:20.603Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,36 +587,6 @@
       "published": "2026-12-24T01:09:36.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-24T03:07:23.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SMS付きデータSIMの本人確認義務化 6回線目以降の契約は拒否――携帯不正利用防止の省令案",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/23/news080.html",
-      "published": "2026-12-23T10:07:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T03:07:23.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_999/",
-      "published": "2026-12-24T01:22:33.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」 「質的な変化」に危機感",
-      "url": "https://japan.cnet.com/article/35256917/",
-      "published": "2026-12-24T00:57:11.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T02:37:20.449Z",
       "offered": true
     }
   ]

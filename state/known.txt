@@ -258,6 +258,7 @@ strong name
 SUF-CMA
 SymCrypt
 test oracle
+TKEY
 TOCTOU
 TPM
 Traffic Mirroring
