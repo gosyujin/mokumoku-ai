@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:37:18.749Z",
+  "updatedAt": "2026-12-24T08:07:22.195Z",
   "items": [
     {
       "feed": "publickey",
@@ -110,12 +110,33 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
-      "published": "2026-12-21T07:09:20.000Z",
-      "foundAt": "2026-12-21T07:37:18.749Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "published": "2026-12-24T03:02:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T08:07:22.195Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "published": "2026-12-24T01:41:19.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T08:07:22.195Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Devinで作る「AI Native監視」 - enechain Tech Blog",
+      "url": "https://techblog.enechain.com/entry/ai-native-monitoring-with-devin",
+      "published": "2026-12-24T00:49:53.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T08:07:22.195Z",
       "offered": true
     },
     {
@@ -565,26 +586,6 @@
       "url": "https://japan.cnet.com/article/35256868/",
       "published": "2026-12-23T08:19:35.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-23T23:07:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
-      "published": "2026-12-23T22:43:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T23:07:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "published": "2026-12-23T07:11:28.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
     }
