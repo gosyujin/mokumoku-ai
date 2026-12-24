@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:07:20.471Z",
+  "updatedAt": "2026-12-24T12:37:20.537Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GMO、不正アクセス受けたクラウドサービス終了 データは返却せず：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
+      "published": "2026-12-24T10:34:27.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-24T12:37:20.537Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
+      "published": "2026-12-24T10:01:21.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T12:37:20.537Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
+      "url": "https://www.onamae.com/news/article/11744/",
+      "published": "2026-12-24T10:53:59.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T12:37:20.537Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog",
+      "url": "https://tech.every.tv/entry/2026/12/22/201913",
+      "published": "2026-12-24T01:00:08.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T12:37:20.537Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
       "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
       "published": "2026-12-24T09:44:22.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +167,7 @@
       "published": "2026-12-24T08:06:02.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -137,7 +177,7 @@
       "published": "2026-12-24T11:02:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-24T00:57:11.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
-      "published": "2026-12-24T00:06:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/24",
-      "published": "2026-12-24T01:47:51.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-24T02:07:19.444Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「アプリもOS機能も自分でバイブコーディング」する99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/24/6128.html",
-      "published": "2026-12-23T22:33:04.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-24T02:07:19.444Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Custom UI · Rex Docs",
-      "url": "https://www.superlogical.com/rex/docs/customize/custom-ui",
-      "published": "2026-12-23T13:54:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T02:07:19.444Z",
       "offered": true
     }
   ]
