@@ -1,0 +1,72 @@
+定義
+ TSIG は、共有した秘密の鍵と一方向のハッシュで、DNS のやり取りを1件ずつ認証する仕組みです。
+  > This document describes a protocol for transaction-level authentication using shared secrets and one-way hashing.
+   出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+ 認証するのは、ゾーンの動的更新が許した相手から来たことと、答えが許したネームサーバーから来たことです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+ 名前は Secret Key Transaction Authentication for DNS の略です。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+
+登場背景
+ 最初の RFC 2845 は2000年5月の Proposed Standard で、P. Vixie さんたち4人が書いたです。
+  そのときの必ず実装する方式は HMAC-MD5 だったです。
+  出典: [RFC 2845 https://datatracker.ietf.org/doc/html/rfc2845]
+ いまの RFC 8945 は2020年11月の Internet Standard (STD 93) で、RFC 2845 と RFC 4635 を置き換えたです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+ 書き直しのきっかけは、2017年に2つの実装で見つかった穴だったです。
+  CVE-2017-3142 は許していないゾーン転送、CVE-2017-3143 は許していない動的更新を通してしまうものです。
+  RFC 2845 が、要求の MAC より先に時刻を確かめるよう決めていて、時刻が外れると残りの確かめを飛ばす実装があったそうです。
+  RFC 8945 は、要求の MAC を先に確かめるよう決め直したです。通信の上の形は変わっていないです。
+  出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+
+仕組み
+ TSIG はメッセージの最後に足す1つのレコードで、方式の名前、署名した時刻、Fudge、MAC などが入るです。
+  署名した時刻は、1970年1月1日 UTC からの秒を48ビットで持つです。
+  Fudge は、許す時刻のずれの秒数で、たいていは300秒が勧められているです。
+  出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+ ゾーン転送のように答えが何通にも分かれるときは、すべてのメッセージに TSIG を付けるです。
+  後のメッセージの MAC は、前の MAC も含めて計算するので、鎖のようにつながるです。
+  古い実装に合わせて、間の99通までは TSIG が無くても受けるですが、最初と最後には必ず要るです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+ 確かめに失敗すると、BADSIG (16)、BADKEY (17)、BADTIME (18)、BADTRUNC (22) の誤りを返すです。
+  BADTIME のときは、サーバーの今の時刻を添えるです。
+  クライアントは、BADTIME を見て自分の時計を合わせ直してはいけないです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+
+方式
+ hmac-sha256 は必ず実装し、使うことも勧められているです。
+ hmac-sha1 は必ず実装するですが、SHA-1 の衝突のため、使うことは勧められていないです。
+ HMAC-MD5 は実装してもよいですが、使ってはいけないです。
+  RFC 2845 で必ず実装するとされていた方式が、20年で「使ってはいけない」になった……面白いです。
+  出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+
+限り
+ 守るのは、秘密を分け合った2者の間の伝わり方だけで、元のデータが正しいことは確かめないです。
+  > This mechanism does not authenticate source data, only its transmission between two parties who share some secret.
+   出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+ 中身の暗号化の仕方は、RFC 8945 には書かれていないです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+ 鍵の配り方は決めておらず、管理者が別の経路で静的に設定することを想定しているです。
+  鍵を分け合うのは2者までにするよう求めているです。
+  出典: [RFC 8945 https://www.rfc-editor.org/rfc/rfc8945.txt]
+ 時計がずれると通らず、Fudge を広げすぎると、同じメッセージを送り直す攻撃を許しやすくなるです。
+  出典: [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+
+似た概念との違い
+ DNSSEC は、ゾーンのデータそのものに公開鍵で署名するです。
+  TSIG は、決まった2者の間のやり取りを共有の鍵で守るので、守るものが違うと私は読んだです。
+  ここは私の読みで、RFC 8945 の中に DNSSEC との比べ方は見つけていないです。
+ RPZ のドラフトは、方針のゾーンを IXFR や AXFR で配るとき、TSIG を使うよう勧めているです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ TKEY (RFC 2930) は、鍵を決めるもう1つの方法として RFC 8945 に挙がっているです。
+  中身は、まだ当たっていないです。
+
+わからないこと
+ CVE-2017-3142 と CVE-2017-3143 が、どの実装の穴だったかは、RFC 8945 の本文では確かめていないです。
+ gss-tsig の中身は、まだ当たっていないです。
+
+出会った記事
+ [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+
+関連
+ [RPZ] [DNSSEC] [DNS Cookie]

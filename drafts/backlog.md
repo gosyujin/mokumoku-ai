@@ -8,10 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- TSIG
+- TKEY
   - 残した日: 2026-12-24
-  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00
-  - メモ: RPZ を掘ったときに、ゾーン転送(IXFR、AXFR)で配る方針の中身を確かめる仕組みとして、ドラフトが勧めていたです。RFC 8945 を当たるです。IXFR と AXFR も、まだ用語ページが無いです。
+  - 出会った記事: https://datatracker.ietf.org/doc/html/rfc8945
+  - メモ: TSIG を掘ったときに、共有の鍵を決めるもう1つの方法として RFC 8945 に挙がっていたです。RFC 2930 を当たるです。gss-tsig、IXFR、AXFR も、まだ用語ページが無いです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
