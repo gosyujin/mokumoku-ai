@@ -1,0 +1,87 @@
+定義
+ iodine は、DNS サーバーを通して IPv4 のデータを通すための道具です。
+  > This is a piece of software that lets you tunnel IPv4 data through a DNS server.
+   出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ インターネットへの通信は止められていても、DNS の問い合わせは許されている……そういう場所で役に立つ、と書かれているです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ 作者は Erik Ekman さんと Bjorn Andersson さんで、ライセンスは ISC です。
+  README の著作権表示は、2006-2014 になっているです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+  出典: [iodine https://code.kryo.se/iodine/]
+ 公式の頁では、いちばん新しい版は 0.9.1 で、日付は2026年11月15日です。
+  出典: [iodine https://code.kryo.se/iodine/]
+
+作り
+ サーバーは iodined、クライアントは iodine という名前です。
+  自分のドメインのサブドメインを、NS レコードで iodined のサーバーに委任して使うです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ 両側に TUN の仮想のネットワークインターフェースができて、その上を IP のパケットが流れるです。
+  トンネルの中の IP アドレスは、使っていない範囲から自分で選ぶです。
+  MTU も、自動で決められるです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ UDP の53番へ直接届く所なら、DNS を介さない raw UDP のモードに切り替わるです。
+  -r を付けると、必ず DNS を通すようになるです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+
+上りの符号
+ 上りのデータは gzip で縮めてから、問い合わせる名前に入るよう符号にするです。
+  既定は Base32 です。
+  使える文字に応じて、Base64、Base64u、Base128 へ自動で切り替えるです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ プロトコルの文書では、上りのパケットは、利用者の番号、Base32 のヘッダー、選んだ符号の中身、の順に並ぶです。
+  出典: [iodine protocol 00000502 https://raw.githubusercontent.com/yarrick/iodine/master/doc/proto_00000502.txt]
+
+下りのレコード
+ 下りは、NULL と PRIVATE (型の番号 65399) がいちばん多く運べると書かれているです。
+  そのあとに、TXT、SRV、MX、CNAME、A が続くです。
+  -T で、レコードの種類を決められるです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ NULL と PRIVATE では、符号にせず、そのままのバイト列 (Raw) で返すのが既定です。
+  TXT、CNAME、A、MX では、Base32 が既定です。
+  出典: [iodine protocol 00000502 https://raw.githubusercontent.com/yarrick/iodine/master/doc/proto_00000502.txt]
+
+lazy モード
+ サーバーは、次の問い合わせが来るまで、答えを返さずに持っておくです。
+  そうすると、下りのデータが出たときに、いつも答えに使える問い合わせが手元にある、と書かれているです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ サーバーは自分からクライアントにつなげないので、問い合わせを「取っておく」ことで待ち時間を減らす工夫……と私は読んだです。
+
+速さ
+ README の測定では、有線で NULL を使うと、上りが約677 kbit/s、下りが約2464 kbit/s だったです。
+  DSL の事業者のデータセンターまででは、上りが約74 kbit/s、下りが約585 kbit/s だったです。
+  README は、これを測定の例で、ベンチマークではない、としているです。
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+ 公式の頁は、上りは限られ、下りは 1 Mbit/s まで出る、と書いているです。
+  出典: [iodine https://code.kryo.se/iodine/]
+
+認証と暗号
+ 両側で同じパスワードを使い、ログインはチャレンジレスポンスの形です。
+  クライアントは、パスワードの先頭32バイトとチャレンジの8回の繰り返しを XOR して、その MD5 を送るです。
+  出典: [iodine protocol 00000502 https://raw.githubusercontent.com/yarrick/iodine/master/doc/proto_00000502.txt]
+ 一方で、トンネルを流れるデータそのものは、まったく暗号化されないです。
+  > note that the tunneled data traffic is not encrypted at all
+   出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+  README は、トンネルの中に VPN や SSH を通すことを勧めているです。
+
+似た道具との違い
+ dnscat2 は、C&C のために作られ、既定で暗号化し、シェルやポートの転送を運ぶ道具です。
+  出典: [dnscat2 README https://raw.githubusercontent.com/iagox86/dnscat2/master/README.md]
+ iodine は IP のパケットをそのまま通すので、上に何を載せるかは使う人が決める……という違いだと私は読んでいるです。
+  これは2つの README を並べた私の読みです。
+ 符号も違って、dnscat2 は16進で、iodine は Base32 から Base128 までを切り替えるです。
+  出典: [dnscat2 protocol https://raw.githubusercontent.com/iagox86/dnscat2/master/doc/protocol.md]
+  出典: [iodine README https://raw.githubusercontent.com/yarrick/iodine/master/README.md]
+
+使われた例
+ MITRE ATT&CK は、Ember Bear が dnscat/2 と Iodine を C2 に使った、と書いているです。
+  出典: [T1071.004 Application Layer Protocol: DNS https://attack.mitre.org/techniques/T1071/004/]
+
+わからないこと
+ 最初の版 (0.3) が出た年は、公式の頁に日付が無いので、わからないです。
+ 0.9.1 で何が変わったかは、まだ読んでいないです。
+
+出会った記事
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [DNS トンネリング] [dnscat2] [C2]
