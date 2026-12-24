@@ -1,0 +1,54 @@
+定義
+ DNS シンクホールは、悪い名前への問い合わせに、守る側が用意した偽の答えを返す仕組みです。
+  答えを受けた端末は、本当の行き先ではなく、守る側の決めた所へつなぎに行くです。
+  出典: [How DNS Sinkholing Works https://docs.paloaltonetworks.com/advanced-threat-prevention/administration/configure-threat-prevention/use-dns-queries-to-identify-infected-hosts-on-the-network/how-dns-sinkholing-works]
+ MITRE ATT&CK は、DGA への対策の1つとして、手元の DNS シンクホールを挙げているです。
+  > In some cases a local DNS sinkhole may be used to help prevent DGA-based command and control at a reduced cost.
+   出典: [T1568.002 Domain Generation Algorithms https://attack.mitre.org/techniques/T1568/002/]
+
+仕組み
+ Palo Alto Networks の説明では、ファイアウォールが悪い名前への答えを偽って、シンクホールの IP アドレスを返すです。
+  感染した端末は、そのアドレスへつなごうとするので、通信のログから端末を見つけられるです。
+  DNS の問い合わせだけを見ると、送り元が社内の DNS サーバーになって、どの端末かが分からないのが動機だと書かれているです。
+  出典: [How DNS Sinkholing Works https://docs.paloaltonetworks.com/advanced-threat-prevention/administration/configure-threat-prevention/use-dns-queries-to-identify-infected-hosts-on-the-network/how-dns-sinkholing-works]
+ 止めるだけなら NXDOMAIN でもよいのに、わざわざ偽のアドレスを返す……その理由が「誰が感染しているかを知るため」だと分かったのが、いちばん面白かったです。
+  これは Palo Alto Networks の説明からの私の読みです。
+ CISA の Protective DNS は、問い合わせを脅威の情報と照らして、許す、止める、向け直す、シンクホールにする、記録する、のどれかをするです。
+  連邦の機関と、一部の重要インフラの組織が対象です。
+  出典: [Protective Domain Name System (DNS) Resolver https://www.cisa.gov/resources-tools/services/protective-domain-name-system-dns-resolver]
+
+RPZ とのつながり
+ DNS の答えを方針で書き換える形式に、Vixie さんと Schryver さんの RPZ (Response Policy Zones) があるです。
+  方針を特別なゾーンに書き、再帰のサーバーが書き換えた答えを返す仕組みです。
+  動作には NXDOMAIN、NODATA、PASSTHRU、DROP、TCP-Only、Local Data があり、Local Data で walled garden へ向けられるです。
+  2009年に設計され、2009年の終わりに BIND への最初のパッチが書かれたと、ドラフトに書かれているです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ ドラフトは2018年6月21日の個人のドラフトで、RFC にはなっていないです。
+ ドラフトは sinkhole という語を使わず、DNS Firewalls と呼んでいるです。
+  RPZ の Local Data は、シンクホールを作る道具の1つだと私は読んでいるです。
+ Route 53 Resolver DNS Firewall の Block で、決めた CNAME を返す OVERRIDE も、同じ形に見えるです。
+  出典: [DNS Firewall rule actions https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-rule-actions.html]
+  ただし、AWS の頁はこれをシンクホールとは呼んでいないので、これは私の推測です。
+
+もう1つの意味
+ C2 のドメインそのものを、研究者などが押さえて、自分のサーバーへ向けることも sinkholing と呼ばれているです。
+  Shadowserver は、2018年に VPNFilter の sinkholing に関わり、2018年7月24日には14,966の IP がシンクホールに来たと書いているです。
+  出典: [Shadowserver Special Reports - Cyclops Blink https://www.shadowserver.org/news/shadowserver-special-reports-cyclops-blink/]
+ 手元のシンクホールは自分の組織の端末だけを守り、ドメインを押さえるシンクホールは世界中の感染した端末が来る……規模がまるで違うです。
+  これは2つの出典を並べた私の読みです。
+ ドメインを押さえる形の始まりと、Conficker の対応でどう使われたかは、一次の出典を読めていないので、わからないです。
+  ICANN の2010年5月の Conficker の振り返りの PDF は、取得の道具で文字が取り出せなかったです。
+
+限り
+ DNS を通らない通信、たとえば IP アドレスを直に書いたマルウェアは、DNS シンクホールでは止まらないです。
+  これは仕組みからの私の推測で、一次の出典では確かめていないです。
+ 組織の DNS サーバーを通らない問い合わせも、見えないはずです。
+  これも推測です。
+ sinkhole と blackhole の言い分けがあるかは、わからないです。
+
+出会った記事
+ [T1568.002 Domain Generation Algorithms https://attack.mitre.org/techniques/T1568/002/]
+ 2026年12月24日に DGA を掘ったとき、MITRE の対策 M1021 の中で出会ったです。
+
+関連
+ [DGA] [C2] [Route 53 Resolver DNS Firewall] [DNS トンネリング]

@@ -319,6 +319,7 @@
     "Route 53 Resolver DNS Firewall.txt": "ffce4b918925f31b1d3d09d5a9e1c734afaab8fc28f77db651cc4ca1c4676ac6",
     "VPC フローログ.txt": "71b34fb80a1a44f44f4e429047e90f4230622ed5a5b29add0febeb00a6e755bc",
     "DGA.txt": "33c09d8aad898da26c3d5a14ca4a71cccacf47075b18379b5dd0b95b22b3b75a",
-    "Traffic Mirroring.txt": "c1db15077366bbde8fa1f130ee549421588920196cdbd67ffa2dd849ac0035f1"
+    "Traffic Mirroring.txt": "c1db15077366bbde8fa1f130ee549421588920196cdbd67ffa2dd849ac0035f1",
+    "DNS シンクホール.txt": "28c2a9ea6d7eae38c7c1058e4788c3e25e022f732020766440cf7e8832c6e968"
   }
 }

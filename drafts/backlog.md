@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNS シンクホール
-  - 残した日: 2026-12-24
-  - 出会った記事: https://attack.mitre.org/techniques/T1568/002/
-  - メモ: DGA を掘ったときに、MITRE の対策 M1021 で「手元の DNS シンクホール」として出てきたです。悪い名前の答えを、守る側の用意した所へ向ける仕組みだと思うですが、確かめていないです。
 - Conficker
   - 残した日: 2026-12-24
   - 出会った記事: https://attack.mitre.org/techniques/T1568/002/
-  - メモ: DGA を掘ったときに、今の UTC の日付を種にする例として出てきたです。DGA の歴史の中での位置と、Conficker Working Group のことも見るです。Plohmann さんたちの論文の PDF は、取得の道具で文字が取り出せなかったです。
+  - メモ: DGA を掘ったときに、今の UTC の日付を種にする例として出てきたです。DGA の歴史の中での位置と、Conficker Working Group のことも見るです。Plohmann さんたちの論文の PDF は、取得の道具で文字が取り出せなかったです。DNS シンクホールを掘ったときに、ICANN の2010年5月の振り返り(https://www.icann.org/en/about/staff/security/conficker-summary-review-07may10-en.pdf)も PDF で文字が取れなかったです。ドメインを先に押さえる sinkholing との関係を見るです。
+- RPZ(DNS Response Policy Zones)
+  - 残した日: 2026-12-24
+  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00
+  - メモ: DNS シンクホールを掘ったときに、答えを方針で書き換える形式として出てきたです。Vixie さんと Schryver さんのドラフトで、2009年に設計、RFC にはなっていないです。5つのトリガー(QNAME、Response IP、NSDNAME、NSIP、Client IP)と、BIND の管理者マニュアルを当たるです。
 - VXLAN
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
