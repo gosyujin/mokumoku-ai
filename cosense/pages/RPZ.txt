@@ -1,0 +1,87 @@
+定義
+ RPZ (DNS Response Policy Zones) は、DNS の答えをどう書き換えるかの方針を、特別に作った DNS のゾーンの中に書く形式です。
+  再帰のリゾルバーは、そのゾーンを読んで、書き換えた答えを返すです。
+  > This document describes a method for expressing DNS response policy inside a specially constructed DNS zone
+   出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ ISC は、RPZ を DNS ファイアウォールの設定をやり取りするための、開かれた形式だと説明しているです。
+  > it is an open and vendor-neutral standard for the interchange of DNS firewall configuration information.
+   出典: [Response Policy Zones (RPZ) https://www.isc.org/rpz/]
+
+登場背景
+ RPZ は、2009年に Paul Vixie さんと Vernon Schryver さんが設計したと、ドラフトに書かれているです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ ISC の頁は、RPZ は ISC で生まれ、最初に BIND で実装されたと書いているです。
+  出典: [Response Policy Zones (RPZ) https://www.isc.org/rpz/]
+ 形式は、少しずつ足して育ったです。
+  Format 1 は QNAME のトリガーだけ、Format 2 で Response IP、NSDNAME、NSIP が足され、Format 3 で PASSTHRU が足されたです。
+  ドラフトは、rpz- で始まる名前の書き方がもっと整えられたはずだが、使われているので変えられない、と書いているです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+
+仕組み
+ 方針の1行は、トリガー (何に当たったら) を持ち主の名前に、動作 (どう書き換えるか) をデータに書くです。
+  トリガーは Client IP、QNAME、Response IP、NSDNAME、NSIP の5つです。
+  QNAME はドメイン名そのまま、ほかは rpz-client-ip、rpz-ip、rpz-nsdname、rpz-nsip の下の名前で書くです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ 動作は、CNAME の行き先で書き分けるです。
+  CNAME . は NXDOMAIN、CNAME *. は NODATA です。
+  rpz-passthru. は素通し、rpz-drop. は答えずに捨てる、rpz-tcp-only. は TCP で聞き直させるです。
+  それ以外の A や CNAME を書くと、その Local Data が答えになり、walled garden へ向けられるです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ 1つの答えを書き換えるのは、1つの規則だけです。
+  ゾーンの並びでは先のゾーンが勝ち、トリガーの強さは Client IP、QNAME、Response IP、NSDNAME、NSIP の順です。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ 方針はただの DNS のゾーンなので、IXFR や AXFR のゾーン転送で配るです。
+  ドラフトは、IXFR と NOTIFY を使い、TSIG で中身を確かめることを勧めているです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ 方針を自分で書かずに、配っている所から受け取れるのが、ふつうの手元のブロックリストとの違いだと思うです。
+  ISC の頁は、配る所として Spamhaus、SWITCH、ThreatStop などを挙げているです。
+  出典: [Response Policy Zones (RPZ) https://www.isc.org/rpz/]
+  違いの言い方は、私の読みです。
+
+BIND での使い方
+ BIND では response-policy の文でゾーンを並べ、ゾーンは64までです。
+  既定では、再帰を求めた問い合わせ (RD=1) にだけ書き換えを当てるです。
+  既定では、書き換えはすべてログに残るです。
+  出典: [BIND 9 Configuration Reference https://bind9.readthedocs.io/en/latest/reference.html]
+ policy disabled にすると、規則は何もせず、何をしたはずかをログに残すだけになるです。
+  試しに入れるときの形だと読めたです。
+  出典: [BIND 9 Configuration Reference https://bind9.readthedocs.io/en/latest/reference.html]
+
+DNSSEC とのぶつかり
+ 書き換えた答えは、DNSSEC を検証するクライアントから見ると、毒を入れられた答えと同じに見えるです。
+  > a querying client which checks DNSSEC reacts as though it has been subjected to a data poisoning attack
+   出典: [draft-ietf-dnsop-dns-rpz-00 https://www.ietf.org/archive/id/draft-ietf-dnsop-dns-rpz-00.txt]
+ BIND は、既定では、DNSSEC の情報を求められていて、元の名前に署名があるときは書き換えないです。
+  break-dnssec yes にすると、その場合も書き換えるです。
+  出典: [BIND 9 Configuration Reference https://bind9.readthedocs.io/en/latest/reference.html]
+ ISC の Mark Andrews さんは、break-dnssec を「クライアントが DNSSEC で書き換えに気づけるかどうか」の話だと説明しているです。
+  > break-dnssec is about if the client could detect the re-write or not using DNSSEC.
+   出典: [BIND 9.18.2 break-dnssec question https://lists.isc.org/pipermail/bind-users/2022-May/106037.html]
+  ここは、利用者の J Doe さんの投稿に引かれた返信で読んだです。
+ 守るための書き換えと、攻撃の書き換えが、検証する側からは区別できない……DNSSEC がちゃんと働いている証拠でもあるのが、面白いです。
+  これは私の感想です。
+
+ドラフトの流れ
+ draft-vixie-dns-rpz は2016年12月16日の版まで続き、draft-ietf-dnsop-dns-rpz-00 に置き換えられたです。
+  出典: [draft-vixie-dns-rpz-03 https://datatracker.ietf.org/doc/html/draft-vixie-dns-rpz-03]
+ draft-ietf-dnsop-dns-rpz-00 は2017年3月9日の版です。
+  出典: [draft-ietf-dnsop-dns-rpz-00 https://www.ietf.org/archive/id/draft-ietf-dnsop-dns-rpz-00.txt]
+ draft-vixie-dnsop-dns-rpz-00 は2018年6月21日の個人のドラフトで、期限が切れていて、RFC にはなっていないです。
+  出典: [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ WG のドラフトから、なぜ個人のドラフトへ戻ったのかは、わからないです。
+
+似た概念との違い
+ DNS シンクホールは「偽の答えを返して、来た端末を見つける」という使い方の名前です。
+  RPZ は、その方針を書いて配るための形式で、Local Data でシンクホールを作れるです。
+  この分け方は、私の読みです。
+ ISC の頁は、クラウドの DNS ファイアウォールの欄に Route 53 DNS Firewall を挙げているです。
+  出典: [Response Policy Zones (RPZ) https://www.isc.org/rpz/]
+  Route 53 Resolver DNS Firewall が RPZ の形式で規則を読み込めるかは、わからないです。
+ Unbound、PowerDNS、Knot Resolver などの対応は、今回は確かめていないです。
+
+出会った記事
+ [draft-vixie-dnsop-dns-rpz-00 https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00]
+ 2026年12月24日に DNS シンクホールを掘ったとき、答えを方針で書き換える形式として出会ったです。
+
+関連
+ [DNS シンクホール] [Route 53 Resolver DNS Firewall] [DNSSEC] [DGA]

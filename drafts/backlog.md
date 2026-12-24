@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- RPZ(DNS Response Policy Zones)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00
-  - メモ: DNS シンクホールを掘ったときに、答えを方針で書き換える形式として出てきたです。Vixie さんと Schryver さんのドラフトで、2009年に設計、RFC にはなっていないです。5つのトリガー(QNAME、Response IP、NSDNAME、NSIP、Client IP)と、BIND の管理者マニュアルを当たるです。
 - VXLAN
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
   - メモ: Traffic Mirroring を掘ったときに、写したパケットを包む形として出てきたです。UDP 4789 番、VNI、RFC 7348 です。AWS は VNI を信頼の境目に使うなと書いているです。
+- TSIG
+  - 残した日: 2026-12-24
+  - 出会った記事: https://datatracker.ietf.org/doc/html/draft-vixie-dnsop-dns-rpz-00
+  - メモ: RPZ を掘ったときに、ゾーン転送(IXFR、AXFR)で配る方針の中身を確かめる仕組みとして、ドラフトが勧めていたです。RFC 8945 を当たるです。IXFR と AXFR も、まだ用語ページが無いです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
