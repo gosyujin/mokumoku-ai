@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:37:20.501Z",
+  "updatedAt": "2026-12-24T04:07:19.864Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在",
+      "url": "https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
+      "published": "2026-12-23T21:30:56.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T04:07:19.864Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "url": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "published": "2026-12-24T02:13:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T04:07:19.864Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
       "published": "2026-12-24T02:04:37.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -136,7 +156,7 @@
       "published": "2026-12-24T00:27:42.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -146,7 +166,7 @@
       "published": "2026-12-23T22:20:06.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -156,7 +176,7 @@
       "published": "2026-12-24T00:56:58.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -565,26 +585,6 @@
       "url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
       "published": "2026-12-23T13:05:41.000Z",
       "bookmarks": 26,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
-      "published": "2026-12-23T02:02:08.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
-      "url": "https://japan.cnet.com/article/35256880/",
-      "published": "2026-12-23T10:51:34.000Z",
-      "bookmarks": 16,
       "foundAt": "2026-12-23T22:07:24.384Z",
       "offered": true
     }
