@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:37:20.449Z",
+  "updatedAt": "2026-12-24T03:07:23.204Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,15 +26,6 @@
       "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
       "published": "2026-12-21T15:05:17.000Z",
       "foundAt": "2026-12-21T22:07:23.039Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
-      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
-      "published": "2026-12-21T02:30:23.000Z",
-      "foundAt": "2026-12-21T02:37:36.348Z",
       "offered": true
     },
     {
@@ -130,12 +121,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "published": "2026-12-23T23:36:15.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T03:07:23.204Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+      "published": "2026-12-24T02:40:41.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-24T03:07:23.204Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "負荷試験って何やればいいの？ - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
+      "published": "2026-12-24T00:15:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T03:07:23.204Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "published": "2026-12-24T01:09:36.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T03:07:23.204Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SMS付きデータSIMの本人確認義務化 6回線目以降の契約は拒否――携帯不正利用防止の省令案",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/23/news080.html",
+      "published": "2026-12-23T10:07:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T03:07:23.204Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
       "url": "https://levtech.jp/media/detail_999/",
       "published": "2026-12-24T01:22:33.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +186,7 @@
       "published": "2026-12-24T00:57:11.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -155,7 +196,7 @@
       "published": "2026-12-24T00:06:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-24T02:37:20.449Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -545,46 +586,6 @@
       "published": "2026-12-23T04:52:09.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
-      "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
-      "published": "2026-12-23T03:16:33.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）｜ジャックス",
-      "url": "https://www.jaccs.co.jp/information/emerge/page_01242.html",
-      "published": "2026-12-23T13:15:56.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI、正直つらいです",
-      "url": "https://www.youtube.com/watch?v=OgRggyJ8aak",
-      "published": "2026-12-23T10:46:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止 口座を削除しないよう呼びかけ",
-      "url": "https://japan.cnet.com/article/35256882/",
-      "published": "2026-12-23T09:57:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T14:07:24.146Z",
       "offered": true
     }
   ]
