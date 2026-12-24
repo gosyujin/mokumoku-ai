@@ -82,6 +82,7 @@ DNS Cookie
 DNS over HTTPS
 DNS rebinding
 DNS トンネリング
+dnscat2
 DNSSEC
 Double Ratchet
 eBPF

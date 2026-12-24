@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:07:24.246Z",
+  "updatedAt": "2026-12-24T00:37:20.465Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,16 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "A Language Model Built by Hand | Vals AI",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "published": "2026-12-22T07:46:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T00:37:20.465Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -575,16 +585,6 @@
       "published": "2026-12-23T05:39:58.000Z",
       "bookmarks": 12,
       "foundAt": "2026-12-23T12:07:24.209Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アンソロピックのAI、不正検知が困難に 外部監査が報告",
-      "url": "https://www.afpbb.com/articles/-/3668848",
-      "published": "2026-12-23T09:52:41.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-23T11:37:22.276Z",
       "offered": true
     }
   ]
