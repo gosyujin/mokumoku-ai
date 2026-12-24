@@ -267,6 +267,7 @@ Verifiable Credentials
 VERS
 Verus
 ViewState
+VPC フローログ
 VRF(Verifiable Random Function)
 Vulnerability Exploitability eXchange
 Vulnrichment
