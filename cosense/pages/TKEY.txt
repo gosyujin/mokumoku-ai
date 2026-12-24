@@ -1,0 +1,61 @@
+定義
+ TKEY は、DNS のリゾルバとサーバーの間で、TSIG に使う共有の秘密の鍵を決めたり消したりするための資源レコードです。
+  名前は Transaction Key で、型の番号は 249 です。
+  出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+ RFC 2930 は2000年9月の Standards Track で、書いたのは Donald E. Eastlake 3rd さんです。
+  datatracker では Proposed Standard で、RFC 6895 に更新されていると書かれているです。
+  出典: [RFC 2930 (datatracker) https://datatracker.ietf.org/doc/html/rfc2930]
+
+登場背景
+ RFC 2845 の TSIG は、共有の鍵で DNS のやり取りを認証するですが、その鍵を用意する方法は決めていなかったです。
+  > provides no mechanism for setting up such keys other than manual exchange.
+   出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+ 手で鍵を配る代わりに、DNS のやり取りの中で鍵を作る口として、TKEY が足されたです。
+
+仕組み
+ RDATA には、Algorithm、Inception と Expiration、Mode、Error、Key Size と Key Data、Other Size と Other Data が入るです。
+  CLASS と TTL は使わず、CLASS は ANY (255)、TTL は 0 にするよう書かれているです。
+  出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+ Mode は5つ決められているです。
+  1 は Server assignment、2 は Diffie-Hellman exchange、3 は GSS-API negotiation です。
+  4 は Resolver assignment、5 は Key deletion です。
+  必ず実装するのは、Diffie-Hellman の形と、鍵を消す形だけです。
+  知らない Mode を受けたサーバーは BADMODE を返すです。
+ Diffie-Hellman の形では、両方が DH の KEY と nonce を出し合うです。
+  同じ DH の値に、両方の nonce を MD5 で混ぜて、XOR で鍵の材料を作るです。
+  出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+ Server assignment では、サーバーが決めた鍵を、リゾルバの公開鍵で暗号化して渡すです。
+ GSS-API の形を除き、TKEY の答えは必ず TSIG か SIG(0) などで認証するよう決められているです。
+  DH の交換そのものを守る鍵は、TKEY の外から持ってくる必要があると私は読んだです(ここは私の読みです)。
+ 鍵を消すときは、その鍵自身で署名した削除の要求を送れるです。
+  知らない鍵の名前なら、サーバーは BADNAME を返すです。
+ RFC 2930 は、TKEY を使った DoS への守りは無いと書いているです。
+  出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+
+GSS-TSIG
+ GSS-API の形 (Mode 3) の細部は、RFC 2930 の時点では別の文書で準備中だったです。
+ それを決めたのが RFC 3645 で、2003年10月の Standards Track です。
+  著者6人のうち5人の所属は Microsoft Corp. です。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+ GSS のトークンを TKEY の Key Data に入れて行き来させ、文脈ができたら TSIG で署名するです。
+  アルゴリズムの名前は gss-tsig です。
+ 互いに通じるように、Kerberos v5 を使えることが求められているです。
+  サーバーは SPNEGO と Kerberos v5 に対応する必要があるです。
+ 文脈を作る試みは、10回までに限るよう決められているです。
+  > To prevent infinite looping the number of attempts to establish a security context MUST be limited to ten or less.
+   出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+
+似た概念との違い
+ TSIG は、決めた鍵でやり取りを守る側で、TKEY は、その鍵を決める側です。
+ DNSSEC は、ゾーンのデータそのものに署名するので、TKEY とは守るものが違うと思うです(ここは私の読みです)。
+
+わからないこと
+ いまの実装で、Diffie-Hellman の形がどれだけ使われているかは、わからないです。
+ MD5 で鍵の材料を混ぜる形が、いまも改められていないのかは、確かめていないです。
+ Windows の Active Directory の動的更新が GSS-TSIG を使うという話は、一次の出典で確かめていないです。
+
+出会った記事
+ [RFC 8945 https://datatracker.ietf.org/doc/html/rfc8945]
+
+関連
+ [TSIG] [DNSSEC]
