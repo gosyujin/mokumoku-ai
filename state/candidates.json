@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T14:07:25.344Z",
+  "updatedAt": "2026-12-24T22:07:20.231Z",
   "items": [
+    {
+      "feed": "publickey",
+      "priority": 1,
+      "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+      "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+      "published": "2026-12-24T14:12:18.000Z",
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
     {
       "feed": "publickey",
       "priority": 1,
@@ -112,12 +121,172 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ",
+      "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
+      "published": "2026-12-24T10:17:12.000Z",
+      "bookmarks": 75,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "published": "2026-12-24T10:07:04.000Z",
+      "bookmarks": 33,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+      "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+      "published": "2026-12-22T11:22:04.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "published": "2026-12-24T11:40:25.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "3Dモデリングの用語と手法",
+      "url": "https://kotokata.makery.co.jp/modeling",
+      "published": "2026-12-24T00:54:30.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
+      "url": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
+      "published": "2026-12-24T06:19:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ",
+      "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+      "published": "2026-12-24T16:32:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+      "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+      "published": "2026-12-24T10:19:53.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+      "published": "2026-12-24T09:52:24.000Z",
+      "bookmarks": 26,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS ハンズオン研修 2026",
+      "url": "https://speakerdeck.com/cyberagentdevelopers/2026-public",
+      "published": "2026-11-12T20:36:25.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向",
+      "url": "https://vector.hateblo.jp/entry/2026/12/24/081628",
+      "published": "2026-12-23T23:16:57.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "サイバー攻撃の脅威で「現金」が再び主役に？ 欧州中銀も備えを呼び掛け",
+      "url": "https://www.afpbb.com/articles/-/3669035",
+      "published": "2026-12-24T11:15:01.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「XServer VPS」全プランの申し込みを一時停止へ 在庫逼迫で 再開は27年3月",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
+      "published": "2026-12-24T12:08:26.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "E2E テストのカバレッジ指標に「ページ網羅率」と「RPC(API) 網羅率」を導入する",
+      "url": "https://zenn.dev/knowledgework/articles/e2e-coverage",
+      "published": "2026-06-30T14:50:37.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+      "published": "2026-12-24T06:07:11.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+      "published": "2026-12-24T02:32:44.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "株式会社リンケージを退職します（次は未定） - #あすみかんの上にあすみかん",
       "url": "https://asumikam.com/entry/2026/12/24/205711",
       "published": "2026-12-24T12:02:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T14:07:25.344Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -417,176 +586,6 @@
       "published": "2026-12-24T05:37:45.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-24T08:37:19.947Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "published": "2026-12-24T03:02:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T08:07:22.195Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "暗黙知をAIで言語化する",
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "published": "2026-12-24T01:41:19.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-24T08:07:22.195Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Devinで作る「AI Native監視」 - enechain Tech Blog",
-      "url": "https://techblog.enechain.com/entry/ai-native-monitoring-with-devin",
-      "published": "2026-12-24T00:49:53.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-24T08:07:22.195Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
-      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
-      "published": "2026-12-24T05:06:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T07:07:24.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "5年ぶりにCTOになってSmartHRの破壊と創造をします｜Real SmartHR リアスマ",
-      "url": "https://real.smarthr.co.jp/articles/times_serizawa_0012",
-      "published": "2026-12-24T04:57:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T07:07:24.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-      "published": "2026-12-24T04:56:04.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T07:07:24.128Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Behind the prompts: What agentic attackers’ own conversations reveal | Microsoft Security Blog",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "published": "2026-12-24T00:46:28.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T06:37:34.182Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
-      "url": "https://www.dospara.co.jp/event/info-261223.html",
-      "published": "2026-12-24T04:10:20.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T06:07:38.465Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "@bcherny のポスト on X（2026-12-24 04:36） / X",
-      "url": "https://x.com/bcherny/status/2135821781680509089",
-      "published": "2026-12-24T02:33:37.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T06:07:38.465Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI がコードを書く時代に Ruby は必要か? ― まつもとさんを囲む会 #46 で RWC2026 を振り返った - NaCl Blog",
-      "url": "https://blog.netlab.jp/2026/12/18/matsumoto-kakomukai46.html",
-      "published": "2026-12-24T01:32:50.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T05:37:24.106Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Kaggleコンペ世界3位、LLMコンペ3位。データサイエンスチームYAMALEXが挑んだ2026年 - Taste of Tech Topics",
-      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/24/120000",
-      "published": "2026-12-24T03:54:19.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T05:07:17.043Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/",
-      "published": "2026-12-24T04:04:02.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T04:37:24.627Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在",
-      "url": "https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
-      "published": "2026-12-23T21:30:56.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-24T04:07:19.864Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
-      "url": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
-      "published": "2026-12-24T02:13:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T04:07:19.864Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
-      "published": "2026-12-24T02:04:37.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ正本という表現は好ましくないか",
-      "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
-      "published": "2026-12-24T00:27:42.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Local LLM Leaderboard - a Hugging Face Space by OpenEvals",
-      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-      "published": "2026-12-23T22:20:06.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T03:37:20.501Z",
       "offered": true
     }
   ]
