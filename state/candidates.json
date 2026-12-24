@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:07:23.738Z",
+  "updatedAt": "2026-12-24T11:37:18.877Z",
   "items": [
     {
       "feed": "publickey",
@@ -107,6 +107,46 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「メルカリモバイル」サービス終了へ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
+      "published": "2026-12-24T07:55:22.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T11:37:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
+      "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
+      "published": "2026-12-24T05:50:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T11:37:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
+      "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+      "published": "2026-12-24T03:22:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T11:37:18.877Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
+      "published": "2026-12-24T09:33:54.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T11:37:18.877Z",
       "offered": true
     },
     {
@@ -547,46 +587,6 @@
       "published": "2026-12-23T22:45:05.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
-      "url": "https://japan.cnet.com/article/35256909/",
-      "published": "2026-12-23T23:01:11.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
-      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
-      "published": "2026-12-23T15:55:09.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T01:07:18.544Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - awslabs/aidlc-workflows: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
-      "url": "https://github.com/awslabs/aidlc-workflows",
-      "published": "2025-12-20T05:20:53.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-24T01:07:18.544Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "published": "2026-12-24T00:38:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T01:07:18.544Z",
       "offered": true
     }
   ]
