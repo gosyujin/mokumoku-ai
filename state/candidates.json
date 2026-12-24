@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:37:24.679Z",
+  "updatedAt": "2026-12-24T02:07:19.444Z",
   "items": [
     {
       "feed": "publickey",
@@ -130,12 +130,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/24",
+      "published": "2026-12-24T01:47:51.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T02:07:19.444Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「アプリもOS機能も自分でバイブコーディング」する99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/24/6128.html",
+      "published": "2026-12-23T22:33:04.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-24T02:07:19.444Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Custom UI · Rex Docs",
+      "url": "https://www.superlogical.com/rex/docs/customize/custom-ui",
+      "published": "2026-12-23T13:54:47.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T02:07:19.444Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
       "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
       "published": "2026-12-24T01:00:55.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -145,7 +175,7 @@
       "published": "2026-12-24T01:01:12.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -155,7 +185,7 @@
       "published": "2026-12-23T22:45:05.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -165,7 +195,7 @@
       "published": "2026-12-23T23:01:11.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -554,36 +584,6 @@
       "url": "https://www.watch.impress.co.jp/docs/news/2167470.html",
       "published": "2026-12-23T11:25:10.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
-      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-      "published": "2026-12-23T10:53:34.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「PowerToys 0.103」が公開 ～起動などの処理を軽量化、多くの新機能も／「.NET 11」への移行、「WinUI 3」への置き換えも進む",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2167315.html",
-      "published": "2026-12-23T08:43:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "published": "2026-12-23T12:03:36.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-23T13:37:21.381Z",
       "offered": true
     }
