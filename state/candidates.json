@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:37:34.182Z",
+  "updatedAt": "2026-12-24T07:07:24.128Z",
   "items": [
     {
       "feed": "publickey",
@@ -121,12 +121,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "published": "2026-12-24T05:06:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T07:07:24.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "5年ぶりにCTOになってSmartHRの破壊と創造をします｜Real SmartHR リアスマ",
+      "url": "https://real.smarthr.co.jp/articles/times_serizawa_0012",
+      "published": "2026-12-24T04:57:30.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T07:07:24.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+      "published": "2026-12-24T04:56:04.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T07:07:24.128Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Behind the prompts: What agentic attackers’ own conversations reveal | Microsoft Security Blog",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
       "published": "2026-12-24T00:46:28.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-24T06:37:34.182Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "published": "2026-12-23T07:11:28.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T23:07:18.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ブラックフライデーセールで｢Google AI Pro｣に加入した一部ユーザーで突然解約される問題が発生中 | 気になる、記になる…",
-      "url": "https://taisy0.com/2026/12/24/232402.html",
-      "published": "2026-12-23T16:07:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T22:37:22.372Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
-      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
-      "published": "2026-12-23T14:14:57.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-23T22:07:24.384Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
-      "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
-      "published": "2026-12-23T14:40:29.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-23T22:07:24.384Z",
       "offered": true
     }
   ]
