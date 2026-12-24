@@ -10,14 +10,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GSS-TSIG
-  - 残した日: 2026-12-24
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc3645.txt
-  - メモ: TKEY を掘ったときに、Mode 3 の細部を決めた RFC 3645 として出てきたです。概要は TKEY の用語ページに書いたです。Active Directory の動的更新との関係と、SPNEGO、Kerberos v5 の使われ方を当たるです。
 - DNS の動的更新(DNS UPDATE)
   - 残した日: 2026-12-24
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc3007.txt
-  - メモ: SIG(0) を掘ったときに、RFC 3007 が安全な動的更新に TSIG か SIG(0) を必ず付けるよう決めていたです。元の RFC 2136 を当たるです。GSS-TSIG と一緒に掘ると、Active Directory の話までつながりそうです。IXFR、AXFR、RRSIG、DNSKEY も、まだ用語ページが無いです。
+  - メモ: SIG(0) を掘ったときに、RFC 3007 が安全な動的更新に TSIG か SIG(0) を必ず付けるよう決めていたです。元の RFC 2136 を当たるです。IXFR、AXFR、RRSIG、DNSKEY も、まだ用語ページが無いです。12月25日に GSS-TSIG を掘ったとき、Microsoft の文書が UPDATE は前提の条件をすべて満たすときだけ行う「atomic」なものだと書いていたです。
+- SPNEGO
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc3645.txt
+  - メモ: GSS-TSIG を掘ったときに、GSS-API を呼ぶときに指定するべき (SHOULD) 仕組みとして出てきたです。どの仕組みを使うかを両者で決める層だと読んだですが、RFC 4178 などの一次の出典は確かめていないです。Kerberos v5 と一緒に掘るとよいです。
+- Kerberos v5
+  - 残した日: 2026-12-25
+  - 出会った記事: https://learn.microsoft.com/windows-server/networking/dns/dynamic-update
+  - メモ: GSS-TSIG を掘ったときに、RFC 3645 が使えることを求め、Windows の安全な動的更新が使えるただ1つの仕組みとして出てきたです。RFC 4120 を当たるです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
@@ -62,10 +66,6 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
   - メモ: KyberSlash の論文が、秘密の値に時間の変わる命令を使っていないかを見つけるよう直した道具として出てきたです。pq-crystals の runtests.sh でも valgrind を走らせていたです。
-- Rudra
-  - 残した日: 2026-12-22
-  - 出会った記事: https://arxiv.org/html/2410.18042
-  - メモ: Charon の論文で、ULLBC の上に1日ほどで作り直された、Rust の unsafe のバグを探す解析として出てきたです。元の論文(SOSP 2021 と思うですが未確認です)を当たるです。
 - hax
   - 残した日: 2026-12-22
   - 出会った記事: https://arxiv.org/html/2410.18042

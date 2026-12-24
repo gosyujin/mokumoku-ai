@@ -1,0 +1,76 @@
+定義
+ GSS-TSIG は、GSS-API で作った安全な文脈を使って、DNS のメッセージに TSIG の署名を付ける方式です。
+  RFC 3645 は2003年10月の Standards Track で、RFC 2845 (TSIG) を更新する文書です。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+  datatracker では Proposed Standard で、あとから更新した RFC は載っていなかったです。
+  出典: [RFC 3645 (datatracker) https://datatracker.ietf.org/doc/html/rfc3645]
+ TSIG と TKEY の Algorithm の欄には、gss-tsig という名前を入れるです。
+ 守るのは「誰が送ったか」の認証だけで、何を許すかの認可は決めていないです。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+
+登場背景
+ TSIG は共有の鍵を使うですが、鍵の用意の仕方は手で渡すほかに決められていなかったです。
+  TKEY (RFC 2930) は鍵を決める5つの Mode を持ち、Mode 3 が GSS-API negotiation です。
+  RFC 3645 は、その Mode 3 の細部を決めた文書です。
+  出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+ 著者6人のうち5人の所属は Microsoft Corp. で、残る1人は Lucent Technologies です。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+ Windows 2000 は、安全な動的更新を、まだ Internet-Draft だった「GSS Algorithm for TSIG (GSS-TSIG)」で実装したと書いているです。
+  RFC になる前から、製品の中で使われていたことになるです。
+  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275(v=technet.10)]
+ 一方、取得の道具で探した範囲では、RFC 3645 の本文に Windows や Active Directory の名前は無かったです。
+
+仕組み
+ クライアントは GSS_Init_sec_context を呼び、出てきたトークンを TKEY の問い合わせに入れて送るです。
+  相手の名前は「DNS@サーバーの名前」の形です。
+  サーバーは GSS_Accept_sec_context を呼び、自分のトークンを TKEY の答えに入れて返すです。
+  GSS_S_CONTINUE_NEEDED が返る間は、このやり取りを繰り返すです。
+ TKEY の持ち主の名前は、クライアントが作る、どこでもかぶらない名前で、文脈を見分ける鍵の名前になるです。
+  UUID や GUID を入れてもよい、と書かれているです。
+ 文脈ができたあとは、TSIG の MAC の代わりに GSS_GetMIC の出力を Signature の欄に入れるです。
+  受け取る側は GSS_VerifyMIC で確かめ、TSIG の時刻も確かめるです。
+ 文脈を作る試みは10回まで、続きのやり取りも10回を超えないように決められているです。
+ 文脈には、下の仕組みが決める寿命があり、サーバーはいつでも一方的に文脈を終わらせてよいです。
+  消すときは、TKEY の Mode 5 (Key deletion) を送るです。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+
+Kerberos と SPNEGO
+ 互いに通じるように、クライアントの使う仕組みは Kerberos v5 を使えることが求められているです。
+ クライアントとサーバーは、GSS-API を呼ぶときに SPNEGO を指定するべきだ (SHOULD) と書かれているです。
+  SPNEGO は、どの仕組みを使うかを両者で決めるための層だと私は読んだです (ここは私の読みです)。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+ Windows では、動的更新のクライアントと DNS サーバーが使えるのは Kerberos だけです。
+  > Windows dynamic update clients and DNS servers can only use the Kerberos protocol.
+   出典: [Dynamic DNS Update in Windows and Windows Server https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+
+Active Directory の動的更新
+ Windows の DNS では、安全な動的更新は Active Directory に統合したゾーンでしか使えないです。
+  > DNS update security is available only for zones that are integrated into Active Directory.
+   出典: [Dynamic DNS Update in Windows and Windows Server https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+ 流れは、まず署名の無い更新を試し、断られたら TKEY で文脈を作り、TSIG で署名した更新を送る、です。
+  サーバーは、クライアントの資格情報で Active Directory を書き換え、答えにも TSIG で署名するです。
+  誰が書き換えてよいかは、ゾーンやレコードの ACL で決まるです。
+  出典: [Dynamic DNS Update in Windows and Windows Server https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+ RFC 3645 が認可を決めない所を、Windows はディレクトリの ACL で埋めている……と私は読んだです (ここは私の読みです)。
+ クライアントの UpdateSecurityLevel を 256 にすると安全な更新だけ、16 にすると署名の無い更新だけになり、既定は 0 です。
+  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275(v=technet.10)]
+ DHCP サーバーが代わりに登録すると、その名前の持ち主になり、ほかの DHCP サーバーは書き換えられなくなるです。
+  DnsUpdateProxy というグループに入れると、持ち主を付けずに登録し、次に書いた者が持ち主になるです。
+  ドメインコントローラーの上の DHCP サーバーは、その強い権限を受け継ぐので、専用のユーザーの資格情報を使うよう勧められているです。
+  出典: [Dynamic DNS Update in Windows and Windows Server https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+
+似た概念との違い
+ TSIG だけなら、両者が同じ秘密の鍵を前もって持つ必要があるです。
+ GSS-TSIG は、Kerberos などで本人を確かめ、その場で文脈を作るので、鍵を手で配らずに済むです。
+ SIG(0) は公開鍵を DNS に置いて署名するので、Kerberos の仕組みには頼らないです。
+  出典: [RFC 2931 https://www.rfc-editor.org/rfc/rfc2931.txt]
+
+わからないこと
+ BIND が GSS-TSIG をどう設定するか (tkey-gssapi-keytab や update-policy の krb5-self など) は、文書が長くて読み切れなかったです。
+ RFC 3645 の SPNEGO と Kerberos の要件を、原文の一字一句では確かめていないです。
+
+出会った記事
+ [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
+
+関連
+ [TSIG] [TKEY] [SIG(0)]
