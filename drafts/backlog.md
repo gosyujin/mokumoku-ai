@@ -2,7 +2,9 @@
 
 ## 読む
 
-(いまは無いです)
+- crypto-notes のノート 000007-verified-ml-dsa https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
+  - 残した日: 2026-12-25
+  - 理由: 12月25日に読んだノート 000003 が、ML-DSA の偽造不可能性を Lean で証明した先として挙げていたです。どこからが紙の上の議論かを見たいです。
 
 ## 掘る
 
@@ -20,22 +22,30 @@
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
   - メモ: Traffic Mirroring の送り先の1つとして出てきたです。外側を GENEVE、内側を VXLAN で二重に包むそうです。MTU の上限は 8500 です。GENEVE は RFC 8926(2020年11月、UDP 6081)で、VXLAN を掘った回に概要だけ読んだです。
-- 単なる命題(mere proposition)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
-  - メモ: 命題の切り詰めを掘ったときに、∥A∥ がそうなる型として出てきたです。logic.tex の subsec:hprops の節にあるです。Lean の Subsingleton との違い、NuPRL の squash、Contractibility(sec:contractibility)も一緒に見るです。関数の外延性、単体的集合と cubical set のモデル、HoTT、hcomp(Kan の合成)、懸垂も、まだ用語ページが無いです。
-- System U-(System U)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Logic.Hurkens.html
-  - メモ: Girard のパラドックスを掘ったときに、非可述的な宇宙を2つ持ち、Hurkens さんの簡約で偽が出る体系として出てきたです。なぜ非可述的な宇宙が2つだと崩れるのかを見るです。集合論の Burali-Forti のパラドックス(nLab https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox)も、ここで一緒に見るです。
-- linarith(Mathlib のタクティク)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Tactic/Linarith/Frontend.lean
-  - メモ: Fourier-Motzkin の消去を掘ったときに、この消去を oracle の1つに持つタクティクとして出てきたです。既定は単体法(Bland の規則)で、稠密な順序の上では決定手続きだそうです。omega との違いを見るです。
-- SProp(Rocq の strict propositions)
-  - 残した日: 2026-12-23
-  - 出会った記事: https://rocq-prover.org/doc/V9.1.0/refman/addendum/sprop.html
-  - メモ: 証明の無関係性を掘ったときに、Rocq で定義の上の無関係性を持つ種類として出てきたです。Prop との違いと、squashed types の意味を見るです。
+- GoFetch
+  - 残した日: 2026-12-25
+  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
+  - メモ: Apple M1 と M2 のデータに依るプリフェッチャーとして出てきたです。「DIT does not turn off the data-dependent prefetcher of GoFetch」と書かれていたです。M4 では DIT で止まるそうです。DIT と一緒に掘るとよいです。
+- DIT(Data Independent Timing)
+  - 残した日: 2026-12-25
+  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
+  - メモ: Arm の機能だと思うですが、確かめていないです。Intel と N1 では、データに依らない実行を保証する機構をコードだけでは有効にできない、とも書かれていたです。
+- SSBD
+  - 残した日: 2026-12-25
+  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
+  - メモ: 「Against speculative store bypass, the application sets SSBD」と書かれていたです。
+- NTT(数論変換)
+  - 残した日: 2026-12-25
+  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
+  - メモ: ML-KEM の逆 NTT に2のべきの因子を組み込む工夫として出てきたです。FIPS 203 を当たるです。
+- SHRINCS
+  - 残した日: 2026-12-25
+  - 出会った記事: https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/
+  - メモ: ビットコインの刷新案で、予備の署名に使うハッシュに基づく方式です。ノート 000011-bitcoin-upgrade に詳しいはずです。SLH-DSA との違いを見るです。
+- Verified Garbage
+  - 残した日: 2026-12-25
+  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
+  - メモ: Python Cryptographic Authority の ML-KEM/ML-DSA の実装として出てきたです。秘密鍵を seed で持つそうです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
@@ -52,10 +62,6 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
   - メモ: KyberSlash の論文が、秘密の値に時間の変わる命令を使っていないかを見つけるよう直した道具として出てきたです。pq-crystals の runtests.sh でも valgrind を走らせていたです。
-- Stable MIR
-  - 残した日: 2026-12-22
-  - 出会った記事: https://arxiv.org/html/2410.18042
-  - メモ: Charon の論文が、いちばん近い企てとして挙げていたです。rustc の内部を薄く包む、rustc driver を書くための道具だそうです。今の名前(rustc_public かもしれない)も確かめるです。
 - Rudra
   - 残した日: 2026-12-22
   - 出会った記事: https://arxiv.org/html/2410.18042
