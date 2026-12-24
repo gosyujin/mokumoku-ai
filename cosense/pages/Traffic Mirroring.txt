@@ -1,0 +1,73 @@
+定義
+ Traffic Mirroring は、Amazon VPC のネットワークインターフェースを通る通信を写して、別の所へ送る機能です。
+  > Traffic Mirroring is an Amazon VPC feature that you can use to copy network traffic from an elastic network interface of type interface.
+   出典: [What is Traffic Mirroring? https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html]
+ 写した通信は、通り道の外に置いた、検査や見張りの機器に送るです。
+  使いみちとして、中身の検査、脅威の見張り、トラブルの調べが挙がっているです。
+ VPC フローログが流れの要約だけを残すのに対して、Traffic Mirroring はパケットそのものを写すです。
+  これは2つの公式の頁を並べた私の読みです。
+
+仕組み
+ 4つの部品でできていて、Source、Filter、Target、Session と呼ばれるです。
+  Source は見張るネットワークインターフェースで、EC2 や RDS のものが使えるです。
+  Target は送り先で、別のインスタンスのネットワークインターフェース、Network Load Balancer、Gateway Load Balancer のエンドポイントから選ぶです。
+  Session が、Source と Filter と Target を結びつけるです。
+   出典: [Understand traffic mirror session concepts https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-sessions.html]
+ 写したパケットは VXLAN のヘッダーで包まれて、UDP の 4789 番ポートで Target に届くです。
+  送り元のポートは、元のパケットの 5-tuple のハッシュで決まるです。
+  VXLAN の ID (VNI) は、AWS が検証しない値なので、信頼の境目に使ってはいけない、と書かれているです。
+   出典: [Understanding traffic mirror packet format https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html]
+ Target のセキュリティグループは、Source からの UDP 4789 を許しておく必要があるです。
+  出典: [Understand traffic mirror target concepts https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-targets.html]
+
+Filter と Session
+ Filter の規則は、番号の小さい順に見て、最初に当たった規則で写すかどうかが決まるです。
+  規則を1つも足さないと、何も写さないです。
+  外向きの規則を足さないと、外向きの通信は写らないです。
+  Amazon DNS のようなネットワークサービスの通信も、選んで写せるです。
+   出典: [Understand traffic mirror filter concepts https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-filters.html]
+ 1つの Source に、いくつもの Session を付けられるです。
+  どのパケットも写されるのは1回だけで、Session の番号の小さいほうが先に評価されるです。
+  Session の番号は 1 から 32,766 で、1 がいちばん優先されるです。
+ Packet Length を決めると、各パケットの先頭の決めたバイト数だけを写すです。
+  何も入れなければ、パケットをまるごと写すです。
+   出典: [Create, modify, or delete a traffic mirror session https://docs.aws.amazon.com/vpc/latest/mirroring/create-traffic-mirroring-session.html]
+
+写らないもの、記録されないもの
+ Source の内向きのセキュリティグループやネットワーク ACL で落とされた通信は、写らないです。
+ 写した外向きの通信は、Source の外向きのセキュリティグループの規則を受けないです。
+  出典: [Understand traffic mirror target concepts https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-targets.html]
+ VPC フローログは、写された Source 側の通信を記録せず、Target 側の通信だけを記録するです。
+  出典: [Flow log limitations https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html]
+ Gateway Load Balancer の MTU の上限は 8500 で、写すときに IPv4 で54バイト、IPv6 で74バイトのヘッダーが足されるです。
+  そのため、切られずに届くパケットの大きさは、IPv4 で 8446、IPv6 で 8426 までです。
+   出典: [Understand traffic mirror target concepts https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-targets.html]
+
+登場背景
+ AWS は、2019年6月25日に Traffic Mirroring を発表したです。
+  EC2 にパケットを転送するエージェントを入れずに、通信を写せる、という発表だったです。
+  そのときは、Nitro の上の仮想化されたインスタンスだけで使えたです。
+   出典: [Announcing Amazon VPC Traffic Mirroring for Amazon EC2 Instances https://aws.amazon.com/about-aws/whats-new/2019/06/announcing-amazon-vpc-traffic-mirroring-for-amazon-ec2-instances]
+ いまの頁でも、Source にできるインスタンスの種類は決まっていて、ベアメタルは Nitro v2 のものだけです。
+  出典: [What is Traffic Mirroring? https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html]
+ 料金は、動いている Session ごとに1時間単位でかかるです。
+  Source のインスタンスを止めても、Session を消すまでは料金がかかり続ける、と書かれているです。
+   出典: [What is Traffic Mirroring? https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html]
+
+似た概念との違い
+ VPC フローログは、5-tuple ごとの流れの要約だけを残し、パケットの中身は残さないです。
+  Traffic Mirroring は中身まで写すので、問い合わせの名前のような中身を見たいときに使えそうです……これは私の推測です。
+ Route 53 Resolver DNS Firewall は、DNS の問い合わせのドメイン名だけを見て、止めたり警告したりするです。
+  Traffic Mirroring は自分では止めず、写した先の機器に判断を任せるです。
+ スイッチのポートミラーリング (SPAN) と同じ考えのものだと思うですが、AWS の頁はその言葉を使っていないので、確かめていないです。
+
+わからないこと
+ Source の通信が混んでいるとき、写した通信と元の通信のどちらが先に扱われるかは、今回の頁では見つけられなかったです。
+ Filter で Amazon DNS を選んだとき、169.254.169.254 のメタデータへの通信も写せるかは、わからないです。
+
+出会った記事
+ VPC フローログを掘ったときに、写された通信の扱いとして出てきたです。
+  [Flow log limitations https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html]
+
+関連
+ [VPC フローログ] [Route 53 Resolver DNS Firewall] [DNS トンネリング]
