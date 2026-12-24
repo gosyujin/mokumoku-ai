@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:07:18.544Z",
+  "updatedAt": "2026-12-24T01:37:24.679Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,46 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
+      "published": "2026-12-24T01:00:55.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T01:37:24.679Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+      "published": "2026-12-24T01:01:12.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-24T01:37:24.679Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
+      "url": "https://japan.cnet.com/article/35256902/",
+      "published": "2026-12-23T22:45:05.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T01:37:24.679Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
+      "url": "https://japan.cnet.com/article/35256909/",
+      "published": "2026-12-23T23:01:11.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T01:37:24.679Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -543,46 +583,6 @@
       "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
       "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
       "published": "2026-12-23T12:03:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
-      "url": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/",
-      "published": "2026-12-23T04:03:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
-      "url": "https://gigazine.net/news/20261223-software-singularity/",
-      "published": "2026-12-23T07:10:02.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166753.html",
-      "published": "2026-12-23T08:46:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T13:37:21.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが広告クリック率の向上を目指し「AIによる概要」の広告配置をテスト中",
-      "url": "https://gigazine.net/news/20261223-google-ai-overview-ad-business/",
-      "published": "2026-12-23T05:00:16.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-23T13:37:21.381Z",
       "offered": true

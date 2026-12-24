@@ -138,6 +138,7 @@ IMDSv2
 IND-CCA2
 installation access token
 IoC
+iodine
 ISAPI フィルター
 JPKI
 JWA
