@@ -1,0 +1,68 @@
+定義
+ Route 53 Resolver DNS Firewall は、VPC から Route 53 VPC Resolver を通って出ていく DNS の問い合わせを、ドメイン名で絞る AWS の仕組みです。
+  ドメインの一覧で許す・止めるを決めるほか、DNS トンネリングや DGA を見つける Advanced の規則も置けるです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+ 見るのはドメイン名だけで、名前を IP アドレスに引いてから止めることはしないです。
+  HTTPS、SSH、TLS、FTP のような、DNS 以外の通信も絞らないです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+ VPC Resolver まで届いた問い合わせだけを見るです。
+  OS やアプリの DNS キャッシュ、ホストの Nitro Resolver のキャッシュが答えた問い合わせは、評価されないと書かれているです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+
+登場背景
+ AWS は、2021年3月31日に DNS Firewall を発表したです。
+  出典: [Introducing Amazon Route 53 Resolver DNS Firewall https://aws.amazon.com/about-aws/whats-new/2021/03/introducing-amazon-route-53-resolver-dns-firewall]
+ DNS トンネリングや DGA を見つける Advanced は、2024年11月15日に発表されたです。
+  問い合わせるドメイン名の異常をもとに、見張ったり止めたりする、と書かれているです。
+  出典: [Introducing Amazon Route 53 Resolver DNS Firewall Advanced https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-route-53-resolver-dns-firewall-advanced]
+ セキュリティグループは、名前解決とインスタンスメタデータへの通信を止めないです。
+  そのため、アウトバウンドを0にした EC2 からも、DNS の問い合わせでデータを外へ出せた、という検証があるです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+  名前解決の通り道に置ける見張りとして、この仕組みが要る……というのは、その検証を読んだ私の理解です。
+
+仕組み
+ 規則のまとまり(rule group)を作り、VPC に結びつけると、その VPC で絞り込みが始まるです。
+  規則のまとまりも、中の規則も、priority の数が小さい順に評価されるです。
+  一致した所で評価を止め、どれにも一致しなければ、ふつうに答えるです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+ 規則の動作は、Allow、Alert、Block の3つです。
+  Alert は、問い合わせを通したうえで、VPC Resolver のログに警告を残すです。
+  Allow は、Advanced の規則では選べないです。
+  出典: [Rule actions in DNS Firewall https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-rule-actions.html]
+ Block のときの答え方は、NODATA、NXDOMAIN、OVERRIDE から選ぶです。
+  OVERRIDE は、決めた CNAME を返す形で、TTL の既定は0です。
+  止める規則を作るときは、先に Alert で試して、止まるはずの数を見るとよい、と書かれているです。
+  出典: [Rule actions in DNS Firewall https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-rule-actions.html]
+ 許す一覧のドメインだけを通し、ほかをすべて止めるやり方を、AWS は walled garden と呼んでいるです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+ DNS Firewall が答えないときの扱いは、VPC ごとに fail closed か fail open を選ぶです。
+  既定は fail closed で、問い合わせを止めて SERVFAIL を返すです。
+  出典: [DNS Firewall VPC configuration https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-vpc-configuration.html]
+
+Advanced の守り
+ Advanced で選べる守りは、DGA、DNS トンネリング、Dictionary DGA の3つです。
+  Dictionary DGA は、辞書の語を組み合わせてドメインを作り、検出を逃れる手口だと説明されているです。
+  見つけ方のアルゴリズムは、AWS が管理して更新する、と書かれているです。
+ 信頼度 (confidence threshold) は、High、Medium、Low から選ぶです。
+  High は、確かな脅威だけを見つけて、誤検知が少ないです。
+  Low は、いちばん多く見つけるですが、誤検知も増えるです。
+  出典: [How Resolver DNS Firewall works https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html]
+ 問い合わせの時刻、頻度、文字列、長さや種類を見て検出する、と書かれているです。
+  出典: [Advanced DNS Protections https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/firewall-advanced-protections.html]
+ 2026年12月23日の NTT西日本の検証では、ALERT にしておくと、持ち出しもトンネリングも全件が検出されたです。
+  信頼度を LOW、MEDIUM、HIGH のどれにしても、全件だったと書かれているです。
+  出典: [セキュリティグループの制御をすり抜ける通信 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+ 異常を何の特徴で判断しているかの細かい所は、公式の頁に書かれていないので、わからないです。
+
+似た概念との違い
+ セキュリティグループは、IP とポートで通信を絞るですが、名前解決の通信は対象外です。
+  DNS Firewall は逆に、名前だけを見て、IP やほかの通信は見ないです……2つは、互いの見ない所を埋める関係だと私は読んでいるです。
+ DNS Cookie は、DNS の問い合わせと答えのなりすましを防ぐ仕組みで、守る向きが違うです。
+  DNS Firewall は、中から外へ出ていく問い合わせの中身を見張る側です。
+  これは2つの用語ページを並べた私のまとめです。
+
+出会った記事
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [DNS トンネリング] [dnscat2] [iodine] [DNS Cookie] [IMDSv2]

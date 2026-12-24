@@ -8,14 +8,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Route 53 Resolver DNS Firewall(DNS Firewall Advanced)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
-  - メモ: 記事の検証では、ALERT で LOW、MEDIUM、HIGH のどの信頼度でも全件を検出したです。公式の頁は https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html と firewall-advanced.html です。
 - VPC フローログ
   - 残した日: 2026-12-24
   - 出会った記事: https://engineers.ntt-west.co.jp/entry/2026/12/23/093000
   - メモ: 記録しない通信の一覧(Amazon DNS、169.254.169.254、169.254.169.123 など)は https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html で確かめたです。
+- DGA(Domain Generation Algorithm)
+  - 残した日: 2026-12-24
+  - 出会った記事: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html
+  - メモ: Route 53 Resolver DNS Firewall を掘ったときに、Advanced が見つける脅威の1つとして出てきたです。辞書の語で作る Dictionary DGA もあるそうです。MITRE ATT&CK の T1568.002 を当たるとよさそうですが、確かめていないです。
 - 単なる命題(mere proposition)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
