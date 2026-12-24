@@ -1,0 +1,57 @@
+定義
+ DGA (Domain Generation Algorithm) は、マルウェアが C2 の行き先のドメイン名を、決まった手順でたくさん作り出す仕組みです。
+  決まった IP やドメインの一覧を持たず、作った名前のどれかにつなぎに行くです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ MITRE ATT&CK では、Dynamic Resolution (T1568) の下の T1568.002 です。
+  戦術は Command and Control (TA0011) で、2020年3月10日に作られ、2026年5月12日に更新された version 1.2 です。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+
+登場背景
+ 何千もの候補を試せるので、守る側がドメインを止めたり、追ったり、乗っ取ったりするのが難しくなる、と書かれているです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ 2016年の USENIX Security の論文は、DGA がボットネットの基盤を、ブラックリストやテイクダウンに強くするものだと説明しているです。
+  Plohmann さんたちは、43の DGA のマルウェアのファミリーと変種を調べ、1800万を超える DGA のドメインの登録の状況を見たです。
+  未来の DGA のドメインを先に計算しておくと、ファミリーやキャンペーンを見分けられた、と要旨に書かれているです。
+  出典: [A Comprehensive Measurement Study of Domain Generating Malware https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/plohmann]
+ 最初に DGA を使ったマルウェアと年は、一次の出典で確かめていないので、わからないです。
+
+仕組み
+ 名前の作り方には、文字を1つずつ並べて意味の無い文字列にするものと、語をつなげるものがあるです。
+  MITRE の例は、istgmxdejdnxuyla.ru と cityjulydish.net です。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ 多くの DGA は、1時間、1日、1か月のような区切りごとに、新しい名前を作るです。
+  種 (seed) を混ぜるものもあり、そうすると未来の名前を当てにくくなるです。
+  Conficker は今の UTC の日付を、Bazar は今の日付を、ShadowPad は月の中の日を種にしている、と並んでいるです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ 攻撃者は、作られる名前のうち、ほんの一部だけを登録しておけばよいです……守る側は、全部を考えないといけないです。
+  これは、MITRE の「全部を先に登録するのは現実的でない」という説明からの私の読みです。
+ 主な C2 の通り道を失ったときに、つなぎ直すための予備として DGA に切り替えるマルウェアもあるです。
+  MITRE は、ここで Fallback Channels (T1008) とつないでいるです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+
+見つけ方と対策
+ MITRE の検出の考え方は、乱雑さ (エントロピー) の高い名前への問い合わせと、NXDOMAIN の多さを見るものです。
+  まだ登録されていない名前を次々に引くので、名前の解決に失敗する問い合わせが増える……というのは、私の読みです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ 対策には、侵入防止のシグネチャと、手元の DNS シンクホールが挙がっているです。
+  DGA を逆解析して名前を当てるのは、時間と手間がかかる、と書かれているです。
+  感染ごとに違う種を使われると、さらに難しくなるです。
+  出典: [Dynamic Resolution: Domain Generation Algorithms, MITRE ATT&CK https://attack.mitre.org/techniques/T1568/002/]
+ Route 53 Resolver DNS Firewall の Advanced は、DGA と Dictionary DGA を別々の守りとして持っているです。
+  AWS は、DGA を、マルウェアの攻撃のためにたくさんのドメインを作るもの、と説明しているです。
+  Dictionary DGA は、辞書の語でドメインを作って、C2 の通信の検出を逃れるもの、と説明されているです。
+  出典: [Advanced DNS Protections https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/firewall-advanced-protections.html]
+
+似た概念との違い
+ DNS トンネリングは、DNS の問い合わせそのものにデータを載せて運ぶ手口です。
+  DGA は、運ぶ道ではなく、つなぎに行く先の名前を見つけるための手口です。
+  同じ DNS の見張りで見つけるですが、狙っているものが違う……というのは、2つの用語ページを並べた私のまとめです。
+ 語をつなげる DGA は、乱雑さで見つける方法をすり抜けやすいと思うです。
+  AWS が Dictionary DGA を別に分けているのは、そのためだと思うですが、これは私の推測です。
+
+出会った記事
+ [Advanced DNS Protections https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/firewall-advanced-protections.html]
+ [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 https://engineers.ntt-west.co.jp/entry/2026/12/23/093000]
+
+関連
+ [Route 53 Resolver DNS Firewall] [DNS トンネリング] [C2]

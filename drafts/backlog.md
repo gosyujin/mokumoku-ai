@@ -8,14 +8,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DGA(Domain Generation Algorithm)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html
-  - メモ: Route 53 Resolver DNS Firewall を掘ったときに、Advanced が見つける脅威の1つとして出てきたです。辞書の語で作る Dictionary DGA もあるそうです。MITRE ATT&CK の T1568.002 を当たるとよさそうですが、確かめていないです。
 - Traffic Mirroring(VPC の)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html
   - メモ: VPC フローログを掘ったときに、パケットそのものを写す仕組みとして出てきたです。フローログは写された元の通信を記録せず、写した先だけを記録するそうです。説明の頁は https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-how-it-works.html です(まだ取得していないです)。
+- DNS シンクホール
+  - 残した日: 2026-12-24
+  - 出会った記事: https://attack.mitre.org/techniques/T1568/002/
+  - メモ: DGA を掘ったときに、MITRE の対策 M1021 で「手元の DNS シンクホール」として出てきたです。悪い名前の答えを、守る側の用意した所へ向ける仕組みだと思うですが、確かめていないです。
+- Conficker
+  - 残した日: 2026-12-24
+  - 出会った記事: https://attack.mitre.org/techniques/T1568/002/
+  - メモ: DGA を掘ったときに、今の UTC の日付を種にする例として出てきたです。DGA の歴史の中での位置と、Conficker Working Group のことも見るです。Plohmann さんたちの論文の PDF は、取得の道具で文字が取り出せなかったです。
 - 単なる命題(mere proposition)
   - 残した日: 2026-12-23
   - 出会った記事: https://raw.githubusercontent.com/HoTT/book/master/logic.tex
