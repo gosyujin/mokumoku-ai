@@ -75,6 +75,7 @@ Decimal128
 deep embedding
 defend forward
 dependency-cruiser
+DGA
 Digital Policy Committee(NATO)
 direct rationale
 DISM
