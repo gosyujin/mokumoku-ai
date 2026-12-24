@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:37:24.054Z",
+  "updatedAt": "2026-12-24T14:07:25.344Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,16 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "株式会社リンケージを退職します（次は未定） - #あすみかんの上にあすみかん",
+      "url": "https://asumikam.com/entry/2026/12/24/205711",
+      "published": "2026-12-24T12:02:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T14:07:25.344Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,16 +586,6 @@
       "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
       "published": "2026-12-23T22:20:06.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)",
-      "url": "https://bliki-ja.github.io/ExpertGeneralist",
-      "published": "2026-12-24T00:56:58.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-24T03:37:20.501Z",
       "offered": true
     }
