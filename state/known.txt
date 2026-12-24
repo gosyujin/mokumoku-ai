@@ -226,6 +226,7 @@ RFI
 RLO
 Rocq
 Route 53 Resolver DNS Firewall
+RPZ
 SCEPVA
 SCVS
 SEP

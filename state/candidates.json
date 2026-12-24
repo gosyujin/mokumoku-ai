@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:07:17.827Z",
+  "updatedAt": "2026-12-24T09:28:34.715Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,36 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
+      "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
+      "published": "2026-12-24T03:56:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T09:28:34.715Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261224-486873/",
+      "published": "2026-12-24T05:23:22.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-24T09:28:34.715Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261224",
+      "published": "2026-12-24T00:26:00.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T09:28:34.715Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,36 +586,6 @@
       "url": "https://japan.cnet.com/article/35256895/",
       "published": "2026-12-23T13:42:38.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-24T01:07:18.544Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
-      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
-      "published": "2026-12-23T05:33:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-24T01:07:18.544Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI エージェントを何体も同時に動かして、爆速の開発と返信でチームメンバーをびびらせよう！",
-      "url": "https://zenn.dev/mixi/articles/0c2e03581ff7cb",
-      "published": "2026-12-23T11:49:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T01:07:18.544Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/23/6109.html",
-      "published": "2026-12-22T22:52:19.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-24T01:07:18.544Z",
       "offered": true
     }
