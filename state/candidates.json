@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:37:18.877Z",
+  "updatedAt": "2026-12-24T12:07:20.471Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,36 @@
       "published": "2026-12-22T02:06:31.000Z",
       "foundAt": "2026-12-22T02:07:23.209Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+      "published": "2026-12-24T09:44:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T12:07:20.471Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
+      "url": "https://gigazine.net/news/20261224-supergif/",
+      "published": "2026-12-24T08:06:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T12:07:20.471Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
+      "url": "https://gigazine.net/news/20261224-blood-language/",
+      "published": "2026-12-24T11:02:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-24T12:07:20.471Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,36 +587,6 @@
       "published": "2026-12-23T13:54:47.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T02:07:19.444Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
-      "published": "2026-12-24T01:00:55.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
-      "published": "2026-12-24T01:01:12.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-24T01:37:24.679Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
-      "url": "https://japan.cnet.com/article/35256902/",
-      "published": "2026-12-23T22:45:05.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T01:37:24.679Z",
       "offered": true
     }
   ]

@@ -261,6 +261,7 @@ test oracle
 TOCTOU
 TPM
 Traffic Mirroring
+TSIG
 TTPs
 UNC5174
 unique-SVP
