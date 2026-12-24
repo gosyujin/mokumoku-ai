@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:07:20.603Z",
+  "updatedAt": "2026-12-24T13:37:24.054Z",
   "items": [
     {
       "feed": "publickey",
@@ -112,12 +112,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "published": "2026-12-24T11:09:55.000Z",
+      "bookmarks": 20,
+      "foundAt": "2026-12-24T13:37:24.054Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "設計の重要性、むしろ高まっていませんか？ - Qiita",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "published": "2026-12-24T08:56:38.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-24T13:37:24.054Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正",
+      "url": "https://japan.cnet.com/article/35256938/",
+      "published": "2026-12-24T05:07:22.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-24T13:37:24.054Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】",
+      "url": "https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html",
+      "published": "2026-12-24T07:07:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T13:37:24.054Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
       "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
       "published": "2026-12-24T02:59:47.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -127,7 +167,7 @@
       "published": "2026-12-24T11:02:15.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -137,7 +177,7 @@
       "published": "2026-12-24T05:31:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -547,46 +587,6 @@
       "published": "2026-12-24T00:56:58.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-24T03:37:20.501Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
-      "published": "2026-12-23T23:36:15.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-24T03:07:23.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
-      "published": "2026-12-24T02:40:41.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-24T03:07:23.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "負荷試験って何やればいいの？ - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
-      "published": "2026-12-24T00:15:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T03:07:23.204Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "published": "2026-12-24T01:09:36.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T03:07:23.204Z",
       "offered": true
     }
   ]
