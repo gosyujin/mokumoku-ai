@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:07:19.444Z",
+  "updatedAt": "2026-12-24T02:37:20.449Z",
   "items": [
     {
       "feed": "publickey",
@@ -126,6 +126,36 @@
       "published": "2026-12-21T07:09:20.000Z",
       "foundAt": "2026-12-21T07:37:18.749Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_999/",
+      "published": "2026-12-24T01:22:33.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-24T02:37:20.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」 「質的な変化」に危機感",
+      "url": "https://japan.cnet.com/article/35256917/",
+      "published": "2026-12-24T00:57:11.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-24T02:37:20.449Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
+      "published": "2026-12-24T00:06:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-24T02:37:20.449Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -555,36 +585,6 @@
       "published": "2026-12-23T09:57:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIを使わず書いた」どう証明する？ 文学界を揺るがすAI検出ツール「Pangram」",
-      "url": "https://japan.cnet.com/article/35256860/",
-      "published": "2026-12-23T06:46:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について | カバー株式会社",
-      "url": "https://cover-corp.com/news/detail/c2026122301",
-      "published": "2026-12-23T08:31:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ヨドバシ、公式メールに「公式ロゴマーク」 “本物”がひと目でわかる",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167470.html",
-      "published": "2026-12-23T11:25:10.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-23T13:37:21.381Z",
       "offered": true
     }
   ]
