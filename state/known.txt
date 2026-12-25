@@ -91,6 +91,7 @@ dnscat2
 DNSSEC
 Double Ratchet
 eBPF
+ECPP
 Ed25519
 EDNS(0)
 EJBCA
