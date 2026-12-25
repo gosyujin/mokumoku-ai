@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:07:17.915Z",
+  "updatedAt": "2026-12-25T22:07:21.090Z",
   "items": [
     {
       "feed": "publickey",
@@ -17,15 +17,6 @@
       "url": "https://www.publickey1.jp/blog/26/ai3040.html",
       "published": "2026-12-23T15:37:03.000Z",
       "foundAt": "2026-12-23T14:07:24.146Z",
-      "offered": true
-    },
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
-      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
-      "published": "2026-12-22T15:27:01.000Z",
-      "foundAt": "2026-12-22T22:07:20.447Z",
       "offered": true
     },
     {
@@ -74,12 +65,123 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "NHK ONEへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245",
-      "published": "2026-12-22T14:02:45.000Z",
-      "foundAt": "2026-12-22T14:07:22.012Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+      "published": "2026-12-25T10:38:44.000Z",
+      "bookmarks": 68,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+      "url": "https://togetter.com/li/2789654",
+      "published": "2026-12-25T20:03:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
+      "url": "https://note.com/min10green/n/nb10d9584369b",
+      "published": "2026-12-25T12:00:39.000Z",
+      "bookmarks": 42,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ",
+      "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+      "published": "2026-12-25T15:08:20.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
+      "url": "https://product.st.inc/entry/2026/12/25/232243",
+      "published": "2026-12-25T15:53:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "モンスト DB の Aurora 移行奮闘記",
+      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+      "published": "2026-12-25T14:00:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開。ガベージコレクションを使わず、Rustと同じ「所有権」でメモリを管理｜ゲームメーカーズ",
+      "url": "https://gamemakers.jp/article/2026_12_25_155332/",
+      "published": "2026-12-25T06:40:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+      "url": "https://gigazine.net/news/20261225-disc-image-studio/",
+      "published": "2026-12-25T14:19:15.000Z",
+      "bookmarks": 18,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "published": "2026-12-24T15:47:01.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261225",
+      "published": "2026-12-25T04:08:59.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "@NewsFromGoogle のポスト on X（2026-12-24 00:46） / X",
+      "url": "https://x.com/NewsFromGoogle/status/2135763894199050439",
+      "published": "2026-12-24T15:09:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T22:07:21.090Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern m",
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "published": "2019-08-28T07:20:11.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-25T22:07:21.090Z",
       "offered": true
     },
     {
@@ -490,106 +592,6 @@
       "published": "2026-12-25T01:12:44.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-25T05:07:21.226Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "published": "2026-12-25T03:59:08.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-25T04:37:22.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "僕もAIも高速なコードを書く | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
-      "published": "2026-12-25T03:45:18.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-25T04:37:22.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？ - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
-      "published": "2026-12-25T04:09:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-25T04:37:22.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "知識と知性の分離 \"賢さ\"はもう頭打ちかもしれない｜shi3z",
-      "url": "https://note.com/shi3zblog/n/n039a2ef8f430",
-      "published": "2026-12-24T22:33:56.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-25T04:37:22.646Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
-      "published": "2026-12-25T03:06:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T04:07:19.981Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/",
-      "published": "2026-12-25T02:01:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T04:07:19.981Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "1エンジニアで1事業を回すためAI時代にやったこと・やめたこと - inSmartBank",
-      "url": "https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business",
-      "published": "2026-12-25T01:47:25.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T04:07:19.981Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応",
-      "url": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
-      "published": "2026-12-25T02:36:17.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
-      "url": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
-      "published": "2026-12-25T03:00:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から ガジェットの新シリーズ「life+one」第1弾",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
-      "published": "2026-12-24T23:06:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T03:37:19.322Z",
       "offered": true
     }
   ]
