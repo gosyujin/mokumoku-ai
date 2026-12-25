@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:07:18.778Z",
+  "updatedAt": "2026-12-25T03:37:19.322Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,86 @@
       "published": "2026-12-22T06:28:09.000Z",
       "foundAt": "2026-12-22T06:37:19.201Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応",
+      "url": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
+      "published": "2026-12-25T02:36:17.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
+      "url": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+      "published": "2026-12-25T03:00:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から ガジェットの新シリーズ「life+one」第1弾",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
+      "published": "2026-12-24T23:06:52.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
+      "url": "https://gigazine.net/news/20261225-most-condescending-model/",
+      "published": "2026-12-25T01:31:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "業務が固まる前から、エージェントを育てる - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/25/121011",
+      "published": "2026-12-25T03:13:29.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
+      "published": "2026-12-25T02:16:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167862.html",
+      "published": "2026-12-24T12:14:12.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Museでおうちのセキュリティを強化しよう｜アイマスP",
+      "url": "https://note.com/freeturn/n/n4107e5f1ace0",
+      "published": "2026-12-24T15:42:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T03:37:19.322Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -508,86 +588,6 @@
       "published": "2026-12-24T12:02:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-24T14:07:25.344Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
-      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
-      "published": "2026-12-24T11:09:55.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-24T13:37:24.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "設計の重要性、むしろ高まっていませんか？ - Qiita",
-      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
-      "published": "2026-12-24T08:56:38.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-24T13:37:24.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正",
-      "url": "https://japan.cnet.com/article/35256938/",
-      "published": "2026-12-24T05:07:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T13:37:24.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】",
-      "url": "https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html",
-      "published": "2026-12-24T07:07:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T13:37:24.054Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
-      "published": "2026-12-24T02:59:47.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】Keychron Launcherで配布されたソフトウェアの改ざんに関するお知らせ - KOPEK JAPAN",
-      "url": "https://kopek.jp/keychron-launcher-security-incident/",
-      "published": "2026-12-24T11:02:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
-      "published": "2026-12-24T05:31:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T13:07:20.603Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GMO、不正アクセス受けたクラウドサービス終了 データは返却せず：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
-      "published": "2026-12-24T10:34:27.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-24T12:37:20.537Z",
       "offered": true
     }
   ]

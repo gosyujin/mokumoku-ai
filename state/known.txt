@@ -152,6 +152,7 @@ JWS と JWE
 JWT
 KaRaMeL
 KCI 耐性(Key Compromise Impersonation)
+Kerberos v5
 Kestrel
 KEV
 Knip
