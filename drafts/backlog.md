@@ -14,6 +14,22 @@
   - 残した日: 2026-12-25
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc1995.txt
   - メモ: ゾーン転送を掘ったときに、変わったことをセカンダリに知らせる仕組みとして、読まずに残したです。RFC 1996 は「A Mechanism for Prompt Notification of Zone Changes (DNS NOTIFY)」で、1996年8月の Proposed Standard だと、datatracker の題だけ確かめたです(https://datatracker.ietf.org/doc/html/rfc1996)。XoT (RFC 9103) の細部も、一緒に見るとよいです。RRSIG と DNSKEY も、まだ用語ページが無いです。
+- Miller–Rabin 素数判定法
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
+  - メモ: RSA の鍵の p と q を確かめる、ふだんの確率的な検査として出てきたです。OpenSSL は 3072bit で4回、FIPS 186-5 に沿った回数だそうです。Miller さんの1976年の論文(doi 10.1016/S0022-0000(76)80043-8)と、Rabin さんの側の出典を当たるです。FIPS 186-5 の付録も見るとよいです。
+- 一般化リーマン予想(GRH/ERH)
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
+  - メモ: 正しければ、合成数 n に 2(ln n)² 以下の「騙されない底」がある、という Bach さんの1990年の上限の前提です(Crossref の要旨では ERH)。arXiv 2612.09198 は「Riemann hypothesis for Dirichlet L-functions」の証明の解説で、呼び分けの対応を確かめるです。証明の検証の状況も、わからないです。
+- AKS 素数判定法
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
+  - メモ: リーマン予想を使わずに素数を証明する方法として出てきたです。
+- ECPP
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
+  - メモ: AKS と並んで、素数を証明する方法として出てきたです。素数の証明書を出せるものだと思うですが、確かめていないです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
@@ -83,10 +99,6 @@
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/google/boringssl/tree/main/third_party/fiat
   - メモ: Fiat-Crypto を掘ったときに、BoringSSL の asm の下のアセンブリを作った道具として出てきたです。「翻訳の検証器」で確かめたと書かれていたです。Vale との違いを見るです。
-- Iris(並行分離論理)
-  - 残した日: 2026-12-21
-  - 出会った記事: https://fstar-lang.org/tutorial/book/pulse/pulse.html
-  - メモ: Pulse を掘ったときに、PulseCore が似ている論理として出てきたです。分離論理そのものも、まだ用語ページが無いです。
 - Boogie(中間検証言語)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/boogie-org/boogie
