@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Miller–Rabin 素数判定法
-  - 残した日: 2026-12-25
-  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
-  - メモ: RSA の鍵の p と q を確かめる、ふだんの確率的な検査として出てきたです。OpenSSL は 3072bit で4回、FIPS 186-5 に沿った回数だそうです。Miller さんの1976年の論文(doi 10.1016/S0022-0000(76)80043-8)と、Rabin さんの側の出典を当たるです。FIPS 186-5 の付録も見るとよいです。
 - 一般化リーマン予想(GRH/ERH)
   - 残した日: 2026-12-25
   - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
@@ -26,6 +22,10 @@
   - 残した日: 2026-12-25
   - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
   - メモ: AKS と並んで、素数を証明する方法として出てきたです。素数の証明書を出せるものだと思うですが、確かめていないです。
+- Baillie-PSW 素数判定法
+  - 残した日: 2026-12-25
+  - 出会った記事: https://pkg.go.dev/math/big#Int.ProbablyPrime
+  - メモ: Go の ProbablyPrime が、Miller-Rabin に重ねている検査として出てきたです。prime.go には、Lucas の検査と底2の Miller-Rabin を合わせたものと書かれていたです。2^64 より小さい数で 100% 正しい、の理由も見るです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html

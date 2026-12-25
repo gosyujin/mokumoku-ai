@@ -1,0 +1,66 @@
+定義
+ ある数が「たぶん素数」かどうかを、底を選んで何回か試して確かめる、確率的な検査です。
+  合成数だと出たときは確かですが、通ったときは「たぶん素数」で、素数の証明ではないです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+ 名前は、Miller さんの1976年の論文と、Rabin さんの1980年の論文から来ているです。
+  Miller さんの論文の題は「Riemann's hypothesis and tests for primality」です。
+  Journal of Computer and System Sciences の13巻3号、300から317ページです。
+  出典: [Crossref 10.1016/S0022-0000(76)80043-8 https://api.crossref.org/works/10.1016/S0022-0000%2876%2980043-8]
+  Rabin さんの論文の題は「Probabilistic algorithm for testing primality」です。
+  Journal of Number Theory の12巻1号、128から138ページで、1980年2月です。
+  出典: [Crossref 10.1016/0022-314X(80)90084-0 https://api.crossref.org/works/10.1016/0022-314X%2880%2990084-0]
+ 2つの論文の本文は、ScienceDirect が 403 で読めなかったです。
+  どちらが何を示したかは、一次の出典では確かめていないです。
+
+仕組み
+ Go の math/big の実装で、1回の検査の流れを読んだです。
+  出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+ まず n-1 を q * 2^k の形にするです(q は奇数です)。
+ 底 x を選んで、y = x^q mod n を計算するです。
+  y が 1 か n-1 なら、その底では通るです。
+ そうでなければ、y を2乗しては n で割った余りにする、を k-1 回まで続けるです。
+  途中で n-1 になれば、その底では通るです。
+  n-1 にならずに 1 になったり、最後まで n-1 にならなかったりすれば、合成数と決まるです。
+ 底を変えて何回か繰り返し、すべての底で通ったときだけ「たぶん素数」とするです。
+
+間違える確率
+ Go の文書は、でたらめに選ばれた合成数を通してしまう確率を、n 回で 1/4 の n 乗以下と書いているです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+ OpenSSL の BN_check_prime も、nchecks 回で誤りの確率が 0.25 の nchecks 乗より小さい、と書いているです。
+  出典: [OpenSSL BN_generate_prime.pod https://raw.githubusercontent.com/openssl/openssl/master/doc/man3/BN_generate_prime.pod]
+ 1/4 という上限を、どちらの論文が示したのかは、本文を読めていないのでわからないです。
+
+使われ方
+ OpenSSL の素数の検査は、小さな素数での割り算と、Miller-Rabin を何回か、で作られているです。
+  出典: [OpenSSL BN_generate_prime.pod https://raw.githubusercontent.com/openssl/openssl/master/doc/man3/BN_generate_prime.pod]
+  > The functions do at least 64 rounds of the Miller-Rabin test giving a maximum false positive rate of 2^-128.
+   出典: https://raw.githubusercontent.com/openssl/openssl/master/doc/man3/BN_generate_prime.pod
+  2048bit を超える数では、128回以上で、誤りの上限は 2^-256 だそうです。
+ m3tech の記事は、3072bit の RSA の鍵を作るとき、OpenSSL は p と q を4回ずつ検査すると書いていたです。
+  出典: [m3tech の記事 https://www.m3tech.blog/entry/2026/12/24/183921]
+  BN_check_prime の64回と、鍵を作るときの4回が、どう違うのかは、まだ確かめていないです。
+  鍵を作るときは候補がでたらめに選ばれるので、回数を減らせるのだと思うですが……ここは私の推測です。
+ Go の ProbablyPrime は、Miller-Rabin に、Baillie-PSW の検査を重ねているです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+  底の1つは、必ず2にしているです。
+   出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+  2^64 より小さい数では、100% 正しいと書かれているです。
+
+弱いところ
+ Go の文書は、相手が騙すために作った数を判定するのには向かない、と書いているです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+  1/4 の上限は「でたらめに選ばれた合成数」についてのもので、選び方を相手が握ると、話が変わるのだと読んだです。
+  Go の実装は、底を作る乱数の種を n の下の桁から取っていて、同じ n には同じ底の並びになるです。
+   出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+
+似た概念との違い
+ 一般化リーマン予想が正しければ、2(ln n)^2 以下の底をすべて試すだけで、確かな判定になるそうです。
+  m3tech の記事は、これを Bach さんの1990年の上限として紹介していたです。
+  出典: [m3tech の記事 https://www.m3tech.blog/entry/2026/12/24/183921]
+  Miller さんの論文の題に Riemann's hypothesis が入っているのは、この方向の話だと思うですが、本文は読めていないです。
+ AKS や ECPP は、素数であることを証明する方法として記事に出てきたです。
+  違いは、まだ掘っていないのでわからないです。
+ FIPS 186-5 の付録にも検査の決まりがあるはずですが、PDF の文字が取り出せず、読めていないです。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
