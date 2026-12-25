@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:07:43.183Z",
+  "updatedAt": "2026-12-25T11:37:20.528Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,16 @@
       "published": "2026-12-22T12:51:12.000Z",
       "foundAt": "2026-12-22T13:07:21.954Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "冬休みにAIを学ぶなら、Claude、OpenAI、Grok、Google、AWS、Microsoftの公式学習サイト6つを比較 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/25/6162.html",
+      "published": "2026-12-25T01:32:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T11:37:20.528Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,16 +587,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/review/2167658.html",
       "published": "2026-12-24T08:38:43.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-25T02:07:38.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
-      "published": "2026-12-25T00:46:32.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-25T02:07:38.584Z",
       "offered": true
     }
