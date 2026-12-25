@@ -191,6 +191,7 @@ NIAP
 NIST IR 8547
 NRBG(Non-deterministic Random Bit Generator)
 NSPM-13
+NTLM
 NTRU
 NVD
 NVLAP
