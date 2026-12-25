@@ -1,0 +1,71 @@
+定義
+ Lucas 数列を使った素数の必要条件を、素数でないのに満たしてしまう合成数です。
+  フェルマーの小定理の a^(n-1) - 1 を、Lucas 数列に置き換えた「擬素数」の仲間だと説明されているです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ 名前の元になった論文は、Baillie さんと Wagstaff さんの「Lucas pseudoprimes」です。
+  Mathematics of Computation の35巻152号、1391から1417ページ (1980年) です。
+  要旨は、Lucas 擬素数の種類をいくつか定め、Lucas 擬素数はまれだと示した、と書いているです。
+  出典: [Baillie と Wagstaff の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1090/s0025-5718-1980-0583518-6]
+
+Lucas 数列
+ 整数 P と Q を決め、D = P^2 - 4Q が0でないとするです (P は正です)。
+  U は U0 = 0、U1 = 1 から、V は V0 = 2、V1 = P から始めるです。
+  どちらも、次の項は「P かける1つ前 - Q かける2つ前」で作るです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ n が素数で、Q と互いに素なら、U の n - (D/n) 番目は n で割り切れるです。
+  (D/n) はヤコビ記号で、-1 のときは U の n+1 番目を見ることになるです。
+  この割り切れ方を満たす合成数が、Lucas 擬素数です。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+
+強い Lucas 擬素数
+ (D/n) = -1 のとき、n+1 を d * 2^s (d は奇数) に分けるです。
+  U の d 番目が n で割り切れるか、ある 0 <= r < s で V の d * 2^r 番目が割り切れれば、強い Lucas 確率的素数です。
+  そのうち合成数のものを、強い Lucas 擬素数 (slpsp) と呼ぶです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ 形は、n-1 を q * 2^k に分けて2乗を重ねる、Miller-Rabin の検査とよく似ているです。
+  ここは、2つの定義を並べての私の読みです。
+ 強い Lucas 確率的素数は、ふつうの Lucas 確率的素数でもあるです。
+  U の n+1 番目が、d * 2^s 番目として割り切れるからです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+
+どのくらいまれか
+ Method A* で引数を選ぶと、最初の Lucas 擬素数は 323、377、1159、1829、3827 …… と並ぶそうです。
+  最初の強い Lucas 擬素数は 5459、5777、10877、16109、18971 …… です。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ いちばん小さい 323 は、17 * 19 です (ここは私の計算です)。
+ 10^15 より小さい Lucas 擬素数は 2402549 個で、そのうち強いものは 474971 個だけだそうです。
+  だから、ちゃんとした素数判定は強い版を使う、と論文は書いているです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ V の n+1 番目が 2Q と合同か、を見る検査もあるです。
+  これを通る合成数を Lucas-V 擬素数 (vpsp) と呼び、10^15 より小さいものは、Method A* で5個だけだったそうです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+
+extra strong と almost extra strong
+ Go の math/big は、Grantham さんの定義の「extra strong Lucas pseudoprime」を引いているです。
+  n = 2^r * s + (Δ/n) と書き、U_s が0、かつ V_s が +2 か -2、または、ある 0 <= t < r-1 で V の 2^t * s 番目が0か、を n を法として見るです。
+  出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+ Go が実際に行うのは「almost extra strong」の検査で、U_s が0という条件だけを外したものです。
+  そうすると、U の値を1つも計算せずに済むと書かれているです。
+  引数は Q = 1 に固定し、P を3から増やして、P^2 - 4 のヤコビ記号が -1 になるまで試すです。
+  出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+ Grantham さんの論文は「Frobenius pseudoprimes」で、Mathematics of Computation の70巻234号、873から891ページです。
+  要旨は、いろいろな名前の擬素数の検査を、1つの原理の特別な場合として見る、と書いているです。
+  出典: [Grantham の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1090/S0025-5718-00-01197-2]
+
+似た概念との違い
+ ふつうの擬素数 (フェルマー型) は、a^(n-1) を見るです。
+  Lucas 擬素数は、Lucas 数列の項を見るので、見ている群が違うのだと思うです……ここは私の推測です。
+ Baillie-PSW は、底2の強い擬素数の検査と、強い Lucas の検査を組み合わせたものです。
+  2つを同時にすり抜ける合成数は、まだ報告されていないそうです。
+  出典: [arXiv 2006.14425 https://arxiv.org/abs/2006.14425]
+
+わからないこと
+ extra strong の条件が、強い版よりどのくらいまれになるかの数は、まだ確かめていないです。
+  OEIS の A217719 は、取得すると 403 で、読めなかったです。
+ Grantham さんの論文の本文は読んでいないので、定義は Go のコメントに写されたものだけを見ているです。
+
+出会った記事
+ [Baillie と Wagstaff の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1090/s0025-5718-1980-0583518-6]
+
+関連
+ [Baillie-PSW 素数判定法] [Miller–Rabin 素数判定法]
