@@ -1,0 +1,55 @@
+定義
+ ECPP は Elliptic Curve Primality Proving の略で、楕円曲線を使って、数が素数であることを証明する方法です。
+  Atkin さんと Morain さんの1993年の論文の題は「Elliptic curves and primality proving」です。
+  出典: [Atkin と Morain の論文の書誌 (Crossref) https://api.crossref.org/works/10.1090/S0025-5718-1993-1199989-X]
+ 調べる数を法として楕円曲線の有理点の群を作り、その群の大きさを手がかりにするです。
+  群の大きさは p+1 のまわりの幅に入り、曲線を取り替えると、別の大きさの群が得られるです。
+  出典: [PrimePages の用語集 ECPP https://t5k.org/glossary/xpage/ECPP.html]
+ 素数の入力には、短い素数の証明書を出す、と Goldwasser さんと Kilian さんの論文は書いているです。
+  出典: [Goldwasser と Kilian の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1145/320211.320213]
+
+登場背景
+ 楕円曲線で素数を証明する方法は、1986年ごろに、Goldwasser さんと Kilian さん、Atkin さんが出したです。
+  出典: [PrimePages の用語集 ECPP https://t5k.org/glossary/xpage/ECPP.html]
+ Goldwasser さんと Kilian さんの最初の論文は、STOC '86 の「Almost all primes can be quickly certified」です。
+  316から329ページです。
+  出典: [STOC '86 の論文の書誌 (Crossref) https://api.crossref.org/works/10.1145/12130.12162]
+  雑誌の版は、Journal of the ACM の46巻4号 (1999年7月) の「Primality testing using elliptic curves」です。
+  出典: [Goldwasser と Kilian の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1145/320211.320213]
+ 古典的な n-1 や n+1 の検査は、特別な形の数にしか使いにくかったです。
+  ECPP は、群の大きさの選び方がずっと広く、どんな数にも使える、と説明されているです。
+  そのかわり、群の大きさを正確に求めるのに、計算がたくさんいるです。
+  出典: [PrimePages の用語集 ECPP https://t5k.org/glossary/xpage/ECPP.html]
+ Atkin さんと Morain さんの論文は、Mathematics of Computation の61巻203号、29から68ページです。
+  要旨は、ECPP の理論と実装を述べる論文だと書いているです。
+  出典: [Atkin と Morain の論文の書誌 (Crossref) https://api.crossref.org/works/10.1090/S0025-5718-1993-1199989-X]
+
+計算量
+ Goldwasser さんと Kilian さんの検査は、ほんのわずかな割合を除くすべての素数で、期待値として多項式時間で終わるです。
+  素数の間の隙間についての予想を仮定すると、すべての素数で期待値の多項式時間になり、Las Vegas の検査になるそうです。
+  出典: [Goldwasser と Kilian の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1145/320211.320213]
+ 実用の ECPP は、速い掛け算を使って、発見的に O((log n)^(5+ε)) と説明されているです。
+  Shallit さんの版は O((log n)^(4+ε)) になりうる、とも書かれていたです。
+  出典: [PrimePages の用語集 ECPP https://t5k.org/glossary/xpage/ECPP.html]
+ 証明書を確かめる側の手間が、作る側よりどれだけ軽いかは、一次の出典で確かめていないです。
+
+記録
+ PrimePages の、ECPP で初めて素数と証明された数の上位20の表では、1位は R(109297) です。
+  1 だけが並ぶ 109,297 桁のレピュニットで、2025年5月の記録です。
+  出典: [PrimePages の ECPP の上位20 https://t5k.org/top20/page.php?id=27]
+ 記録の多くは、Morain さんのプログラムと、Marcel Martin さんの Primo が持っている、と書かれていたです。
+  出典: [PrimePages の用語集 ECPP https://t5k.org/glossary/xpage/ECPP.html]
+
+似た概念との違い
+ Miller-Rabin は、通ったときに「たぶん素数」としか言えない検査です。
+  ECPP は、素数だという証明と、あとで確かめられる証明書を出す点が違うです。
+ AKS は、仮定なしに、決定的に多項式時間で終わることが証明されている方法です。
+  ECPP の多項式時間は、期待値で、ほとんどすべての入力について、または予想を仮定して、という形です。
+  それでも、大きな数の素数の証明の記録は ECPP が持っているので、実際には ECPP のほうが速いのだと思うです (ここは私の推測です)。
+ PARI/GP のような計算機代数の実装は、サイトが応答せず、確かめられなかったです。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+
+関連
+ [AKS 素数判定法] [Miller–Rabin 素数判定法]
