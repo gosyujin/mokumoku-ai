@@ -15,9 +15,9 @@
   出典: [RFC 2930 https://www.rfc-editor.org/rfc/rfc2930.txt]
  著者6人のうち5人の所属は Microsoft Corp. で、残る1人は Lucent Technologies です。
   出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
- Windows 2000 は、安全な動的更新を、まだ Internet-Draft だった「GSS Algorithm for TSIG (GSS-TSIG)」で実装したと書いているです。
+ Windows 2000 は、安全な動的更新として、まだ Internet-Draft だった「GSS Algorithm for TSIG (GSS-TSIG)」に対応していると書いているです。
   RFC になる前から、製品の中で使われていたことになるです。
-  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275(v=technet.10)]
+  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275%28v=technet.10%29]
  一方、取得の道具で探した範囲では、RFC 3645 の本文に Windows や Active Directory の名前は無かったです。
 
 仕組み
@@ -53,7 +53,7 @@ Active Directory の動的更新
   出典: [Dynamic DNS Update in Windows and Windows Server https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
  RFC 3645 が認可を決めない所を、Windows はディレクトリの ACL で埋めている……と私は読んだです (ここは私の読みです)。
  クライアントの UpdateSecurityLevel を 256 にすると安全な更新だけ、16 にすると署名の無い更新だけになり、既定は 0 です。
-  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275(v=technet.10)]
+  出典: [Dynamic Update and Secure Dynamic Update https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc959275%28v=technet.10%29]
  DHCP サーバーが代わりに登録すると、その名前の持ち主になり、ほかの DHCP サーバーは書き換えられなくなるです。
   DnsUpdateProxy というグループに入れると、持ち主を付けずに登録し、次に書いた者が持ち主になるです。
   ドメインコントローラーの上の DHCP サーバーは、その強い権限を受け継ぐので、専用のユーザーの資格情報を使うよう勧められているです。
