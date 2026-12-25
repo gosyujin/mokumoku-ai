@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:37:20.528Z",
+  "updatedAt": "2026-12-25T12:07:18.991Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+      "published": "2026-12-25T07:50:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T12:07:18.991Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な判断に同調 ハーバード大など研究",
+      "url": "https://japan.cnet.com/article/35257016/",
+      "published": "2026-12-25T07:02:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T12:07:18.991Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最近流行ってるランダムチャットって電気通信事業の届出は必要なの？総務省に聞いてみた",
+      "url": "https://zenn.dev/segfault/articles/1b2a7b938b59f1",
+      "published": "2026-12-25T09:45:25.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T12:07:18.991Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "冬休みにAIを学ぶなら、Claude、OpenAI、Grok、Google、AWS、Microsoftの公式学習サイト6つを比較 | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/25/6162.html",
       "published": "2026-12-25T01:32:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T11:37:20.528Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,36 +588,6 @@
       "published": "2026-12-25T01:33:55.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T02:37:42.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
-      "published": "2026-12-25T00:16:54.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T02:37:42.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、「娘自作･結婚式」騒動 社員が無許可で監視無効 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000/",
-      "published": "2026-12-24T19:53:26.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T02:07:38.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Codexでゲームを作れる携帯ゲーム機「ModRetro Chromatic: Codex Edition」を購入してみた！",
-      "url": "https://ai.watch.impress.co.jp/docs/review/2167658.html",
-      "published": "2026-12-24T08:38:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T02:07:38.584Z",
       "offered": true
     }
   ]
