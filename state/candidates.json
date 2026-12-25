@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:37:21.291Z",
+  "updatedAt": "2026-12-25T02:07:38.584Z",
   "items": [
     {
       "feed": "publickey",
@@ -101,12 +101,43 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
-      "published": "2026-12-22T02:06:31.000Z",
-      "foundAt": "2026-12-22T02:07:23.209Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、「娘自作･結婚式」騒動 社員が無許可で監視無効 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000/",
+      "published": "2026-12-24T19:53:26.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T02:07:38.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Codexでゲームを作れる携帯ゲーム機「ModRetro Chromatic: Codex Edition」を購入してみた！",
+      "url": "https://ai.watch.impress.co.jp/docs/review/2167658.html",
+      "published": "2026-12-24T08:38:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-25T02:07:38.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "published": "2026-12-25T00:46:32.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T02:07:38.584Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "“ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
+      "published": "2026-12-25T00:06:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T02:07:38.584Z",
       "offered": true
     },
     {
@@ -557,36 +588,6 @@
       "published": "2026-12-24T11:02:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「メルカリモバイル」サービス終了へ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-      "published": "2026-12-24T07:55:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T11:37:18.877Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
-      "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
-      "published": "2026-12-24T05:50:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T11:37:18.877Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
-      "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
-      "published": "2026-12-24T03:22:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-24T11:37:18.877Z",
       "offered": true
     }
   ]
