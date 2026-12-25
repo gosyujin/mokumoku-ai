@@ -1,0 +1,52 @@
+定義
+ NOTIFY は、ゾーンが変わったことを、マスターがスレーブへすぐ知らせる DNS の仕組みです。
+  > a master server advises a set of slave servers that the master's data has been changed
+   出典: [RFC 1996 https://www.rfc-editor.org/rfc/rfc1996.txt]
+ RFC 1996 は1996年8月の Proposed Standard で、RFC 1035 を更新する文書です。
+  著者は Internet Software Consortium の Paul Vixie さん1人です。
+  出典: [RFC 1996 (datatracker) https://datatracker.ietf.org/doc/html/rfc1996]
+ opcode は 4 です。
+  出典: [RFC 1996 https://www.rfc-editor.org/rfc/rfc1996.txt]
+
+登場背景
+ NOTIFY の前は、スレーブは SOA の REFRESH の間隔ごとに、マスターへ聞きに行くだけだったです。
+  REFRESH を長くするとマスターの負担は減るですが、変更が届くまで、権威サーバーの間で中身がずれたままになるです。
+  出典: [RFC 1996 https://www.rfc-editor.org/rfc/rfc1996.txt]
+ 待って聞きに行く形に、知らせを押し込む形を足したもの……と私は読んだです。
+ 決めているのは SOA の変化だけで、ほかの型にも広げられるように作ってあるそうです。
+
+仕組み
+ マスターは、ゾーンを更新すると、Notify Set のサーバーに NOTIFY を送るです。
+  Notify Set は、既定では NS に並ぶサーバーから、SOA の MNAME のサーバーを除いたものです。
+  NS に載らない stealth のサーバーも、管理者が Notify Set に足せるです。
+ 要求は QTYPE が SOA で、AA のビットを立てて送るです。
+  答えの節に新しい SOA を入れてもよいですが、守られていない「ヒント」の扱いです。
+  答えの節を使って、スレーブの手元のデータを書き換えてはいけないです。
+ スレーブは、知っているマスターからの NOTIFY だけを受け、REFRESH の時間が来たときと同じように振る舞うです。
+  マスターに SOA を聞き、serial が増えていれば AXFR か IXFR を始めるです。
+  知らせは「取りに来て」という合図だけで、中身はいつものゾーン転送で運ぶ……面白いです。
+ NOTIFY を実装していないスレーブは NOTIMP を返し、マスターはそれで知らせ終えたとみなすです。
+ UDP では、応答が来るまで送り直すです。
+  勧められている既定は、60秒の間隔と、5回までの送り直しです。
+  転送が一度に押し寄せないよう、マスターは NOTIFY を、REFRESH の間隔までの乱数の時間だけ遅らせてよいです。
+  出典: [RFC 1996 https://www.rfc-editor.org/rfc/rfc1996.txt]
+
+守り
+ RFC 1996 は、安全の考察を2つだけ挙げているです。
+  送り元の IP を偽った NOTIFY で、スレーブにむだな SOA の問い合わせをさせられることです。
+  TCP や UDP の偽装で、ゾーン転送を起こさせられることです。
+  出典: [RFC 1996 https://www.rfc-editor.org/rfc/rfc1996.txt]
+ NOTIFY そのものに、送り手を確かめる仕組みはないです。
+  受けたスレーブがすることは、自分から SOA を聞きに行くことだけなので、偽の知らせだけでは、データは書き換わらないです。
+  合図と中身を分けたことが、そのまま守りにもなっている……と私は読んだです(ここは私の読みです)。
+
+似た概念との違い
+ ゾーン転送 (AXFR、IXFR) は、ゾーンの中身を写す仕組みで、NOTIFY は写し始めるきっかけを送る仕組みです。
+ DNS UPDATE は、ゾーンの中身を外から書き換える仕組みで、NOTIFY は書き換えたあとに知らせる側です。
+ いまの RFC が master と slave の代わりに使う呼び名は、まだ一次の出典で確かめていないです。
+
+出会った記事
+ [RFC 1995 https://www.rfc-editor.org/rfc/rfc1995.txt]
+
+関連
+ [ゾーン転送] [DNS UPDATE] [TSIG] [GSS-TSIG] [TKEY]

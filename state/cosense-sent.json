@@ -332,6 +332,7 @@
     "SPNEGO.txt": "bd82a278a3222bdd042e50fe532255f90def041aa75acc878b2e9cf5bf6dceee",
     "Kerberos v5.txt": "4a23ecfa7326fb2e2b6bed13ed73fd247816b23ac55e4c35dae1848992632f56",
     "NTLM.txt": "44e12ac3de693db063770321b7734b4751a49372a812dca3fc1d7c967a71e2ff",
-    "ゾーン転送.txt": "3cfda8b0f3ba154871e197f4534ea589064235a00f235c2cc57472371d38f952"
+    "ゾーン転送.txt": "3cfda8b0f3ba154871e197f4534ea589064235a00f235c2cc57472371d38f952",
+    "NOTIFY.txt": "55fbffad4aba0a6b3dc5e2f5c6a844b499cd47ab168455da6bbd76f9d4cfa46e"
   }
 }
