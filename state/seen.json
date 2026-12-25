@@ -143,19 +143,22 @@
     "hatebu": {
       "seen": [
         "https://zenn.dev/route06/articles/ada3490bde22a4",
-        "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
         "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
-        "https://www.bekkoame.jp/support/oshirase_20261223.html",
         "https://kotokata.makery.co.jp/modeling",
         "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+        "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+        "https://www.bekkoame.jp/support/oshirase_20261223.html",
         "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
         "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-        "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
         "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
-        "https://gigazine.net/news/20261225-svt-av2/",
-        "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
         "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/",
+        "https://developers.gmo.jp/technology/89555/",
+        "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+        "https://gigazine.net/news/20261225-svt-av2/",
         "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+        "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+        "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+        "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
         "https://tech.smarthr.jp/entry/2026/12/24/110932",
         "https://www.onamae.com/news/article/11744/",
         "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
@@ -164,9 +167,9 @@
         "https://speakerdeck.com/cyberagentdevelopers/2026-public",
         "https://kopek.jp/keychron-launcher-security-incident/",
         "https://zenn.dev/knowledgework/articles/e2e-coverage",
+        "https://www.afpbb.com/articles/-/3669035",
         "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
         "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
-        "https://www.afpbb.com/articles/-/3669035",
         "https://gigazine.net/news/20261224-blood-language/",
         "https://asumikam.com/entry/2026/12/24/205711",
         "https://tech.every.tv/entry/2026/12/22/201913",
@@ -638,10 +641,7 @@
         "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
         "https://automaton-media.com/articles/newsjp/20261219-486107/",
         "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-        "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-        "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
-        "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
-        "https://www.itmedia.co.jp/news/article/2612/19/2000004207/"
+        "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
       ]
     }
   }
