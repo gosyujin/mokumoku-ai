@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:37:22.508Z",
+  "updatedAt": "2026-12-25T07:07:17.196Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,6 +26,15 @@
       "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "published": "2026-12-22T15:27:01.000Z",
       "foundAt": "2026-12-22T22:07:20.447Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+      "published": "2026-12-25T06:43:45.000Z",
+      "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
     },
     {
@@ -99,7 +108,7 @@
       "published": "2026-12-25T05:18:27.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-25T06:37:22.508Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,16 +587,6 @@
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
       "published": "2026-12-24T10:07:04.000Z",
       "bookmarks": 33,
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
-      "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
-      "published": "2026-12-22T11:22:04.000Z",
-      "bookmarks": 23,
       "foundAt": "2026-12-24T22:07:20.231Z",
       "offered": true
     }
