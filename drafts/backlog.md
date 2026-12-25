@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NTLM
-  - 残した日: 2026-12-25
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc4559.txt
-  - メモ: SPNEGO を掘ったときに、HTTP の Negotiate 認証で Kerberos と並んで使われる仕組みとして出てきたです。Microsoft の仕様 (MS-NLMP) を当たるとよいと思うですが、確かめていないです。Kerberos v5 を掘ったとき、RFC 8429 が、RC4 の Kerberos の鍵は NTLM と分け合っていると書いていたです。
 - ゾーン転送(AXFR/IXFR)
   - 残した日: 2026-12-25
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc2136.txt

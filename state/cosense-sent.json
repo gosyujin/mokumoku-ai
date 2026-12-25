@@ -330,6 +330,7 @@
     "GSS-TSIG.txt": "506e1e057f81185498354b401e1f7587baa6a5fa5cc0d2bb1fe4875de69f1ce1",
     "DNS UPDATE.txt": "d052ff3f56568e1c37f371c4f05c979e7beb6bc43462452081dbeb33cd7b52e5",
     "SPNEGO.txt": "bd82a278a3222bdd042e50fe532255f90def041aa75acc878b2e9cf5bf6dceee",
-    "Kerberos v5.txt": "4a23ecfa7326fb2e2b6bed13ed73fd247816b23ac55e4c35dae1848992632f56"
+    "Kerberos v5.txt": "4a23ecfa7326fb2e2b6bed13ed73fd247816b23ac55e4c35dae1848992632f56",
+    "NTLM.txt": "44e12ac3de693db063770321b7734b4751a49372a812dca3fc1d7c967a71e2ff"
   }
 }

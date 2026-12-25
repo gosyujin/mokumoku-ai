@@ -1,0 +1,58 @@
+定義
+ NTLM (NT LAN Manager) は、Windows で使われる、チャレンジとレスポンスで利用者を認証する仕組みの一族です。
+  アプリケーションのプロトコルが、遠くの利用者を認証するのに使い、求められれば署名と暗号化の守りも付けるです。
+  出典: [MS-NLMP Overview https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/c50a85f0-5940-42d8-9e82-ed206902e919]
+ > NTLM is a challenge-response style authentication protocol.
+  出典: [MS-NLMP Overview https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/c50a85f0-5940-42d8-9e82-ed206902e919]
+ 仕様は、Microsoft の Open Specifications の MS-NLMP で、2026年11月10日の版が 38.0 です。
+  最初の版 (0.01) は2007年2月22日です。
+  出典: [MS-NLMP https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/b38c36ed-2804-4868-a9ff-8dd3182128e4]
+
+仕組み
+ サーバーがチャレンジを送り、クライアントはチャレンジとパスワードから計算した値を返すです。
+  サーバー、またはサーバーが信じる相手が、アカウントのデータベースのパスワードで同じ計算をして確かめるです。
+  出典: [MS-NLMP Overview https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/c50a85f0-5940-42d8-9e82-ed206902e919]
+ NTLM は、ネットワークの層を持たない「埋め込まれる」プロトコルです。
+  NTLM のメッセージは、SMB や HTTP のような、認証を必要とするプロトコルのパケットの中に入れて運ばれるです。
+  いちばんよい実装は、ほかのプロトコルから呼ばれる関数のライブラリだと書かれているです。
+  出典: [MS-NLMP Overview https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/c50a85f0-5940-42d8-9e82-ed206902e919]
+ 接続を前提にする形と、データグラムの形の2つがあり、それぞれに LM、NTLMv1、NTLMv2 の3つの版があるです。
+  3つの版で、メッセージの流れは同じです。
+  違うのは、チャレンジから応答の欄を計算する関数と、どの欄を埋めるかだけです。
+  出典: [MS-NLMP Overview https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/c50a85f0-5940-42d8-9e82-ed206902e919]
+
+Kerberos との関係
+ HTTP の Negotiate 認証では、SPNEGO の中で Kerberos か NTLM が使われるです。
+  出典: [RFC 4559 https://www.rfc-editor.org/rfc/rfc4559.txt]
+ Microsoft は、NTLM が使われるのは、たいてい Kerberos が使えないときの代わりだと書いているです。
+  ドメインコントローラーに届かない、ローカルのアカウント、コードに NTLM が直に書かれている、の3つが主な理由です。
+  出典: [Advancing Windows security: Disabling NTLM by default https://techcommunity.microsoft.com/blog/windows-itpro-blog/advancing-windows-security-disabling-ntlm-by-default/4489526]
+ Kerberos の RC4 の鍵を作る関数は、NTLM の仕組みと合うように選ばれたです。
+  そのため、NT のパスワードのハッシュを持つアプリケーションのサーバーは、その利用者の Kerberos の長期の鍵も持つことになるです。
+  RFC 8429 は、NTLM が使われ続けるかぎり、これが Kerberos の弱みになると書いているです。
+  出典: [RFC 8429 https://datatracker.ietf.org/doc/html/rfc8429]
+  NTLM から Kerberos へ移りやすくするための選択が、あとで Kerberos の足を引っぱる形になった……と私は読んだです。
+
+終わりに向かう流れ
+ Microsoft は、2026年1月29日の記事で、NTLM を非推奨 (deprecated) と位置づけたです。
+  理由として、弱い暗号、リレーや pass-the-hash の攻撃、サーバーを認証しないことを挙げているです。
+  計画は3段階で、次の大きな Windows Server の版で、ネットワークの NTLM 認証を既定で止めるそうです。
+  既定で止めても、OS から消すわけではなく、ポリシーでまた有効にできると書かれているです。
+  出典: [Advancing Windows security: Disabling NTLM by default https://techcommunity.microsoft.com/blog/windows-itpro-blog/advancing-windows-security-disabling-ntlm-by-default/4489526]
+ NTLMv1 は、Windows 11 24H2 と Windows Server 2025 から取り除かれたです。
+  出典: [Manage NTLMv1 changes https://support.microsoft.com/help/5066470]
+
+似た概念との違い
+ Kerberos v5 は、チケットを使い、時計がゆるく合っていることを前提にする仕組みです。
+  NTLM は、チャレンジへの応答で、パスワードを知っていることを示す仕組みです。
+  ほかの違い (相互認証の有無など) は、一次の出典で突き合わせていないので、まだ分からないです。
+
+わからないこと
+ LM と NTLMv1 と NTLMv2 で、応答の計算がどう違うかは、仕様の本文 (3節) をまだ読んでいないです。
+ 次の大きな Windows Server の版が、いつ出るかは分からないです。
+
+出会った記事
+ [RFC 4559 https://www.rfc-editor.org/rfc/rfc4559.txt]
+
+関連
+ [Kerberos v5] [SPNEGO]
