@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:37:19.419Z",
+  "updatedAt": "2026-12-25T09:07:20.580Z",
   "items": [
     {
       "feed": "publickey",
@@ -26,6 +26,15 @@
       "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "published": "2026-12-22T15:27:01.000Z",
       "foundAt": "2026-12-22T22:07:20.447Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+      "published": "2026-12-25T08:37:26.000Z",
+      "foundAt": "2026-12-25T09:07:20.580Z",
       "offered": true
     },
     {
@@ -103,12 +112,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "僕がまだ手書きしているのは、Slackとブログだけ - GoTheDistance",
+      "url": "https://gothedistance.hatenadiary.jp/entry/2026/12/25/110000",
+      "published": "2026-12-25T02:01:51.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T09:07:20.580Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+      "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+      "published": "2026-12-25T03:53:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T09:07:20.580Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Suica「ウォークスルー改札」のカギを握る空間認証 ソニー「AirAuth」の戦略【鈴木淳也のPay Attention】",
+      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2167736.html",
+      "published": "2026-12-25T00:50:18.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-25T09:07:20.580Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "新卒 SIer a.k.a meat proxy よもやま話｜頭ヶ丘しい",
       "url": "https://note.com/atamagaokashii/n/nfb7607c9ea81",
       "published": "2026-12-25T03:13:15.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T08:37:19.419Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +157,7 @@
       "published": "2026-12-25T02:52:08.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T08:37:19.419Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -548,46 +587,6 @@
       "published": "2026-12-23T22:11:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-25T00:07:40.609Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
-      "published": "2026-12-24T23:20:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T00:07:40.609Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "published": "2026-12-24T23:53:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T00:07:40.609Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
-      "url": "https://gigazine.net/news/20261225-svt-av2/",
-      "published": "2026-12-24T22:06:31.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T23:37:22.349Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト",
-      "url": "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/",
-      "published": "2026-12-24T04:38:27.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-24T23:37:22.349Z",
       "offered": true
     }
   ]
