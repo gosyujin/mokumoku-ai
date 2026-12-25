@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:37:19.300Z",
+  "updatedAt": "2026-12-25T06:07:21.683Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "老舗ISP「ベッコアメ」「3Web」が相次いでサービス終了を発表。32年の歴史に幕【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
+      "published": "2026-12-25T03:25:41.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-25T06:07:21.683Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ",
+      "url": "https://blog.hatenablog.com/entry/2026-ranking",
+      "published": "2026-12-25T03:51:33.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-25T06:07:21.683Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス：朝日新聞",
       "url": "https://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html",
       "published": "2026-12-25T05:06:32.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-25T05:37:19.300Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
       "published": "2026-12-22T11:22:04.000Z",
       "bookmarks": 23,
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-      "published": "2026-12-24T11:40:25.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "3Dモデリングの用語と手法",
-      "url": "https://kotokata.makery.co.jp/modeling",
-      "published": "2026-12-24T00:54:30.000Z",
-      "bookmarks": 17,
       "foundAt": "2026-12-24T22:07:20.231Z",
       "offered": true
     }
