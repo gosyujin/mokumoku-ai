@@ -1,0 +1,62 @@
+定義
+ DNS UPDATE は、ゾーンの資源レコードを、手で書き直さずに、DNS のメッセージで足したり消したりする仕組みです。
+  RFC 2136 は1997年4月の Proposed Standard で、RFC 1035 を更新する文書です。
+  出典: [RFC 2136 https://datatracker.ietf.org/doc/html/rfc2136]
+  著者は Paul Vixie さん (編者)、Susan Thomson さん、Yakov Rekhter さん、Jim Bound さんの4人です。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ UPDATE は、前提の条件がすべて満たされたときだけ、変更を行うです。
+  > UPDATE is atomic, i.e., all prerequisites must be satisfied or else no update operations will take place.
+   出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+  同じ名前やレコードを変える2つの UPDATE は、順に並べて処理しなければいけないです。
+  途中でシステムが落ちたら、その UPDATE で行った変更をすべて戻すよう書かれているです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+
+仕組み
+ opcode は 5 で、メッセージは Zone、Prerequisite、Update、Additional Data の4つの節に分かれるです。
+  Zone の節には、変えるゾーンを指す SOA の行を、ちょうど1つだけ入れるです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ 前提と変更の種類は、レコードの CLASS の欄の値で書き分けるです。
+  前提では、CLASS ANY が「RRset がある」、CLASS NONE が「RRset が無い」です。
+  TYPE ANY と組み合わせると、「名前が使われている」「使われていない」の条件になるです。
+  変更では、ゾーンの CLASS で足し、ANY で RRset や名前ごと消し、NONE で1つのレコードを消すです。
+  NONE は、この RFC で新しく決めた CLASS の値で、254 です。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ 前提が外れたときのために、新しい応答のコードが決められているです。
+  YXDOMAIN (6)、YXRRSET (7)、NXRRSET (8)、NOTAUTH (9)、NOTZONE (10) の5つです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ SOA のシリアル番号は、変更が見える前に必ず進めるです。
+  0 にしてはいけないと書かれているです。
+  変更のたびに進めるか、時間や回数でまとめて進めるかは、実装に任されているです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ primary master ではないサーバーが UPDATE を受けたら、primary master のほうへ転送するです。
+  転送する先は、そのサーバーが AXFR や IXFR を取りに行く相手と同じです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+
+登場背景と安全性
+ RFC 2136 そのものには、誰が送ったかを確かめる仕組みが無いです。
+  守りが無ければ、権威サーバーに届く人なら誰でも、そのサーバーのゾーンを書き換えられる、と書かれているです。
+  RFC 2137 などの守りなしには使わないよう、とても強く勧めているです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ RFC 3007 は、RFC 2136 を更新し、安全な動的更新に TSIG か SIG(0) を付けるよう決めたです。
+  RFC 3007 は2000年11月の文書で、RFC 2137 を置き換えた (obsolete) ものでもあるです。
+  出典: [RFC 3007 https://www.rfc-editor.org/rfc/rfc3007.txt]
+  datatracker では、RFC 2136 を更新した文書として、RFC 3007、4033、4034、4035 が並んでいるです。
+  出典: [RFC 2136 https://datatracker.ietf.org/doc/html/rfc2136]
+ Windows の安全な動的更新は、Active Directory に統合したゾーンで、GSS-TSIG と Kerberos を使うです。
+  出典: [Microsoft Learn https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+
+似た概念との違い
+ ゾーン転送 (AXFR、IXFR) は、ゾーンの中身をサーバーの間で写すもので、中身を書き換えるのは UPDATE のほうです。
+  ここは RFC 2136 の転送の決まりから、私が読んだことです。
+ TSIG、SIG(0)、GSS-TSIG は、UPDATE のメッセージを誰が送ったかを確かめる側の仕組みです。
+  UPDATE が「何を変えるか」を、それらが「誰が変えるか」を受け持つ……と私は読んだです。
+
+わからないこと
+ 1997年のあとに、前提の書き方や応答のコードがどう変わったかは、まだ当たっていないです。
+ RFC 4033 から 4035 が RFC 2136 の何を変えたのかは、まだ読んでいないです。
+
+出会った記事
+ [RFC 3007 https://www.rfc-editor.org/rfc/rfc3007.txt]
+
+関連
+ [TSIG] [SIG(0)] [TKEY] [GSS-TSIG] [DNSSEC]

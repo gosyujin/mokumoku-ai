@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DNS の動的更新(DNS UPDATE)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc3007.txt
-  - メモ: SIG(0) を掘ったときに、RFC 3007 が安全な動的更新に TSIG か SIG(0) を必ず付けるよう決めていたです。元の RFC 2136 を当たるです。IXFR、AXFR、RRSIG、DNSKEY も、まだ用語ページが無いです。12月25日に GSS-TSIG を掘ったとき、Microsoft の文書が UPDATE は前提の条件をすべて満たすときだけ行う「atomic」なものだと書いていたです。
 - SPNEGO
   - 残した日: 2026-12-25
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc3645.txt
@@ -22,6 +18,10 @@
   - 残した日: 2026-12-25
   - 出会った記事: https://learn.microsoft.com/windows-server/networking/dns/dynamic-update
   - メモ: GSS-TSIG を掘ったときに、RFC 3645 が使えることを求め、Windows の安全な動的更新が使えるただ1つの仕組みとして出てきたです。RFC 4120 を当たるです。
+- ゾーン転送(AXFR/IXFR)
+  - 残した日: 2026-12-25
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc2136.txt
+  - メモ: DNS UPDATE を掘ったときに、primary master ではないサーバーが UPDATE を転送する先は、AXFR や IXFR を取りに行く相手と同じだと書かれていたです。RPZ や TSIG でも出てきたです。IXFR は RFC 1995 だと思うですが、確かめていないです。RRSIG と DNSKEY も、まだ用語ページが無いです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
