@@ -2,6 +2,7 @@
 ACME
 Aeneas
 AGENTS.md
+AKS 素数判定法
 ALC_FLR
 ALC_TAT
 ALC_TDA

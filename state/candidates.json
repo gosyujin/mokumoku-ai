@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:07:18.991Z",
+  "updatedAt": "2026-12-25T12:37:21.903Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,26 @@
       "published": "2026-12-22T12:51:12.000Z",
       "foundAt": "2026-12-22T13:07:21.954Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
+      "published": "2026-12-25T07:14:12.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T12:37:21.903Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "仕事のないソフトウェアエンジニアの一年｜ayakix",
+      "url": "https://note.com/ayakix/n/n2343f3fd7959",
+      "published": "2026-12-25T06:22:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T12:37:21.903Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -568,26 +588,6 @@
       "published": "2026-12-25T01:45:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T03:07:18.778Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AIこんな感じで使ってます】 AIサブスクは月額6万超えのエンジョイ勢です",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html",
-      "published": "2026-12-24T22:26:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T03:07:18.778Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人は市場をつくる、AIは市場を最適化する - ブログ - 株式会社JADE",
-      "url": "https://blog.ja.dev/entry/blog/2026/12/25/humans-create-markets",
-      "published": "2026-12-25T01:33:55.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T02:37:42.726Z",
       "offered": true
     }
   ]
