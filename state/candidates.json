@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:07:21.683Z",
+  "updatedAt": "2026-12-25T06:37:22.508Z",
   "items": [
     {
       "feed": "publickey",
@@ -92,13 +92,14 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
-      "published": "2026-12-22T06:28:09.000Z",
-      "foundAt": "2026-12-22T06:37:19.201Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d08f8b216f1c53f2441b8d93b0a7fdb8da499cf7",
+      "published": "2026-12-25T05:18:27.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-25T06:37:22.508Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
