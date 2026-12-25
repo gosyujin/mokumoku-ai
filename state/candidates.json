@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:07:38.584Z",
+  "updatedAt": "2026-12-25T02:37:42.726Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,26 @@
       "published": "2026-12-22T06:28:09.000Z",
       "foundAt": "2026-12-22T06:37:19.201Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人は市場をつくる、AIは市場を最適化する - ブログ - 株式会社JADE",
+      "url": "https://blog.ja.dev/entry/blog/2026/12/25/humans-create-markets",
+      "published": "2026-12-25T01:33:55.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T02:37:42.726Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+      "published": "2026-12-25T00:16:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T02:37:42.726Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,26 +586,6 @@
       "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
       "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
       "published": "2026-12-24T09:44:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
-      "url": "https://gigazine.net/news/20261224-supergif/",
-      "published": "2026-12-24T08:06:02.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T12:07:20.471Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
-      "url": "https://gigazine.net/news/20261224-blood-language/",
-      "published": "2026-12-24T11:02:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-24T12:07:20.471Z",
       "offered": true
