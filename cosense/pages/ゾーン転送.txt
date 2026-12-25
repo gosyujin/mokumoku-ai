@@ -1,0 +1,72 @@
+定義
+ ゾーン転送は、DNS のゾーンの中身を、権威サーバーの間で写す仕組みです。
+  ゾーンを丸ごと写すのが AXFR で、変わった所だけを写すのが IXFR です。
+ AXFR の今の定義は、2010年6月の RFC 5936 で、Proposed Standard です。
+  RFC 5936 は RFC 1034 と RFC 1035 を更新する文書です。
+  出典: [RFC 5936 https://datatracker.ietf.org/doc/html/rfc5936]
+ AXFR の QTYPE は 252 で、IXFR の QTYPE は 251 です。
+  出典: [RFC 5936 https://www.rfc-editor.org/rfc/rfc5936.txt]
+  出典: [RFC 1995 https://www.rfc-editor.org/rfc/rfc1995.txt]
+
+登場背景
+ AXFR の元の決まりは、RFC 1034 と RFC 1035 のあちこちに散らばっていたです。
+  RFC 5936 は、細部が足りなかった AXFR を、いま通じている形で定義し直した文書です。
+  出典: [RFC 5936 https://www.rfc-editor.org/rfc/rfc5936.txt]
+ IXFR は、1996年8月の RFC 1995 で提案されたです。
+  著者は東京工業大学の Masataka Ohta さんです。
+  AXFR では、少し変わっただけでもゾーンを丸ごと送るので、差分だけを送る形が足されたです。
+  出典: [RFC 1995 https://datatracker.ietf.org/doc/html/rfc1995]
+
+仕組み (AXFR)
+ AXFR の答えは、ゾーンの SOA で始まり、同じ SOA で終わるです。
+  > the first message MUST begin with the SOA resource record of the zone
+   出典: [RFC 5936 https://datatracker.ietf.org/doc/html/rfc5936]
+  間のレコードの順番は決まっておらず、クライアントはどんな順でも受け入れるです。
+  答えは、1つのメッセージのことも、いくつものメッセージに分かれることもあるです。
+ AXFR は TCP だけで定義されていて、UDP での AXFR は定義されていないです。
+  > AXFR sessions over UDP transport are not defined.
+   出典: [RFC 5936 https://datatracker.ietf.org/doc/html/rfc5936]
+
+仕組み (IXFR)
+ IXFR の要求は、クライアントが持っている版の SOA を、authority の節に入れて送るです。
+  SOA の serial で、どの版から先の差分が要るかをサーバーに伝えるです。
+ IXFR の答えは、サーバーの今の SOA で挟んだ、差分の並びです。
+  1つの差分は、古い SOA と消すレコード、新しい SOA と足すレコードの順で書かれるです。
+  差分は、古い版から順に並ぶです。
+  クライアントは、すべての差分をうまく当てられたときだけ、ゾーンを入れ替えるです。
+ 差分を出せないサーバーは、AXFR と同じ形で、ゾーンを丸ごと返してよいです。
+  クライアントの版が最新なら、サーバーは SOA を1つだけ返すです。
+ IXFR は、まず UDP で聞くよう書かれているです。
+  > Thus, a client should first make an IXFR query using UDP.
+   出典: [RFC 1995 https://datatracker.ietf.org/doc/html/rfc1995]
+  答えが1つのパケットに入らないときは、サーバーが SOA を1つだけ返し、クライアントは TCP で聞き直すです。
+ サーバーは古い版をいつ捨ててもよく、IXFR の答えが AXFR より長くなるなら捨てるよう勧められているです。
+  そうすると、持つ量はゾーンのおよそ2倍で済む、と書かれているです。
+  出典: [RFC 1995 https://www.rfc-editor.org/rfc/rfc1995.txt]
+
+守り
+ RFC 5936 は、AXFR を許すクライアントを絞る手段を、実装が持つべきだと書いているです。
+  > A DNS implementation SHOULD provide means to restrict AXFR sessions to specific clients.
+   出典: [RFC 5936 https://datatracker.ietf.org/doc/html/rfc5936]
+  絞り方として TSIG や SIG(0) を勧め、誰にでも開く設定を既定にしないよう書いているです。
+  偽のゾーンを受け取らないように、中身を確かめる手段としても TSIG や SIG(0) が挙がっているです。
+  出典: [RFC 5936 https://www.rfc-editor.org/rfc/rfc5936.txt]
+ TSIG は、誰が送ったかと中身が変わっていないかは守るですが、暗号化はしないです。
+  ゾーン転送は平文で流れるので、通り道を見ている人はゾーンの中身を集められるです。
+  2021年8月の RFC 9103 は、ゾーン転送を TLS で運ぶ XoT を決めた Proposed Standard です。
+  RFC 9103 は RFC 1995、RFC 5936、RFC 7766 を更新し、TCP の 853 番と ALPN の dot を使うです。
+  AXFR と IXFR の両方を TLS で運べるです。
+  出典: [RFC 9103 https://datatracker.ietf.org/doc/html/rfc9103]
+ 守りが、確かめる (TSIG) から、隠す (TLS) へと、あとから足されていった……と私は読んだです。
+
+似た概念との違い
+ DNS UPDATE は、ゾーンを書き換える仕組みで、ゾーン転送は、書き換わったゾーンを写す仕組みです。
+  RFC 2136 は、UPDATE を転送する先を、AXFR や IXFR を取りに行く相手と同じにしているです。
+  出典: [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+ 変わったことをセカンダリに知らせる NOTIFY (RFC 1996) は、まだ読んでいないので、わからないです。
+
+出会った記事
+ [RFC 2136 https://www.rfc-editor.org/rfc/rfc2136.txt]
+
+関連
+ [DNS UPDATE] [TSIG] [SIG(0)] [RPZ] [DNSSEC]

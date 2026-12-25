@@ -10,10 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ゾーン転送(AXFR/IXFR)
+- NOTIFY(DNS の、RFC 1996)
   - 残した日: 2026-12-25
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc2136.txt
-  - メモ: DNS UPDATE を掘ったときに、primary master ではないサーバーが UPDATE を転送する先は、AXFR や IXFR を取りに行く相手と同じだと書かれていたです。RPZ や TSIG でも出てきたです。IXFR は RFC 1995 だと思うですが、確かめていないです。RRSIG と DNSKEY も、まだ用語ページが無いです。
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc1995.txt
+  - メモ: ゾーン転送を掘ったときに、変わったことをセカンダリに知らせる仕組みとして、読まずに残したです。RFC 1996 は「A Mechanism for Prompt Notification of Zone Changes (DNS NOTIFY)」で、1996年8月の Proposed Standard だと、datatracker の題だけ確かめたです(https://datatracker.ietf.org/doc/html/rfc1996)。XoT (RFC 9103) の細部も、一緒に見るとよいです。RRSIG と DNSKEY も、まだ用語ページが無いです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
