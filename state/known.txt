@@ -127,6 +127,7 @@ Godzilla
 Groq
 gRPC
 GSI
+GSS-TSIG
 HACL*
 HAFNIUM
 High Value Asset
