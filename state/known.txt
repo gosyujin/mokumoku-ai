@@ -189,6 +189,7 @@ NATO Integrated Cyber Defence Centre
 NCIA(NATO Communications and Information Agency)
 NIAP
 NIST IR 8547
+NOTIFY
 NRBG(Non-deterministic Random Bit Generator)
 NSPM-13
 NTLM
