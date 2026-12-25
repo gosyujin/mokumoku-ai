@@ -10,14 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Kerberos v5
-  - 残した日: 2026-12-25
-  - 出会った記事: https://learn.microsoft.com/windows-server/networking/dns/dynamic-update
-  - メモ: GSS-TSIG を掘ったときに、RFC 3645 が使えることを求め、Windows の安全な動的更新が使えるただ1つの仕組みとして出てきたです。RFC 4120 を当たるです。SPNEGO を掘ったとき、GSS-API での OID は 1.2.840.113554.1.2.2 で、古い Windows は 1.2.840.48018.1.2.2 を使うと RFC 4178 にあったです。
 - NTLM
   - 残した日: 2026-12-25
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc4559.txt
-  - メモ: SPNEGO を掘ったときに、HTTP の Negotiate 認証で Kerberos と並んで使われる仕組みとして出てきたです。Microsoft の仕様 (MS-NLMP) を当たるとよいと思うですが、確かめていないです。
+  - メモ: SPNEGO を掘ったときに、HTTP の Negotiate 認証で Kerberos と並んで使われる仕組みとして出てきたです。Microsoft の仕様 (MS-NLMP) を当たるとよいと思うですが、確かめていないです。Kerberos v5 を掘ったとき、RFC 8429 が、RC4 の Kerberos の鍵は NTLM と分け合っていると書いていたです。
 - ゾーン転送(AXFR/IXFR)
   - 残した日: 2026-12-25
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc2136.txt

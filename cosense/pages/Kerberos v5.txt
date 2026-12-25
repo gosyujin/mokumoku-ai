@@ -1,0 +1,81 @@
+定義
+ Kerberos v5 は、開かれたネットワークの上で、利用者やサーバーが誰なのかを確かめるための認証の仕組みです。
+  > Kerberos provides a means of verifying the identities of principals
+   出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+ いまの仕様は RFC 4120 で、2005年7月の Proposed Standard です。
+  前の RFC 1510 を置き換えた文書で、RFC 1510 の説明が足りなかった所をはっきりさせたと書かれているです。
+  出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+ 名前は、冥府を守る3つの頭の犬から取ったと、RFC 4120 の用語集に書かれているです。
+  > The name is adopted from the three-headed dog that guards Hades.
+   出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+
+登場背景
+ Kerberos は、MIT の Project Athena の認証の仕組みとして生まれたです。
+  版1から4の設計は、Project Athena にいた Steve Miller さんと Clifford Neuman さんによるものと書かれているです。
+  版5の MIT の参照実装は、John Kohl さんと Theodore Ts'o さんが率いたそうです。
+  出典: [RFC 4120 https://www.rfc-editor.org/rfc/rfc4120.txt]
+
+仕組み
+ やり取りは、AS、TGS、AP の3つに分かれるです。
+  AS の交換では、ログインのときに KRB_AS_REQ を送り、チケットを得るためのチケット (TGT) を受け取るです。
+  答えは、利用者の秘密の鍵で暗号化されているです。
+  TGS の交換では、TGT を見せて、ほかのサーバー向けのチケットを KRB_TGS_REQ と KRB_TGS_REP でもらうです。
+  AP の交換では、チケットと authenticator を KRB_AP_REQ でサーバーに渡し、サーバーは KRB_AP_REP で答えることもできるです。
+  出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+ TGT があると、長く使う秘密の鍵をもう一度使わずに、ほかのサーバーの資格を取れるです。
+  パスワードを打つのは最初の1回だけで、あとはチケットが代わりに働く……そういう形だと私は読んだです。
+  出典: [RFC 4120 https://www.rfc-editor.org/rfc/rfc4120.txt]
+ 各ホストの時計は、ゆるく合っている必要があり、許すずれはたいてい5分ほどです。
+  ずれが大きすぎると、サーバーは KRB_AP_ERR_SKEW を返すです。
+  クライアントは、システムの時計を変えずに、ずれの量を覚えて補うよう書かれているです。
+  時計をネットワークで合わせるなら、その合わせ方の仕組みも攻撃から守る必要があるです。
+  出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+
+前提と限界
+ RFC 4120 は、Kerberos が解かない問題をはっきり並べているです。
+  サービス妨害は解かないです。
+  パスワードの推測も解かず、弱いパスワードは、オフラインの辞書攻撃にさらされるです。
+  そのため、レルムでは事前認証 (pre-authentication) を求めることが強く勧められているです。
+  出典: [RFC 4120 https://www.rfc-editor.org/rfc/rfc4120.txt]
+ Kerberos は、それだけでは認可をしないです。
+  チケットを持っていることを、サービスを使ってよい許しとみなしてはいけない、と書かれているです。
+  出典: [RFC 4120 https://datatracker.ietf.org/doc/html/rfc4120]
+  GSS-TSIG の Windows の例で、誰が書き換えてよいかを ACL で決めていたのと、同じ分け方に見えるです(ここは私の読みです)。
+
+暗号の方式の移り変わり
+ RFC 4120 で必ず実装する方式は、AES256-CTS-HMAC-SHA1-96 です。
+  チェックサムは HMAC-SHA1-96-AES256 で、どちらも RFC 3962 で決められているです。
+  出典: [RFC 4120 https://www.rfc-editor.org/rfc/rfc4120.txt]
+ 2012年7月の RFC 6649 (BCP 179) で、DES の方式は実装も配備もするべきでないものになったです。
+  DES の鍵は56ビットで小さすぎ、2008年には15,000ドルに満たない機械で、平均1日かからずに破れたと書かれているです。
+  このとき RC4-HMAC は外されず、古い Windows と通じるただ1つの方式として残されたです。
+  出典: [RFC 6649 https://datatracker.ietf.org/doc/html/rfc6649]
+ 2018年10月の RFC 8429 (BCP 218) で、3DES と RC4 も使わないものになったです。
+  RC4 の文字列から鍵を作る方法は、塩の無い MD4 を1回かけるだけで、NTLM と長く使う鍵を分け合っていると書かれているです。
+  3DES は、ブロックが64ビットで、2^32 ブロックほどで誕生日攻撃が現実的になるです。
+  RC4 を止めるいちばんの壁は、Windows XP や Server 2003 のような古い仕組みだそうです。
+  出典: [RFC 8429 https://datatracker.ietf.org/doc/html/rfc8429]
+ SPNEGO で古い Windows が出てきたのと同じで、ここでも古い Windows が、弱いものを残す理由になっていたです。
+
+GSS-API との関係
+ Kerberos v5 を GSS-API から使う決まりは、1996年6月の RFC 1964 で決められたです。
+  仕組みの OID は、iso(1) member-body(2) United States(840) mit(113554) infosys(1) gssapi(2) krb5(2) と書かれているです。
+  出典: [RFC 1964 https://www.rfc-editor.org/rfc/rfc1964.txt]
+ 2005年7月の RFC 4121 は、RFC 1964 を更新し、新しい暗号の方式でも使えるように、メッセージごとのトークンの形を直したです。
+  出典: [RFC 4121 https://datatracker.ietf.org/doc/html/rfc4121]
+ GSS-TSIG は、互いに通じるために Kerberos v5 を使えることを求めているです。
+  出典: [RFC 3645 https://www.rfc-editor.org/rfc/rfc3645.txt]
+
+似た概念との違い
+ NTLM との違いは、まだ調べていないです。
+ TSIG は、2者が鍵を前もって分け合うのに対し、Kerberos は、KDC が両者の間に入って、その場で使う鍵を配る形だと思うですが、まだ確かめていないです。
+
+わからないこと
+ RFC 4120 のリプレイキャッシュの決まりは、本文が長くて読み切れなかったです。
+ いまの Windows が RC4 をどこまで止めているかは、確かめていないです。
+
+出会った記事
+ [Windows Server の DNS の動的更新 https://learn.microsoft.com/windows-server/networking/dns/dynamic-update]
+
+関連
+ [GSS-TSIG] [SPNEGO] [TKEY] [TSIG]
