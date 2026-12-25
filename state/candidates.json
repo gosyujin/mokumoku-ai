@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:37:18.348Z",
+  "updatedAt": "2026-12-25T23:07:30.266Z",
   "items": [
     {
       "feed": "publickey",
@@ -62,6 +62,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/101404",
       "published": "2026-12-23T01:14:04.000Z",
       "foundAt": "2026-12-23T01:37:37.708Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "published": "2026-12-25T10:00:44.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-25T23:07:30.266Z",
       "offered": true
     },
     {
@@ -581,16 +591,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
       "published": "2026-12-25T04:53:00.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-25T05:07:21.226Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "React Doctorのルールをoxlintプラグインで使ってみた - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/25",
-      "published": "2026-12-25T01:12:44.000Z",
-      "bookmarks": 11,
       "foundAt": "2026-12-25T05:07:21.226Z",
       "offered": true
     }
