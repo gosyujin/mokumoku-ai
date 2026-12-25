@@ -22,10 +22,26 @@
   - 残した日: 2026-12-25
   - 出会った記事: https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized
   - メモ: ディリクレの L 関数に、0 から 1 の間の実の零点があるかは、まだ分かっていないと書かれていたです。二次体の類数とつながるそうです。
-- Gateway Load Balancer(GENEVE)
-  - 残した日: 2026-12-24
-  - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
-  - メモ: Traffic Mirroring の送り先の1つとして出てきたです。外側を GENEVE、内側を VXLAN で二重に包むそうです。MTU の上限は 8500 です。GENEVE は RFC 8926(2020年11月、UDP 6081)で、VXLAN を掘った回に概要だけ読んだです。
+- round-to-odd(奇数への丸め)
+  - 残した日: 2026-12-26
+  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
+  - メモ: Go 1.28 の math.FMA32 のソフトウェア実装で、二重丸めを防ぐ方法として出てきたです。Boldo さんと Melquiond さんの論文は IEEE TC 57(4) 2008、DOI 10.1109/TC.2007.70819 です。HAL(inria-00080427)はボット対策の画面で読めなかったです。Coq で証明したと検索の要約にあったです。FMA と一緒に掘るとよいです。
+- FMA(融合積和演算)
+  - 残した日: 2026-12-26
+  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
+  - メモ: x*y + z を丸め1回で計算する演算です。IEEE 754 の fusedMultiplyAdd と、GOAMD64=v3 で勝手に融合される話、Go の仕様の「明示的な型変換で融合を防げる」を見るです。
+- HTTP QUERY メソッド
+  - 残した日: 2026-12-26
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc10008.html
+  - メモ: RFC 10008(2026年6月、Reschke さん、Snell さん、Bishop さん)です。安全で冪等な、本文つきの問い合わせです。キャッシュのキーの作り方と、Location で GET できる URI を返す話を読むです。
+- GODEBUG
+  - 残した日: 2026-12-26
+  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
+  - メモ: go.mod の go の行で、振る舞いの新旧を切り替える仕組みです。internal/godebugs/table.go に Changed: 28 の形で載るそうです。go.dev の公式の文書を当たるです。
+- GOAMD64(マイクロアーキテクチャレベル)
+  - 残した日: 2026-12-26
+  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
+  - メモ: v1〜v4 と、1.28 で入る local の値です。x86-64 psABI のマイクロアーキテクチャレベルが元だと思うですが、確かめていないです。
 - GoFetch
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
@@ -66,14 +82,6 @@
   - 残した日: 2026-12-22
   - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
   - メモ: KyberSlash の論文が、秘密の値に時間の変わる命令を使っていないかを見つけるよう直した道具として出てきたです。pq-crystals の runtests.sh でも valgrind を走らせていたです。
-- hax
-  - 残した日: 2026-12-22
-  - 出会った記事: https://arxiv.org/html/2410.18042
-  - メモ: Charon の論文で、トレイトの解決と定数の簡約の部品を Charon と分け合っている道具として出てきたです。何をする道具かは、まだ見ていないです。
-- Kani
-  - 残した日: 2026-12-22
-  - 出会った記事: https://arxiv.org/html/2410.18042
-  - メモ: Charon の論文で、制御フローの組み直しを使うために ULLBC を出す口を足した、と書かれていた Rust の検証の道具です。
 - s2n-bignum
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/awslabs/s2n-bignum
