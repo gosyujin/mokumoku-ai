@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:37:35.813Z",
+  "updatedAt": "2026-12-25T08:07:21.080Z",
   "items": [
     {
       "feed": "publickey",
@@ -98,6 +98,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
       "published": "2026-12-22T09:23:40.000Z",
       "foundAt": "2026-12-22T09:37:19.536Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
+      "url": "https://note.com/mul73/n/n08ef10fec121",
+      "published": "2026-12-25T03:41:10.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-25T08:07:21.080Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "published": "2026-12-25T05:06:11.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-25T08:07:21.080Z",
       "offered": true
     },
     {
@@ -568,26 +588,6 @@
       "published": "2026-12-24T20:46:07.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-24T22:37:24.606Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ",
-      "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
-      "published": "2026-12-24T10:17:12.000Z",
-      "bookmarks": 75,
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年末、AI コーディング環境の現在地",
-      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "published": "2026-12-24T10:07:04.000Z",
-      "bookmarks": 33,
-      "foundAt": "2026-12-24T22:07:20.231Z",
       "offered": true
     }
   ]
