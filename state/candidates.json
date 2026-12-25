@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:07:20.580Z",
+  "updatedAt": "2026-12-25T09:33:31.263Z",
   "items": [
     {
       "feed": "publickey",
@@ -108,6 +108,26 @@
       "published": "2026-12-22T09:23:40.000Z",
       "foundAt": "2026-12-22T09:37:19.536Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
+      "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
+      "published": "2026-12-25T08:58:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-25T09:33:31.263Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "published": "2026-12-25T03:53:08.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T09:33:31.263Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -567,26 +587,6 @@
       "published": "2026-12-24T22:53:25.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T00:37:21.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜 - エムスリーテックブログ",
-      "url": "https://www.m3tech.blog/entry/2026/12/24/183921",
-      "published": "2026-12-24T11:32:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-25T00:37:21.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers",
-      "url": "https://developers.gmo.jp/technology/89555/",
-      "published": "2026-12-23T22:11:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T00:07:40.609Z",
       "offered": true
     }
   ]
