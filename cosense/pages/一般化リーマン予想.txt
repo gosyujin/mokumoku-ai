@@ -1,0 +1,49 @@
+定義
+ リーマン予想を、リーマンのゼータ関数から、ディリクレの L 関数やデデキントのゼータ関数などに広げた予想です。
+  どれも、自明でない零点についての主張です。
+  出典: [Encyclopedia of Mathematics: Riemann hypothesis, generalized https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized]
+ ディリクレの L 関数では、実部が 1/2 より大きいところで L(s,χ) が0にならない、という形で書かれていたです。
+  出典: [Encyclopedia of Mathematics: Riemann hypothesis, generalized https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized]
+ 元のリーマン予想は、ζ(s) の「面白い」零点が、すべて実部 1/2 の縦の線の上にある、という予想です。
+  Clay 数学研究所は、ミレニアム懸賞問題の1つとして、いまも「Active」と載せているです。
+  出典: [Clay Mathematics Institute: Riemann Hypothesis https://www.claymath.org/millennium/riemann-hypothesis/]
+
+呼び名
+ ディリクレの場合の一般化リーマン予想は、拡張リーマン予想 (extended Riemann hypothesis) と呼ばれるそうです。
+  > In the case of Dirichlet zeta-functions the generalized Riemann hypothesis is called the extended Riemann hypothesis.
+   出典: https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized
+ 略すと GRH と ERH ですが、どこまでを GRH と呼ぶかは、文献ごとに揺れているように見えるです……ここは私の推測です。
+ ディリクレの L 関数について、実の零点が 0 から 1 の間にあるか (ジーゲル零点) も、まだ分かっていないそうです。
+  出典: [Encyclopedia of Mathematics: Riemann hypothesis, generalized https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized]
+
+素数判定とのつながり
+ Bach さんの1990年の論文は、ERH を仮定して、合成数 m には 2 log² m 以下の「証人」があると示したです。
+  証人は、Miller の検査か Solovay-Strassen の検査で、合成数だと分かる底のことです。
+  元は、Ankeny さんの O(log² m) の結果で、Bach さんは定数をはっきり出したです。
+  論文は Mathematics of Computation の55巻191号、355から380ページです。
+  出典: [Crossref 10.1090/s0025-5718-1990-1023756-8 https://api.crossref.org/works/10.1090/s0025-5718-1990-1023756-8]
+ つまり、ERH が正しければ、小さい底をすべて試すだけで、確率ではない判定になるです。
+  m3tech の記事は、これを使って 3072bit の RSA の p と q を検査していたです。
+  出典: [m3tech の記事 https://www.m3tech.blog/entry/2026/12/24/183921]
+
+2026年12月の発表
+ arXiv 2612.09198 は、Banks さんが2026年12月5日に出した解説の論文です。
+  題は「The Alpöge-Claude proof of the Riemann hypothesis」です。
+  要旨は、Lean で形式化された、ディリクレの L 関数のリーマン予想の証明の解説だと書いているです。
+  出典: [arXiv 2612.09198 https://arxiv.org/abs/2612.09198]
+ 呼び名で言えば、これは ERH にあたる範囲の証明だと読めるです。
+  そうなら、Bach さんの上限は仮定なしで使えるはずですが……ここは私の推測です。
+ ほかの数学者が検証したか、査読を通ったかは、わからないです。
+  arXiv のページには、検証についての記載は無かったです。
+  Clay 数学研究所のページにも、証明の話は載っていなかったです。
+
+似た概念との違い
+ Miller–Rabin 素数判定法は、でたらめな底で確率的に調べるもので、予想を仮定しないです。
+  予想を仮定すると、調べる底の範囲が決まり、確かな判定になるです。
+ AKS や ECPP との違いは、まだ掘っていないのでわからないです。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+
+関連
+ [Miller–Rabin 素数判定法]

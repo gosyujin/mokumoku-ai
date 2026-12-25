@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 一般化リーマン予想(GRH/ERH)
-  - 残した日: 2026-12-25
-  - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
-  - メモ: 正しければ、合成数 n に 2(ln n)² 以下の「騙されない底」がある、という Bach さんの1990年の上限の前提です(Crossref の要旨では ERH)。arXiv 2612.09198 は「Riemann hypothesis for Dirichlet L-functions」の証明の解説で、呼び分けの対応を確かめるです。証明の検証の状況も、わからないです。
 - AKS 素数判定法
   - 残した日: 2026-12-25
   - 出会った記事: https://www.m3tech.blog/entry/2026/12/24/183921
@@ -26,6 +22,14 @@
   - 残した日: 2026-12-25
   - 出会った記事: https://pkg.go.dev/math/big#Int.ProbablyPrime
   - メモ: Go の ProbablyPrime が、Miller-Rabin に重ねている検査として出てきたです。prime.go には、Lucas の検査と底2の Miller-Rabin を合わせたものと書かれていたです。2^64 より小さい数で 100% 正しい、の理由も見るです。
+- Solovay-Strassen 素数判定法
+  - 残した日: 2026-12-25
+  - 出会った記事: https://api.crossref.org/works/10.1090/s0025-5718-1990-1023756-8
+  - メモ: Bach 1990 の要旨で、Miller の検査と並んで、2 log² m 以下に証人がある検査として出てきたです。Miller-Rabin との違いを見るです。
+- ジーゲル零点
+  - 残した日: 2026-12-25
+  - 出会った記事: https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized
+  - メモ: ディリクレの L 関数に、0 から 1 の間の実の零点があるかは、まだ分かっていないと書かれていたです。二次体の類数とつながるそうです。
 - Gateway Load Balancer(GENEVE)
   - 残した日: 2026-12-24
   - 出会った記事: https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-packet-formats.html
