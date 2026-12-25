@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:37:42.726Z",
+  "updatedAt": "2026-12-25T03:07:18.778Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
+      "published": "2026-12-25T02:34:27.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-25T03:07:18.778Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "うっかり消してしまった過去の通知も検索して見つけられる「Saksi」 [てっぱんアプリ！]",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html",
+      "published": "2026-12-24T15:06:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T03:07:18.778Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "published": "2026-12-25T01:45:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T03:07:18.778Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AIこんな感じで使ってます】 AIサブスクは月額6万超えのエンジョイ勢です",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html",
+      "published": "2026-12-24T22:26:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T03:07:18.778Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "人は市場をつくる、AIは市場を最適化する - ブログ - 株式会社JADE",
       "url": "https://blog.ja.dev/entry/blog/2026/12/25/humans-create-markets",
       "published": "2026-12-25T01:33:55.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T02:37:42.726Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +158,7 @@
       "published": "2026-12-25T00:16:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T02:37:42.726Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -548,46 +588,6 @@
       "published": "2026-12-24T10:34:27.000Z",
       "bookmarks": 13,
       "foundAt": "2026-12-24T12:37:20.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-      "published": "2026-12-24T10:01:21.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T12:37:20.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
-      "url": "https://www.onamae.com/news/article/11744/",
-      "published": "2026-12-24T10:53:59.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-24T12:37:20.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog",
-      "url": "https://tech.every.tv/entry/2026/12/22/201913",
-      "published": "2026-12-24T01:00:08.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-24T12:37:20.537Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
-      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-      "published": "2026-12-24T09:44:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-24T12:07:20.471Z",
       "offered": true
     }
   ]
