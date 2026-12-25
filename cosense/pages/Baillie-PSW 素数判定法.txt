@@ -1,0 +1,85 @@
+定義
+ 底2の強い確率的素数の検査と、Lucas 数列を使う確率的素数の検査を、組み合わせた素数判定法です。
+  BPSW とも書かれるです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ 通ったときは「たぶん素数」で、Miller-Rabin と同じく、素数の証明ではないです。
+  それでも、通ってしまう奇数の合成数は、まだ1つも報告されていない、と2020年の論文の要旨は書いているです。
+  出典: [arXiv 2006.14425 https://arxiv.org/abs/2006.14425]
+
+名前の由来
+ 名前は、Baillie さん、Pomerance さん、Selfridge さん、Wagstaff さんの頭文字から来ていると読めるです。
+  ここは、2本の1980年の論文の著者の並びからの、私の推測です。
+ Pomerance さん、Selfridge さん、Wagstaff さんの論文は「The pseudoprimes to 25 * 10^9」です (題の中の掛け算の記号は、ここでは * にしたです)。
+  Mathematics of Computation の35巻151号、1003から1026ページ (1980年) です。
+  要旨は、擬素数と Lucas 数列を組み合わせた、速い素数判定をいくつか提案すると書いているです。
+  出典: [Pomerance, Selfridge, Wagstaff の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1090/s0025-5718-1980-0572872-7]
+ Baillie さんと Wagstaff さんの論文は「Lucas pseudoprimes」です。
+  同じ雑誌の35巻152号、1391から1417ページ (1980年) です。
+  要旨は、Lucas 擬素数はまれだと示し、Lucas と普通の擬素数を組み合わせた判定を提案すると書いているです。
+  出典: [Baillie と Wagstaff の論文の書誌と要旨 (Crossref) https://api.crossref.org/works/10.1090/s0025-5718-1980-0583518-6]
+
+仕組み
+ 2020年の論文は、元の検査を3つの手順で説明しているです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ 1つ目は、底2の強い確率的素数の検査で、通らなければ合成数と決まるです。
+  これは、底を2に決めた Miller-Rabin の1回分です。
+ 2つ目は、Lucas 数列の引数を、Selfridge さんの Method A で選ぶことです。
+  D を 5, -7, 9, -11, ... の順に試し、ヤコビ記号 (D/n) が -1 になる最初の D を使うです。
+  P = 1、Q = (1-D)/4 とし、Q が -1 のときは P と Q を 5 に変える版を Method A* と呼んでいるです。
+ 3つ目は、その引数での、強い Lucas 確率的素数の検査です。
+ 小さな素数での割り算は、番号の付いた手順ではなく、実用のための前置きとして書かれていたです。
+  n が平方数だと (D/n) が -1 にならないので、D を何十個か試したら平方数かを確かめる、という工夫も書かれていたです。
+
+なぜ組み合わせるとよいのか
+ 2020年の論文は、底2の擬素数と Lucas 擬素数が、ある意味で違う種類の数になりやすいからだと説明しているです。
+  小さな法で見ると、2つは +1 と -1 の、違う剰余類に入りやすいそうです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ なぜ違う種類になるのかの理屈は、まだ読み込めていないです。
+
+どこまで確かめられているか
+ 2020年の論文は、この検査が少なくとも 2^64 までは素数と合成数を正しく分ける、と書いているです。
+  根拠は、Feitsma さんの、底2の擬素数のデータだそうです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ Go の文書も、ProbablyPrime は 2^64 より小さい入力では 100% 正しい、と書いているです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+ 元の検査で素数と判定される合成数には、620ドルの賞金がかかっていて、40年ほど払われていないそうです。
+  2020年の論文の強めた版には、Baillie さんと Wagstaff さんが、それぞれ1000ドルを出すと書いているです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ 一方で、Pomerance さんの議論は、反例が無限にあることを示唆している、とも書かれていたです。
+  その議論は、多くの仮定を置いた発見的なものだそうです。
+ 反例が見つかっていないことと、反例が無いことは、別のことです……ここは、はっきり分けておきたいです。
+
+使われ方
+ 2020年の論文は、FLINT、Maple、Mathematica、Pari/GP、SageMath が、この検査の版を使っていると書いているです。
+  出典: [Strengthening the Baillie-PSW primality test (ar5iv) https://ar5iv.labs.arxiv.org/html/2006.14425]
+ Go の math/big の ProbablyPrime は、Miller-Rabin に Baillie-PSW を重ねているです。
+  Go 1.8 からは、ProbablyPrime(0) で Baillie-PSW だけを行えるです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+ Go の実装の Lucas の部分は、Selfridge の Method A ではないです。
+  P を3から1つずつ増やし、D = P^2 - 4 (Q = 1) が (D/n) = -1 になるまで試す、Baillie-OEIS の method C です。
+  検査は「almost extra strong」な Lucas の検査で、U の値を計算せずに済む形だそうです。
+  出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+ Go のコメントは、どの Lucas の検査を使っても、経験的には同じくらいよく働く、と書いているです。
+  だから文書では、ただ1つの「the」Baillie-PSW と書くのを避けた、とも書かれていたです。
+  出典: [Go math/big prime.go https://go.dev/src/math/big/prime.go]
+
+似た概念との違い
+ Miller-Rabin は、底を変えて何回も繰り返し、誤りの確率を下げる検査です。
+  Baillie-PSW は、底2の1回と Lucas の1回を組み合わせて、違う種類の弱さを打ち消し合う形だと読んだです。
+ AKS や ECPP は、素数であることを証明する方法です。
+  Baillie-PSW は証明を出さないので、その点が違うです。
+ Go の文書は、相手が騙すために作った数の判定には、ProbablyPrime は向かないと書いているです。
+  Baillie-PSW を重ねても、その但し書きは消えていないです。
+  出典: [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+
+わからないこと
+ Feitsma さんのデータがいつ、誰によって 2^64 まで広げられたかは、一次の出典で確かめていないです。
+  Nicely さんの解説のページは、取得すると 404 だったです。
+ OEIS の A217719 は、取得すると 403 で、読めなかったです。
+ 620ドルの賞金を、誰が出しているのかは、論文には書かれていなかったです。
+
+出会った記事
+ [math/big ProbablyPrime https://pkg.go.dev/math/big#Int.ProbablyPrime]
+
+関連
+ [Miller–Rabin 素数判定法] [AKS 素数判定法] [ECPP] [一般化リーマン予想]

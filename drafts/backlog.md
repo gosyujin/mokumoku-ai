@@ -10,10 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Baillie-PSW 素数判定法
+- Lucas 擬素数
   - 残した日: 2026-12-25
-  - 出会った記事: https://pkg.go.dev/math/big#Int.ProbablyPrime
-  - メモ: Go の ProbablyPrime が、Miller-Rabin に重ねている検査として出てきたです。prime.go には、Lucas の検査と底2の Miller-Rabin を合わせたものと書かれていたです。2^64 より小さい数で 100% 正しい、の理由も見るです。
+  - 出会った記事: https://api.crossref.org/works/10.1090/s0025-5718-1980-0583518-6
+  - メモ: Baillie-PSW を掘ったときに、Lucas 数列で定める擬素数として出てきたです。strong と extra strong と「almost extra strong」の違い(Go の prime.go に Grantham さんの定義が書かれていたです)と、U と V の数列を見るです。
 - Solovay-Strassen 素数判定法
   - 残した日: 2026-12-25
   - 出会った記事: https://api.crossref.org/works/10.1090/s0025-5718-1990-1023756-8
