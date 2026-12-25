@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:37:14.436Z",
+  "updatedAt": "2026-12-25T14:07:17.915Z",
   "items": [
     {
       "feed": "publickey",
@@ -85,12 +85,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/25/6165.html",
+      "published": "2026-12-25T06:01:56.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-25T14:07:17.915Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々",
+      "url": "https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html",
+      "published": "2026-12-24T16:31:40.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T14:07:17.915Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+      "url": "https://gigazine.net/news/20261225-ai-credit-citations/",
+      "published": "2026-12-25T09:53:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T14:07:17.915Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか",
       "url": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
       "published": "2026-12-25T12:05:31.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-25T13:37:14.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -100,7 +130,7 @@
       "published": "2026-12-25T08:26:12.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T13:37:14.436Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -559,36 +589,6 @@
       "url": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
       "published": "2026-12-24T23:06:52.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
-      "url": "https://gigazine.net/news/20261225-most-condescending-model/",
-      "published": "2026-12-25T01:31:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "業務が固まる前から、エージェントを育てる - Nealle Developer's Blog",
-      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/25/121011",
-      "published": "2026-12-25T03:13:29.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
-      "published": "2026-12-25T02:16:55.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-25T03:37:19.322Z",
       "offered": true
     }
