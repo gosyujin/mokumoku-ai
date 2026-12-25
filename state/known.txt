@@ -173,6 +173,7 @@ Mark-of-the-Web
 Merkle Tree Certificates
 metamorphic testing
 microVM
+Miller–Rabin 素数判定法
 Mimikatz
 MITRE ATT&CK
 ML-DSA
