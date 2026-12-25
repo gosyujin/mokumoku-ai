@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:37:21.903Z",
+  "updatedAt": "2026-12-25T13:07:23.865Z",
   "items": [
     {
       "feed": "publickey",
@@ -83,21 +83,53 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
-      "published": "2026-12-22T12:55:54.000Z",
-      "foundAt": "2026-12-22T13:07:21.954Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "published": "2026-12-25T06:30:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112",
-      "published": "2026-12-22T12:51:12.000Z",
-      "foundAt": "2026-12-22T13:07:21.954Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ニューヨーク州、データセンター規制強化へ 全米で最も厳しく 知事が法案署名",
+      "url": "https://japan.cnet.com/article/35256997/",
+      "published": "2026-12-25T02:49:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T13:07:23.865Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マイナポータルに不正アクセス、約30万人の個人情報流出か マイナンバーや口座番号も",
+      "url": "https://japan.cnet.com/article/35257014/",
+      "published": "2026-12-25T05:20:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T13:07:23.865Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+      "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+      "published": "2026-12-25T04:27:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T13:07:23.865Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
+      "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
+      "published": "2026-12-25T06:03:00.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
     },
     {
@@ -108,7 +140,7 @@
       "published": "2026-12-25T07:14:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T12:37:21.903Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +150,7 @@
       "published": "2026-12-25T06:22:27.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T12:37:21.903Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,36 +590,6 @@
       "published": "2026-12-24T15:42:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T03:37:19.322Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
-      "published": "2026-12-25T02:34:27.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-25T03:07:18.778Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "うっかり消してしまった過去の通知も検索して見つけられる「Saksi」 [てっぱんアプリ！]",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html",
-      "published": "2026-12-24T15:06:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T03:07:18.778Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "published": "2026-12-25T01:45:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T03:07:18.778Z",
       "offered": true
     }
   ]
