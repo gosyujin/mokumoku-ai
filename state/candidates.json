@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:07:30.266Z",
+  "updatedAt": "2026-12-25T23:37:32.132Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-23T01:14:04.000Z",
       "foundAt": "2026-12-23T01:37:37.708Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
+      "url": "https://note.com/universax/n/n24a54bb0d268",
+      "published": "2026-12-25T12:08:04.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T23:37:32.132Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+      "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+      "published": "2026-12-25T09:16:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T23:37:32.132Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -571,26 +591,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
       "published": "2026-12-25T04:41:36.000Z",
       "bookmarks": 46,
-      "foundAt": "2026-12-25T05:07:21.226Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セカンドストリートで5万4059件の情報漏えい カード番号全桁やセキュリティコードがログに残存",
-      "url": "https://ascii.jp/elem/000/004/464/4464342/",
-      "published": "2026-12-25T03:54:38.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-25T05:07:21.226Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
-      "published": "2026-12-25T04:53:00.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-12-25T05:07:21.226Z",
       "offered": true
     }

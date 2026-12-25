@@ -169,6 +169,7 @@ localhost.run
 Loom
 low assurance PP
 Low*
+Lucas 擬素数
 machine user
 machineKey
 Mallox
