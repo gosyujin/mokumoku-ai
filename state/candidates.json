@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:37:18.222Z",
+  "updatedAt": "2026-12-25T11:07:43.183Z",
   "items": [
     {
       "feed": "publickey",
@@ -103,12 +103,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "BFFに頼らずセキュアにAccess Tokenを管理したい - クロスマート Tech Blog",
+      "url": "https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
+      "published": "2026-12-25T06:03:09.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-25T11:07:43.183Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+      "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+      "published": "2026-12-25T06:49:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-25T11:07:43.183Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "最も活用している共通ポイントは「楽天ポイント」～MMD研究所がポイント経済圏に関する調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167840.html",
+      "published": "2026-12-25T00:15:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-25T11:07:43.183Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社",
       "url": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
       "published": "2026-12-25T08:53:42.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -118,7 +148,7 @@
       "published": "2026-12-25T06:28:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -128,7 +158,7 @@
       "published": "2026-12-25T05:06:12.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -138,7 +168,7 @@
       "published": "2026-12-25T02:55:45.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,36 +588,6 @@
       "published": "2026-12-25T00:46:32.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T02:07:38.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "“ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
-      "published": "2026-12-25T00:06:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T02:07:38.584Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Leanで「自分がQuineであること」を証明するQuineを書く - エムスリーテックブログ",
-      "url": "https://www.m3tech.blog/entry/lean-quine",
-      "published": "2026-12-24T23:21:47.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-25T01:07:23.214Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「日本は死につつある」イーロン・マスク氏、出生数の減少に再び警鐘--「他の多くの国も同じ」とも",
-      "url": "https://japan.cnet.com/article/35256972/",
-      "published": "2026-12-24T22:53:07.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T01:07:23.214Z",
       "offered": true
     }
   ]
