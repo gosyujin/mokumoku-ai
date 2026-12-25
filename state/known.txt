@@ -83,6 +83,7 @@ DISM
 DNS Cookie
 DNS over HTTPS
 DNS rebinding
+DNS UPDATE
 DNS シンクホール
 DNS トンネリング
 dnscat2
