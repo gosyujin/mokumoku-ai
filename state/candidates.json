@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:07:21.226Z",
+  "updatedAt": "2026-12-25T05:37:19.300Z",
   "items": [
     {
       "feed": "publickey",
@@ -99,6 +99,16 @@
       "published": "2026-12-22T06:28:09.000Z",
       "foundAt": "2026-12-22T06:37:19.201Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html",
+      "published": "2026-12-25T05:06:32.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-25T05:37:19.300Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,16 +587,6 @@
       "url": "https://kotokata.makery.co.jp/modeling",
       "published": "2026-12-24T00:54:30.000Z",
       "bookmarks": 17,
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
-      "url": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
-      "published": "2026-12-24T06:19:32.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-24T22:07:20.231Z",
       "offered": true
     }
