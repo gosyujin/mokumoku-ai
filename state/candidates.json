@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:07:23.223Z",
+  "updatedAt": "2026-12-26T02:37:27.857Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "published": "2026-12-25T08:35:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T02:37:27.857Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
