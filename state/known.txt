@@ -254,6 +254,7 @@ SNOWLIGHT
 sntrup761
 Software Bill of Materials
 Software Identification Tag
+Solovay-Strassen 素数判定法
 SPDX
 SPNEGO
 Spotless

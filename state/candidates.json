@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:07:19.469Z",
+  "updatedAt": "2026-12-26T01:37:18.599Z",
   "items": [
     {
       "feed": "publickey",
@@ -63,6 +63,26 @@
       "published": "2026-12-23T01:14:04.000Z",
       "foundAt": "2026-12-23T01:37:37.708Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "神はChatGPT Plusユーザーだった",
+      "url": "https://anond.hatelabo.jp/20261225184750",
+      "published": "2026-12-25T10:04:40.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-26T01:37:18.599Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Exner 日本語入力",
+      "url": "https://exner.jp/",
+      "published": "2026-12-25T02:43:37.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T01:37:18.599Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "published": "2026-12-25T05:18:27.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-25T06:37:22.508Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "老舗ISP「ベッコアメ」「3Web」が相次いでサービス終了を発表。32年の歴史に幕【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
-      "published": "2026-12-25T03:25:41.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-25T06:07:21.683Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ",
-      "url": "https://blog.hatenablog.com/entry/2026-ranking",
-      "published": "2026-12-25T03:51:33.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-25T06:07:21.683Z",
       "offered": true
     }
   ]
