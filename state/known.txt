@@ -82,6 +82,7 @@ DGA
 Digital Policy Committee(NATO)
 direct rationale
 DISM
+DIT
 DNS Cookie
 DNS over HTTPS
 DNS rebinding

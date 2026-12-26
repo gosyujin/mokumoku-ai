@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:07:18.793Z",
+  "updatedAt": "2026-12-26T10:37:22.336Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Google Search Console」向けのMCPサーバー停止へ Google担当者が明言",
+      "url": "https://japan.cnet.com/article/35257022/",
+      "published": "2026-12-25T08:47:42.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-26T10:37:22.336Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://japan.cnet.com/article/35257016/",
       "published": "2026-12-25T07:02:05.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-25T12:07:18.991Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最近流行ってるランダムチャットって電気通信事業の届出は必要なの？総務省に聞いてみた",
-      "url": "https://zenn.dev/segfault/articles/1b2a7b938b59f1",
-      "published": "2026-12-25T09:45:25.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-25T12:07:18.991Z",
       "offered": true
     }
