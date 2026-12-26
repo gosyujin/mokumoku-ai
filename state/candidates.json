@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:07:37.196Z",
+  "updatedAt": "2026-12-26T11:37:19.605Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い",
+      "url": "https://togetter.com/li/2789920",
+      "published": "2026-12-26T07:19:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T11:37:19.605Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
       "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
       "published": "2026-12-25T04:27:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T13:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
-      "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-      "published": "2026-12-25T06:03:00.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
