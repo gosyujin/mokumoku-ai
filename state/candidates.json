@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:37:39.035Z",
+  "updatedAt": "2026-12-26T09:07:19.491Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "published": "2026-12-25T14:47:00.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T09:07:19.491Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ",
       "url": "https://gamemakers.jp/article/2026_12_25_155492/",
       "published": "2026-12-26T00:24:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-26T08:37:39.035Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
       "published": "2026-12-25T06:28:54.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
-      "published": "2026-12-25T05:06:12.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-25T10:37:18.222Z",
       "offered": true
     }
