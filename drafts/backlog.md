@@ -10,14 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- AOF(Agentic Offensive Framework)
-  - 残した日: 2026-12-27
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600
-  - メモ: CISA と Google の頁は取得して確かめたです。CSA、Sophos、CERT-FR の定義はまだ読んでいないです。別の意味の Sardine の AOF も1行で触れるです。
 - ARTEX
   - 残した日: 2026-12-27
   - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
-  - メモ: 11月26日、12月10日、12月11日の日記にも出てきたです。MITRE ATT&CK の S9069 が当たり先になりそうです。
+  - メモ: 11月26日、12月10日、12月11日の日記にも出てきたです。MITRE ATT&CK の S9069 は AOF を掘る回に取得したです(2026年12月22日作成、種類は Tool、2026年7月に Autumn-27 が GitHub で公開、10月にソースを削除、11月に ThreatBook が商用化)。ThreatBook の FAQ(https://threatbook.io/blog/artex-official-faq-from-threatbook)は、まだ読んでいないです。
 - MCP(Model Context Protocol)
   - 残した日: 2026-12-27
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600

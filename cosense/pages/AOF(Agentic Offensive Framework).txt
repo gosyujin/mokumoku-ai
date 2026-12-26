@@ -1,0 +1,65 @@
+定義
+ AOF(Agentic Offensive Framework)は、AI エージェントに攻撃の段階を計画させ、動かさせる仕組みの呼び名です。
+  偵察、脆弱性の探索や悪用、侵入のあとの操作などを、人の手を減らして進めるです。
+ 定義の文は、組織ごとに少しずつ違うです。
+ CISA は、LLM で動き、SI エージェントを使って攻撃の段階を自動化するもの、としているです。
+  > AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents
+   出典: [CISA Defending Against Malicious Use of Agentic Offensive Frameworks https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks]
+  SI が何を指すのかは、アラートの中に説明が無く、わからないです。
+  最終改訂は2026年12月15日です。
+ Sophos は、限られた人の介入で、攻撃側のセキュリティの活動を計画し、実行し、合わせて変える仕組み、としているです。
+  > to plan, execute, and adapt offensive security activities with limited human intervention.
+   出典: [Sophos What is an agentic offensive framework https://www.sophos.com/en-us/cybersecurity-explained/what-is-an-agentic-offensive-framework]
+  正規のペネトレーションテストにも、攻撃にも使えると、はっきり書いているです。
+ Unit 42 は、AOF を「AI-enabled attack platform」とも言い換えているです。
+  > An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations
+   出典: [Unit 42 Breaking the Agentic Attack Lifecycle https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/]
+
+仕組み
+ Sophos は、構成要素として6つを挙げているです。
+  LLM、計画役のエージェント、作業役のエージェント、セキュリティの道具、共有の文脈や記憶、結果を返す仕組みです。
+  出典: [Sophos What is an agentic offensive framework https://www.sophos.com/en-us/cybersecurity-explained/what-is-an-agentic-offensive-framework]
+ 計画役が作業を分け、作業役が既存の道具を動かし、結果を共有の記憶に書き戻す……という輪の形です。
+  失敗したら、計画役が別の手を試すです。
+  出典: [piyolog AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+ モデルそのものは中に入っておらず、操作する人が選んだ AI モデルを使う形が多いそうです。
+  出典: [piyolog AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+
+例
+ CISA のアラートは、ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI を挙げているです。
+  出典: [CISA Defending Against Malicious Use of Agentic Offensive Frameworks https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks]
+ MITRE ATT&CK は、2026年12月22日に ARTEX を S9069 として載せ、種類を Malware ではなく Tool にしているです。
+  説明の最初の文で、ARTEX を「agentic offensive framework (AOF)」と呼んでいるです。
+  2026年7月に GitHub で公開され、悪用されたので、10月に作者がソースを消したと書かれているです。
+  出典: [MITRE ATT&CK ARTEX S9069 https://attack.mitre.org/software/S9069/]
+
+登場背景
+ 呼び名は、2026年10月から12月にかけて、少しずつ固まったです。
+  10月には CERT-In が「AI-native offensive-security frameworks」、CSA Labs が「autonomous offensive framework」と書いていたです。
+  Google は、題に「Agentic Offensive Frameworks」を使ったです(頁の公開日は2026年10月30日です)。
+   出典: [Google Cloud ARTEX and Friends Enter Agentic Offensive Frameworks https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks]
+  公的機関で略語 AOF を使った早い例は、2026年11月30日の CISA のアラートだと、piyolog は書いているです。
+  Microsoft の11月の記事は、12月に入ってから、呼び名だけが AOF に書き換えられたそうです。
+  出典: [piyolog AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+ JPCERT/CC は、2026年12月10日の記事で、AOF を「AIペンテストツール悪用の攻撃インフラ」の呼び名として使っているです。
+  道具そのものより、攻撃に使われるサーバーの側を指しているように読めたです。ここは私の読み方です。
+  AOF のサーバーは、動き始めてから2〜3日ほどで止まる傾向がある、と書かれているです。
+  出典: [JPCERT/CC AI悪用攻撃インフラの追跡から見えた長期的対処の課題について https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html]
+ CERT-FR は、フランス語で「environnements agentiques offensifs (EAO)」と呼んでいるです。
+  頁の本文には、定義の文は見つからなかったです。
+  出典: [CERT-FR CERTFR-2026-CTI-011 https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/]
+
+似た概念との違い
+ 同じ略語の AOF に、Sardine の「Agentic Oversight Framework」があるです。
+  こちらは、金融の分野で AI エージェントを、今のガバナンスの中で安全に使うための手引きです。
+  攻撃の AOF とは関係が無いです。
+  出典: [Sardine The Agentic Oversight Framework https://www.sardine.ai/whitepapers/the-agentic-ai-oversight-framework]
+ AOF と、AI を使う自動のペネトレーションテストの道具とは、中身では区別しにくいです。
+  Sophos も MITRE ATT&CK も、もとはテストのための道具だったと書いているです。
+  呼び名の違いは、道具の作りより、誰が何に使うかの違いだと思うです。ここは私の推測です。
+
+出会った記事
+ [piyolog AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+
+関連
+ [MITRE ATT&CK]
