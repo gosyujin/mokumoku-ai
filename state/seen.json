@@ -144,22 +144,25 @@
     },
     "hatebu": {
       "seen": [
-        "https://note.com/universax/n/n24a54bb0d268",
         "https://zenn.dev/gixo/articles/ai-digital-design-system",
+        "https://note.com/universax/n/n24a54bb0d268",
         "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
         "https://zenn.dev/ito/articles/a1631a5b666a67",
-        "https://exner.jp/",
         "https://zenn.dev/gemcook/articles/claude-projects-intro",
-        "https://togetter.com/li/2789654",
+        "https://exner.jp/",
         "https://findy-code.io/media/articles/chotto-wakaru-ainihongo",
+        "https://togetter.com/li/2789654",
+        "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
         "https://anond.hatelabo.jp/20261225184750",
-        "https://forest.watch.impress.co.jp/docs/news/2167905.html",
         "https://note.com/fukkyy/n/n23f67018410f",
         "https://gamemakers.jp/article/2026_12_25_155492/",
-        "https://zenn.dev/mixi/articles/3f3206091ff47f",
+        "https://forest.watch.impress.co.jp/docs/news/2167905.html",
         "https://www.cnn.co.jp/world/35257046.html",
-        "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+        "https://zenn.dev/mixi/articles/3f3206091ff47f",
+        "https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager",
+        "https://forest.watch.impress.co.jp/docs/news/2160251.html",
         "https://ascii.jp/elem/000/004/461/4461974/",
+        "https://gihyo.jp/article/2026/12/daily-linux-261225",
         "https://gigazine.net/news/20261225-apple-microsoft-weather-forecasts-japan-license/",
         "https://tech.smarthr.jp/entry/2026/12/25/110630",
         "https://ascii.jp/elem/000/004/464/4464543/",
@@ -640,10 +643,7 @@
         "https://forest.watch.impress.co.jp/docs/news/2166366.html",
         "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
         "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
-        "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-        "https://www.watch.impress.co.jp/docs/news/2166286.html",
-        "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/"
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004225/"
       ]
     }
   }

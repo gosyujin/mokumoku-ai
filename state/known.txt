@@ -131,6 +131,7 @@ GitHub Actions の OIDC
 GOAMD64
 GODEBUG
 Godzilla
+GoFetch
 Groq
 gRPC
 GSI

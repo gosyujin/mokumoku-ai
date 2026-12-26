@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:07:19.491Z",
+  "updatedAt": "2026-12-26T09:37:21.498Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,36 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager",
+      "published": "2026-12-23T08:26:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-26T09:37:21.498Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160251.html",
+      "published": "2026-12-25T05:32:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-26T09:37:21.498Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "40年以上前の端末を最新Debianにつないだらsystemdが勝手に情報を送信していた話 ―Debian開発者が遭遇した“新旧技術の接触事故” | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/daily-linux-261225",
+      "published": "2026-12-25T10:01:07.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T09:37:21.498Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-25T06:49:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T11:07:43.183Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "最も活用している共通ポイントは「楽天ポイント」～MMD研究所がポイント経済圏に関する調査",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167840.html",
-      "published": "2026-12-25T00:15:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T11:07:43.183Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社",
-      "url": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
-      "published": "2026-12-25T08:53:42.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-      "published": "2026-12-25T06:28:54.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T10:37:18.222Z",
       "offered": true
     }
   ]
