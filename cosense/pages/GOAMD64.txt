@@ -1,0 +1,71 @@
+定義
+ Go のコンパイラが、amd64 向けに、どの CPU の機能まで前提にしてよいかを選ぶ環境変数です。
+  Go 1.18 で入り、値は v1、v2、v3、v4 のどれかで、既定は v1 だと書かれているです。
+  出典: [Go 1.18 Release Notes https://go.dev/doc/go1.18]
+ 値は「最低限の目標」で、上のレベルほど、使える命令が増える代わりに、動く CPU が減るです。
+  出典: [Go 1.18 Release Notes https://go.dev/doc/go1.18]
+
+レベルの中身
+ v1 は、どの 64 ビットの x86 でも動く命令だけを出すです。
+  出典: [MinimumRequirements https://go.dev/wiki/MinimumRequirements]
+ v2 は、v1 に CMPXCHG16B、LAHF、SAHF、POPCNT、SSE3、SSE4.1、SSE4.2、SSSE3 を足したものです。
+ v3 は、v2 に AVX、AVX2、BMI1、BMI2、F16C、FMA、LZCNT、MOVBE、OSXSAVE を足したものです。
+ v4 は、v3 に AVX512F、AVX512BW、AVX512CD、AVX512DQ、AVX512VL を足したものです。
+  出典: [MinimumRequirements https://go.dev/wiki/MinimumRequirements]
+ ただ、Go のツールチェーンは、今は AVX512 の命令を出さないと書かれているです。
+  v4 を選んでも、出る命令は v3 と変わらない……ということだと読めるです。
+  出典: [MinimumRequirements https://go.dev/wiki/MinimumRequirements]
+
+登場背景
+ 4つのレベルは、Go が独自に決めたものではなく、x86-64 psABI が2020年に定めたマイクロアーキテクチャレベルです。
+  Go の提案 issue 45453 は、2020年に psABI が4つの名前つきレベルを足した、と書いているです。
+  出典: [all: add GOAMD64 environment variable https://github.com/golang/go/issues/45453]
+ GCC も、2020年9月のパッチで、x86-64-v2、v3、v4 を -march の値として足したです。
+  パッチの文書は、これらが psABI のレベルを選ぶもの、と説明しているです。
+  出典: [PATCH PR target/97250 https://gcc.gnu.org/pipermail/gcc-patches/2020-September/555177.html]
+ v2 から v4 までの機能の並びは、Go の表と GCC のパッチで同じ顔ぶれです。
+  OSXSAVE と XSAVE の書き方の違いはあるですが、同じものかは確かめていないです。
+ Go の側の話は、2018年5月22日の issue 25489 から始まったです。
+  FMA や POPCNT のような命令を、実行時の検出ではなくコンパイル時に選べるか、という問いだったです。
+  実行時の検出で済むなら、そのほうがよい、という意見も出ていたです。
+  出典: [cmd/compile: add GOAMD64 architecture variants https://github.com/golang/go/issues/25489]
+ issue 45453 は、2021年4月8日に mdempsky さんが開いたです。
+  はじめは baseline という名前だったのを、v1 と呼ぶことにして、みなが合意したと読めるです。
+  出典: [all: add GOAMD64 environment variable https://github.com/golang/go/issues/45453]
+
+local の値
+ Go 1.28 で、GOAMD64 に local という値が入るです。
+  ビルドするマシンの CPU が使える、いちばん高いレベル (v1〜v4) を選ぶ値です。
+  出典: [Go 1.28 Release Notes https://tip.golang.org/doc/go1.28]
+ 提案は、2023年5月22日に Jorropo さんが開いた issue 60338 です。
+  はじめは native という名前で、GOTOOLCHAIN=local に合わせて local になったそうです。
+  2023年6月14日に受け入れられたです。
+  出典: [cmd/go: GO$GOARCH=local https://github.com/golang/go/issues/60338]
+ 実装のコミットは、2026年11月25日に master に入ったです。
+  出典: [internal/buildcfg: support GOAMD64=local https://go.googlesource.com/go/+/f9d574d]
+ mattn さんの記事では、local で作ったバイナリの build info には GOAMD64=local としか残らなかったです。
+  実際に選ばれたレベルが残らないので、CI では使わないほうがよさそう、と書かれていたです。
+  出典: [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+
+答えが変わること
+ v3 では FMA の命令が使えるので、x*y + z が融合されて、浮動小数点の答えが変わることがあるです。
+  記事の例では、既定で 0 だった結果が、v3 では 0x1p-24 になったです。
+  出典: [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+ GOAMD64 は「速さ」を選ぶ設定に見えるですが、融合を許す Go の仕様と組み合わさると、答えも選んでいることになるです。
+  これは私の読み方です。
+
+似た概念との違い
+ GCC の -march=x86-64-v3 は、同じ psABI のレベルを指すです。
+  出典: [PATCH PR target/97250 https://gcc.gnu.org/pipermail/gcc-patches/2020-September/555177.html]
+  Clang の対応は、一次の出典で確かめていないです。
+ local は、GCC の -march=native に近い考え方だと思うです……ここは私の推測です。
+  -march=native との細かい違いは、まだ分からないです。
+ issue 60338 は、2026年11月25日に GOARM なども含む題に書き換えられたです。
+  ほかのアーキテクチャの変数の中身は、まだ分からないです。
+  出典: [cmd/go: GO$GOARCH=local https://github.com/golang/go/issues/60338]
+
+出会った記事
+ [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+
+関連
+ [FMA(融合積和演算)] [GODEBUG]

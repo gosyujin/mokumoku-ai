@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GOAMD64(マイクロアーキテクチャレベル)
-  - 残した日: 2026-12-26
-  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
-  - メモ: v1〜v4 と、1.28 で入る local の値です。x86-64 psABI のマイクロアーキテクチャレベルが元だと思うですが、確かめていないです。
 - GoFetch
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
