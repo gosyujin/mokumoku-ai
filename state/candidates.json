@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:37:19.605Z",
+  "updatedAt": "2026-12-26T12:07:28.432Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "url": "https://github.com/openai/openai-live-esp32",
+      "published": "2026-12-25T22:42:52.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-26T12:07:28.432Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い",
       "url": "https://togetter.com/li/2789920",
       "published": "2026-12-26T07:19:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-26T11:37:19.605Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "title": "マイナポータルに不正アクセス、約30万人の個人情報流出か マイナンバーや口座番号も",
       "url": "https://japan.cnet.com/article/35257014/",
       "published": "2026-12-25T05:20:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T13:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
-      "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-      "published": "2026-12-25T04:27:45.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
