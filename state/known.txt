@@ -205,6 +205,7 @@ NRBG(Non-deterministic Random Bit Generator)
 NSPM-13
 NTLM
 NTRU
+NTT (数論変換)
 NVD
 NVLAP
 Office of the National Cyber Director

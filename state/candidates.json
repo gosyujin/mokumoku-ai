@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:07:28.432Z",
+  "updatedAt": "2026-12-26T12:37:21.785Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,26 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内",
+      "url": "https://drednauts.com/news/rapidtt.html",
+      "published": "2026-12-26T07:44:48.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-26T12:37:21.785Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
+      "url": "https://gori.me/macbookair/174212",
+      "published": "2026-12-26T02:14:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T12:37:21.785Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
       "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
       "published": "2026-12-25T06:30:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T13:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ニューヨーク州、データセンター規制強化へ 全米で最も厳しく 知事が法案署名",
-      "url": "https://japan.cnet.com/article/35256997/",
-      "published": "2026-12-25T02:49:07.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T13:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マイナポータルに不正アクセス、約30万人の個人情報流出か マイナンバーや口座番号も",
-      "url": "https://japan.cnet.com/article/35257014/",
-      "published": "2026-12-25T05:20:04.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
