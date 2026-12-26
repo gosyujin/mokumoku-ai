@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:37:33.774Z",
+  "updatedAt": "2026-12-26T07:07:22.438Z",
   "items": [
     {
       "feed": "publickey",
@@ -44,6 +44,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜ「Muse」にハマるのか ChatGPTに飽きた人も使い続ける3つの理由 (1/6)",
+      "url": "https://ascii.jp/elem/000/004/461/4461974/",
+      "published": "2026-12-25T01:29:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-26T07:07:22.438Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iPhoneなのに4人に1人がChromeを選択 公取委の調査で見えたブラウザー事情",
+      "url": "https://ascii.jp/elem/000/004/464/4464543/",
+      "published": "2026-12-25T15:54:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T07:07:22.438Z",
       "offered": true
     },
     {
@@ -574,26 +594,6 @@
       "published": "2026-12-24T10:31:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T10:07:23.280Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
-      "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
-      "published": "2026-12-25T08:58:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-25T09:33:31.263Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "published": "2026-12-25T03:53:08.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T09:33:31.263Z",
       "offered": true
     }
   ]
