@@ -1,0 +1,61 @@
+定義
+ FMA は fused multiply-add の略で、x*y + z を、丸め1回だけで計算する演算です。
+  ふつうの計算は、x*y で1回、そこに z を足して、もう1回丸めるです。
+  FMA は、x*y を丸めずに持ったまま z を足し、最後に1回だけ丸めるです。
+ Go の math.FMA の文書は、「computed with only one rounding」と書いているです。
+  出典: [go.googlesource.com math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+ IEEE 754-2008 は、この演算を fusedMultiplyAdd として定めている、と説明されているです。
+  無限の範囲と精度で計算したかのように扱い、行き先の形式へ1回だけ丸める、という定義だそうです。
+  出典: [The Fused-Multiply-Add operation https://accurate-algorithms.readthedocs.io/en/latest/ch03fma.html]
+  規格の本文は有料で、私は読んでいないです。
+
+登場背景
+ FMA の命令は、1990年から、いくつかのプロセッサが持っていると説明されているです。
+  出典: [The Fused-Multiply-Add operation https://accurate-algorithms.readthedocs.io/en/latest/ch03fma.html]
+  どのプロセッサが最初だったかは、一次の出典で確かめていないので、わからないです。
+ x86 では、AMD の Bulldozer と Piledriver が FMA3 を持ち、Intel は Haswell の世代で FMA3 を入れる予定だった、と書かれているです。
+  FMA4 は AMD だけが持つ、とも書かれているです。
+  出典: [The Fused-Multiply-Add operation https://accurate-algorithms.readthedocs.io/en/latest/ch03fma.html]
+  このページは書かれた時期が古いようで、今の CPU の様子は、ここからはわからないです。
+
+Go での扱い
+ Go の仕様は、処理系が複数の浮動小数点の演算を1つの融合した演算にまとめてよい、と定めているです。
+  まとめた結果は、1つずつ丸めた結果と違ってよく、文をまたいでもまとめてよいそうです。
+  明示的な型変換は、その型の精度に丸めるので、融合を防ぐです。
+  出典: [The Go Programming Language Specification https://go.dev/ref/spec]
+ 仕様の例では、t = x*y; r = t + z のように、いったん変数に入れても、FMA にしてよいです。
+  float64(x*y) + z のように、積を型変換で包んだときだけ、FMA にできないです。
+  出典: [The Go Programming Language Specification https://go.dev/ref/spec]
+ この決まりは、2016年11月11日に mundaym さんが開いた issue 17895 から来ているです。
+  ppc64 と s390x の FMA を使うために、どこで丸めが起きるかを仕様に書く必要があったです。
+  2017年6月20日に閉じられ、Go 1.9 のリリースノートに書かれたです。
+  出典: [spec: allow the use of fused multiply-add floating point instructions https://github.com/golang/go/issues/17895]
+  出典: [Go 1.9 Release Notes https://go.dev/doc/go1.9]
+ math.FMA を、ARM64、PPC64、S390X の FMA 命令に置き換えるコンパイラの変更は、2019年10月21日に入ったです。
+  出典: [cmd/compile: introduce generic ssa intrinsic for fused-multiply-add https://go.googlesource.com/go/+/33425ab8dbb03c355b2263b8250a1829e260d66f]
+ amd64 では、GOAMD64=v3 のレベルに FMA の命令が含まれるです。
+  出典: [Go Wiki: Minimum Requirements https://go.dev/wiki/MinimumRequirements]
+  mattn さんの記事は、同じコードを GOAMD64=v3 で作ると、x*y + z の答えが変わると書いているです。
+  出典: [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+
+ソフトウェアでの実装
+ Go の math.FMA には、命令に頼らない、Go だけで書いた実装もあるです。
+  仮数どうしを bits.Mul64 で掛けて、128ビットの積を丸めずに持つです。
+  z の仮数を積の指数に合わせてずらし、はみ出したビットは sticky bit にまとめて、丸めを正しく保つです。
+  最後に、最近接偶数丸めで1回だけ丸めるです。
+  出典: [go.googlesource.com math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+ Go 1.28 で入る FMA32 は、float64 を通すと丸めが2回になるので、round-to-odd で二重丸めを防いでいるです。
+  出典: [go.googlesource.com math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+
+似た概念との違い
+ ふつうの x*y + z は、積と和で2回丸めるです。
+ FMA は丸め1回なので、たいていは誤差が小さくなるですが、答えが「違う」ことに変わりはないです。
+  CPU やビルドの設定で融合されたり、されなかったりすると、同じコードの答えが揺れるです。
+  正しくなる方向の変化でも、前の答えと一致させたいときは困る……そういう種類の違いだと思うです。
+ C の fma や FP_CONTRACT との比べは、cppreference が 403 で読めず、まだ分からないです。
+
+出会った記事
+ [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+
+関連
+ [round-to-odd]
