@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:07:20.682Z",
+  "updatedAt": "2026-12-26T23:37:35.176Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Antimemetics（反AI言説は反ミームか）｜roncele",
+      "url": "https://note.com/roncele/n/na4704c55280a",
+      "published": "2026-12-25T15:04:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T23:37:35.176Z",
       "offered": true
     },
     {
