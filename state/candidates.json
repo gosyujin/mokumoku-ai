@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:37:22.336Z",
+  "updatedAt": "2026-12-26T11:07:37.196Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Googleフォトは使いにくい──ありがたいけどね。",
+      "url": "https://ascii.jp/elem/000/004/464/4464599/",
+      "published": "2026-12-26T00:25:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T11:07:37.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
+      "url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
+      "published": "2026-12-26T03:39:32.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T11:07:37.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～",
+      "url": "https://www.nicovideo.jp/watch/sm47211674",
+      "published": "2026-12-25T17:45:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T11:07:37.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう - APC 技術ブログ",
+      "url": "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
+      "published": "2026-12-25T13:00:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T11:07:37.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Google Search Console」向けのMCPサーバー停止へ Google担当者が明言",
       "url": "https://japan.cnet.com/article/35257022/",
       "published": "2026-12-25T08:47:42.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-26T10:37:22.336Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-25T06:03:00.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T13:07:23.865Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
-      "published": "2026-12-25T07:14:12.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T12:37:21.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "仕事のないソフトウェアエンジニアの一年｜ayakix",
-      "url": "https://note.com/ayakix/n/n2343f3fd7959",
-      "published": "2026-12-25T06:22:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T12:37:21.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
-      "published": "2026-12-25T07:50:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T12:07:18.991Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な判断に同調 ハーバード大など研究",
-      "url": "https://japan.cnet.com/article/35257016/",
-      "published": "2026-12-25T07:02:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T12:07:18.991Z",
       "offered": true
     }
   ]
