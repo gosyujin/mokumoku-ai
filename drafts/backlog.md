@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SSBD
-  - 残した日: 2026-12-25
-  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
-  - メモ: 「Against speculative store bypass, the application sets SSBD」と書かれていたです。DIT を掘ったときに、Intel の DOIT の頁が、DOITM の MSR を SSBD と同じように扱うよう OS に勧めていたです。
 - NTT(数論変換)
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md

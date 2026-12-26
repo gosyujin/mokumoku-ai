@@ -1,0 +1,73 @@
+定義
+ SSBD(Speculative Store Bypass Disable)は、Speculative Store Bypass という投機実行の脆弱性を防ぐための、CPU の設定です。
+  Intel の頁は、IA32_SPEC_CTRL.SSBD を1にすると、前のストアのアドレスがすべて分かるまで、ロードを投機で実行しなくなると書いているです。
+  設定は論理プロセッサごとで、マイクロコードの更新が要るです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+ IA32_SPEC_CTRL は MSR 48H で、SSBD はその2ビット目です。
+  対応しているかは、CPUID.(EAX=07H,ECX=0):EDX[31] で分かるです。
+  IA32_ARCH_CAPABILITIES の4ビット目の SSB_NO が立っていれば、その CPU はもともと Speculative Store Bypass の影響を受けないです。
+  出典: [CPUID Enumeration and Architectural MSRs https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/cpuid-enumeration-and-architectural-msrs.html]
+
+防ぐもの
+ CPU は、ロードが前のストアと重ならないと予測すると、ストアのアドレスが分かる前にロードを実行するです。
+  予測が外れると、ロードは一瞬だけ古い値を読むです。
+  CPU はあとでロードをやり直すですが、投機で読んだ跡がキャッシュに残り、それを測られるおそれがあるです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+ Microsoft の記事は、この予測を、ロードが前のストアに依らないと予測されたら、ストアより先に投機で実行できる、と説明しているです。
+  出典: [Analysis and mitigation of speculative store bypass (CVE-2018-3639) https://www.microsoft.com/en-us/msrc/blog/2018/05/analysis-and-mitigation-of-speculative-store-bypass-cve-2018-3639]
+ SSBD は、この「先に読む」を止めるので、古い値を投機で読むことが無くなる……という形だと理解しているです。
+
+登場背景
+ Speculative Store Bypass(CVE-2018-3639)は、2018年5月21日に公開されたです。
+  Intel の頁は、Variant 4 や Spectre Variant 4 とも呼ばれると書いているです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+ MSRC の Ken Johnson さんと、Google Project Zero の Jann Horn さんが、別々に見つけたと書かれているです。
+  Microsoft は、同じ記事で、利用者へのリスクは低いと見積もっていたです。
+  出典: [Analysis and mitigation of speculative store bypass (CVE-2018-3639) https://www.microsoft.com/en-us/msrc/blog/2018/05/analysis-and-mitigation-of-speculative-store-bypass-cve-2018-3639]
+ Project Zero の側の報告の頁は、取得しても中身が読めなかったので、確かめていないです。
+
+誰が立てるか
+ Intel は、SSBD を、言語による安全に頼るアプリや実行環境に勧めているです。
+  例は、マネージドランタイムや JIT のような、同じアドレス空間で信頼できないコードを動かすものです。
+  それ以外の OS やアプリには、実用的な攻撃を知らないので、今は勧めないと書いているです。
+  秘密を別のアドレス空間に置く(プロセスの分離)なら、要らないかもしれない、とも書いているです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+ ほかの手として、ストアと、それに依るロードの間に LFENCE を置くやり方が挙げられているです。
+  SSBD は性能を下げうるので、ソフトウェアでの対策ができないときに使う、という位置です。
+  ハイパースレッディングがあって enhanced IBRS の無い CPU では、片方のスレッドの SSBD が、もう片方にも効くことがあるです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+
+Linux での使い方
+ Linux では、prctl の PR_SET_SPECULATION_CTRL と PR_SPEC_STORE_BYPASS で、スレッドごとに SSBD を頼めるです。
+  PR_SPEC_DISABLE は、投機を止めて対策を入れる、という意味です。
+  PR_SPEC_FORCE_DISABLE は、あとから戻せないです。
+  PR_SPEC_DISABLE_NOEXEC は、execve(2) で元に戻るです。
+  出典: [Speculation Control https://docs.kernel.org/userspace-api/spec_ctrl.html]
+ Intel の頁は、prctl で立てた設定は子のプロセスに引き継がれると書いているです。
+  出典: [Speculative Store Bypass / CVE-2018-3639 / INTEL-SA-00115 https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/speculative-store-bypass.html]
+ カーネルの起動の引数 spec_store_bypass_disable= の、x86 の既定の対策は prctl です。
+  seccomp を選ぶと、seccomp を使うスレッドは、自分で外さない限り SSBD が立つです。
+  引数を書かないときは auto と同じで、影響を受けない CPU なら off になるです。
+  出典: [The kernel's command-line parameters https://docs.kernel.org/admin-guide/kernel-parameters.html]
+ つまり、ふだんは立っていなくて、アプリが自分で頼むものです。
+
+似た概念との違い
+ Arm には、PSTATE.SSBS(Speculative Store Bypass Safe)という、同じ働きのビットがあるです。
+  Linux のパッチは、PSTATE.SSBS のある CPU なら、ファームウェアを呼ばずに SSBD を切り替えられると書いているです。
+  出典: [arm64: ssbd: Add support for PSTATE.SSBS rather than trapping to EL3 https://lkml.iu.edu/hypermail/linux/kernel/1910.1/02799.html]
+  Linux の hwcap の HWCAP_SSBS は、ID_AA64PFR1_EL1.SSBS が 0b0010 のときと書かれているです。
+  出典: [ARM64 ELF hwcaps https://docs.kernel.org/arch/arm64/elf_hwcaps.html]
+  SSBS が Arm のどの版で入ったかは、一次の出典で確かめていないので、わからないです。
+ Intel の DOIT の頁は、DOITM の MSR を、SSBD と同じように扱うよう OS に勧めているです。
+  どちらも、性能を下げる代わりに投機や速くする工夫を止めるビットで、アプリが OS に頼んで立てる形です。
+  出典: [Data Operand Independent Timing ISA Guidance https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/data-operand-independent-timing-isa-guidance.html]
+ ただし、DIT や DOIT が守るのは命令の時間で、SSBD が守るのはロードの投機です。
+  止めるものが違うので、暗号の実装は両方を立てることがある……と読めるです。
+  ここは、ノート 000003 の書き方と、上の出典をつないだ私の読みです。
+
+出会った記事
+ [crypto-notes のノート 000003 https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md]
+  Speculative Store Bypass に対して、アプリが SSBD を立てる、と書かれていたです。
+
+関連
+ [DIT] [GoFetch] [KyberSlash]
