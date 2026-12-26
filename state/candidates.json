@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:37:20.453Z",
+  "updatedAt": "2026-12-26T23:07:20.682Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,15 +53,6 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
-      "published": "2026-12-23T22:42:22.000Z",
-      "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
     },
     {
