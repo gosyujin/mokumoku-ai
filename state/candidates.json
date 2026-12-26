@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:37:21.621Z",
+  "updatedAt": "2026-12-26T04:07:32.666Z",
   "items": [
     {
       "feed": "publickey",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AndroidタブレットにmacOSをインストール。OPPO Pad Miniで動作、AirDropやタッチ操作も対応 | Gadget Gate",
+      "url": "https://gadget.phileweb.com/post-140619/",
+      "published": "2026-12-25T15:06:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T04:07:32.666Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「正しい」parserがほしい！ - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/12/25/110630",
+      "published": "2026-12-25T03:23:15.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-26T04:07:32.666Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開発の前提が変わった2026年に開発組織で起きたこと - ROXX開発者ブログ",
+      "url": "https://techblog.roxx.co.jp/entry/2026/12/24/100000",
+      "published": "2026-12-24T06:37:51.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-26T04:07:32.666Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX",
       "url": "https://note.com/fukkyy/n/n23f67018410f",
       "published": "2026-12-25T23:22:30.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-26T03:37:21.621Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-25T03:13:15.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-25T08:37:19.419Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Wikipediaが悪用されて閉鎖したシャドウライブラリ「Anna’s Archive」の偽リンクを拡散",
-      "url": "https://gigazine.net/news/20261225-wikipedia-annas-archive-copycat/",
-      "published": "2026-12-25T02:52:08.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T08:37:19.419Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
-      "url": "https://note.com/mul73/n/n08ef10fec121",
-      "published": "2026-12-25T03:41:10.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-25T08:07:21.080Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-      "published": "2026-12-25T05:06:11.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-25T08:07:21.080Z",
       "offered": true
     }
   ]
