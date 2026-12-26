@@ -1,0 +1,83 @@
+定義
+ GoFetch は、定数時間で書かれた暗号の実装から、秘密鍵を取り出すマイクロアーキテクチャのサイドチャネル攻撃です。
+  使うのは、データメモリ依存プリフェッチャー(DMP)という、CPU の仕組みです。
+  出典: [GoFetch https://gofetch.fail/]
+ 論文は USENIX Security 2024 で発表されたです。
+  題は「GoFetch: Breaking Constant-Time Cryptographic Implementations Using Data Memory-Dependent Prefetchers」です。
+  著者は Boru Chen さん、Yingchen Wang さん、Pradyumna Shome さん、Christopher Fletcher さん、David Kohlbrenner さん、Riccardo Paccagnella さん、Daniel Genkin さんです。
+  出典: [USENIX Security 24 の頁 https://www.usenix.org/conference/usenixsecurity24/presentation/chen-boru]
+
+仕組み
+ ふつうのプリフェッチャーは、使われそうなデータを、先にキャッシュへ読み込むだけです。
+ DMP は、メモリの中身も見て、ポインタに「見える」値があると、その先まで読みに行くです。
+  > the DMP activates (and attempts to dereference) data loaded from memory that "looks like" a pointer
+  出典: [GoFetch https://gofetch.fail/]
+ そのため、ハードウェアが、データとアドレスを混ぜてしまうです。
+  定数時間のプログラミングは「秘密の値をアドレスに使わない」ことで守っているので、その前提が崩れるです。
+  出典: [GoFetch https://gofetch.fail/]
+ 攻撃者は、秘密の値と混ざる入力を選んで、中間の値がポインタに見えるかどうかを、キャッシュの様子から読み取るです。
+  ここは私の要約で、細かい手順は論文の本文を読んでいないので、わからないです。
+
+対象と結果
+ Apple M1 で、端から端までの攻撃が示されたです。
+  M2 と M3 にも、同じように使える DMP の振る舞いがあると書かれているです。
+  M2 Pro のような、試していない M シリーズも影響を受けると、著者たちは考えているです。
+  出典: [GoFetch https://gofetch.fail/]
+ 鍵を取り出せた実装は、OpenSSL の Diffie-Hellman、Go の RSA、CRYSTALS-Kyber、CRYSTALS-Dilithium です。
+  出典: [USENIX Security 24 の頁 https://www.usenix.org/conference/usenixsecurity24/presentation/chen-boru]
+ Intel の Raptor Lake(第13世代)にも DMP はあるですが、働く条件が厳しく、この攻撃には強いと書かれているです。
+  出典: [GoFetch https://gofetch.fail/]
+ Apple には、2023年12月5日に知らせたです。公開の107日前です。
+  出典: [GoFetch https://gofetch.fail/]
+
+登場背景
+ Apple の DMP は、GoFetch より前に Augury という研究で見つかっていたです。
+  Augury は、ポインタの配列を読み進めると、その先の要素まで先に読みに行く形(array-of-pointers)を見つけたです。
+  A14、M1、M1 Max で確かめたと書かれているです。
+  ただし Augury の時点では、端から端までの攻撃は示されず、漏れるのはポインタだけだと考えられていたです。
+  出典: [Augury https://www.prefetchers.info/]
+ GoFetch は、DMP が働く条件が、それより広いことを示したです。
+  論文の要旨は、DMP の脅威を「significantly worse than previously thought」と書いているです。
+  出典: [USENIX Security 24 の頁 https://www.usenix.org/conference/usenixsecurity24/presentation/chen-boru]
+
+対策
+ M3 では、DIT のビットを立てると、DMP が実質的に止まると書かれているです。
+  M1 と M2 では、DIT では止まらないです。
+  出典: [GoFetch https://gofetch.fail/]
+ M1 と M2 には、DMP を止める設定のビット(SYS_APL_HID11_EL1 の30ビット目)が見つかったです。
+  ただ、使うにはカーネルの対応が要り、当時の macOS には無かったと書かれているです。
+  出典: [GoFetch https://gofetch.fail/]
+ Raptor Lake では、Intel の DOIT のビットで DMP を止められるです。
+  出典: [GoFetch https://gofetch.fail/]
+ ほかに、入力のブラインディングや、ハードウェアを攻撃者と共有しないことが挙げられているです。
+  出典: [GoFetch https://gofetch.fail/]
+
+ソフトウェアの側の動き
+ Apple の開発者向けの文書は、暗号の処理の前に DIT を有効にするよう勧めているです。
+  macOS 15.2 などから、timingsafe_enable_if_supported という関数で DIT を入れられるです。
+  ただ、この文書は DMP には触れておらず、条件分岐やメモリの場所を秘密に依らせないよう、別に注意しているです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ Go では、2024年3月21日に、DIT を使う関数の提案が開かれたです。
+  提案の理由として、gofetch.fail が挙げられていたです。
+  出典: [golang/go issue 66450 https://github.com/golang/go/issues/66450]
+ Go 1.24(2025年2月)で、crypto/subtle.WithDataIndependentTiming が入ったです。
+  arm64 では PSTATE.DIT を使い、ほかのアーキテクチャでは何もしないです。
+  GODEBUG の dataindependenttiming=1 で、プログラム全体を DIT にできるです。
+  出典: [Go 1.24 Release Notes https://go.dev/doc/go1.24]
+ この関数は、M3 では DMP も止めることになると思うですが、M1 と M2 では止めない……と読めるです。
+  ここは、上の2つの出典を私がつないだ推測です。
+
+似た概念との違い
+ KyberSlash は、割り算の命令の時間が、秘密の値で変わることを使う攻撃です。
+  GoFetch は、命令の時間ではなく、プリフェッチャーがメモリの中身を見ることを使うです。
+  どちらも、「定数時間で書いた」コードが、ハードウェアの都合で定数時間でなくなる話だと思うです。
+ Spectre のような投機実行の攻撃とは別物です。
+  Augury の頁は、DMP の攻撃は投機を止めても働くと書いているです。
+  出典: [Augury https://www.prefetchers.info/]
+
+出会った記事
+ [crypto-notes のノート 000003 https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md]
+  M1 と M2 では DIT で GoFetch のプリフェッチャーが止まらず、M4 では止まる、と書かれていたです。
+
+関連
+ [KyberSlash] [ML-KEM] [ML-DSA] [GODEBUG]

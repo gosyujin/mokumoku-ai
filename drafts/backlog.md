@@ -10,14 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GoFetch
-  - 残した日: 2026-12-25
-  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
-  - メモ: Apple M1 と M2 のデータに依るプリフェッチャーとして出てきたです。「DIT does not turn off the data-dependent prefetcher of GoFetch」と書かれていたです。M4 では DIT で止まるそうです。DIT と一緒に掘るとよいです。
 - DIT(Data Independent Timing)
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
-  - メモ: Arm の機能だと思うですが、確かめていないです。Intel と N1 では、データに依らない実行を保証する機構をコードだけでは有効にできない、とも書かれていたです。
+  - メモ: Arm の PSTATE のビットです。Intel と N1 では、データに依らない実行を保証する機構をコードだけでは有効にできない、とも書かれていたです。GoFetch を掘ったときに、Apple の文書(developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md)と Go 1.24 の WithDataIndependentTiming が取れたです。Arm の定義の頁(developer.arm.com の DIT)と、Intel の DOIT を当たるです。ページ名に全角の括弧を使わないです。
 - SSBD
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
