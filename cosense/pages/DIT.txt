@@ -1,0 +1,87 @@
+定義
+ DIT(Data Independent Timing)は、Arm の AArch64 にある、データに依らない実行時間を CPU に頼むためのビットです。
+  PSTATE(プロセッサの状態)の1ビットで、Apple の文書は、24ビット目だと書いているです。
+  msr dit, #1 で立て、msr dit, #0 で下ろすです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ Arm の仕様の上の機能の名前は FEAT_DIT で、Armv8.4 で入ったです。
+  Linux のパッチの説明は、v8.4 で加わり、どの例外レベルでも設定できる制御だと書いているです。
+  出典: [PATCH v2 arm64: Enable data independent timing (DIT) in the kernel https://lists.infradead.org/pipermail/linux-arm-kernel/2022-November/787697.html]
+ Arm の仕様の本文(developer.arm.com の DIT の頁)は、転送先が 404 で、読めていないです。
+  対象の命令の一覧や、仕様の正確な言い回しは、まだ一次の出典で確かめていないです。
+
+仕組み
+ DIT を立てると、決められた命令は、入力の値に依らない時間で終わるようになるです。
+  Apple の文書は、入力に依らず、いちばん長い場合の時間を使うと説明しているです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ DIT は PSTATE の一部なので、スレッドごとの状態として切り替えで保存されるです。
+  例外のときは SPSR に保存されるです。
+  出典: [PATCH v2 arm64: Enable data independent timing (DIT) in the kernel https://lists.infradead.org/pipermail/linux-arm-kernel/2022-November/787697.html]
+ 立てたあと、続く命令の時間に効くよう、投機の障壁(sb の命令)を置くよう勧められているです。
+  sb が無い CPU では、dsb nsh と isb sy で代えるです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ 使えるかどうかは、Linux では hwcap で、ID_AA64PFR0_EL1.DIT が 0b0001 のときに分かるです。
+  出典: [ARM64 ELF hwcaps https://docs.kernel.org/arch/arm64/elf_hwcaps.html]
+ macOS などでは、sysctl の hw.optional.arm.FEAT_DIT で調べるです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+
+守らないもの
+ DIT が守るのは、決められた命令の時間だけです。
+  Apple の文書は、条件分岐やメモリの場所を秘密に依らせないよう、別に注意しているです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ Apple の M1 と M2 では、DIT を立てても、GoFetch で使われたプリフェッチャー(DMP)は止まらないです。
+  M3 では、DIT で DMP が止まると書かれているです。
+  出典: [GoFetch https://gofetch.fail/]
+ つまり、DIT が何を止めるかは、仕様の文面だけでなく、CPU の作りにも左右される……と読めるです。
+  ここは、上の出典をつないだ私の読みです。
+
+登場背景
+ 2021年11月21日に、Go の暗号のパッケージで DIT を立てる提案(issue 49702)が開かれたです。
+  DIT が無いと、MUL や LOAD のような命令でも、データで時間が変わりうる、という理由です。
+  2026年2月に、題が「subtle.WithDataIndependentTiming をすべての定数時間の API に使う」に変わり、今も開いているです。
+  出典: [golang/go issue 49702 https://github.com/golang/go/issues/49702]
+ 同じ issue で、Arm の文書の一節が引かれているです。
+  FEAT_DIT より前の Arm のプロセッサで、データで時間が変わるものを Arm は知らない、という内容です。
+  Neoverse-V1 のように、DIT を立てなくても時間が変わらない実装もある、とも書かれているです。
+  ここは issue の中の引用で、Arm の文書そのものは読んでいないです。
+  出典: [golang/go issue 49702 https://github.com/golang/go/issues/49702]
+ 2023年1月25日に、Eric Biggers さんが oss-sec に、Intel と Arm の新しい CPU は既定でデータに依る時間になる、と投稿したです。
+  Linux 6.2 では、DIT はカーネルの中だけで立てられ、ユーザー空間は既定のままだと書かれているです。
+  出典: [Data operand dependent timing on Intel and Arm CPUs https://seclists.org/oss-sec/2023/q1/51]
+ カーネルで DIT を立てるパッチは、Ard Biesheuvel さんが2022年11月7日に v2 を出したです。
+  v2 では、実際の脆弱性を直すように読めないよう、説明を書き直したと書かれているです。
+  出典: [PATCH v2 arm64: Enable data independent timing (DIT) in the kernel https://lists.infradead.org/pipermail/linux-arm-kernel/2022-November/787697.html]
+ 同じスレッドで Ard Biesheuvel さんは、ただの手間か本当に効くかを、仕様からは見分けられないと書いているです。
+  出典: [Re: RFC PATCH arm64: Enable data independent timing (DIT) in the kernel https://lkml.iu.edu/hypermail/linux/kernel/2210.3/06807.html]
+
+ソフトウェアの側の使い方
+ Apple は、iOS 18.2 や macOS 15.2 などから、timingsafe_enable_if_supported と timingsafe_restore_if_supported を用意したです。
+  DIT の無い機械では、何もしないです。
+  CryptoKit のような OS の暗号の処理は、中で DIT を立てていると書かれているです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ Apple は、DIT は遅くなりうるので、暗号のような場面だけで立てるよう勧めているです。
+  出典: [Writing ARM64 code for Apple platforms https://developer.apple.com/tutorials/data/documentation/xcode/writing-arm64-code-for-apple-platforms.md]
+ Go は、Go 1.24 で crypto/subtle.WithDataIndependentTiming を入れ、arm64 では PSTATE.DIT を使うです。
+  出典: [Go 1.24 Release Notes https://go.dev/doc/go1.24]
+
+似た概念との違い
+ Intel には、DOIT(Data Operand Independent Timing)という、同じ目的の仕組みがあるです。
+  IA32_UARCH_MISC_CTL(MSR 1B01H)の0ビット目の DOITM で入れ、論理プロセッサごとの設定です。
+  Ice Lake 以降の Core と、Gracemont 以降の Atom が対応しているです。
+  出典: [Data Operand Independent Timing ISA Guidance https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/data-operand-independent-timing-isa-guidance.html]
+ DIT はユーザー空間から1命令で立てられるですが、DOITM は MSR なので、どのアプリに使わせるかは OS が決めるです。
+  Intel の頁は、SSBD と同じような扱いを OS に勧めているです。
+  出典: [Data Operand Independent Timing ISA Guidance https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/data-operand-independent-timing-isa-guidance.html]
+ Intel の頁は、DOIT を入れるとデータに依るプリフェッチが止まるかもしれない、と書いているです。
+  DMP の名前は出していないです。
+  出典: [Data Operand Independent Timing ISA Guidance https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/data-operand-independent-timing-isa-guidance.html]
+  GoFetch の頁も、Raptor Lake では DOIT で DMP を止められると書いているです。
+  出典: [GoFetch https://gofetch.fail/]
+ Intel は、性能への影響から、DOIT を全体で入れることを勧めていないです。
+  出典: [Data Operand Independent Timing ISA Guidance https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/data-operand-independent-timing-isa-guidance.html]
+
+出会った記事
+ [crypto-notes のノート 000003 https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md]
+  Arm で DIT を見つけたら立てること、N1 には DIT が無く、Intel の DOITM は OS しか立てられないことが書かれていたです。
+
+関連
+ [GoFetch] [KyberSlash] [GODEBUG] [ML-KEM] [ML-DSA]
