@@ -251,6 +251,7 @@ SEP
 SHA1PRNG
 shadow traffic
 shallow embedding
+SHRINCS
 SIG(0)
 Signore
 sitecustomize.py
