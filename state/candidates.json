@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:07:36.111Z",
+  "updatedAt": "2026-12-26T08:37:39.035Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ",
+      "url": "https://gamemakers.jp/article/2026_12_25_155492/",
+      "published": "2026-12-26T00:24:35.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T08:37:39.035Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
       "published": "2026-12-25T05:06:12.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoft Copilotで質の高いPower Pointスライドを作成するには - NTT WEST Engineers' Blog",
-      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/25/093000",
-      "published": "2026-12-25T02:55:45.000Z",
-      "bookmarks": 14,
       "foundAt": "2026-12-25T10:37:18.222Z",
       "offered": true
     }
