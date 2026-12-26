@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:37:21.354Z",
+  "updatedAt": "2026-12-26T01:07:19.469Z",
   "items": [
     {
       "feed": "publickey",
@@ -62,6 +62,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/101404",
       "published": "2026-12-23T01:14:04.000Z",
       "foundAt": "2026-12-23T01:37:37.708Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人員半減でも対応速度を7倍に。SpeeeのVPoEに聞く、成果を最大化するストレッチ目標の立て方 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_1003/",
+      "published": "2026-12-25T01:44:02.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-26T01:07:19.469Z",
       "offered": true
     },
     {
@@ -582,16 +592,6 @@
       "published": "2026-12-25T03:51:33.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-25T06:07:21.683Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html",
-      "published": "2026-12-25T05:06:32.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-25T05:37:19.300Z",
       "offered": true
     }
   ]
