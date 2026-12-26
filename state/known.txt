@@ -141,6 +141,7 @@ HOL Light
 host filtering(ASP.NET Core)
 HOTL
 HPKE
+HTTP QUERY メソッド
 HTTP.sys
 IDOR
 IMDSv2

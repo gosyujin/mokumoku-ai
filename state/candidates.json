@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:07:17.972Z",
+  "updatedAt": "2026-12-26T05:37:21.497Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え",
+      "url": "https://www.cnn.co.jp/world/35257046.html",
+      "published": "2026-12-26T00:38:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T05:37:21.497Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-25T03:53:08.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T09:33:31.263Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "僕がまだ手書きしているのは、Slackとブログだけ - GoTheDistance",
-      "url": "https://gothedistance.hatenadiary.jp/entry/2026/12/25/110000",
-      "published": "2026-12-25T02:01:51.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T09:07:20.580Z",
       "offered": true
     }
   ]
