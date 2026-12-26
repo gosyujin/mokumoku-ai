@@ -1,0 +1,71 @@
+定義
+ GODEBUG は、Go の振る舞いの新旧を、プログラムごとに選び直せるようにする仕組みです。
+  設定は key=value の形で、環境変数 GODEBUG にカンマ区切りで並べるです。
+  例は GODEBUG=http2client=0,http2server=0 で、HTTP/2 をクライアントとサーバーの両方で止めるです。
+  知らない設定が環境変数にあっても、無視されるです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+
+登場背景
+ Go 1 の互換性の約束の中でも、バグを直すと、そのバグに頼っていたコードは壊れるです。
+  安全でない振る舞いを直すときも同じだと、公式の文書は書いているです。
+  > If code depends on buggy (including insecure) behavior, then fixing the bug will break that code.
+   出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ そういう変更のたびに、古い振る舞いへ戻すための GODEBUG の設定を1つ足す、という決まりです。
+  足すのが難しい場合は足さないこともあるですが、それはとてもまれだと書かれているです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ 環境変数そのものは古く、文書の履歴は Go 1.5 の netdns や Go 1.6 の http2client から始まっているです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ Go 1.21 で、GODEBUG の使い方を広げて、決まりとして整えたです。
+  Russ Cox さんの2023年8月14日のブログが、その説明です。
+  同じブログは、Go 1 のプログラムを壊す Go 2 は出ない、とも書いているです。
+  出典: [Backward Compatibility, Go 1.21, and Go 2 https://go.dev/blog/compat]
+
+仕組み
+ 環境変数に無い設定の値は、3つの段で決まるです。
+  まず、ビルドに使ったツールチェーンの既定値です。
+  次に、go.mod (または go.work) の go の行の版に合わせて直されるです。
+  最後に、main パッケージの //go:debug の行で上書きされるです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ go の行で既定値が変わるのは Go 1.21 からで、Go 1.20 より古い版を書いても Go 1.20 に合わせられるです。
+  例は panicnil で、Go 1.21 のツールチェーンでも、go の行が 1.20 なら panic(nil) は前の振る舞いのままです。
+  出典: [Backward Compatibility, Go 1.21, and Go 2 https://go.dev/blog/compat]
+ セキュリティのリリースで足された GODEBUG は、例外で、go の行の版に関係なく新しい振る舞いになるです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ Go 1.23 からは、go.mod に godebug の行 (godebug ( default=go1.21 ... ) の形) を書けるです。
+  default は、書いていない設定をどの版から取るかを決める、特別なキーです。
+  見られるのは作業中のモジュールの go.mod だけで、依存先の godebug の行は無視されるです。
+  知らない設定を書くとエラーで、Go 1.23 より古いツールチェーンは godebug の行をすべて拒むです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ //go:debug の行は、main パッケージのファイルの先頭、package の文より前に書くです。
+  知らない設定や、同じ設定を2回書いたプログラムは、不正として扱われるです。
+  ほかの場所の //go:debug は無視され、go vet が場所の誤りとして報告するです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ go list -f '{{.DefaultGODEBUG}}' で、main パッケージに焼き込まれた既定値のうち、ツールチェーンとの違いが見られるです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+
+表と保つ期間
+ 設定の一覧は、Go のソースの internal/godebugs/table.go にあるです。
+  Changed は既定値が変わったマイナー版で、21 なら Go 1.21 を意味するです。
+  Old は、Changed より前の振る舞いに戻す値です。
+  出典: [table.go https://go.googlesource.com/go/+/refs/heads/master/src/internal/godebugs/table.go]
+ Go 1.28 で既定値が変わる設定には、httptransportcancelrequest (net/http、Old は 1) があるです。
+  Transport.CancelRequest が 1.28 で何もしなくなる変更と、名前と変わる版が合っているです。
+  ただ、表には名前と値しか無く、この設定が何をするかの説明は、表では確かめていないです。
+  出典: [table.go https://go.googlesource.com/go/+/refs/heads/master/src/internal/godebugs/table.go]
+ 互換のために足した設定は、少なくとも2年 (Go の4リリース) 保たれるです。
+  http2client や http2server のように、ずっと保たれるものもあるです。
+  実際に、Go 1.27 では、Go 1.22 と 1.23 で足された asynctimerchan や tls3des などが外されたです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ 既定でない値で振る舞いが変わった回数は、runtime/metrics の /godebug/non-default-behavior/<name>:events で数えられるです。
+  表で Opaque が true の設定は、この数を出さないです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+  出典: [table.go https://go.googlesource.com/go/+/refs/heads/master/src/internal/godebugs/table.go]
+  古い振る舞いに頼っている所が、本番でどのくらい残っているかを測るためだと思うです……ここは私の推測です。
+
+似た概念との違い
+ go の行は言語の版を決める行で、GODEBUG はそれに合わせて、ライブラリやランタイムの振る舞いの既定値を決めるです。
+  出典: [Go, Backwards Compatibility, and GODEBUG https://go.dev/doc/godebug]
+ ほかの言語の、似た切り替えの仕組みとの比べは、まだ調べていないです。
+
+出会った記事
+ [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]

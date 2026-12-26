@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- GODEBUG
-  - 残した日: 2026-12-26
-  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
-  - メモ: go.mod の go の行で、振る舞いの新旧を切り替える仕組みです。internal/godebugs/table.go に Changed: 28 の形で載るそうです。go.dev の公式の文書を当たるです。
 - GOAMD64(マイクロアーキテクチャレベル)
   - 残した日: 2026-12-26
   - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
