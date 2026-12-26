@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:37:18.599Z",
+  "updatedAt": "2026-12-26T02:07:23.223Z",
   "items": [
     {
       "feed": "publickey",
@@ -47,21 +47,13 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
-      "published": "2026-12-23T01:36:20.000Z",
-      "foundAt": "2026-12-23T01:37:37.708Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "警視庁の運転免許学科試験の予約で取り入れられたボット対策についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/101404",
-      "published": "2026-12-23T01:14:04.000Z",
-      "foundAt": "2026-12-23T01:37:37.708Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "published": "2026-12-25T17:30:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T02:07:23.223Z",
       "offered": true
     },
     {
@@ -72,7 +64,7 @@
       "published": "2026-12-25T10:04:40.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-26T01:37:18.599Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -82,7 +74,7 @@
       "published": "2026-12-25T02:43:37.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-26T01:37:18.599Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
