@@ -46,7 +46,7 @@
    出典: [Four primality testing algorithms https://arxiv.org/abs/0801.3840]
  2つを比べた論文に、Louis Monier さんの1980年の論文があるです。
   Theoretical Computer Science の12巻1号、97〜108ページです。
-  出典: [Evaluation and comparison of two efficient probabilistic primality testing algorithms (Crossref) https://api.crossref.org/works/10.1016/0304-3975(80)90007-9]
+  出典: [Evaluation and comparison of two efficient probabilistic primality testing algorithms (Crossref) https://api.crossref.org/works/10.1016/0304-3975%2880%2990007-9]
   要旨が Crossref に無く、どちらがどう優れると結論したかは、一次の出典では確かめていないです。
  強い擬素数はいつも Euler pseudoprime でもある、と聞いたことがあるですが、出典で確かめていないです。
   10^12 までの数で、強い擬素数の数が Euler pseudoprime の数より少ないのは、それと矛盾しないです……ここは私の推測です。

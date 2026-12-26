@@ -339,6 +339,7 @@
     "AKS 素数判定法.txt": "01bfa4658fb526be91fb120c6e93347ab522a5fc8ba1d25666274d2de5a9b48f",
     "ECPP.txt": "daf97c982872287aa6c437b5d2596d87f4e94fd9bd55dd83aa26fcf34d1874dc",
     "Baillie-PSW 素数判定法.txt": "e11c6529ba253ad8d822adc91a521b662f9bf5a1c4c0bd938d7449bc09427d52",
-    "Lucas 擬素数.txt": "ac4f4d9ab0a42895f22619106c21c3e19b1cc63085cb80573b4422db4fbd2c8e"
+    "Lucas 擬素数.txt": "ac4f4d9ab0a42895f22619106c21c3e19b1cc63085cb80573b4422db4fbd2c8e",
+    "Solovay-Strassen 素数判定法.txt": "37d72c89b1d646dd7a89c266c556ad69ed5661556be49d2327cdac769fcd8ea1"
   }
 }
