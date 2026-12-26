@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Solovay-Strassen 素数判定法
-  - 残した日: 2026-12-25
-  - 出会った記事: https://api.crossref.org/works/10.1090/s0025-5718-1990-1023756-8
-  - メモ: Bach 1990 の要旨で、Miller の検査と並んで、2 log² m 以下に証人がある検査として出てきたです。Miller-Rabin との違いを見るです。
 - ジーゲル零点
   - 残した日: 2026-12-25
   - 出会った記事: https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized

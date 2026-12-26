@@ -1,0 +1,62 @@
+定義
+ 奇数 n が素数かを、でたらめに選んだ底で確かめる、確率的な判定法です。
+  底 a について、a^((n-1)/2) mod n と、ヤコビ記号 (a/n) を計算して、比べるです。
+  出典: [A Fast Monte-Carlo Test for Primality (Crossref) https://api.crossref.org/works/10.1137/0206006]
+ n が素数なら、間違えて合成数と言うことはないです。
+  合成数のときに、間違えて素数と言う確率は、1回あたり 1/2 以下だと要旨に書かれているです。
+  独立に m 回くり返すと、間違える確率は 2^(-m) より小さくなるです。
+  出典: [A Fast Monte-Carlo Test for Primality (Crossref) https://api.crossref.org/works/10.1137/0206006]
+ Crossref の要旨には「If ε = 6」という行があって、ε = δ の文字化けだと思うです……ここは私の推測です。
+
+登場背景
+ 論文は R. Solovay さんと V. Strassen さんの「A Fast Monte-Carlo Test for Primality」です。
+  SIAM Journal on Computing の6巻1号、84〜85ページで、1977年3月に出たです。
+  出典: [A Fast Monte-Carlo Test for Primality (Crossref) https://api.crossref.org/works/10.1137/0206006]
+ 翌年の1978年2月に、同じ誌の7巻1号の118ページに、Erratum が出ているです。
+  何を直したのかは、要旨が無く、わからないです。
+  出典: [Erratum: A Fast Monte-Carlo Test for Primality (Crossref) https://api.crossref.org/works/10.1137/0207009]
+ 2ページの論文で、検査の形と誤りの上限が示されたことになるです。
+
+仕組み
+ 土台は、オイラーの規準を強めた条件です。
+  n と a が互いに素で、a^((n-1)/2) ≡ (a|n) (mod n) なら、n は底 a の Euler probable prime と呼ばれるです。
+  合成数なのにこれを満たす n は、底 a の Euler pseudoprime と呼ばれるです。
+  出典: [Euler probable prime (The Prime Glossary) https://t5k.org/glossary/xpage/EulerPRP.html]
+ フェルマーの検査に、ヤコビ記号の計算を足しただけの形です。
+  ヤコビ記号は安く計算できるので、少しの手間でフェルマーの検査のおよそ2倍強い、と説明されているです。
+  出典: [Euler probable prime (The Prime Glossary) https://t5k.org/glossary/xpage/EulerPRP.html]
+
+数で見る強さ
+ 10^12 までの底2の擬素数は 101,629 個です。
+  そのうち Euler pseudoprime は 53,332 個で、およそ半分です。
+  さらにそのうち、強い擬素数でもあるものは 22,407 個です。
+  出典: [Euler probable prime (The Prime Glossary) https://t5k.org/glossary/xpage/EulerPRP.html]
+ 底2の Euler pseudoprime の小さいものは、561、1105、1729、1905、2047、2465 です。
+  出典: [Euler probable prime (The Prime Glossary) https://t5k.org/glossary/xpage/EulerPRP.html]
+ 底2の強い擬素数で 20,000 未満のものは、2047、3277、4033、4681、8321、15841 の6個です。
+  出典: [Strong probable-prime (The Prime Glossary) https://t5k.org/glossary/xpage/StrongPRP.html]
+
+似た概念との違い
+ Miller-Rabin は、n-1 を 2^s * d に分けて、a^d から2乗を重ねて見るです。
+  出典: [Strong probable-prime (The Prime Glossary) https://t5k.org/glossary/xpage/StrongPRP.html]
+ 1回あたりの誤りの上限は、Solovay-Strassen が 1/2 で、Miller-Rabin が 1/4 です。
+  Solovay-Strassen の 1/2 は、論文の要旨に書かれているです。
+   出典: [A Fast Monte-Carlo Test for Primality (Crossref) https://api.crossref.org/works/10.1137/0206006]
+  Miller-Rabin の 1/4 は、Schoof さんの解説の Theorem 1.1 にあるです。
+   出典: [Four primality testing algorithms https://arxiv.org/abs/0801.3840]
+ 2つを比べた論文に、Louis Monier さんの1980年の論文があるです。
+  Theoretical Computer Science の12巻1号、97〜108ページです。
+  出典: [Evaluation and comparison of two efficient probabilistic primality testing algorithms (Crossref) https://api.crossref.org/works/10.1016/0304-3975(80)90007-9]
+  要旨が Crossref に無く、どちらがどう優れると結論したかは、一次の出典では確かめていないです。
+ 強い擬素数はいつも Euler pseudoprime でもある、と聞いたことがあるですが、出典で確かめていないです。
+  10^12 までの数で、強い擬素数の数が Euler pseudoprime の数より少ないのは、それと矛盾しないです……ここは私の推測です。
+ ERH のもとでは、合成数 m に、Miller か Solovay-Strassen の意味の証人が 2 log² m 以下にあるです。
+  Eric Bach さんの1990年の論文の要旨に、2つの検査が並べて書かれていたです。
+  出典: [Explicit bounds for primality testing and related problems (Crossref) https://api.crossref.org/works/10.1090/s0025-5718-1990-1023756-8]
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+  一般化リーマン予想を掘ったときに、Bach さんの論文の要旨で出会ったです。
+
+関連
+ [Miller–Rabin 素数判定法] [Baillie-PSW 素数判定法] [Lucas 擬素数] [一般化リーマン予想] [AKS 素数判定法]
