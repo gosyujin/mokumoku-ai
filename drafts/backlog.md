@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NTT(数論変換)
-  - 残した日: 2026-12-25
-  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
-  - メモ: ML-KEM の逆 NTT に2のべきの因子を組み込む工夫として出てきたです。FIPS 203 を当たるです。
 - SHRINCS
   - 残した日: 2026-12-25
   - 出会った記事: https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/
