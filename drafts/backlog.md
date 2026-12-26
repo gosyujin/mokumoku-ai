@@ -10,6 +10,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- AOF(Agentic Offensive Framework)
+  - 残した日: 2026-12-27
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600
+  - メモ: CISA と Google の頁は取得して確かめたです。CSA、Sophos、CERT-FR の定義はまだ読んでいないです。別の意味の Sardine の AOF も1行で触れるです。
+- ARTEX
+  - 残した日: 2026-12-27
+  - 出会った記事: https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
+  - メモ: 11月26日、12月10日、12月11日の日記にも出てきたです。MITRE ATT&CK の S9069 が当たり先になりそうです。
+- MCP(Model Context Protocol)
+  - 残した日: 2026-12-27
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600
+  - メモ: HexStrike が道具を差し出す仕組みとして出てきたです。known.txt に WebMCP はあるです。仕様の頁を当たるです。
+- HexStrike
+  - 残した日: 2026-12-27
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600
+  - メモ: 自分のモデルを持たない MCP サーバーの形の AOF として出てきたです。
 - Verified Garbage
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
