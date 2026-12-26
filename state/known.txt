@@ -235,6 +235,7 @@ ReDoS
 RFI
 RLO
 Rocq
+round-to-odd
 Route 53 Resolver DNS Firewall
 RPZ
 SCEPVA

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:07:19.080Z",
+  "updatedAt": "2026-12-26T03:37:21.621Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX",
+      "url": "https://note.com/fukkyy/n/n23f67018410f",
+      "published": "2026-12-25T23:22:30.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-26T03:37:21.621Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-25T05:06:11.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-25T08:07:21.080Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/d08f8b216f1c53f2441b8d93b0a7fdb8da499cf7",
-      "published": "2026-12-25T05:18:27.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-25T06:37:22.508Z",
       "offered": true
     }
   ]
