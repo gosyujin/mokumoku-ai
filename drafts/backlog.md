@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HTTP QUERY メソッド
-  - 残した日: 2026-12-26
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc10008.html
-  - メモ: RFC 10008(2026年6月、Reschke さん、Snell さん、Bishop さん)です。安全で冪等な、本文つきの問い合わせです。キャッシュのキーの作り方と、Location で GET できる URI を返す話を読むです。
 - GODEBUG
   - 残した日: 2026-12-26
   - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384

@@ -1,0 +1,75 @@
+定義
+ 本文で問い合わせの中身を送り、それを安全で冪等に処理させる HTTP のメソッドです。
+  RFC 10008「The HTTP QUERY Method」で定められたです。
+  2026年6月に出た Standards Track の文書で、著者は Reschke さん、Snell さん、Bishop さんです。
+  出典: [RFC 10008 https://www.rfc-editor.org/rfc/rfc10008.html]
+ > This specification defines the HTTP QUERY request method as a means of making a safe, idempotent request
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ 問い合わせの意味は、本文とそのメディアタイプで決まるです。
+  Content-Type が無い、または本文と食い違うときは、サーバーは失敗させなければならないと書かれているです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ IANA の HTTP Method Registry には、Safe も Idempotent も yes で載っているです。
+  出典: [Hypertext Transfer Protocol (HTTP) Method Registry https://www.iana.org/assignments/http-methods/http-methods.xhtml]
+
+登場背景
+ GET は安全で冪等ですが、GET の本文には決まった意味が無いと、RFC 10008 は説明しているです。
+  だから、長い条件は URI に詰めることになり、長さの上限、符号化の手間、ログに残ることが問題になるです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ POST なら本文を送れるですが、安全とも冪等とも限らないです。
+  間にある仕組みやクライアントは、それが問い合わせだと見分けられず、キャッシュも自動の再送もできないです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ QUERY は、本文を持てることと、安全で冪等であることを一緒にしたものだと読めたです。
+  接続が切れたあとなどに、再送や繰り返しができると書かれているです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ はじめの段階では、名前は SEARCH だったです。
+  PROPFIND、REPORT、SEARCH は WebDAV から来た名前で、汎用のメディアタイプを使うので、QUERY を選んだと付録 B にあるです。
+  2019年の HTTP Workshop で、Asbjørn Ulsberg さんが議論を再び始めたそうです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ IETF の作業文書の名前は draft-ietf-httpbis-safe-method-w-body で、HTTP の WG の文書だったです。
+  出典: [datatracker https://datatracker.ietf.org/doc/draft-ietf-httpbis-safe-method-w-body/]
+  最初の版がいつ出たかは、わからないです。
+
+仕組み
+ QUERY の応答はキャッシュでき、キャッシュのキーには本文と、それに関わるメタデータを入れなければならないです。
+ > The cache key for a QUERY request MUST incorporate the request content and related metadata.
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ キャッシュは、意味の変わらない違い(内容の符号化や、+json のような形式ごとの揺れ)を、キーを作るときだけ揃えてよいです。
+  揃え方を間違えると、別の問い合わせに同じ応答を返してしまう、と安全上の考察に書かれているです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ サーバーは、Location で、GET すれば同じ問い合わせを繰り返せる URI を返せるです。
+  本文を毎回送らずに済み、キャッシュも本文を読まずにキーを作れるです。
+  その URI が使えなくなったら、元の QUERY に戻ればよいと書かれているです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ Content-Location は、その1回の問い合わせの結果を持つ資源を指し、一時的なものでもよいです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ 303 の転送は、Location の URI へのふつうの GET で問い合わせを終えられる、という意味です。
+  301、302、307、308 では、新しい URI に同じような QUERY を送り直すです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ Accept-Query という応答のフィールドで、QUERY に対応していることと、受け付けるメディアタイプを知らせるです。
+  対応していないメディアタイプには 415、本文が正しくても処理できない問い合わせには 422 が挙げられているです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+
+安全上の考え
+ URI はログに残りやすいので、秘密の入った問い合わせでは GET より QUERY を使う動機になる、と書かれているです。
+  一時的な結果の URI に、本文の秘密の部分を入れるべきではないです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+ ブラウザから送ると、QUERY は CORS で許された単純なメソッドではないので、preflight が要るです。
+  出典: https://www.rfc-editor.org/rfc/rfc10008.html
+
+実装
+ Go 1.28 のリリースノートの下書きに、net/http の MethodQuery の定数が入ると書かれているです。
+  出典: [Go 1.28 Release Notes https://tip.golang.org/doc/go1.28]
+  ServeMux のことは、リリースノートには書かれていないです。
+  記事では、ServeMux に QUERY /search と書くと、GET では 405 が返ったそうです。
+  出典: [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+ ほかのサーバーやブラウザがどこまで対応しているかは、まだ調べていないです。
+
+似た概念との違い
+ GET との違いは、問い合わせを URI ではなく本文で送ることです。
+ POST との違いは、安全で冪等だと決めてあるので、キャッシュや再送ができることです。
+ WebDAV の SEARCH (RFC 5323) も、IANA の表では安全で冪等です。
+  出典: https://www.iana.org/assignments/http-methods/http-methods.xhtml
+  QUERY は、それを WebDAV から切り離して、どのメディアタイプでも使えるようにしたもの……だと読めたですが、ここは私の理解です。
+
+出会った記事
+ [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
