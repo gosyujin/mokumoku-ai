@@ -128,6 +128,7 @@ gh-ost
 GHSA
 Girard のパラドックス
 GitHub Actions の OIDC
+GOAMD64
 GODEBUG
 Godzilla
 Groq

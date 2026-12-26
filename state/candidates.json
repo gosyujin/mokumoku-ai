@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:07:22.438Z",
+  "updatedAt": "2026-12-26T07:37:21.118Z",
   "items": [
     {
       "feed": "publickey",
@@ -45,6 +45,16 @@
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本で無許可で天気予報を配信していたAppleおよびMicrosoftが気象庁の指摘を受け予報業務許可を取得",
+      "url": "https://gigazine.net/news/20261225-apple-microsoft-weather-forecasts-japan-license/",
+      "published": "2026-12-25T02:16:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T07:37:21.118Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-25T02:55:45.000Z",
       "bookmarks": 14,
       "foundAt": "2026-12-25T10:37:18.222Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ラズパイ5をLinuxなしで動かす名古屋大の研究、処理数は最大1.43倍 - FabScene（ファブシーン）",
-      "url": "https://fabscene.com/new/news/nagoya-university-unikraft-bare-metal-raspberry-pi-5/",
-      "published": "2026-12-24T10:31:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T10:07:23.280Z",
       "offered": true
     }
   ]
