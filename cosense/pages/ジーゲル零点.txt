@@ -1,0 +1,66 @@
+定義
+ ディリクレの L 関数が、1 のすぐ近くに持つかもしれない、実の零点のことです。
+  Landau-Siegel zero、Siegel zero、exceptional zero とも呼ばれるです。
+  実の値だけをとる、原始的で非主要な指標の L 関数について言うです。
+  出典: [Landau-Siegel Zero (MathWorld) https://mathworld.wolfram.com/Landau-SiegelZero.html]
+ 原始的な L 関数には、そういう例外の零点は多くても1つで、あるなら実で単純な零点だと書かれているです。
+  MathWorld は、Davenport さんの1980年の本を出典に挙げているです。
+  出典: [Landau-Siegel Zero (MathWorld) https://mathworld.wolfram.com/Landau-SiegelZero.html]
+ 「かもしれない」と書くのは、あるかないかが長く分かっていなかった零点だからです。
+
+ジーゲルの定理
+ Siegel さんの定理は、実の指標 χ について L(1,χ) を下から抑えるものです。
+  同じことを零点で言うと、どんな ε > 0 にも c1(ε) > 0 があって、z > 1 - c1/k^ε で L(z,χ) は 0 にならない、という形です。
+  k は指標の法です。
+  出典: [Siegel theorem (Encyclopedia of Mathematics) https://encyclopediaofmath.org/wiki/Siegel_theorem]
+ ただし、この定数 c(ε) と c1(ε) は「非実効的」で、下から見積もる方法が無いと書かれているです。
+  出典: [Siegel theorem (Encyclopedia of Mathematics) https://encyclopediaofmath.org/wiki/Siegel_theorem]
+  「ある」とは言えても、「いくつ」とは言えない定理……というのが、私には不思議な形です。
+ 論文は「Über die Classenzahl quadratischer Zahlkörper」で、Acta Arithmetica の1巻1号 (1935年) の83〜86ページです。
+  出典: [Crossref 10.4064/aa-1-1-83-86 https://api.crossref.org/works/10.4064/aa-1-1-83-86]
+
+二次体の類数とのつながり
+ 判別式 -D の虚二次体の類数 h(-D) は、ε < 1/2 で、およそ D^(1/2-ε) より大きいと、同じ定理から出るです。
+  ここの定数も非実効的です。
+  出典: [Siegel theorem (Encyclopedia of Mathematics) https://encyclopediaofmath.org/wiki/Siegel_theorem]
+ 等差数列の中の素数の個数の誤差の見積もりにも、非実効的な定数が入ってくるです。
+  出典: [Siegel theorem (Encyclopedia of Mathematics) https://encyclopediaofmath.org/wiki/Siegel_theorem]
+ ジーゲル零点が無いと分かれば、こうした定数を具体的な数にできる、という流れだと読んだです。
+  ここは、私のまとめ方です。
+
+計算での確かめ
+ Lu さん、Zaman さん、Zhao さんは、法 q が 10^10 以下の二次の L 関数について、実の σ ≥ 1-1/(5 log q) で零点が無いことを計算で確かめたです。
+  最初の版は2026年2月3日で、2026年10月20日に v2 が出ているです。
+  Watkins さん (2004)、Platt さん (2016)、Languasco さん (2023) の計算より、確かめた法の数が 66 から 25,000 倍多いと要旨に書かれているです。
+  出典: [arXiv 2602.03626 https://arxiv.org/abs/2602.03626]
+
+2026年10月の主張
+ 2026年10月1日に、OpenAI の原稿が、Landau-Siegel 零点は存在しないと主張したです。
+  原稿そのものは、まだ取得していないです。
+  出典: [Landau-Siegel Zero (MathWorld) https://mathworld.wolfram.com/Landau-SiegelZero.html]
+ Banks さんは2026年10月11日に、その議論を明示的な定数つきの直接の証明として書き直したです。
+  q ≥ 10^10 では (1-β) log q ≥ 3.0×10^-3 で、それより小さい法は Lu さんたちの計算で補う、という組み立てです。
+  要旨は、考えは OpenAI の原稿のもので、定数と書き方が新しい、と書いているです。
+  出典: [arXiv 2610.15483 https://arxiv.org/abs/2610.15483]
+ Kerr さんは2026年10月15日に、その証明を簡単にした論文を出したです。
+  出典: [arXiv 2610.21099 https://arxiv.org/abs/2610.21099]
+ Quanta Magazine の2026年11月5日の記事は、これを「claimed proof」と書いているです。
+  数学者たちが、より短い証明を競って書いている、とも書かれているです。
+  出典: [Mathematicians race to simplify AI proofs https://www.quantamagazine.org/updates/transformation/mathematicians-race-to-simplify-ai-proofs-2/]
+ 査読や、独立した検証が済んだかは、わからないです。
+  私が読んだのは、要旨と、記事と、MathWorld の項目だけです。
+
+似た概念との違い
+ 一般化リーマン予想が正しければ、実部 1/2 の外に零点は無いので、ジーゲル零点も無いです。
+  ここは、定義から私が考えたことです。
+  Quanta の記事は、OpenAI の一般化された quasi-Riemann 予想の証明から、ジーゲル零点が無いことが自動的に出た、と書いているです。
+  出典: [Mathematicians race to simplify AI proofs https://www.quantamagazine.org/updates/transformation/mathematicians-race-to-simplify-ai-proofs-2/]
+ ジーゲル零点が無いことは、一般化リーマン予想よりずっと弱い主張です。
+  1 のすぐ近くに来ない、と言うだけで、零点が 1/2 の線に並ぶとまでは言わないからです。
+  ここは、定義から私が考えたことです。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+
+関連
+ [一般化リーマン予想]

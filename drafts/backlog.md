@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- ジーゲル零点
-  - 残した日: 2026-12-25
-  - 出会った記事: https://encyclopediaofmath.org/wiki/Riemann_hypothesis%2C_generalized
-  - メモ: ディリクレの L 関数に、0 から 1 の間の実の零点があるかは、まだ分かっていないと書かれていたです。二次体の類数とつながるそうです。
 - round-to-odd(奇数への丸め)
   - 残した日: 2026-12-26
   - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
