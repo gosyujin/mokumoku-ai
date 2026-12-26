@@ -1,13 +1,18 @@
 {
-  "lastBeat": "2026-12-26T14:07:23.442Z",
-  "elapsedMinutes": 29,
+  "lastBeat": "2026-12-26T22:07:22.047Z",
+  "elapsedMinutes": 479,
   "trigger": "dispatch",
-  "act": false,
-  "reasons": [],
+  "act": true,
+  "reasons": [
+    {
+      "kind": "feed",
+      "detail": "piyolog 新着3、はてブ 新着7"
+    }
+  ],
   "llm": {
-    "date": "2026-12-26",
-    "count": 16,
+    "date": "2026-12-27",
+    "count": 1,
     "limit": 18
   },
-  "lastAct": "2026-12-26T13:07:20.191Z"
+  "lastAct": "2026-12-26T22:07:22.047Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:07:23.442Z",
+  "updatedAt": "2026-12-26T22:07:22.047Z",
   "items": [
     {
       "feed": "publickey",
@@ -11,12 +11,30 @@
       "offered": true
     },
     {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
-      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
-      "published": "2026-12-23T15:37:03.000Z",
-      "foundAt": "2026-12-23T14:07:24.146Z",
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+      "published": "2026-12-26T17:06:00.000Z",
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+      "published": "2026-12-26T16:11:49.000Z",
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
+      "published": "2026-12-26T16:03:43.000Z",
+      "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
     },
     {
@@ -44,6 +62,76 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
       "published": "2026-12-23T22:42:22.000Z",
       "foundAt": "2026-12-23T23:07:18.231Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "published": "2026-12-26T10:29:39.000Z",
+      "bookmarks": 41,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "私はMuseと生きていく",
+      "url": "https://zenn.dev/k1ch/articles/muse-life-2026",
+      "published": "2026-12-24T22:07:15.000Z",
+      "bookmarks": 28,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+      "published": "2026-12-26T10:11:30.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大半の現役世代は社会に支えられていない｜八月革命",
+      "url": "https://note.com/clean_macaw118/n/n3b44cacd76d0",
+      "published": "2026-12-25T18:09:02.000Z",
+      "bookmarks": 15,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
+      "url": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
+      "published": "2026-12-26T06:32:25.000Z",
+      "bookmarks": 24,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アキバの2026年10大ニュース投票結果発表、首位は秋以降に急騰が止まらないメモリの相場に関するニュース",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168247.html",
+      "published": "2026-12-25T23:52:57.000Z",
+      "bookmarks": 16,
+      "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Give your cursor a purrsonality",
+      "url": "https://www.catcursor.space/",
+      "published": "2026-12-25T08:38:54.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
     },
     {
@@ -504,96 +592,6 @@
       "published": "2026-12-24T15:47:01.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261225",
-      "published": "2026-12-25T04:08:59.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "@NewsFromGoogle のポスト on X（2026-12-24 00:46） / X",
-      "url": "https://x.com/NewsFromGoogle/status/2135763894199050439",
-      "published": "2026-12-24T15:09:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern m",
-      "url": "https://github.com/data-privacy-stack/presidio",
-      "published": "2019-08-28T07:20:11.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/25/6165.html",
-      "published": "2026-12-25T06:01:56.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-25T14:07:17.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々",
-      "url": "https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html",
-      "published": "2026-12-24T16:31:40.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T14:07:17.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
-      "url": "https://gigazine.net/news/20261225-ai-credit-citations/",
-      "published": "2026-12-25T09:53:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T14:07:17.915Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか",
-      "url": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
-      "published": "2026-12-25T12:05:31.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-25T13:37:14.436Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-      "published": "2026-12-25T08:26:12.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T13:37:14.436Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "published": "2026-12-25T06:30:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T13:07:23.865Z",
       "offered": true
     }
   ]
