@@ -1,0 +1,86 @@
+定義
+ SHRINCS は、ビットコインの取引の承認に使うために提案されている、ハッシュに基づく耐量子の署名方式です。
+  名前は Shrunken SPHINCS の略で、SPHINCS を縮めたもの、という意味です。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 安全性は、ハッシュ関数だけに頼り、そのハッシュはビットコインですでに中心にある SHA-256 です。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 2026年8月26日のメーリングリストの投稿は、SHRINCS を「半分だけ状態を持つ」署名方式と呼んでいたです。
+  > A semi-stateful hash-based signature scheme for Bitcoin
+   出典: [bitcoindev の投稿 https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8]
+
+仕組み
+ 1つの鍵の組に、状態を持つ署名と、状態を持たない署名の2つの道が入っているです。
+  公開鍵は48バイトで、pk_seed、sl_root、sf_root の3つからなるです。
+  どちらの道の署名でも、検証は通るです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 状態を持つ道は、FXMSS という XMSS の変種で、葉は WOTS+C という1回きりの署名です。
+  木を偏らせる形(UXMSS)では、はじめの署名が小さく、使うほど大きくなるです。
+  木を釣り合わせる形(BXMSS)では、署名の大きさが一定です。
+  署名する側は、どの葉を使ったかを数えておかなければならないです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 状態を持たない道は、SLH-DSA を、標準に無いパラメータで使うものです。
+  1つの鍵で署名できる回数を、2^64 から 2^40 に減らして、署名を小さくしているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+
+大きさと速さ
+ 状態を持つ署名は548〜4615バイト、状態を持たない署名は5777バイトです。
+  SLH-DSA-SHA2-128s の7856バイトより、状態を持たない署名でも26%ほど小さいと書かれているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 検証で最大に要る SHA-256 の圧縮は、状態を持つ道で509回、状態を持たない道で2792回です。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 狙う強さは NIST のカテゴリ1で、古典で128ビット、量子で64ビットです。
+  EUF-CMA の証明は作業中で、状態を正しく扱ったときにだけ成り立つ、と書かれているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+
+状態を失ったとき
+ 状態の数が失われた、壊れた、怪しいときは、状態を持つ署名を拒まなければならない(MUST)と書かれているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ シードのバックアップから戻すと、状態は LOST になり、状態を持たない道だけで署名するです。
+  古い数を戻して、1回きりの鍵を2回使う危険を避けるため、という説明です。
+  この「変わらないバックアップ」が、Delving Bitcoin の最初の投稿の題の static backups です。
+  出典: [Delving Bitcoin の最初の投稿 https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158]
+ 状態を持つ道を、sf_root を公開の定数にして、確かに使えなくすることもできるです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+
+登場背景
+ はじまりは、2025年12月11日に、Jonas Nick さんが Delving Bitcoin に書いた投稿です。
+  Mikhail Kudinov さんとの報告書「Hash-based Signature Schemes for Bitcoin」の一節を広げたもの、と書かれているです。
+  出典: [Delving Bitcoin の最初の投稿 https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158]
+ 2026年8月26日に、SHRINCS Working Group が、BIP の最初の下書きを bitcoindev に出したです。
+  試作の暗号で、本番には使わないで、形式的な安全性の証明もまだ無い、と書かれていたです。
+  ビットコインで実際に使うには、別のコンセンサスの BIP が要る、とも書かれていたです。
+  出典: [bitcoindev の投稿 https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8]
+ 下書きの頭には BIP 363 と、2026-12-15 の Assigned があり、Status は Draft です。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+  2026年12月26日に取得した bitcoin/bips の README の一覧には、363 の行は無かったです。
+  出典: [bitcoin/bips の README https://github.com/bitcoin/bips/blob/master/README.mediawiki]
+  一覧に載る前なのか、別の理由なのかは、わからないです。
+ ビットコインでは、出力が長く使われずに残ることがあるので、慎重な仮定が大事だ、と下書きは書いているです。
+  格子に基づく方式は、ハッシュとは別の難しさの仮定が要る、とも書いているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+
+使われ方の例
+ crypto-notes のノート 000011 は、新しい出力の型の、ずっと残る予備の葉(PQC leaf)の署名に SHRINCS を使っているです。
+  状態の数え違いは偽造につながるので、予備の多くは状態を持たないだろう、と書かれているです。
+  今のスクリプトの要素の上限520バイトには、どの SHRINCS の署名も入らない、とも書かれているです。
+  出典: [ノート 000011 https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000011-bitcoin-upgrade/README.md]
+
+似た概念との違い
+ SLH-DSA との違いは、状態を持つ道があることと、署名できる回数を減らしたパラメータです。
+  状態を持たない道は SLH-DSA の手順を使うので、今ある実装を少しの手直しで使える、と書かれているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ ML-DSA と比べて、いちばん小さい鍵と署名の合計は、6.26分の1ほどだと書かれているです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ XMSS や LMS のような、状態だけを持つ方式との詳しい比べは、まだ読めていないです。
+  状態を失うと署名できなくなるのを、状態を持たない道で救う……のが、いちばんの違いだと思うです。
+  ここは私の推測です。
+
+わからないこと
+ WOTS+C は、和を一定にする制約を足した Winternitz の変種だと書かれていたですが、詳しい手順はまだ読めていないです。
+ 下書きの後半(約8万7千字)は、まだ読んでいないです。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+
+関連
+ [SLH-DSA] [ML-DSA]

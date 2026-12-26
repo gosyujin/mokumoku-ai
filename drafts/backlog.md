@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SHRINCS
-  - 残した日: 2026-12-25
-  - 出会った記事: https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/
-  - メモ: ビットコインの刷新案で、予備の署名に使うハッシュに基づく方式です。ノート 000011-bitcoin-upgrade に詳しいはずです。SLH-DSA との違いを見るです。
 - Verified Garbage
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
   - メモ: Python Cryptographic Authority の ML-KEM/ML-DSA の実装として出てきたです。秘密鍵を seed で持つそうです。
+- XMSS
+  - 残した日: 2026-12-26
+  - 出会った記事: https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md
+  - メモ: SHRINCS を掘ったときに、状態を持つ道の元として出てきたです。葉の WOTS+C(和を一定にする Winternitz の変種)と、LMS との違いも一緒に見るです。RFC 8391 が当たり先だと思うですが、確かめていないです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
