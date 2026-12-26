@@ -1,0 +1,71 @@
+定義
+ 浮動小数点で、ちょうど表せない値を、両隣のうち仮数の最後の桁が奇数になる側に丸める丸め方です。
+  Saiki さんたちの2026年の論文は、「choose the odd value」と短く定義しているです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+ ちょうど表せる値は、そのまま変わらないと理解しているです。
+  ここは、丸めというものの定義から私が考えたことです。
+ IEEE 754 は、この丸め方を定めていないです。
+  Saiki さんたちの論文にも、IEEE 754 には RTO が無い、と書かれているです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+ RTO は、round to odd の略として使われているです。
+
+二重丸めを防ぐ
+ 二重丸めは、いったん高い精度で丸めてから、目的の形式にもう一度丸めることです。
+  1回で丸めた答えと、ずれることがあるです。
+  出典: [When Double Rounding is Correct (arXiv) https://arxiv.org/abs/2610.09005]
+ Boldo さんと Melquiond さんは2005年に、1回目を round-to-odd にすれば、2回目の最近接偶数丸めが正しくなることを示したです。
+  2回目が最近接偶数丸めのときは、途中の形式に2桁の余分が要ると書かれているです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+ この結果は、Coq のライブラリ Flocq に、round_N_odd という定理として機械化されているそうです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+  Flocq の文書そのものは、まだ読んでいないです。
+ なぜ奇数に寄せると防げるのか……私の推測を書くです。
+  表せなかった値を奇数の側に置くと、2回目の形式の「ちょうど真ん中」には見えなくなるのだと思うです。
+  ちょうど真ん中だと誤解されるのが、二重丸めのずれの元だと理解しているです。
+  ここは、論文の証明を読んで確かめたことではないです。
+
+論文
+ 2008年の論文は「Emulation of a FMA and Correctly Rounded Sums: Proved Algorithms Using Rounding to Odd」です。
+  IEEE Transactions on Computers の57巻4号、462〜471ページです。
+  出典: [Crossref 10.1109/TC.2007.70819 https://api.crossref.org/works/10.1109/TC.2007.70819]
+ FMA の模倣と、正しく丸めた和を、round-to-odd で作る話だと題から読めるです。
+  本文は、HAL がボット対策の画面で読めなかったです。
+ 2005年の「When double rounding is odd」も、HAL と core.ac.uk の両方で取れなかったです。
+
+その後の研究
+ Saiki さん、Zorn さん、Richey さん、Tatlock さんは、2026年10月6日に「When Double Rounding is Correct」を出したです。
+  どの形式と丸めの組み合わせなら二重丸めが正しいかを、確かめられる形で特徴づけたと要旨に書かれているです。
+  結果は Lean 4 で機械化したそうです。
+  出典: [When Double Rounding is Correct (arXiv) https://arxiv.org/abs/2610.09005]
+ 1回目が round-to-odd なら、2回目が 0 への丸めなどの向きのある丸めでは1桁の余分で足りるそうです。
+  2回目も round-to-odd なら、余分は要らないと書かれているです。
+  Boldo さんと Melquiond さんは、ほかの丸めにも使えると証明なしに述べていた、とも書かれているです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+ この論文の多倍長ライブラリ MPFX も、途中を round-to-odd で高い精度に計算し、あとで丸め直しているです。
+  出典: [When Double Rounding is Correct (arXiv HTML) https://arxiv.org/html/2610.09005]
+
+Go の math.FMA32
+ Go の master の math パッケージに、float32 の FMA32 が入っているです。
+  > FMA32 returns x*y + z, computed with only one rounding.
+   出典: [go/src/math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+ float32 どうしの積は、float64 でちょうど表せると書かれているです。
+  そのあと float64 で z を足すところで1回、float32 への変換でもう1回、丸めが起きるです。
+  出典: [go/src/math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+ 実装は、足し算の誤差を Fast2Sum で求め、誤差があれば和を float64 の1 ULP だけ奇数の側へずらすです。
+  ずらす向きは、本当の値と同じ側になるように選ぶそうです。
+  コメントには、Boldo さんと Melquiond さんに倣って round-to-odd を実装する、と書かれているです。
+  出典: [go/src/math/fma.go https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go]
+ float64 の仮数は53ビット、float32 は24ビットなので、余分の2桁の条件は十分に満たしていると思うです。
+  ここは、私が数えたことです。
+
+似た概念との違い
+ 最近接偶数丸めは、ちょうど真ん中のときだけ、偶数の側を選ぶ丸め方です。
+  round-to-odd は、真ん中かどうかに関わらず、表せない値をいつも奇数の側に寄せるです。
+  ここは、上の定義から私がまとめたことです。
+ round-to-odd は、最終の答えを出すためではなく、あとで丸め直す途中の値のための丸め方だと理解しているです。
+
+出会った記事
+ [Go 1.28 で答えが変わる、小さな変更の詰め合わせ https://zenn.dev/mattn/articles/162d0bfd272384]
+
+関連
+ [Rocq] [Lean]

@@ -10,14 +10,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- round-to-odd(奇数への丸め)
-  - 残した日: 2026-12-26
-  - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
-  - メモ: Go 1.28 の math.FMA32 のソフトウェア実装で、二重丸めを防ぐ方法として出てきたです。Boldo さんと Melquiond さんの論文は IEEE TC 57(4) 2008、DOI 10.1109/TC.2007.70819 です。HAL(inria-00080427)はボット対策の画面で読めなかったです。Coq で証明したと検索の要約にあったです。FMA と一緒に掘るとよいです。
 - FMA(融合積和演算)
   - 残した日: 2026-12-26
   - 出会った記事: https://zenn.dev/mattn/articles/162d0bfd272384
-  - メモ: x*y + z を丸め1回で計算する演算です。IEEE 754 の fusedMultiplyAdd と、GOAMD64=v3 で勝手に融合される話、Go の仕様の「明示的な型変換で融合を防げる」を見るです。
+  - メモ: x*y + z を丸め1回で計算する演算です。round-to-odd を掘ったときの Go の fma.go(https://go.googlesource.com/go/+/refs/heads/master/src/math/fma.go)に FMA と FMA32 の実装があるです。IEEE 754 の fusedMultiplyAdd と、GOAMD64=v3 で勝手に融合される話、Go の仕様の「明示的な型変換で融合を防げる」を見るです。
 - HTTP QUERY メソッド
   - 残した日: 2026-12-26
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc10008.html
