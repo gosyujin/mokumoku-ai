@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:07:20.986Z",
+  "updatedAt": "2026-12-27T09:37:20.580Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+      "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+      "published": "2026-12-27T05:32:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T09:37:20.580Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DFDガイドライン",
+      "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
+      "published": "2026-12-27T05:13:26.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T09:37:20.580Z",
       "offered": true
     },
     {
@@ -573,26 +593,6 @@
       "published": "2026-12-25T08:35:45.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-26T02:37:27.857Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "published": "2026-12-25T17:30:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T02:07:23.223Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "神はChatGPT Plusユーザーだった",
-      "url": "https://anond.hatelabo.jp/20261225184750",
-      "published": "2026-12-25T10:04:40.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-26T01:37:18.599Z",
       "offered": true
     }
   ]
