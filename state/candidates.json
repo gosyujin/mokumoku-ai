@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:37:22.888Z",
+  "updatedAt": "2026-12-27T14:07:23.239Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Laptop-sized open models match frontier 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-26T04:16:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T14:07:23.239Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "1タスクを1ノートにしてカンバンや一覧で管理できるObsidianプラグイン「TaskNotes」",
+      "url": "https://goryugo.com/20261226/obsidian-tasknotes/",
+      "published": "2026-12-26T05:44:03.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-27T14:07:23.239Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-24T02:04:45.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-26T10:07:18.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager",
-      "published": "2026-12-23T08:26:24.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T09:37:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2160251.html",
-      "published": "2026-12-25T05:32:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T09:37:21.498Z",
       "offered": true
     }
   ]
