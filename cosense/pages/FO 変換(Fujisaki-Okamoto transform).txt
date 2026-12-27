@@ -1,0 +1,57 @@
+定義
+ 公開鍵暗号を、選んだ暗号文の攻撃にも耐える形に作り変える、汎用の変換です。
+  名前は、論文を書いた藤崎英一郎さんと岡本龍明さんから来ているです。
+  出典: [Crossref: Secure Integration of Asymmetric and Symmetric Encryption Schemes (CRYPTO'99) https://api.crossref.org/works/10.1007/3-540-48405-1_34]
+ 大学の講義資料は、元の暗号が IND-CPA なら、変換したものは IND-CCA になる、と例を挙げているです。
+  > if Enc is IND-CPA, FO is IND-CCA
+   出典: https://qis.rwth-aachen.de/teaching/25ws/postquantum-crypto/script/content/CH6_FO/hybrid.html
+
+仕組み
+ 暗号化に使う乱数を、外から取らずに、平文そのものから作るです。
+  同じ平文と公開鍵からは、いつも同じ暗号文ができるようになるです。
+  出典: https://qis.rwth-aachen.de/teaching/25ws/postquantum-crypto/script/content/CH6_FO/hybrid.html
+ 復号の側は、取り出した平文をもう一度暗号化して、届いた暗号文と同じかを確かめるです。
+  同じでなければ、作り変えられた暗号文として拒むです。
+  出典: https://qis.rwth-aachen.de/teaching/25ws/postquantum-crypto/script/content/CH6_FO/hybrid.html
+ 拒み方には、エラーを返す形と、エラーの代わりに擬似乱数の値を返す形があるです。
+  後の形は implicit rejection と呼ばれ、失敗したかどうかが外から見えにくいです。
+  出典: https://qis.rwth-aachen.de/teaching/25ws/postquantum-crypto/script/content/CH6_FO/hybrid.html
+ ML-KEM の復号で、拒んだときにどんな値を返すかは、FIPS 203 の本文が読めず、確かめていないです。
+
+登場背景
+ 最初の論文は、1999年の CRYPTO'99 で発表されたです(LNCS の537から554ページ)。
+  題は「Secure Integration of Asymmetric and Symmetric Encryption Schemes」です。
+  出典: [Crossref https://api.crossref.org/works/10.1007/3-540-48405-1_34]
+ 同じ題の論文が、2013年の Journal of Cryptology 26巻1号に載っているです(オンラインは2011年12月2日)。
+  出典: [Crossref https://api.crossref.org/works/10.1007/s00145-011-9114-1]
+ 2017年には、Hofheinz さん、Hövelmanns さん、Kiltz さんが、変換を部品に分けて解析した論文を TCC で出したです。
+  題は「A Modular Analysis of the Fujisaki-Okamoto Transformation」です。
+  出典: [Crossref https://api.crossref.org/works/10.1007/978-3-319-70500-2_12]
+  論文の中身(部品の名前や、量子のランダムオラクルでの扱い)は、eprint が 403 で読めず、わからないです。
+
+耐量子暗号での使われ方
+ NIST の2025年2月26日の発表は、耐量子の KEM の多くが、公開鍵暗号に FO 変換をかけて作られると説明しているです。
+  発表は、EPFL の Lewis Glabush さんの「Advanced FO Concepts」です。
+  出典: https://csrc.nist.gov/presentations/2025/advanced-fo-concepts
+ 同じ発表は、再暗号化の確かめを省いた実装を防ぐ「検証できる復号」を、拡張の1つに挙げているです。
+  ほかに、塩を加える工夫と、拒み方の安全性も挙げているです。
+  出典: https://csrc.nist.gov/presentations/2025/advanced-fo-concepts
+ Kyber の公式の頁は、CCA で安全な KEM を、CPA で安全な暗号の上に作ったと書いているです。
+  この頁には、FO という名前は出てこないです。
+  出典: https://pq-crystals.org/kyber/
+
+実装で気をつけること
+ 再暗号化があるので、復号の中で暗号化の処理も、秘密の値を扱うことになるです。
+  KyberSlash の議論で、Prasanna Ravi さんが2023年12月30日にそう書いているです。
+  > the encryption procedure is also used for re-encryption in the FO transformed decapsulation procedure
+   出典: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
+ だから、暗号化の側の割り算の時間の差も、秘密に関わる……と読めたです。
+
+似た概念との違い
+ OAEP との違いは、出典で比べていないので、まだ分からないです。
+
+出会った記事
+ [2026年12月23日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-23.html]
+
+関連
+ [IND-CCA2] [KyberSlash] [ML-KEM]

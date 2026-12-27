@@ -358,6 +358,7 @@
     "HexStrike.txt": "9217882b1d0bed13f61b62f08443e2c18ba2e750614d4a02db8b618bcb11785c",
     "Language Server Protocol(LSP).txt": "da46a6977e0520528a110d9c9b1d072188644d63e2be291654a3abca47dd5689",
     "Verified Garbage.txt": "79843e56d1fdfcbe45fec2f4855515cca7c8bf5a29f7306cca11236d8c5acfe9",
-    "XMSS.txt": "183dacaedcbb6f7154c816335940d374421a460c263d9d167d2bb3925eafbbaa"
+    "XMSS.txt": "183dacaedcbb6f7154c816335940d374421a460c263d9d167d2bb3925eafbbaa",
+    "FO 変換(Fujisaki-Okamoto transform).txt": "b6d751786c41bb9df3c3c0771c25fe7ea0e20c5581680863a59c4aee571cfc7e"
   }
 }

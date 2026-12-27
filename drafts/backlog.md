@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- FO 変換(Fujisaki-Okamoto transform)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
-  - メモ: KyberSlash を掘ったときに、復号の中でもう一度暗号化するので、暗号化の側の割り算も秘密に関わる、という理由として出てきたです。IND-CCA2 のページとつながるはずです。
 - plaintext-checking oracle
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
