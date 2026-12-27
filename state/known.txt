@@ -229,6 +229,7 @@ Package URL(purl)
 persistent engagement
 personal access token
 PITR
+plaintext-checking oracle
 Post-Compromise Security
 Post-Quantum Cryptography Alliance
 PP-Configuration
