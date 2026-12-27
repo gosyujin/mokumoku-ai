@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:07:22.259Z",
+  "updatedAt": "2026-12-27T11:37:20.736Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,36 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "published": "2026-12-27T09:26:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T11:37:20.736Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた - Qiita",
+      "url": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc",
+      "published": "2026-12-24T14:26:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T11:37:20.736Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "いますぐAmazonでポイント還元Meta glassを買ってビックカメラで度付きレンズを入れて使い倒せ｜マシーナリーとも子",
+      "url": "https://note.com/mahinari_tomoko/n/n0fbe87cc9f9e",
+      "published": "2026-12-26T22:34:06.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T11:37:20.736Z",
       "offered": true
     },
     {
@@ -563,36 +593,6 @@
       "published": "2026-12-26T04:24:26.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-26T05:07:17.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[AI] インムライオン調査隊 ～百獣を超えた謎の生命体～",
-      "url": "https://www.nicovideo.jp/watch/sm47193345",
-      "published": "2026-12-23T04:59:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T05:07:17.972Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media",
-      "url": "https://findy-code.io/media/articles/chotto-wakaru-ainihongo",
-      "published": "2026-12-25T03:00:49.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-26T04:37:20.233Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AndroidタブレットにmacOSをインストール。OPPO Pad Miniで動作、AirDropやタッチ操作も対応 | Gadget Gate",
-      "url": "https://gadget.phileweb.com/post-140619/",
-      "published": "2026-12-25T15:06:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T04:07:32.666Z",
       "offered": true
     }
   ]
