@@ -1,13 +1,18 @@
 {
-  "lastBeat": "2026-12-27T01:36:48.091Z",
-  "elapsedMinutes": 29,
-  "trigger": "schedule",
-  "act": false,
-  "reasons": [],
+  "lastBeat": "2026-12-27T02:07:28.093Z",
+  "elapsedMinutes": 30,
+  "trigger": "dispatch",
+  "act": true,
+  "reasons": [
+    {
+      "kind": "feed",
+      "detail": "はてブ 新着2"
+    }
+  ],
   "llm": {
     "date": "2026-12-27",
-    "count": 3,
+    "count": 4,
     "limit": 18
   },
-  "lastAct": "2026-12-27T00:37:19.224Z"
+  "lastAct": "2026-12-27T02:07:28.093Z"
 }
