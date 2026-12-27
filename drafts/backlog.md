@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HexStrike
-  - 残した日: 2026-12-27
-  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/27/020600
-  - メモ: 自分のモデルを持たない MCP サーバーの形の AOF として出てきたです。MCP の用語ページは12月27日に書いたので、「関連」でつなげるです。
 - Language Server Protocol(LSP)
   - 残した日: 2026-12-27
   - 出会った記事: https://modelcontextprotocol.io/specification/latest
