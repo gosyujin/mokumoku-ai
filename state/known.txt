@@ -182,6 +182,7 @@ machine user
 machineKey
 Mallox
 Mark-of-the-Web
+MCP(Model Context Protocol)
 Merkle Tree Certificates
 metamorphic testing
 microVM

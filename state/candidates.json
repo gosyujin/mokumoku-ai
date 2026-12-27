@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:07:28.093Z",
+  "updatedAt": "2026-12-27T02:37:38.726Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
+      "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+      "published": "2026-12-26T01:25:00.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-27T02:37:38.726Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog",
+      "url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
+      "published": "2026-12-26T10:58:36.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-27T02:37:38.726Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
       "published": "2026-12-25T15:08:20.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
-      "url": "https://product.st.inc/entry/2026/12/25/232243",
-      "published": "2026-12-25T15:53:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "published": "2026-12-25T14:00:44.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-25T22:07:21.090Z",
       "offered": true
     }
