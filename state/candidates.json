@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:07:23.239Z",
+  "updatedAt": "2026-12-27T22:07:19.489Z",
   "items": [
     {
       "feed": "publickey",
@@ -8,6 +8,15 @@
       "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
       "published": "2026-12-24T14:12:18.000Z",
       "foundAt": "2026-12-24T22:07:20.231Z",
+      "offered": true
+    },
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "majicaのポイント不正付与についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/005831",
+      "published": "2026-12-27T15:58:31.000Z",
+      "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
     },
     {
@@ -58,12 +67,112 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？",
+      "url": "https://togetter.com/li/2790734",
+      "published": "2026-12-27T15:10:45.000Z",
+      "bookmarks": 17,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年末のマシン・開発環境まとめ | ik-fib's page",
+      "url": "https://ik-fib.com/posts/dev-env-2026/",
+      "published": "2026-12-27T10:11:55.000Z",
+      "bookmarks": 19,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート 「使い道は後から考えればいい」と割り切って衝動買い",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html",
+      "published": "2026-12-27T10:02:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+      "published": "2026-12-27T15:58:36.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）",
+      "url": "https://github.com/satoru-net/kome-tts/",
+      "published": "2026-12-27T07:26:59.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+      "url": "https://kindou.info/27814.html",
+      "published": "2026-12-27T14:24:23.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。",
+      "url": "https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html",
+      "published": "2026-12-27T09:24:21.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "各社のオントロジーは何が違うのか：Palantir、Microsoft、Snowflake、AWS、NVIDIA、Databricks を比べる｜Steven Valentain",
+      "url": "https://note.com/engorgio/n/nf28ecd4a0ce1",
+      "published": "2026-12-26T08:04:33.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "フジッコ、個人情報約243万件流出 カード情報150件も流出のおそれ",
+      "url": "https://japan.cnet.com/article/35257063/",
+      "published": "2026-12-27T08:11:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Blood Browser by Context.dev",
+      "url": "https://bloodbrowser.context.dev/",
+      "published": "2026-12-26T09:44:11.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T22:07:19.489Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Laptop-sized open models match frontier 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "published": "2026-12-26T04:16:33.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-27T14:07:23.239Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +182,7 @@
       "published": "2026-12-26T05:44:03.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-27T14:07:23.239Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -483,116 +592,6 @@
       "published": "2026-12-26T07:44:48.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-26T12:37:21.785Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
-      "url": "https://gori.me/macbookair/174212",
-      "published": "2026-12-26T02:14:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T12:37:21.785Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
-      "url": "https://github.com/openai/openai-live-esp32",
-      "published": "2026-12-25T22:42:52.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T12:07:28.432Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い",
-      "url": "https://togetter.com/li/2789920",
-      "published": "2026-12-26T07:19:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T11:37:19.605Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleフォトは使いにくい──ありがたいけどね。",
-      "url": "https://ascii.jp/elem/000/004/464/4464599/",
-      "published": "2026-12-26T00:25:17.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T11:07:37.196Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
-      "url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
-      "published": "2026-12-26T03:39:32.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T11:07:37.196Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～",
-      "url": "https://www.nicovideo.jp/watch/sm47211674",
-      "published": "2026-12-25T17:45:05.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T11:07:37.196Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう - APC 技術ブログ",
-      "url": "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
-      "published": "2026-12-25T13:00:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T11:07:37.196Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Google Search Console」向けのMCPサーバー停止へ Google担当者が明言",
-      "url": "https://japan.cnet.com/article/35257022/",
-      "published": "2026-12-25T08:47:42.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T10:37:22.336Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-      "url": "https://forbesjapan.com/articles/detail/109990",
-      "published": "2026-12-26T07:39:03.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-26T10:07:18.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
-      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
-      "published": "2026-12-26T05:35:28.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T10:07:18.793Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhone Duoでマクドナルド公式アプリにUI崩れや機能制限が多発 折りたたみ時代のアプリ最適化が突きつける課題",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
-      "published": "2026-12-24T02:04:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T10:07:18.793Z",
       "offered": true
     }
   ]
