@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:07:20.567Z",
+  "updatedAt": "2026-12-27T13:37:22.888Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "ズルトラより巨大な7.5インチ！電話もできるタブレット「HONOR Pad X10 Note」発表 - すまほん!!",
+      "url": "https://smhn.info/202612-honor-pad-x10-note-7-5-inch-tablet-announced",
+      "published": "2026-12-26T08:04:26.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-27T13:37:22.888Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "published": "2026-12-07T03:18:31.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-27T13:37:22.888Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+      "published": "2026-12-27T09:01:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T13:37:22.888Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
       "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
       "published": "2026-12-27T08:58:02.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-27T13:07:20.567Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +103,7 @@
       "published": "2026-12-26T13:57:38.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T13:07:20.567Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "published": "2026-12-25T05:32:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-26T09:37:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "40年以上前の端末を最新Debianにつないだらsystemdが勝手に情報を送信していた話 ―Debian開発者が遭遇した“新旧技術の接触事故” | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/daily-linux-261225",
-      "published": "2026-12-25T10:01:07.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T09:37:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "published": "2026-12-25T14:47:00.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T09:07:19.491Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ",
-      "url": "https://gamemakers.jp/article/2026_12_25_155492/",
-      "published": "2026-12-26T00:24:35.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T08:37:39.035Z",
       "offered": true
     }
   ]
