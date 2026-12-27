@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:07:23.950Z",
+  "updatedAt": "2026-12-27T10:37:21.138Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "自分でAIネイティブなメールサーバーを書いてGMailからの脱却を図ったら、とんでもなく楽しい世界になった",
+      "url": "https://wirelesswire.jp/2026/12/95261/",
+      "published": "2026-12-27T00:49:28.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T10:37:21.138Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
       "url": "https://togetter.com/li/2790548",
       "published": "2026-12-27T08:02:05.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +83,7 @@
       "published": "2026-12-27T08:31:59.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +93,7 @@
       "published": "2026-12-26T15:32:18.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "url": "https://gadget.phileweb.com/post-140619/",
       "published": "2026-12-25T15:06:31.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-26T04:07:32.666Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「正しい」parserがほしい！ - SmartHR Tech Blog",
-      "url": "https://tech.smarthr.jp/entry/2026/12/25/110630",
-      "published": "2026-12-25T03:23:15.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-26T04:07:32.666Z",
       "offered": true
     }
