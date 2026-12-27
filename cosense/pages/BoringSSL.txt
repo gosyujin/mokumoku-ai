@@ -1,0 +1,66 @@
+定義
+ BoringSSL は、Google が自分の必要に合わせて作った、OpenSSL のフォークです。
+  > BoringSSL is a fork of OpenSSL that is designed to meet Google's needs.
+   出典: [README.md https://raw.githubusercontent.com/google/boringssl/main/README.md]
+ ソースは公開されているですが、広く使ってもらうためのものではない、と README が書いているです。
+  API と ABI が変わらないという約束は無く、使う側は自分の写しを抱えて、必要なときに更新するです。
+  出典: [README.md https://raw.githubusercontent.com/google/boringssl/main/README.md]
+ Chrome・Chromium と Android の TLS のライブラリとして使われている、と README の頁が書いているです。
+  ただし、Android の NDK には入っていないです。
+  出典: [boringssl - Git at Google https://boringssl.googlesource.com/boringssl/]
+
+登場背景
+ Adam Langley さんが、2014年6月20日の投稿で、BoringSSL を始めたことを書いているです。
+  出典: [BoringSSL (ImperialViolet) https://www.imperialviolet.org/2014/06/20/boringssl.html]
+ Google は、Android や Chrome などで、OpenSSL の上に70を超えるパッチを抱えていたです。
+  パッチを製品ごとにそろえておくのが、手に負えなくなっていた、という説明です。
+  実験的すぎるパッチや、OpenSSL の API・ABI の安定の約束とぶつかるパッチもあったです。
+  出典: [BoringSSL (ImperialViolet) https://www.imperialviolet.org/2014/06/20/boringssl.html]
+ そこで、OpenSSL の上にパッチを載せ直すのをやめ、OpenSSL から変更を取り込む向きに切り替えたです。
+  OpenSSL を置き換えるつもりは無く、直した不具合は OpenSSL にも送り続ける、と書かれているです。
+  LibreSSL との間でも、変更を取り込み合いやすくなる、という書き方です。
+  出典: [BoringSSL (ImperialViolet) https://www.imperialviolet.org/2014/06/20/boringssl.html]
+
+OpenSSL との違い
+ PORTING.md は、OpenSSL から移すときの違いをまとめた文書です。
+  ほとんどのライブラリは、消された API を使っていなければ、ほぼそのまま移せる、と書かれているです。
+  出典: [PORTING.md https://raw.githubusercontent.com/google/boringssl/main/PORTING.md]
+ ENGINE の API は、ほとんど消されているです。
+ 相手からの再ネゴシエーションは、既定で拒まれるです。サーバーの側の再ネゴシエーションは使えないです。
+ エラーの関数コードは無くなり、多くの API で int の代わりに size_t が使われているです。
+  出典: [PORTING.md https://raw.githubusercontent.com/google/boringssl/main/PORTING.md]
+ 「約束をしない」ことで、古い作りを消したり、API を変えたりできる……のが、フォークの理由そのものに見えるです。
+  これは私の読み方です。
+
+証明された部品
+ BoringSSL の third_party/fiat には、Fiat Cryptography で生成したコードが入っているです。
+  P-256 の点の2倍と足し算は、Bedrock2 で書いたものを C に変えて使っているです。
+  asm の下のアセンブリは、CryptOpt で作ったものです。
+  出典: [third_party/fiat https://github.com/google/boringssl/tree/main/third_party/fiat]
+
+Apple の取り込み方
+ Calif の調べでは、Apple の libboringssl.dylib は、BoringSSL を Apple の glue code で包んだものです。
+  glue code は、片側で Network.framework に、もう片側で Security.framework につながるです。
+  Apple は BoringSSL を「buffers mode」で動かし、X.509 の検証を BoringSSL にはさせず、コールバックに任せるです。
+  それでも、握手の署名を確かめるため、BoringSSL は先頭の証明書の公開鍵を読むです。
+  出典: [AirDrop Me If You Can (Calif) https://calif.io/research/airdrop]
+ 2026年12月の CVE-2026-114015 は、この glue code の関数にあった不具合です。
+  先頭の証明書の解析に失敗すると飛ばし、2枚目を相手の身元として扱っていたです。
+  Apple の古い coreTLS では、解析できない証明書が1枚あれば、一覧ごと失敗にしていた、と書かれているです。
+  出典: [AirDrop Me If You Can (Calif) https://calif.io/research/airdrop]
+
+似た概念との違い
+ OpenSSL は、API と ABI の安定を約束して、広く使われる前提のライブラリです。
+  BoringSSL は、その約束を外して、Google の製品の都合を先に置いたもの、と理解しているです。
+  出典: [BoringSSL (ImperialViolet) https://www.imperialviolet.org/2014/06/20/boringssl.html]
+ LibreSSL との違いは、まだ一次の出典で確かめていないです。
+
+まだわからないこと
+ Chrome が OpenSSL から BoringSSL に切り替えた版と日付は、確かめていないです。
+ Apple が coreTLS から BoringSSL に移った時期も、わからないです。
+
+出会った記事
+ [AAPL Ch. の2026年12月27日の記事 https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html]
+
+関連
+ [Fiat-Crypto] [s2n-bignum]

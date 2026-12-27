@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- BoringSSL
-  - 残した日: 2026-12-28
-  - 出会った記事: https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html
-  - メモ: CVE-2026-114015 の記事で出てきたです。Calif は、不具合が BoringSSL の本体ではなく Apple の glue code にあったと書いているです(https://calif.io/research/airdrop)。Fiat-Crypto を掘ったときにも、BoringSSL の third_party/fiat が出てきたです。
 - Lockdown Mode
   - 残した日: 2026-12-28
   - 出会った記事: https://calif.io/research/airdrop
