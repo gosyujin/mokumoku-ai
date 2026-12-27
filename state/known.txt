@@ -6,6 +6,7 @@ AKS 素数判定法
 ALC_FLR
 ALC_TAT
 ALC_TDA
+AOF(Agentic Offensive Framework)
 ARI(ACME Renewal Information)
 Artifactory
 ASPXSpy

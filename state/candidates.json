@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:37:35.176Z",
+  "updatedAt": "2026-12-27T00:07:18.907Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,16 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ベネッセ、全てのデジタルサービス停止 不正アクセスを受け詳細調査 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
+      "published": "2026-12-26T11:23:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T00:07:18.907Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "url": "https://gigazine.net/news/20261225-disc-image-studio/",
       "published": "2026-12-25T14:19:15.000Z",
       "bookmarks": 18,
-      "foundAt": "2026-12-25T22:07:21.090Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
-      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "published": "2026-12-24T15:47:01.000Z",
-      "bookmarks": 9,
       "foundAt": "2026-12-25T22:07:21.090Z",
       "offered": true
     }
