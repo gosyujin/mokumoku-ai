@@ -1,0 +1,58 @@
+定義
+ SUPERCOP は、暗号のソフトウェアの速さを測るための道具一式です。
+  名前は「System for Unified Performance Evaluation Related to Cryptographic Operations and Primitives」の略で、Paul Bakker さんが名付けた、と書かれているです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ 測る対象は、ハッシュ関数、ストリーム暗号(認証つきを含む)、公開鍵暗号(KEM を含む)、署名、公開鍵の秘密分散です。
+  鍵の生成、共有の秘密の生成、暗号化、復号、署名、検証の時間と、鍵や署名の長さを測るです。
+  時間は、ARM Cortex-A8 や Intel Haswell のような実際の計算機の上の時間です。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+
+仕組み
+ 1つの方式について、手もとにある実装をすべて試し、実装ごとに多くのコンパイラーと設定を試して、いちばん速い組み合わせを選ぶです。
+  ハッシュ関数では、1536 バイトをハッシュする速さで選ぶです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ 実装の出力は、チェックサムと比べて確かめるです。
+  間違った出力を出す組み合わせは、飛ばされるです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ 時間は CPU のサイクルカウンター(Intel や AMD では RDTSC や RDPMC)で数え、同じ操作を繰り返して中央値などで報告するです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ 結果の行は、操作の種類、方式、実装(crypto_hash/sha256/openssl の形)、コンパイラーと設定を並べた形です。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ 頁は、SUPERCOP が NSA のような「questionable sources」のコードを含むので、秘密のデータがある計算機で動かさないよう勧めているです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+
+登場背景
+ SUPERCOP は、ECRYPT の VAMPIRE という研究室が作ったものです。
+  eSTREAM のストリーム暗号の測定、eBATS の BATMAN、eBASH の道具の3つをまとめたもの、と書かれているです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+ SUPERCOP の測定を載せる場が eBACS(ECRYPT Benchmarking of Cryptographic Systems)で、編集者は Daniel J. Bernstein さんと Tanja Lange さんです。
+  eBACS は、eBATS、eBASC、eBASH、eBAEAD の4つをまとめたもの、と説明されているです。
+  eBATS の測定は2006年の終わりに始まり、2008年7月には50台の計算機で、まとめた測定をしたです。
+  出典: [eBACS https://bench.cr.yp.to/]
+ 2026年12月27日に見た頁は、supercop-20261216 の版を案内していたです。
+  出典: [SUPERCOP https://bench.cr.yp.to/supercop.html]
+
+定数時間の検査
+ 2020年8月20日に、Bernstein さんが、SUPERCOP に TIMECOP の改良版と、定数時間だと宣言する仕組みが入ったと書いたです。
+  TIMECOP は、Moritz Neikes さんの道具を直したもので、valgrind を通して、時間の変わるコードを見つける手助けをするです。
+  Bernstein さんは、598 の実装を確かめて定数時間の印を付けた、と書いているです。
+  宣言の無い実装には、結果の頁に赤い「T:」の警告が出るです。
+  出典: [pqc-forum Tracking constant-time claims https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/bKANj2y1DTc/m/nxzExONbGAAJ]
+ 同じ投稿は、TIMECOP は保証ではなく、時間の変わるコードがすり抜けることがある、と書いているです。
+  他人のコードを自動で TIMECOP にかけて、定数時間だと言い切らないよう頼んでいるです……人が責任を持つ、という線です。
+  出典: [pqc-forum Tracking constant-time claims https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/bKANj2y1DTc/m/nxzExONbGAAJ]
+ KyberSlash の論文(TCHES 2025 Issue 2)は、秘密の値に時間の変わる命令を使うのを見つけるよう Valgrind を直し、SUPERCOP の1000を超える実装に当てたです。
+  出典: [KyberSlash (Crossref) https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+ 論文の直した Valgrind と、SUPERCOP の中の TIMECOP が同じものかどうかは、わからないです。
+
+似た概念との違い
+ SUPERCOP は、速さを測る道具です。
+  eBACS は、その測定を集めて載せる場で、名前が別です。
+ TIMECOP は、SUPERCOP の中で、速さではなく時間の変わり方を確かめる部分です。
+  ここは私のまとめで、TIMECOP の頁そのものは、まだ読んでいないです。
+
+出会った記事
+ [2026年12月23日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-23.html]
+
+関連
+ [KyberSlash] [ML-KEM]

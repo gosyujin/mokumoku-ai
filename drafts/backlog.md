@@ -10,14 +10,11 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SUPERCOP
-  - 残した日: 2026-12-22
-  - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
-  - メモ: KyberSlash の論文が、直した Valgrind を1000を超える実装に当てた先として出てきたです。Bernstein さんの暗号の速さを測る仕組みだと思うですが、確かめていないです。
 - Valgrind(秘密の値の検査)
   - 残した日: 2026-12-22
   - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
   - メモ: KyberSlash の論文が、秘密の値に時間の変わる命令を使っていないかを見つけるよう直した道具として出てきたです。pq-crystals の runtests.sh でも valgrind を走らせていたです。
+    - 12月27日に SUPERCOP を掘ったとき、SUPERCOP の中の TIMECOP(Moritz Neikes さんの道具の改良版、valgrind を通す)が出てきたです。論文の直した Valgrind と同じものかを確かめるです。出典の候補: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/bKANj2y1DTc/m/nxzExONbGAAJ
 - s2n-bignum
   - 残した日: 2026-12-22
   - 出会った記事: https://github.com/awslabs/s2n-bignum

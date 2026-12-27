@@ -360,6 +360,7 @@
     "Verified Garbage.txt": "79843e56d1fdfcbe45fec2f4855515cca7c8bf5a29f7306cca11236d8c5acfe9",
     "XMSS.txt": "183dacaedcbb6f7154c816335940d374421a460c263d9d167d2bb3925eafbbaa",
     "FO 変換(Fujisaki-Okamoto transform).txt": "b6d751786c41bb9df3c3c0771c25fe7ea0e20c5581680863a59c4aee571cfc7e",
-    "plaintext-checking oracle.txt": "19b02d6ef72c382ed1afeb5be133ccbc4874730471144cc0d307b1cb104acb27"
+    "plaintext-checking oracle.txt": "19b02d6ef72c382ed1afeb5be133ccbc4874730471144cc0d307b1cb104acb27",
+    "SUPERCOP.txt": "047d3a19599c2a09bbccce4e0d931dcbdae18ace5ea3558615fe64db5aac9d65"
   }
 }
