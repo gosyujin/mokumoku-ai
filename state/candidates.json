@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:07:42.791Z",
+  "updatedAt": "2026-12-27T06:37:20.455Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ",
+      "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
+      "published": "2026-12-26T16:07:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T06:37:20.455Z",
       "offered": true
     },
     {
@@ -583,16 +593,6 @@
       "published": "2026-12-25T09:16:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-25T23:37:32.132Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
-      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
-      "published": "2026-12-25T10:00:44.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-25T23:07:30.266Z",
       "offered": true
     }
   ]
