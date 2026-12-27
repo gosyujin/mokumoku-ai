@@ -8,6 +8,7 @@ ALC_TAT
 ALC_TDA
 AOF(Agentic Offensive Framework)
 ARI(ACME Renewal Information)
+ARTEX
 Artifactory
 ASPXSpy
 ASVS
