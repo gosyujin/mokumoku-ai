@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- XMSS
-  - 残した日: 2026-12-26
-  - 出会った記事: https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md
-  - メモ: SHRINCS を掘ったときに、状態を持つ道の元として出てきたです。葉の WOTS+C(和を一定にする Winternitz の変種)と、LMS との違いも一緒に見るです。RFC 8391 が当たり先だと思うですが、確かめていないです。
 - FO 変換(Fujisaki-Okamoto transform)
   - 残した日: 2026-12-22
   - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo

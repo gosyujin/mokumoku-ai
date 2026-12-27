@@ -1,0 +1,69 @@
+定義
+ XMSS(eXtended Merkle Signature Scheme)は、ハッシュ関数だけに頼る、状態を持つ署名方式です。
+  数学の問題の難しさを仮定せず、ハッシュ関数の性質だけで安全性を説明するです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ 1つの鍵の組は、高さ h の二分木に結び付いていて、署名できる数は 2^h 回までです。
+  木の葉の1つ1つが、1回だけ使える署名(WOTS+)の公開鍵を縮めたものです。
+  木の根が、XMSS の公開鍵になるです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ 署名には、使った葉の番号、乱数の値、WOTS+ の署名、根までの認証の道が入っているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+
+仕組み
+ WOTS+ は、1回だけ使える署名で、秘密鍵の値ごとに長さ w のハッシュの鎖を作るです。
+  メッセージを w 進の数字に直し、数字の分だけ鎖を進めたものが署名です。
+  偽造を防ぐために、チェックサムの数字も足して署名するです。
+  w は 4 か 16 です。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ XMSS^MT は、XMSS の木を d 層に重ねた形です。
+  下の層の木がメッセージに署名し、上の層の木が下の木の根に署名するです。
+  鍵を作るのは遅くなるですが、1回ごとの署名の手間が減るです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ 必須のパラメータは、どれも SHA2-256 で n=32、w=16 で、木の高さ h が 10、16、20 の3つです。
+  XMSS の署名の長さは 4 + n + (len + h)・n バイトです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+  XMSS-SHA2_20_256 なら 2820 バイトになるです……これは式から私が計算した値です。
+
+状態を持つことの怖さ
+ 秘密鍵は、署名するたびに変わるです。
+  同じ状態を2回使うと、暗号としての保証が何も残らない、と RFC 自身が書いているです。
+  > If a secret key state is used twice, no cryptographic security guarantees remain.
+   出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ RFC は、状態の使い回しを防げる仕組みの中でだけ使うよう、開発者に求めているです。
+  API は、更新した秘密鍵の状態を返せる形にする必要があるです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+
+登場背景
+ RFC 8391 は2018年5月に、IRTF の CFRG から Informational として出たです。
+  標準化のトラックの文書ではないと、はっきり書かれているです。
+  著者は Huelsing さんたち5人です。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ ハッシュ署名は、今のところ量子計算機を使う既知の攻撃に耐える、と RFC は書いているです。
+  Merkle さんの署名方式を土台にしているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ NIST は2020年10月の SP 800-208 で、LMS と XMSS、その多層の形の HSS と XMSS^MT を勧める署名として決めたです。
+  出典: [NIST SP 800-208 https://csrc.nist.gov/pubs/sp/800/208/final]
+  SP 800-208 の本文の PDF は文字が取り出せず、鍵を作る場所の決まりなどは、まだ読めていないです。
+
+似た概念との違い
+ LMS は、2019年4月の RFC 8554 で、Cisco の McGrew さんたちが書いた、同じく状態を持つハッシュ署名です。
+  Leighton さんと Micali さんの1995年の形を元にしているです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ RFC 8554 は、XMSS と HSS は多くの点で似ていて、XMSS の署名のほうが少し短いと書いているです。
+  一方で、SHA-256 では HSS の処理のほうがおよそ4倍速い、とも書いているです。
+  LMS の側が書いた比べ方なので、XMSS の側から見た比べ方は、まだ見ていないです。
+  出典: [RFC 8554 https://www.rfc-editor.org/rfc/rfc8554.html]
+ SPHINCS は、状態を持たないハッシュ署名で、今の仕組みに入れやすくするために出てきた、と RFC 8391 は紹介しているです。
+  出典: [RFC 8391 https://www.rfc-editor.org/rfc/rfc8391.html]
+ SHRINCS の状態を持つ道は、XMSS の変種の FXMSS で、木の形を署名する側が選べるです。
+  偏った木(UXMSS)は最初の数回の署名が小さく、釣り合った木(BXMSS)は大きさが一定です。
+  葉には WOTS+C を使い、チェックサムの鎖の代わりに、数字の和を一定の値にそろえる決まりにしているです。
+  和をそろえるために、署名の頭に2バイトのカウンターを付けて、探し回るです。
+  出典: [BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+ 鎖の数が決まるので、検証の手間が一定になる……チェックサムの鎖を、署名する側の手間に置き換えた形だと読めたです。
+
+出会った記事
+ [SHRINCS の BIP 363 の下書き https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md]
+
+関連
+ [SHRINCS] [SLH-DSA] [ML-DSA]
