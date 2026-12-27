@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:07:19.575Z",
+  "updatedAt": "2026-12-27T23:37:19.659Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,16 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+      "published": "2026-12-27T22:00:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T23:37:19.659Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "published": "2026-12-25T08:38:54.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内",
-      "url": "https://drednauts.com/news/rapidtt.html",
-      "published": "2026-12-26T07:44:48.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-26T12:37:21.785Z",
       "offered": true
     }
   ]

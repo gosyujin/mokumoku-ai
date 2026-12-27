@@ -22,6 +22,7 @@ Betterer
 Billion Laughs
 binlog
 Bleichenbacher の攻撃
+BoringSSL
 Brainpool 曲線
 Bugtraq
 C2
