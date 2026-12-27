@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:07:21.639Z",
+  "updatedAt": "2026-12-27T12:37:23.237Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+      "url": "https://gigazine.net/news/20261227-sculta/",
+      "published": "2026-12-27T06:16:22.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T12:37:23.237Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
       "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
       "published": "2026-12-27T08:46:58.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T12:07:21.639Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +83,7 @@
       "published": "2026-12-26T11:57:45.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-27T12:07:21.639Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "url": "https://ascii.jp/elem/000/004/461/4461974/",
       "published": "2026-12-25T01:29:21.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-26T07:07:22.438Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "iPhoneなのに4人に1人がChromeを選択 公取委の調査で見えたブラウザー事情",
-      "url": "https://ascii.jp/elem/000/004/464/4464543/",
-      "published": "2026-12-25T15:54:19.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-26T07:07:22.438Z",
       "offered": true
     }
