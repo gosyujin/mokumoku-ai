@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:07:21.148Z",
+  "updatedAt": "2026-12-27T07:37:20.018Z",
   "items": [
     {
       "feed": "publickey",
@@ -53,6 +53,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす） - Qiita",
+      "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
+      "published": "2026-12-26T12:28:16.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T07:37:20.018Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自作Muse Charm（M5StickS3）でマルと話せるようになった｜Museの外部ボディ「ソトマル」セットアップ実録 - ネタフル",
+      "url": "https://netaful.jp/diy/0220355.html",
+      "published": "2026-12-24T10:34:46.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T07:37:20.018Z",
       "offered": true
     },
     {
@@ -573,26 +593,6 @@
       "published": "2026-12-25T06:29:34.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-26T00:07:20.524Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
-      "url": "https://note.com/universax/n/n24a54bb0d268",
-      "published": "2026-12-25T12:08:04.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-25T23:37:32.132Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
-      "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
-      "published": "2026-12-25T09:16:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-25T23:37:32.132Z",
       "offered": true
     }
   ]
