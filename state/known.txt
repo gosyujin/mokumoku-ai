@@ -322,6 +322,7 @@ X25519
 X25519MLKEM768
 x402
 XEdDSA
+XMSS
 xp_cmdshell
 XXE
 イデアル格子(ideal lattice)
