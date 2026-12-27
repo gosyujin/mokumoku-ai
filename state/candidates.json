@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:37:20.736Z",
+  "updatedAt": "2026-12-27T12:07:21.639Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+      "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+      "published": "2026-12-27T08:46:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T12:07:21.639Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "データモデリングでドメインを駆動するために葛藤した話 - BASEプロダクトチームブログ",
+      "url": "https://devblog.thebase.in/entry/2026/12/23/110000",
+      "published": "2026-12-26T11:57:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-27T12:07:21.639Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-25T15:54:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-26T07:07:22.438Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え",
-      "url": "https://www.cnn.co.jp/world/35257046.html",
-      "published": "2026-12-26T00:38:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T05:37:21.497Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "published": "2026-12-26T04:24:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T05:07:17.972Z",
       "offered": true
     }
   ]

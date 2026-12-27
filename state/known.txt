@@ -286,6 +286,7 @@ store now, decrypt later
 Strong Certificate Mapping
 strong name
 SUF-CMA
+SUPERCOP
 SymCrypt
 test oracle
 TKEY
