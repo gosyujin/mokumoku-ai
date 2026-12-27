@@ -1,0 +1,68 @@
+定義
+ Verified Garbage は、LLM だけで書かれ、暗号の部品を Lean で形式検証した、試験的な暗号ライブラリです。
+  README は「implemented entirely by LLMs」と書いているです。
+  目標は、Python の pyca/cryptography が使う暗号のアルゴリズムを、すべて実装することです。
+  優先する順は、安全、正しさ、速さです。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+ Rust の crate として配られ、rustls の provider の rustls-verified-garbage もあるです。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+
+登場背景
+ 2026年11月28日に、pyca/cryptography を長く保守してきた人たちが発表したです。
+  発表の記事には、書いた人の名前は出ていないです。
+  出典: [Announcing Verified Garbage https://verified-garbage.dev/posts/announcing-verified-garbage/]
+ 名前は、Babbage の「garbage in, garbage out」の問いを、皮肉に使ったものだそうです。
+  多くの人がこのライブラリを「slop」だと思うだろう、とも自分で書いているです。
+  出典: [Announcing Verified Garbage https://verified-garbage.dev/posts/announcing-verified-garbage/]
+ 作り方は、AWS の s2n-bignum に着想を得たと書かれているです。
+  Joe Birr-Pixton さんの Graviola も、着想の元として挙げられているです。
+  出典: [Announcing Verified Garbage https://verified-garbage.dev/posts/announcing-verified-garbage/]
+ crates.io では、0.1.0 が2026年11月28日、0.1.1 が2026年12月9日に出ているです。
+  ライセンスは Apache-2.0 OR BSD-3-Clause です。
+  出典: [crates.io API verified-garbage https://crates.io/api/v1/crates/verified-garbage]
+
+仕組み
+ アルゴリズムの仕様を Lean に書き写し、部品ごとにアセンブリで書くです。
+  そのアセンブリが、正しく、メモリ安全で、定数時間であることを Lean で証明するです。
+  scrypt の ROMix だけは、標準がパスワードに依るメモリの読み書きを求めるので、定数時間の例外です。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+ 証明が信じる土台は、暗号の仕様と、CPU の命令セットのモデルを書いた Lean のファイルです。
+  発表は、この2つを trusted computing base と呼び、人の目で確かめる必要があると書いているです。
+  仕様も LLM が書き、そのあとで人が見直したそうです。
+  出典: [Announcing Verified Garbage https://verified-garbage.dev/posts/announcing-verified-garbage/]
+ 公開されている Rust の API は、証明ではなく、テストで確かめているです。
+  例として、AES-GCM の長さの上限や、HMAC の長すぎる鍵のハッシュは Rust の側で行うと書かれているです。
+  テストには Wycheproof のテストベクトルを使うです。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+ ML-KEM は 768 と 1024、署名は ML-DSA や SLH-DSA なども並んでいるです。
+  SLH-DSA には、まだ実装していないパラメータの組があるです。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+
+証明の前提とただし書き
+ 定数時間の保証は、AArch64 の PSTATE.DIT や、CPU の命令ごとの時間などの前提に頼るです。
+  Spectre のような投機実行の攻撃は、モデルに入っておらず、対策もしていないです。
+  ML-DSA と ML-KEM では、SHAKE から作った値の一部を、設計どおり漏らすと書かれているです。
+  出典: [pyca/verified-garbage README https://raw.githubusercontent.com/pyca/verified-garbage/main/README.md]
+ 発表は、これを、このやり方が効くかを確かめる実験だと書いているです。
+  本番で使ってよいとは、どこにも書いていないです。
+  pyca/cryptography の OpenSSL を置き換える予定は、今は無いそうです。
+  出典: [Announcing Verified Garbage https://verified-garbage.dev/posts/announcing-verified-garbage/]
+
+速さ
+ crypto-notes のノート 000003 は、比べた25のライブラリで、いちばん速い相手が Verified Garbage 0.1.1 か wolfSSL 5.9.4 のことが多い、と書いているです。
+  Verified Garbage は秘密鍵を seed で持ち、符号化した鍵から復号する道が無いと書かれているです。
+  出典: [crypto-notes 000003 https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md]
+
+似た概念との違い
+ s2n-bignum も、オブジェクトコードを CPU の形式モデルの上で証明する作りです。
+  s2n-bignum は HOL Light を使い、Verified Garbage は Lean を使うです。
+  出典: [awslabs/s2n-bignum https://github.com/awslabs/s2n-bignum]
+  人が書いたか LLM が書いたかの違いもあるですが、s2n-bignum の書き手のことは、まだ確かめていないです。
+ Fiat-Crypto は、仕様から証明つきでコードを作る道で、アセンブリを書いてから証明する Verified Garbage とは、向きが逆に見えるです。
+  ここは私の読み方です。
+
+出会った記事
+ [2026年12月25日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-25.html]
+
+関連
+ [Lean] [ML-KEM] [ML-DSA] [SLH-DSA] [DIT] [GoFetch] [HOL Light] [Fiat-Crypto]

@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Verified Garbage
-  - 残した日: 2026-12-25
-  - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
-  - メモ: Python Cryptographic Authority の ML-KEM/ML-DSA の実装として出てきたです。秘密鍵を seed で持つそうです。
 - XMSS
   - 残した日: 2026-12-26
   - 出会った記事: https://raw.githubusercontent.com/SHRINCS/bips/shrincs-bip/bip-0363.md
