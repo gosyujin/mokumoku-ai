@@ -1,0 +1,67 @@
+定義
+ MCP(Model Context Protocol)は、LLM のアプリと、外のデータや道具をつなぐための、開かれたプロトコルです。
+  > is an open protocol that enables seamless integration between LLM applications and external data sources and tools.
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+ 登場するのは、ホスト、クライアント、サーバーの3つの役です。
+  ホストは接続を始める LLM のアプリで、クライアントはホストの中の接続口で、サーバーは文脈や機能を差し出す側です。
+  やり取りは JSON-RPC 2.0 のメッセージで行うです。
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+ サーバーが差し出すものは、Resources、Prompts、Tools の3種類です。
+  Tools は、AI のモデルが実行する関数として説明されているです。
+  クライアントの側からは、ユーザーに追加の情報を聞く Elicitation を差し出せるです。
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+
+登場背景
+ Anthropic が2024年11月25日に発表したです。
+  データの置き場所が増えるたびに、つなぎ方を1つずつ作る必要があり、広げにくい……という問題への答えとして出てきたです。
+  仕様と SDK、Claude Desktop でのローカルのサーバーの対応、サーバーを集めたリポジトリが一緒に出たです。
+   出典: [Introducing the Model Context Protocol https://www.anthropic.com/news/model-context-protocol]
+ 仕様は、Language Server Protocol から着想を得たと書いているです。
+  LSP が開発の道具にプログラミング言語の対応を足す方法をそろえたように、MCP は AI のアプリに文脈と道具を足す方法をそろえる、という説明です。
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+ 2025年12月9日に、Anthropic は MCP を Agentic AI Foundation(AAIF)に寄付したです。
+  AAIF は Linux Foundation の下の directed fund で、Anthropic、Block、OpenAI が共同で作ったです。
+  同じ時に入ったのは、Block の goose と OpenAI の AGENTS.md です。
+  プロトコルを決めるのは、これまでどおりメンテナーと SEP という提案の手続きだ、と書かれているです。
+  その時点で、SDK の月間ダウンロードは9700万を超え、動いているサーバーは1万だと書かれているです。
+   出典: [MCP joins the Agentic AI Foundation https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/]
+
+版の移り変わり
+ 2026年12月27日に読んだ latest の仕様は、2026-07-28 の版で、1つ前は 2025-11-25 の版です。
+  出典: [Key Changes https://modelcontextprotocol.io/specification/2026-07-28/changelog]
+ 2026-07-28 の版で、MCP は状態を持たないプロトコルになったです。
+  initialize の握手と、Streamable HTTP の Mcp-Session-Id のセッションが無くなったです。
+  代わりに、どのリクエストも _meta にプロトコルの版とクライアントの能力を載せるです。
+  サーバーは、対応する版や能力を伝える server/discover を必ず実装するです。
+   出典: [Key Changes https://modelcontextprotocol.io/specification/2026-07-28/changelog]
+ サーバーからクライアントへ頼みごとを送る形も、Multi Round-Trip Requests に置き換わったです。
+  サーバーは input_required の結果を返し、クライアントは答えを付けて、元のリクエストをやり直すです。
+   出典: [Key Changes https://modelcontextprotocol.io/specification/2026-07-28/changelog]
+ Roots、Sampling、Logging は Deprecated になり、新しい実装では足さないよう勧められているです。
+  Sampling の代わりは、LLM の提供元の API に直接つなぐこと、と書かれているです。
+  Deprecated の期間は、少なくとも12か月です。
+   出典: [Key Changes https://modelcontextprotocol.io/specification/2026-07-28/changelog]
+
+安全の考え方
+ 仕様は、MCP が任意のデータへのアクセスとコードの実行の道を開く、と自分で書いているです。
+  Tools は任意のコードの実行にあたるので、注意して扱うよう書かれているです。
+  道具の振る舞いの説明(annotations など)は、信頼できるサーバーから来たものでなければ、信頼しないものとして扱うです。
+  ホストは、どの道具を呼ぶ前にも、ユーザーのはっきりした同意を得るよう書かれているです。
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+ ただし、MCP そのものはこれらの原則をプロトコルの層で強制できない、とも書かれているです。
+  守るのは、実装する側の同意の流れや権限の作りに任されている……と読めたです。
+   出典: [Specification https://modelcontextprotocol.io/specification/latest]
+
+似た概念との違い
+ WebMCP は、Web のページが、自分の JavaScript の関数を道具として差し出すブラウザの API です。
+  MCP がエージェントとバックエンドをつなぐのに対して、WebMCP は同じ考えをページの側に持ち込んだもので、置き換えではないです。
+ LSP とは、ホストとサーバーを分けて方法をそろえる形が似ているです。
+  ただ、LSP の仕様そのものはまだ読んでいないので、どこまで同じかはわからないです。
+
+出会った記事
+ [2026年12月27日の piyolog の記事 https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+  HexStrike のように、自分のモデルを持たず、道具を MCP で差し出すサーバーの形の AOF がある、と書かれていたです。
+  守る側が道具をつなぐのと同じ仕組みが、攻める側の部品にもなっている……と感じたです。
+
+関連
+ [WebMCP] [AOF(Agentic Offensive Framework)] [ARTEX]
