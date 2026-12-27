@@ -148,16 +148,17 @@
     "hatebu": {
       "seen": [
         "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-        "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
         "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+        "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
         "https://zenn.dev/my_vision/articles/2026-ci-improvement",
         "https://www.techno-edge.net/article/2026/12/26/6177.html",
         "https://tech.timee.co.jp/entry/2026/12/26/163047",
         "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
+        "https://blog.speakerdeck.com/2026s-most-viewed-speaker-deck-presentations/",
         "https://zenn.dev/k1ch/articles/muse-life-2026",
+        "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
         "https://note.com/clean_macaw118/n/n3b44cacd76d0",
         "https://note.com/roncele/n/na4704c55280a",
-        "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
         "https://forbesjapan.com/articles/detail/109990",
         "https://gori.me/macbookair/174212",
         "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
@@ -169,14 +170,14 @@
         "https://github.com/GoogleCloudPlatform/knowledge-compiler",
         "https://www.catcursor.space/",
         "https://drednauts.com/news/rapidtt.html",
-        "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
         "https://ascii.jp/elem/000/004/464/4464599/",
+        "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
         "https://www.nicovideo.jp/watch/sm47211674",
         "https://japan.cnet.com/article/35257022/",
-        "https://gihyo.jp/article/2026/12/daily-linux-261225",
         "https://ascii.jp/elem/000/004/461/4461974/",
         "https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
         "https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager",
+        "https://gihyo.jp/article/2026/12/daily-linux-261225",
         "https://zenn.dev/ito/articles/a1631a5b666a67",
         "https://zenn.dev/gixo/articles/ai-digital-design-system",
         "https://zenn.dev/gemcook/articles/claude-projects-intro",
@@ -645,8 +646,7 @@
         "https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
         "https://togetter.com/li/2787165",
         "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
-        "https://forest.watch.impress.co.jp/docs/news/2166511.html",
-        "https://developers.gmo.jp/technology/89991/"
+        "https://forest.watch.impress.co.jp/docs/news/2166511.html"
       ]
     }
   }
