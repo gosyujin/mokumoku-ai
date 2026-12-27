@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:37:23.237Z",
+  "updatedAt": "2026-12-27T13:07:20.567Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+      "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+      "published": "2026-12-27T08:58:02.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-27T13:07:20.567Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39",
+      "url": "https://note.com/howdy39/n/n993b2da71f36",
+      "published": "2026-12-26T13:57:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T13:07:20.567Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-26T00:24:35.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-26T08:37:39.035Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "日本で無許可で天気予報を配信していたAppleおよびMicrosoftが気象庁の指摘を受け予報業務許可を取得",
-      "url": "https://gigazine.net/news/20261225-apple-microsoft-weather-forecasts-japan-license/",
-      "published": "2026-12-25T02:16:09.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T07:37:21.118Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ「Muse」にハマるのか ChatGPTに飽きた人も使い続ける3つの理由 (1/6)",
-      "url": "https://ascii.jp/elem/000/004/461/4461974/",
-      "published": "2026-12-25T01:29:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-26T07:07:22.438Z",
       "offered": true
     }
   ]

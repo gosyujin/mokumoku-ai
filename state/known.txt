@@ -300,6 +300,7 @@ unique-SVP
 univalence の公理
 use-after-free
 Vale
+Valgrind(秘密の値の検査)
 Velvet
 Verifiable Credentials
 Verified Garbage
