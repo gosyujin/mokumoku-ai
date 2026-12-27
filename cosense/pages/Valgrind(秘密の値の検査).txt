@@ -1,0 +1,57 @@
+定義
+ Valgrind の Memcheck を使い、秘密の値で分岐や表引きをしていないかを、実行して見つけるやり方です。
+  秘密の値を「未初期化」と印を付けるだけで、Memcheck の仕組みがそのまま検査に使えるです。
+  出典: [ctgrind https://www.imperialviolet.org/2010/04/01/ctgrind.html]
+ 時間が秘密で変わる処理は、タイミングのサイドチャネルになるので、それを見つけるための道具です。
+  出典: [ctgrind https://www.imperialviolet.org/2010/04/01/ctgrind.html]
+
+仕組み
+ Memcheck は、値が定まっているかをビットごとに追いかけているです。
+  条件分岐の条件と、メモリのアドレスの計算に、定まっていない値が使われると、エラーを出すです。
+  出典: [Memcheck: a memory error detector https://valgrind.org/docs/manual/mc-manual.html]
+ 印を付けるのは、クライアントリクエストの VALGRIND_MAKE_MEM_UNDEFINED です。
+  戻すときは VALGRIND_MAKE_MEM_DEFINED を使うです。
+  出典: [Memcheck: a memory error detector https://valgrind.org/docs/manual/mc-manual.html]
+ TIMECOP の poison.h は、poison と unpoison を、この2つのクライアントリクエストの薄い包みとして用意しているです。
+  出典: [TIMECOP https://www.post-apocalyptic-crypto.org/timecop/]
+
+登場背景
+ 2010年4月1日に、Adam Langley さんが ctgrind として発表したです。
+  Valgrind への修正と、ct_poison、ct_unpoison を持つ小さなライブラリの組み合わせだったです。
+  素朴な16バイトの比較や、OpenSSL の BN_mod_exp_mont_consttime の中の、秘密に依るメモリの参照を見つけたです。
+  出典: [ctgrind https://www.imperialviolet.org/2010/04/01/ctgrind.html]
+ TIMECOP は、このやり方を SUPERCOP に当てたものです。
+  頁は、2,700を超える実装を対象にしていると書いているです。
+  出典: [TIMECOP https://www.post-apocalyptic-crypto.org/timecop/]
+ 2020年8月20日に、Bernstein さんが、Moritz Neikes さんの TIMECOP の改良版が SUPERCOP に入ったと書いたです。
+  TIMECOP は保証ではない、と本人がはっきり書いているです。
+  出典: [pqc-forum の投稿 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/bKANj2y1DTc/m/nxzExONbGAAJ]
+
+できないこと
+ 時間が変わる CPU の命令(割り算など)が原因の場合は、ふつうの Valgrind では見つけられないです。
+  TIMECOP の頁が、割り算を例に、自分でそう書いているです。
+  出典: [TIMECOP https://www.post-apocalyptic-crypto.org/timecop/]
+ テストで通った道と入力しか見ないので、テストの良さを超えないです。
+  出典: [ctgrind https://www.imperialviolet.org/2010/04/01/ctgrind.html]
+ 秘密の鍵の中に公開鍵の写しがあるような実装では、誤検知が出ることがあるです。
+  出典: [TIMECOP https://www.post-apocalyptic-crypto.org/timecop/]
+
+KyberSlash で直したこと
+ KyberSlash の論文は、秘密の値に時間の変わる命令を使っていないかを見つけられるよう、Valgrind に手を入れたです。
+  それを SUPERCOP の1000を超える実装に当てて、いくつも見つけたと書いているです。
+  出典: [KyberSlash の論文の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+ TIMECOP が「できない」と書いていた割り算の穴を、あとから埋めた形に読めるです。
+  KyberSlash は、まさに秘密に依る割り算の時間の脆弱性だったです。
+  ただし、論文の直した Valgrind が TIMECOP の上に作られたのかは、本文を読めておらず、わからないです。
+  直したものが Valgrind の本体に入ったのかも、わからないです。
+
+似た概念との違い
+ 形式手法で、時間の変わる命令が無いことを証明するやり方とは違い、実行した道だけを見る動的な検査です。
+  KyberSlash の論文も、この2つを別の手段として並べているです。
+  出典: [KyberSlash の論文の書誌 https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234]
+
+出会った記事
+ [2026年12月23日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-23.html]
+
+関連
+ [SUPERCOP] [KyberSlash] [ML-KEM]
