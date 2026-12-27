@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- s2n-bignum
-  - 残した日: 2026-12-22
+- mlkem-native
+  - 残した日: 2026-12-27
+  - 出会った記事: https://github.com/pq-code-package/mlkem-native
+  - メモ: s2n-bignum を掘ったときに、s2n-bignum のモデルで、アセンブリの秘密に依らない時間まで HOL Light で証明したと書く ML-KEM の実装として出てきたです。C の側は CBMC です。proofs/hol_light の頁は読んだです。
+- SLOTHY
+  - 残した日: 2026-12-27
   - 出会った記事: https://github.com/awslabs/s2n-bignum
-  - メモ: HOL Light を掘ったときに、オブジェクトファイルそのものを ARM と x86 の形式モデルの上で証明する仕組みとして出てきたです。README は定数時間を「機械で検査していない」と書いていて、mlkem-native の「秘密に依らない時間を証明した」と食い違って見えるです。どちらが新しいかを確かめるです。
+  - メモ: s2n-bignum を掘ったときに、アセンブリを詰める超最適化器として出てきたです。mlkem-native の NTT も SLOTHY で詰めたと、検索の要約にあったです(頁は未確認です)。
 - LCF(LCF approach)
   - 残した日: 2026-12-22
   - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml
