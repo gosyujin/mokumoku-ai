@@ -1,0 +1,39 @@
+定義
+ 暗号文と平文の組を渡すと、その暗号文がその平文を暗号化したものかどうかだけを答える問い合わせ先です。
+  答えは「はい」か「いいえ」の1ビットなので、PC oracle は binary(2値)のものとして扱われることが多いです。
+  出典: [USENIX Security 26 Guo, Nabokov, Johansson https://www.usenix.org/node/317992]
+ 2021年の Ueno さんたちの論文は、復号した結果が参照の平文と同じかどうかを教えるもの、として説明しているです。
+  出典: [Curse of Re-encryption (Crossref) https://api.crossref.org/works?query.bibliographic=Curse%20of%20Re-encryption%20side-channel%20analysis%20post-quantum%20KEM&rows=2]
+
+登場背景
+ Plaintext-Checking Attack という攻撃の場面は、岡本龍明さんと David Pointcheval さんの REACT の論文が名付けたもの……と検索の要約で読んだです。
+  要約だけなので、ここは未確認です。
+  REACT の論文は、CT-RSA 2001 の LNCS に載った「REACT: Rapid Enhanced-Security Asymmetric Cryptosystem Transform」で、159-174 ページです。
+  出典: [REACT (Crossref) https://api.crossref.org/works?query.bibliographic=REACT%20Rapid%20Enhanced-Security%20Asymmetric%20Cryptosystem%20Transform&rows=3]
+  論文の本文は、PDF から文字が取り出せず、定義の文は確かめていないです。
+ 耐量子の KEM では、FO 変換の復号の中の再暗号化から漏れる情報が、この問い合わせ先の代わりになるです。
+  Ueno さんたちは、再暗号化の中の擬似乱数関数の電力や電磁波の漏れを、plaintext-checking oracle として使う攻撃を示したです。
+  論文は TCHES の 2022年 Issue 1 で、296-322 ページです。
+  出典: [Curse of Re-encryption (Crossref) https://api.crossref.org/works?query.bibliographic=Curse%20of%20Re-encryption%20side-channel%20analysis%20post-quantum%20KEM&rows=2]
+ KyberSlash2 では、再暗号化の圧縮の割り算の時間のばらつきが、この問い合わせ先になるです。
+  Prasanna Ravi さんは、2023年12月30日の投稿で、細工した暗号文を送って Plaintext Checking (PC) oracle を使える、と書いていたです。
+  出典: [pqc-forum KyberSlash https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+
+似た概念との違い
+ Decryption Failure (DF) oracle は、復号が失敗したかどうかを答えるもので、PC oracle とは別の種類です。
+  格子の暗号では、DF oracle は PC oracle より効率が悪いと見られることが多い、と書かれているです。
+  2026年の USENIX Security の論文は、正しく答える率が95%の DF oracle で、ML-KEM-768 を 2950 回の問い合わせで攻撃できたと報告しているです。
+  出典: [USENIX Security 26 Guo, Nabokov, Johansson https://www.usenix.org/node/317992]
+ 復号のオラクルを丸ごと渡す IND-CCA の攻撃とは、答えが1ビットだけという点で違う……と理解しているです。
+  ここは私のまとめで、出典で比べた文は見つけていないです。
+
+まだわからないこと
+ REACT の論文の中の、OW-PCA などの定義の正確な文は、わからないです。
+ Abdalla さんたちの eprint 2014/609 の IND-PCA は、頁が 403 で読めず、確かめていないです。
+ Hermelink さんたちの eprint 2025/1496 の、雑音に強い PC oracle の攻撃も、403 で読めなかったです。
+
+出会った記事
+ [pqc-forum KyberSlash https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo]
+
+関連
+ [FO 変換(Fujisaki-Okamoto transform)] [KyberSlash] [ML-KEM] [IND-CCA2]

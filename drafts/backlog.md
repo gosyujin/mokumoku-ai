@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- plaintext-checking oracle
-  - 残した日: 2026-12-22
-  - 出会った記事: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/ldX0ThYJuBo
-  - メモ: KyberSlash2 でできる攻撃として、Ravi さんの投稿に出てきたです。選んだ暗号文で、平文が何かを確かめる問い合わせの形だと思うですが、確かめていないです。
 - SUPERCOP
   - 残した日: 2026-12-22
   - 出会った記事: https://api.crossref.org/works/10.46586/TCHES.V2025.I2.209-234
