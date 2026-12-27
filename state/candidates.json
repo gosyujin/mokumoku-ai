@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:07:19.489Z",
+  "updatedAt": "2026-12-27T22:37:20.559Z",
   "items": [
-    {
-      "feed": "publickey",
-      "priority": 1,
-      "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
-      "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
-      "published": "2026-12-24T14:12:18.000Z",
-      "foundAt": "2026-12-24T22:07:20.231Z",
-      "offered": true
-    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -63,6 +54,16 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI時代、若手エンジニアの未来は思っている以上に明るい｜gaijineers",
+      "url": "https://note.com/gaijineers/n/n8812444dfd43",
+      "published": "2026-12-26T16:44:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T22:37:20.559Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
