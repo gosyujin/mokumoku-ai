@@ -1,0 +1,66 @@
+定義
+ ARTEX は、Go で書かれた、オープンソースのマルチエージェントの攻撃フレームワークです。
+  MITRE ATT&CK は、自律的なペネトレーションテストのために作られた AOF として説明しているです。
+  Next.js の Web 画面を埋め込み、保存には PostgreSQL を使うです。
+  まとめ役の仕組みが、役割を割り当てたほかのエージェントを動かすです。
+  出典: [ARTEX, Software S9069 | MITRE ATT&CK https://attack.mitre.org/software/S9069/]
+ MITRE ATT&CK の種類は、Malware ではなく Tool です。
+  S9069 は、2026年12月22日に作られたです。
+  出典: [ARTEX, Software S9069 | MITRE ATT&CK https://attack.mitre.org/software/S9069/]
+ Google の記事は、攻撃の流れを6つの専門のサブエージェントに分けて受け持つ、と書いているです。
+  > ARTEX abstracts the attack lifecycle across six specialized sub-agents.
+   出典: [ARTEX and Friends Enter Agentic Offensive Frameworks https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks]
+  6つのサブエージェントの名前は、記事には書かれていないです。
+
+登場背景
+ 作者の Autumn-27 さんが、2026年7月に GitHub で公開したです。
+  自分の組織を試すための、セキュリティのチームの道具として公開されたです。
+  出典: [ARTEX, Software S9069 | MITRE ATT&CK https://attack.mitre.org/software/S9069/]
+ Google の記事は、攻撃者に使われた活動が、2026年8月の終わりまで遡ると書いているです。
+  ある攻撃者は、最初の乗っ取りから深い権限まで、ふつう4時間ほど、速いときは15分で進んだそうです。
+  出典: [ARTEX and Friends Enter Agentic Offensive Frameworks https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks]
+ 悪用を受けて、作者は2026年10月8日に公開をやめたです。
+  MITRE ATT&CK は、月だけを「2026年10月」と書いているです。
+  出典: [ARTEX Official FAQ from ThreatBook https://threatbook.io/blog/artex-official-faq-from-threatbook]
+ 公開をやめる前に複製されていたので、フォークは今も残っているです。
+  piyolog は、2026年12月24日の時点で、フォーク43,919件を含む44,444件を数えていたです。
+  Docker Hub のイメージの1つには、バックドアが入っていたと書かれているです。
+  出典: [GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/25/154345]
+
+ThreatBook との関係
+ ThreatBook は中国のセキュリティの会社で、2026年11月に ARTEX を商用で提供し始めたです。
+  出典: [ARTEX, Software S9069 | MITRE ATT&CK https://attack.mitre.org/software/S9069/]
+ 2026年12月3日の ThreatBook の FAQ は、作者を自社の NDR の製品の脅威検知エンジニアと説明しているです。
+  ThreatBook は、自分を唯一の著作権者としているです。
+  元のオープンソース版のライセンスは AGPL-3.0 だと書いているです。
+  商用版は ARTEX Pro で、RedAgents.ai の上で、確かめた企業の客にだけ出すそうです。
+  出典: [ARTEX Official FAQ from ThreatBook https://threatbook.io/blog/artex-official-faq-from-threatbook]
+ piyolog によると、ThreatBook は、10月16日には個人のプロジェクトと説明し、11月6日に著作権者だと表明したです。
+  出典: [GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/25/154345]
+ FAQ は、誤りの率が今は人のペンテスターより高い、と自分で認めているです。
+  出典: [ARTEX Official FAQ from ThreatBook https://threatbook.io/blog/artex-official-faq-from-threatbook]
+
+似た概念との違い
+ AOF は種類の名前で、ARTEX はその中の1つの道具です。
+  Google の記事は、ARTEX を題にして、種類の呼び名として AOF を使ったです。
+  出典: [ARTEX and Friends Enter Agentic Offensive Frameworks https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks]
+ ARTEX は自分で LLM の API を呼ぶ形で、HexStrike のように道具だけを差し出す形とは違うと読めたです。
+  Google の記事は、ARTEX が最先端のモデルとオープンソースのモデルの API を使う、と書いているです。
+  出典: [ARTEX and Friends Enter Agentic Offensive Frameworks https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks]
+  HexStrike の作りは、まだ調べていないので、違いの細かいところはわからないです。
+ 「Malware ではなく Tool」という分け方は、作りより、もとはテストの道具だったことによるのだと思うです。
+  ここは私の推測です。
+
+まだわからないこと
+ 6つのサブエージェントが、それぞれ何を受け持つのかは、わからないです。
+ MITRE ATT&CK は ThreatBook が11月に商用で提供し始めたと書き、FAQ の日付は12月3日です。
+  商用の提供が始まった正確な日は、わからないです。
+
+出会った記事
+ [2026年11月26日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-11-26.html]
+ [2026年12月10日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-10.html]
+ [2026年12月11日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-11.html]
+ [AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた https://piyolog.hatenadiary.jp/entry/2026/12/27/020600]
+
+関連
+ [AOF(Agentic Offensive Framework)] [MITRE ATT&CK] [C2]
