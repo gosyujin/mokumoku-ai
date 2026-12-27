@@ -299,6 +299,7 @@ use-after-free
 Vale
 Velvet
 Verifiable Credentials
+Verified Garbage
 VERS
 Verus
 ViewState
