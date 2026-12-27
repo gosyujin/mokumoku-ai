@@ -1,0 +1,52 @@
+定義
+ Language Server Protocol(LSP) は、エディタや IDE と、言語ごとの機能を持つサーバーとのやり取りを決めたプロトコルです。
+  補完、定義へのジャンプ、エラーの表示のような機能を、言語サーバーという別のプロセスが受け持つです。
+  出典: [Language Server Protocol の概要 https://microsoft.github.io/language-server-protocol/overviews/lsp/overview/]
+ 文書はURI、位置は行と文字で指すので、言語ごとの構文木やコンパイラの記号に縛られないです。
+  出典: [Language Server Protocol の概要 https://microsoft.github.io/language-server-protocol/overviews/lsp/overview/]
+ 2026年12月27日に見た時点の現行の版は 3.18 で、3.19 が「Upcoming」として並んでいたです。
+  出典: [LSP 3.18 の仕様 https://microsoft.github.io/language-server-protocol/specifications/lsp/3.18/specification/]
+
+登場背景
+ 言語の機能を作る手間が、開発の道具ごとに繰り返されていた、と概要の頁は説明しているです。
+  道具ごとに、同じ機能を作るための API が違っていたです。
+  1つの言語サーバーを作れば、いくつもの道具で使い回せるようにするのが、ねらいです。
+  出典: [Language Server Protocol の概要 https://microsoft.github.io/language-server-protocol/overviews/lsp/overview/]
+ 2016年6月27日に、Microsoft、Red Hat、Codenvy が、サンフランシスコの DevNation で一緒に発表したです。
+  Codenvy は Eclipse Che に入れ、Red Hat は単独で動く Java の言語サーバーを作っていたです。
+  出典: [Red Hat の発表 https://www.redhat.com/en/about/press-releases/red-hat-codenvy-and-microsoft-collaborate-language-server-protocol]
+ VS Code のチームは、TypeScript と C# (OmniSharp) で得た使い心地を、ほかの言語にも広げる話として書いていたです。
+  見出しは「Any Language, Any Tool」の形で、M×N という言い方は、この記事には無かったです。
+  出典: [VS Code のブログ https://code.visualstudio.com/blogs/2016/06/27/common-language-protocol]
+
+仕組み
+ メッセージは、HTTP に似た、ヘッダーと中身の2つの部分でできているです。
+  ヘッダーの Content-Length は必須で、中身の長さをバイトで書くです。
+  jsonrpc の版は、いつも 2.0 です。
+  出典: [LSP 3.17 の仕様 https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/]
+ クライアントが最初に送るのは initialize の要求で、その答えが来るまで、ほかの要求や通知は送れないです。
+  できることの一覧(capabilities)は、この initialize のときに、両方から出し合うです。
+  サーバーの一生は、クライアントが管理するです。
+  出典: [LSP 3.18 の仕様 https://microsoft.github.io/language-server-protocol/specifications/lsp/3.18/specification/]
+ 終わるときは、shutdown で「終われ、ただし出ていくな」と頼み、そのあと exit で出ていかせる2段です。
+  出典: [LSP 3.17 の仕様 https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/]
+ textDocument/didOpen のあと、文書の中身はクライアントが管理し、サーバーは URI から読まないです。
+  開く通知と閉じる通知は、対にならなければいけないです。
+  サーバーは、開いた文書の今の中身を覚えている……状態を持つ作りだと読めたです。ここは私の読み方です。
+  出典: [LSP 3.17 の仕様 https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/]
+
+似た概念との違い
+ MCP の仕様は、LSP から着想を一部得たと書き、LSP が開発の道具でしたことを、AI のアプリで道具と文脈について行う、と説明しているです。
+  ホスト、クライアント、サーバーに分け、JSON-RPC 2.0 で話す形は、LSP と似ているです。
+  出典: [MCP の仕様 https://modelcontextprotocol.io/specification/latest]
+ 違いは、セッションの扱いです。
+  LSP は initialize の握手から始まり、文書の状態をサーバーが持つです。
+  MCP の 2026-07-28 の版は、initialize の握手とセッションを無くし、要求ごとに capabilities を出し合う形になったです。
+  出典: [MCP 2026-07-28 の変更点 https://modelcontextprotocol.io/specification/2026-07-28/changelog]
+ 着想の元と、同じ握手の形から始まって、10年ほどあとに違う道に分かれた……と感じたです。分かれた理由は、わからないです。
+
+出会った記事
+ [MCP の仕様 https://modelcontextprotocol.io/specification/latest]
+
+関連
+ [MCP(Model Context Protocol)] [WebMCP]

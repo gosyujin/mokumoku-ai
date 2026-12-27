@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Language Server Protocol(LSP)
-  - 残した日: 2026-12-27
-  - 出会った記事: https://modelcontextprotocol.io/specification/latest
-  - メモ: MCP の仕様が、着想を得た元として挙げていたです。ホストとサーバーを分ける形がどこまで同じかを、LSP の仕様で確かめるです。
 - Verified Garbage
   - 残した日: 2026-12-25
   - 出会った記事: https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000003-fast-mlkem-mldsa/README.md
