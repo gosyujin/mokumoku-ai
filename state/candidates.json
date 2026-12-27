@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:37:20.580Z",
+  "updatedAt": "2026-12-27T10:07:23.950Z",
   "items": [
     {
       "feed": "publickey",
@@ -54,6 +54,36 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+      "url": "https://togetter.com/li/2790548",
+      "published": "2026-12-27T08:02:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T10:07:23.950Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る",
+      "url": "https://www.cnn.co.jp/tech/35257074.html",
+      "published": "2026-12-27T08:31:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-27T10:07:23.950Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Hollyland Lark M2S コンボ（カメラRX / USB-C RX / Lightningケーブル付属）iPhone、カメラ、Android、PCに対応するワイヤレスラベリアマイク、チタニウム仕様のクリップ、ノイズキャンセリング搭載、最大30時間使用可能、Vlog、インタビュー、コンテンツ制作に最適な1台。",
+      "url": "https://jp.hollyland.com/products/lark-m2s",
+      "published": "2026-12-26T15:32:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T10:07:23.950Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "published": "2026-12-25T03:23:15.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-26T04:07:32.666Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "開発の前提が変わった2026年に開発組織で起きたこと - ROXX開発者ブログ",
-      "url": "https://techblog.roxx.co.jp/entry/2026/12/24/100000",
-      "published": "2026-12-24T06:37:51.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-26T04:07:32.666Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX",
-      "url": "https://note.com/fukkyy/n/n23f67018410f",
-      "published": "2026-12-25T23:22:30.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-26T03:37:21.621Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "published": "2026-12-25T08:35:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T02:37:27.857Z",
       "offered": true
     }
   ]

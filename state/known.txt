@@ -118,6 +118,7 @@ Fiat-Shamir with Aborts
 FIPS 140
 FIPS 199
 FMA(融合積和演算)
+FO 変換(Fujisaki-Okamoto transform)
 FOFA
 forward secrecy
 Foundational Proof-Carrying Code
