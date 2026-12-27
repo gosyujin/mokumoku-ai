@@ -141,6 +141,7 @@ GSI
 GSS-TSIG
 HACL*
 HAFNIUM
+HexStrike
 High Value Asset
 higher inductive types
 HOL Light
