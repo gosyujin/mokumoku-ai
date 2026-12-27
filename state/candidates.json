@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:07:21.199Z",
+  "updatedAt": "2026-12-27T08:37:18.903Z",
   "items": [
     {
       "feed": "publickey",
@@ -58,12 +58,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
+      "url": "https://news.mynavi.jp/article/20261226-5605184/",
+      "published": "2026-12-26T04:06:18.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-27T08:37:18.903Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
+      "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+      "published": "2026-12-27T07:24:24.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-27T08:37:18.903Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
       "published": "2026-12-26T11:30:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T08:07:21.199Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-25T10:04:40.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-26T01:37:18.599Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Exner 日本語入力",
-      "url": "https://exner.jp/",
-      "published": "2026-12-25T02:43:37.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T01:37:18.599Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人員半減でも対応速度を7倍に。SpeeeのVPoEに聞く、成果を最大化するストレッチ目標の立て方 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_1003/",
-      "published": "2026-12-25T01:44:02.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-26T01:07:19.469Z",
       "offered": true
     }
   ]
