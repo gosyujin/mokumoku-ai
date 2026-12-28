@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:37:19.993Z",
+  "updatedAt": "2026-12-28T01:07:19.388Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【AIこんな感じで使ってます】 大原はあんまり使ってません……いえ、控えめにAIを使ってます",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html",
+      "published": "2026-12-27T21:59:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T01:07:19.388Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
+      "published": "2026-12-27T00:33:40.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-28T01:07:19.388Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
+      "published": "2026-12-27T17:54:38.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T01:07:19.388Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性対応をベンダー任せにしない。これからの発注側に求められるセキュリティ知識とは？ - Qiita",
+      "url": "https://qiita.com/kawbow/items/29f373638c8b468c1eae",
+      "published": "2026-12-27T12:06:49.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T01:07:19.388Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html",
+      "published": "2026-12-27T22:26:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T01:07:19.388Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
       "url": "https://github.com/anomalyco/blood",
       "published": "2026-12-22T21:26:39.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-28T00:37:19.993Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -542,56 +592,6 @@
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
       "published": "2026-12-26T10:29:39.000Z",
       "bookmarks": 41,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "私はMuseと生きていく",
-      "url": "https://zenn.dev/k1ch/articles/muse-life-2026",
-      "published": "2026-12-24T22:07:15.000Z",
-      "bookmarks": 28,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
-      "published": "2026-12-26T10:11:30.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大半の現役世代は社会に支えられていない｜八月革命",
-      "url": "https://note.com/clean_macaw118/n/n3b44cacd76d0",
-      "published": "2026-12-25T18:09:02.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
-      "url": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
-      "published": "2026-12-26T06:32:25.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アキバの2026年10大ニュース投票結果発表、首位は秋以降に急騰が止まらないメモリの相場に関するニュース",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168247.html",
-      "published": "2026-12-25T23:52:57.000Z",
-      "bookmarks": 16,
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
     }
