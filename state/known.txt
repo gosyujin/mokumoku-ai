@@ -29,6 +29,7 @@ Bugtraq
 C2
 C4ISR
 CAA
+CakeML
 Calculus of Constructions
 Candle
 CAPEC

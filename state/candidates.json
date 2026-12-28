@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:37:21.353Z",
+  "updatedAt": "2026-12-28T08:07:20.028Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "イオンネットスーパー 不正アクセスで注文できず 復旧めど立たず（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/967b4436b27b4529818b2753fdc30bd5c5878b3f",
+      "published": "2026-12-28T07:27:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T08:07:20.028Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI",
       "url": "https://note.com/uzumaki_inc/n/n1b9123a55fad",
       "published": "2026-12-28T00:19:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T07:37:21.353Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +83,7 @@
       "published": "2026-12-28T05:38:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T07:37:21.353Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "published": "2026-12-26T05:44:03.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-27T14:07:23.239Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ズルトラより巨大な7.5インチ！電話もできるタブレット「HONOR Pad X10 Note」発表 - すまほん!!",
-      "url": "https://smhn.info/202612-honor-pad-x10-note-7-5-inch-tablet-announced",
-      "published": "2026-12-26T08:04:26.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-27T13:37:22.888Z",
       "offered": true
     }
   ]
