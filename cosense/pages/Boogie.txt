@@ -1,0 +1,52 @@
+定義
+ Boogie は、ほかの言語のためのプログラム検証器を作る土台にする、中間の検証言語(intermediate verification language)です。
+  同じ名前の道具も指し、Boogie のプログラムを受け取って、SMT ソルバーに渡す検証条件を作るです。
+  道具は、ループの不変条件の一部を推し量ることもできるです。
+  出典: [boogie-org/boogie README https://raw.githubusercontent.com/boogie-org/boogie/master/README.md]
+ 既定のソルバーは Z3 で、CVC5 と Yices2 は試しの扱いで使えるです。
+  出典: [boogie-org/boogie README https://raw.githubusercontent.com/boogie-org/boogie/master/README.md]
+ 言語は、パラメーター多相、半順序、量化子、非決定性などを持つと、2008年6月の参照マニュアルの要旨に書かれているです。
+  命令の部分が実行の道筋の集まりを表し、数学の部分がそれを絞る……という分け方だそうです。
+  出典: [This is Boogie 2 https://www.microsoft.com/en-us/research/publication/this-is-boogie-2-2/]
+
+登場背景
+ Boogie は、Microsoft Research の Redmond の RiSE のグループが主に作ってきたです。
+  出典: [Boogie: An Intermediate Verification Language https://www.microsoft.com/en-us/research/project/boogie-an-intermediate-verification-language/]
+ Boogie は、もとは Spec# と一緒に作られたです。
+  そのため、Spec# まわりのものも「Boogie」と呼ばれることがあったです。
+  .NET のバイトコードを Boogie に訳す Spec# の検証器は、いまは SscBoogie という別の道具です。
+  出典: [Boogie: An Intermediate Verification Language https://www.microsoft.com/en-us/research/project/boogie-an-intermediate-verification-language/]
+ 前の版の言語は BoogiePL と呼ばれ、いまの版(2)が Boogie です。
+  出典: [This is Boogie 2 https://www.microsoft.com/en-us/research/publication/this-is-boogie-2-2/]
+ Barnett さん、Chang さん、DeLine さん、Jacobs さん、Leino さんの論文が、2006年に Springer の LNCS(FMCO)に載っているです。
+  題は「Boogie: A Modular Reusable Verifier for Object-Oriented Programs」で、364-387ページです。
+  出典: [Crossref 10.1007/11804192_17 https://api.crossref.org/works/10.1007/11804192_17]
+
+仕組み
+ 検証器は、プログラムを、仕様に対する最弱事前条件の論理式に変えて、定理証明器に渡すです。
+  証明器が式を証明できれば、プログラムは正しいとみなされるです。
+  出典: [Weakest-precondition of unstructured programs https://www.microsoft.com/en-us/research/publication/weakest-precondition-of-unstructured-programs/]
+ Barnett さんと Leino さんは、2005年9月の PASTE '05 で、構造化されていない(goto の)プログラムの最弱事前条件の計算を出したです。
+  ループがあっても健全で、式が証明器に扱いやすい形になる、と要旨に書かれているです。
+  出典: [Weakest-precondition of unstructured programs https://www.microsoft.com/en-us/research/publication/weakest-precondition-of-unstructured-programs/]
+  出典: [Crossref 10.1145/1108792.1108813 https://api.crossref.org/works/10.1145/1108792.1108813]
+ Civl は、Boogie を保守的に広げた、並行のプログラムの検証器で、Boogie の一部として作られているです。
+  出典: [Civl https://civl-verifier.github.io/]
+
+上に作られたもの
+ README は、C の検証器の VCC と HAVOC、それに Dafny、Chalice、Spec#、Move を挙げているです。
+  小さな言語の見本の検証器として、Forro もあるです。
+  出典: [boogie-org/boogie README https://raw.githubusercontent.com/boogie-org/boogie/master/README.md]
+
+似た概念との違い
+ Boogie 自身は、人が直接書くための言語というより、ほかの言語の検証器が訳して落とす先です。
+  Dafny は、その上に乗る、人が書く側の言語です……と理解しているです。
+ ソルバーに直接つなぐ検証器(Boogie を挟まないもの)との、得失の比べは、まだ分からないです。
+ Why3 のような、ほかの中間の検証言語との違いも、まだ分からないです。
+
+出会った記事
+ [boogie-org/boogie README https://raw.githubusercontent.com/boogie-org/boogie/master/README.md]
+ 2026年12月21日に Dafny を掘ったときに、検証器の土台として出てきたです。
+
+関連
+ [Dafny]
