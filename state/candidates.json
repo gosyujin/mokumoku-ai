@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:37:39.695Z",
+  "updatedAt": "2026-12-28T03:07:16.890Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "【Hothotレビュー】 バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
+      "published": "2026-12-27T22:26:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T03:07:16.890Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "高校数学の前提知識で「金融工学の全体地図」を全部つなげてみる ── SDE・VaR・コピュラ・HFTはどうつながるのか？ - Qiita",
       "url": "https://qiita.com/etale_cohomology/items/e5fde88c5bd2d5ca50e6",
       "published": "2026-12-27T13:00:57.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T02:37:39.695Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +83,7 @@
       "published": "2026-12-27T10:21:00.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-28T02:37:39.695Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "published": "2026-12-26T01:05:53.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-27T05:07:18.510Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026’s Most Viewed Speaker Deck Presentations",
-      "url": "https://blog.speakerdeck.com/2026s-most-viewed-speaker-deck-presentations/",
-      "published": "2026-12-27T01:28:11.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-27T04:37:24.690Z",
       "offered": true
     }
   ]
