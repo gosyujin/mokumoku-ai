@@ -149,6 +149,7 @@ HexStrike
 High Value Asset
 higher inductive types
 HOL Light
+HOLTrace
 host filtering(ASP.NET Core)
 HOTL
 HPKE

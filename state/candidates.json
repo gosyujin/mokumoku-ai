@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:07:18.522Z",
+  "updatedAt": "2026-12-28T05:37:21.086Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "浜学園の会員サイトに不正アクセス、最大約27万人分の電話番号と続柄が漏えい 一部は成績や支払い履歴も、マイページは停止中 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/28/6179.html",
+      "published": "2026-12-28T01:45:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T05:37:21.086Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "macOS 27がAppleシリコン無しで動いた。128コアArm機、1.6TFLOPSでM3 Ultra超え",
+      "url": "https://gori.me/mac/mac-news/174231",
+      "published": "2026-12-26T13:17:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T05:37:21.086Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-24T14:26:42.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-27T11:37:20.736Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "いますぐAmazonでポイント還元Meta glassを買ってビックカメラで度付きレンズを入れて使い倒せ｜マシーナリーとも子",
-      "url": "https://note.com/mahinari_tomoko/n/n0fbe87cc9f9e",
-      "published": "2026-12-26T22:34:06.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T11:37:20.736Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自分でAIネイティブなメールサーバーを書いてGMailからの脱却を図ったら、とんでもなく楽しい世界になった",
-      "url": "https://wirelesswire.jp/2026/12/95261/",
-      "published": "2026-12-27T00:49:28.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T10:37:21.138Z",
       "offered": true
     }
   ]
