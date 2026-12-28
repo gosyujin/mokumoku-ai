@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:37:19.161Z",
+  "updatedAt": "2026-12-28T11:07:23.105Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "264億パラメーターのAI、MacBook Airで動作する約4.8GBに圧縮、個人利用は無料",
+      "url": "https://japan.cnet.com/article/35257079/",
+      "published": "2026-12-28T03:51:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T11:07:23.105Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】",
+      "url": "https://forest.watch.impress.co.jp/docs/review/2167852.html",
+      "published": "2026-12-28T10:26:06.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T11:07:23.105Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "url": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
+      "published": "2026-12-28T00:00:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T11:07:23.105Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
       "url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
       "published": "2026-12-28T03:01:36.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T10:37:19.161Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +94,7 @@
       "published": "2026-12-28T02:20:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T10:37:19.161Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-27T12:06:49.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T01:07:19.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html",
-      "published": "2026-12-27T22:26:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T01:07:19.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
-      "url": "https://github.com/anomalyco/blood",
-      "published": "2026-12-22T21:26:39.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T00:37:19.993Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-      "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-      "published": "2026-12-27T22:00:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T23:37:19.659Z",
       "offered": true
     }
   ]
