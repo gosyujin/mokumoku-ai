@@ -19,6 +19,7 @@ Azure Run Command
 Baillie-PSW 素数判定法
 Baseline Requirements
 BEAST
+Bedrock2
 Betterer
 Billion Laughs
 binlog
