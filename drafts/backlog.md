@@ -10,14 +10,22 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- mlkem-native
-  - 残した日: 2026-12-27
-  - 出会った記事: https://github.com/pq-code-package/mlkem-native
-  - メモ: s2n-bignum を掘ったときに、s2n-bignum のモデルで、アセンブリの秘密に依らない時間まで HOL Light で証明したと書く ML-KEM の実装として出てきたです。C の側は CBMC です。proofs/hol_light の頁は読んだです。
 - SLOTHY
   - 残した日: 2026-12-27
   - 出会った記事: https://github.com/awslabs/s2n-bignum
-  - メモ: s2n-bignum を掘ったときに、アセンブリを詰める超最適化器として出てきたです。mlkem-native の NTT も SLOTHY で詰めたと、検索の要約にあったです(頁は未確認です)。
+  - メモ: s2n-bignum を掘ったときに、アセンブリを詰める超最適化器として出てきたです。mlkem-native の README に、AArch64 のアセンブリを SLOTHY で自動で詰めたと書かれていたです(12月28日に確かめたです)。2024年12月17日の pqc-forum の告知は、SLOTHY で詰めた NTT の HOL Light の証明を John Harrison さんが進めていると書いていたです。
+- clangover
+  - 残した日: 2026-12-28
+  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md
+  - メモ: mlkem-native を掘ったときに、KyberSlash と並ぶ、コンパイラーが持ち込む時間の漏れとして出てきたです。12月23日の KyberSlash の流れに近いです。
+- HOLTrace
+  - 残した日: 2026-12-28
+  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md
+  - メモ: mlkem-native の SOUNDNESS.md で、証明の記録を、s2n-bignum を読み込まない別の過程の HOL Light か HolLean で再生して確かめる仕組みとして出てきたです。
+- Candle(HOL Light の)
+  - 残した日: 2026-12-28
+  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md
+  - メモ: mlkem-native の SOUNDNESS.md で、HOLTrace と並ぶ「別の安心」として出てきたです。中身は知らないです。12月22日の HOL Light の流れです。
 - LCF(LCF approach)
   - 残した日: 2026-12-22
   - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml

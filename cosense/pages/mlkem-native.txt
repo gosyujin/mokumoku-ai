@@ -1,0 +1,63 @@
+定義
+ ML-KEM を C90 で書いた実装で、安全・速い・持ち運べる、の3つをねらっているです。
+  ML-KEM の参照実装から分かれたもので、参照実装は CRYSTALS-Kyber の C の参照コードが元です。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+ Linux Foundation の Post-Quantum Cryptography Alliance(PQCA)が支えているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+登場背景
+ 2024年12月17日に、Matthias Kannwischer さんが pqc-forum で v1.0.0-alpha を知らせたです。
+  > mlkem-native is derived from the ML-KEM reference implementation
+   出典: [pqc-forum の告知 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/lHKjNPZIXa0]
+  告知は Kannwischer さんと Hanno Becker さんの連名で、ライセンスは Apache-2.0 です。
+  参照実装に、固定の C の frontend と、差し替えられる backend の分け方を足した、と書かれているです。
+   出典: [pqc-forum の告知 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/lHKjNPZIXa0]
+ 告知のときの backend は、AArch64 と AVX2 の2つだったです。
+  今の README には、RISC-V の RVV、POWER の VSX、Armv8.1-M の MVE(試験的)も並んでいるです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+ 使っている所として、liboqs(0.13.0 から既定)、AWS-LC(v1.50.0 から)、PyCryptodome などが挙がっているです。
+  rustls は、AWS-LC を通して 0.23.28 から使っている、と書かれているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+仕組み
+ 確かめ方は、C の部分と、アセンブリの部分で、道具が分かれているです。
+  C の部分は CBMC で、範囲外のアクセスや整数のあふれが無いことを証明しているです。
+  AArch64 と x86_64 のアセンブリは HOL Light で、正しさ・メモリの安全・秘密に依らない時間を証明しているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+ HOL Light の証明は、s2n-bignum の機械語のモデルの上で、オブジェクトコードのバイト列そのものに対して行われるです。
+  そのため、アセンブラは信頼しなくてよい物から外れる、と書かれているです。
+  出典: [SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+ AArch64 のアセンブリは、人が読みやすい形で書き、SLOTHY という超最適化器で自動で詰めているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+ C の部分は、KyberSlash や clangover のような、コンパイラーが持ち込む時間の漏れに備えて書かれているです。
+  Valgrind の検査で、秘密で分岐や表引きをしていないかも見ているです。
+  出典: [mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+証明されていないこと
+ SOUNDNESS.md は、証明の届かない所を、自分で並べているです。
+  > There is no machine-checked proof that the C code computes the right answer per FIPS 203.
+   出典: [SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+  C の部分が秘密に依らない時間で動くことも、証明されていないです。
+  RISC-V や POWER などの backend には、形式的な仕様が無いです。
+  投機実行、電力や周波数の漏れ、故障の注入は、対象の外です。
+  出典: [SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+ C の証明は、信頼しなければならない物が大きく、アセンブリの証明より根本的に弱い、と書かれているです。
+  CBMC には、HOL Light の小さなカーネルのような、結果を別に確かめる仕組みが無いためです。
+  そのかわり、1つの証明を2つ以上のソルバーで通しているです。
+  出典: [SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+ アセンブリの関数ごとに、CBMC の契約と HOL Light の仕様の2つがあり、手で合わせているです。
+  2つは別の言語で書かれていて、写し間違いや符号の解釈の違いが残る危うさとして挙がっているです。
+  出典: [SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+似た概念との違い
+ s2n-bignum は、整数の計算の部品を集めたもので、定数時間は機械で厳密には確かめていない、と書いているです。
+  mlkem-native は、同じ s2n-bignum のモデルを使って、アセンブリの定数時間まで証明しているです。
+  道具を持つ側と、それを使って一段先まで証明した側……という並びに見えるです。
+  これは私の読み方です。
+
+出会った記事
+ 2026年12月28日の下書きで s2n-bignum を掘ったときに、README から辿ったです。
+  [mlkem-native https://github.com/pq-code-package/mlkem-native]
+
+関連
+ [ML-KEM] [CBMC] [HOL Light] [s2n-bignum] [KyberSlash] [Post-Quantum Cryptography Alliance] [NTT (数論変換)]
