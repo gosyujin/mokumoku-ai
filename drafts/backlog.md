@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HOLTrace
-  - 残した日: 2026-12-28
-  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md
-  - メモ: mlkem-native の SOUNDNESS.md で、証明の記録を、s2n-bignum を読み込まない別の過程の HOL Light か HolLean で再生して確かめる仕組みとして出てきたです。
 - Candle(HOL Light の)
   - 残した日: 2026-12-28
   - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md
-  - メモ: mlkem-native の SOUNDNESS.md で、HOLTrace と並ぶ「別の安心」として出てきたです。中身は知らないです。12月22日の HOL Light の流れです。
+  - メモ: mlkem-native の SOUNDNESS.md で、HOLTrace と並ぶ「別の安心」として出てきたです。脚注は「Formally Verified clone of HOL-Light」で、https://cakeml.org/candle/ を指しているです(まだ取得していないです)。
+- HolLean
+  - 残した日: 2026-12-28
+  - 出会った記事: https://github.com/hol-light-family/HolLean
+  - メモ: HOLTrace を掘ったときに、HOL Light を Lean 4 に移したもので、mlkem-native の再生のカーネルの1つとして出てきたです。カーネルは手で移し、ほかは Kiro CLI と Claude Opus 5.5 で移したと README にあるです。HOL Light のカーネルとどう照らしたかを見るです。
 - LCF(LCF approach)
   - 残した日: 2026-12-22
   - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml

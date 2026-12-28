@@ -1,0 +1,57 @@
+定義
+ HOLTrace は、HOL Light の作業の記録(trace)を扱う道具の集まりです。
+  記録は、型、項、推論、定理を順に並べたものです。
+  出典: [HolLean の HolTrace README https://github.com/hol-light-family/HolLean/blob/main/HolTrace/README.md]
+ 証明のスクリプトが出したカーネルの推論を記録して、あとで別のカーネルで再生して確かめる……という使い方をするです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+仕組み
+ mlkem-native では、hol-trace gen で記録を作り、hol-trace replay で再生するです。
+  記録は traces/ARCH/FUNC.50 の形のファイルに書かれ、主な定理に要る所だけに刈り込まれるです。
+  記録を作るのは、1つの証明に何時間もかかり、メモリとディスクが100GB を超えることもある、と書かれているです。
+  出典: [mlkem-native の hol_trace README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/proofs/hol_light/hol_trace/README.md]
+ 再生は、証明のコードを読み込まない別の過程で行い、再生の先は HOL Light か HolLean のどちらかを選べるです。
+  再生で出た定理の一覧は、hol-trace compare で、accepted/ に置いた受け入れ済みの定理と比べるです。
+  出典: [mlkem-native の hol_trace README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/proofs/hol_light/hol_trace/README.md]
+ HolLean の holtrace は、型と項を作り直し、推論の行ごとに名前の付いた基本規則を当て、できた定理が記録の主張と合うかを見るです。
+  定理の型はコンストラクタが private で、カーネルの外では定理を作れない、と書かれているです。
+  だから、再生する側に不具合があっても、良い記録を拒むか、違う定理を報告するだけで、誤った推論は通らない……という説明です。
+  出典: [HolLean の HolTrace README https://github.com/hol-light-family/HolLean/blob/main/HolTrace/README.md]
+
+登場背景
+ mlkem-native は、HOL Light の証明を信じるために、証明のスクリプトや読み込みの仕組みまで信じなくてよいようにしたかった……と読めたです。
+  HOLTrace で再生するようにすると、読み込みの仕組み(loader)は信じなくてよくなる、と書かれているです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+ 信じる側に残るのは、再生する側のカーネル、定理を選んで比べる hol-trace と conform.py、受け入れ済みのファイル、check-binary です。
+  証明のスクリプトなど、記録を作る側は信じなくてよく、そこに不具合があっても、確かめが落ちるだけで通りはしない、と書かれているです。
+  出典: [mlkem-native の hol_trace README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/proofs/hol_light/hol_trace/README.md]
+ ただ、gen は、今は確かめと同じ CI の機械で証明のスクリプトを動かしていて、まだ隔離されていないです。
+  だから、スクリプトが HOL Light を動かすだけかは、人が読んで確かめる必要がある、と自分で書いているです。
+  出典: [mlkem-native の hol_trace README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/proofs/hol_light/hol_trace/README.md]
+
+HolLean
+ HolLean は、HOL Light を Lean 4 に移したものです。
+  Lean は書くための言語として使うだけで、依存型や Lean の証明の機能は使っていない、と書かれているです。
+  カーネルは手で移し、ほかの部分は Kiro CLI と Claude Opus 5.5 を使って対話的に移した、と README にあるです。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+ mlkem-native は、HOL Light と HolLean の2つを、再生のカーネルとして使っているです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+似た概念との違い
+ HOL Light は、小さなカーネルだけが定理を作れるようにした作りだと理解しているです。
+  この作りの元(LCF の作り方)の一次の出典は、まだ確かめていないです。
+  HOLTrace は、その小さなカーネルを、証明を作った過程の外に持ち出して、もう一度通す形だと読めたです。
+  これは私の読み方で、一次の出典で比べたものではないです。
+ SOUNDNESS.md は、HOLTrace と並ぶ別の安心として、Candle(形式的に検証された HOL Light の複製)を挙げているです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+まだわからないこと
+ HOLTrace の本家の頁は、取得の道具が応答を読めず、中身を読めていないです。
+  だから、作った人、記録を取るときの遅さの数値、ProofTrace との関係は、確かめていないです。
+ 拡張子の .50 の意味も、わからないです。
+
+出会った記事
+ [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+関連
+ [HOL Light] [mlkem-native] [s2n-bignum] [Lean] [CBMC]
