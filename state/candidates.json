@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:07:39.893Z",
+  "updatedAt": "2026-12-28T07:37:21.353Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T08:37:26.000Z",
       "foundAt": "2026-12-25T09:07:20.580Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI",
+      "url": "https://note.com/uzumaki_inc/n/n1b9123a55fad",
+      "published": "2026-12-28T00:19:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T07:37:21.353Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい",
+      "url": "https://blog.takuros.net/entry/2026/12/28/101151",
+      "published": "2026-12-28T05:38:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T07:37:21.353Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -572,26 +592,6 @@
       "url": "https://smhn.info/202612-honor-pad-x10-note-7-5-inch-tablet-announced",
       "published": "2026-12-26T08:04:26.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-27T13:37:22.888Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-      "published": "2026-12-07T03:18:31.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-27T13:37:22.888Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
-      "published": "2026-12-27T09:01:09.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-27T13:37:22.888Z",
       "offered": true
     }
