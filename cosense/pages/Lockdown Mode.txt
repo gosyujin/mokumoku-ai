@@ -1,0 +1,60 @@
+定義
+ Lockdown Mode は、Apple の端末で、ごく少数の人のために用意された、任意の強い守りの設定です。
+  > Lockdown Mode helps protect devices against extremely rare and highly sophisticated cyber attacks.
+   出典: [Lockdown Mode support https://support.apple.com/guide/platform-support/supd3139bab8/web]
+ 使える機能を減らして、攻撃を受ける面を小さくする、という考え方です。
+  機能や性能と引き換えに守りを強める、と Apple Platform Security の頁が書いているです。
+  出典: [Lockdown Mode (Apple Platform Security) https://support.apple.com/guide/security/lockdown-mode-sec2437264f0/web]
+ iPhone、iPad、Mac で、それぞれ別に有効にするです。
+  出典: [About Lockdown Mode https://support.apple.com/en-us/105120]
+
+登場背景
+ Apple は、2022年7月6日の発表で Lockdown Mode を出したです。
+  NSO Group などの、国の依頼で動く mercenary spyware を相手にする守りとして説明されているです。
+  iOS 16、iPadOS 16、macOS Ventura と一緒に、その年の秋に出る予定と書かれていたです。
+  出典: [Apple Newsroom 2022年7月 https://www.apple.com/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/]
+ 同じ発表で、Lockdown Mode の中で見つかった不具合の報奨金を倍にし、上限を200万ドルにしたです。
+  Dignity and Justice Fund への1000万ドルの助成も、一緒に発表されているです。
+  出典: [Apple Newsroom 2022年7月 https://www.apple.com/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/]
+
+何を止めるか
+ 2022年の発表では、止めるものが5つの項目で挙がっていたです。
+  メッセージの添付は、画像のほかはほとんど止められ、リンクのプレビューも出なくなるです。
+  Web では、JIT の JavaScript コンパイルのような込み入った技術が止められるです。
+  前に連絡したことのない相手からの FaceTime などの誘いは、止められるです。
+  ロックした iPhone では、コンピュータや周辺機器との有線の接続が止められるです。
+  構成プロファイルを入れることと、MDM への登録ができなくなるです。
+  出典: [Apple Newsroom 2022年7月 https://www.apple.com/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/]
+ 今のサポートの頁では、項目が増えているです。
+  写真を共有するときの位置の情報を外し、共有アルバムを外すです。
+  安全でない Wi-Fi に自動でつながらず、iPhone と iPad では 2G と 3G を切るです。
+  電話と、文字だけのメッセージと、SOS のような緊急の機能は使えるです。
+  出典: [About Lockdown Mode https://support.apple.com/en-us/105120]
+ 信頼できる Web サイトやアプリは、制限から外せるです。
+  外すと守りが弱くなるので、必要なときだけにするよう書かれているです。
+  出典: [Lockdown Mode support https://support.apple.com/guide/platform-support/supd3139bab8/web]
+
+AirDrop との関係
+ Apple の Lockdown Mode の頁を3つ読んだですが、AirDrop という語は、どれにも出てこなかったです。
+ 2026年12月の Calif の調べでは、Lockdown Mode が AirDrop の攻撃の2段目を止めたです。
+  Lockdown Mode にしていると、自分のアカウントからのファイルでも自動では受け取らず、ふつうの確認が出るです。
+  ただ、相手が自分の端末だと信じ込むこと、つまり身元の偽りそのものは防げない、と書かれているです。
+  確認の画面には、送る側が付けた端末の名前が出るので、自分の iPad の名前を名乗られることもあるです。
+  出典: [AirDrop Me If You Can (Calif) https://calif.io/research/airdrop]
+ Lockdown Mode は、AirDrop の何を変えるのか……公式の一覧には無いのに、調べた人は効き目を書いている、という形です。
+  公式の一覧が全部を書いていないのか、別の仕組みが効いたのかは、わからないです。
+
+似た概念との違い
+ AirDrop の「連絡先のみ」は、受け取る相手を絞る設定で、Lockdown Mode とは別のものです。
+  Calif の攻撃は持ち主の端末のふりをするので、相手を絞る設定では止まらないと思うですが、これは私の推測です。
+ ほかの OS の似た仕組みとの違いは、まだ分からないです。
+
+まだわからないこと
+ Lockdown Mode で AirDrop の自動の受け取りが止まることが、Apple のどの文書に書かれているかは、見つけていないです。
+ 2022年から今までに、止める項目がいつ、どう増えたのかは、確かめていないです。
+
+出会った記事
+ [AAPL Ch. の2026年12月27日の記事 https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html]
+
+関連
+ [BoringSSL]

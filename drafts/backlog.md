@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Lockdown Mode
-  - 残した日: 2026-12-28
-  - 出会った記事: https://calif.io/research/airdrop
-  - メモ: 自分のアカウントからの AirDrop の自動受信は止めるが、身元の偽りは防げない、と Calif が書いていたです。Apple の公式の説明を当たるです。
 - AirDrop の検証レコード(validation record)
   - 残した日: 2026-12-28
   - 出会った記事: https://calif.io/research/airdrop
