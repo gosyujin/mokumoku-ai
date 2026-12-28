@@ -1,0 +1,63 @@
+定義
+ Candle は、HOL Light の複製として作られた、対話的な定理証明系です。
+  CakeML の上で動き、機械語までの正しさが証明されている、と書かれているです。
+  出典: [Candle https://cakeml.org/candle/]
+ README は、Candle を HOL Light の検証された実装で、端から端までの健全性の結果が機械で証明されている、と説明しているです。
+  リポジトリは、HOL Light のソース(jrh13/hol-light)のフォークです。
+  出典: [Candle README https://raw.githubusercontent.com/CakeML/candle/master/README.md]
+  出典: [CakeML/candle https://github.com/CakeML/candle]
+
+何が証明されているか
+ 頁は、この機械語のプログラムが書き出す事実は、どれも高階論理で正しい、という定理があると書いているです。
+  証明は HOL4 という別の定理証明系で行われたです。
+  出典: [Candle https://cakeml.org/candle/]
+ Candle は REPL で、その中で CakeML のコンパイラーを動かしているです。
+  だから、入力の OCaml 風のコードを翻訳する所まで、証明の範囲に入っている……と読めたです。
+  これは私の読み方で、論文の本文では確かめていないです。
+  出典: [Candle https://cakeml.org/candle/]
+
+HOL Light との違い
+ 使い心地を HOL Light に近づけるため、HOL Light と同じ OCaml の書き方を読み込めるようにした、と書かれているです。
+  出典: [Candle https://cakeml.org/candle/]
+ ただ、OCaml ではなく CakeML で動くので、いくつか振る舞いが違うです。
+  関数の中で let で作った関数は、2つの型で使えないです。
+  参照・配列・変更できるレコードの = は、中身ではなく同じものかどうかを比べるです。
+  functor と第一級のモジュールは使えないです。
+  ディレクトリの一覧が取れないので、help が動かないです。
+  出典: [Candle README https://raw.githubusercontent.com/CakeML/candle/master/README.md]
+ タクティクで書いた証明のスクリプトは、ほとんど変えずに動く、と README は書いているです。
+  出典: [Candle README https://raw.githubusercontent.com/CakeML/candle/master/README.md]
+
+登場背景
+ 頁の論文の一覧は、2013年の ITP の「Steps Towards Verified Implementations of HOL Light」から始まっているです。
+  2014年と2016年に、定義のある HOL の意味と健全性の論文が続き、2022年の ITP で Candle の論文が出たです。
+  2025年には、その拡張版が Journal of Automated Reasoning に載ったです。
+  出典: [Candle https://cakeml.org/candle/]
+ 2022年の論文は「Candle: A Verified Implementation of HOL Light」で、著者は Oskar Abrahamsson さん、Magnus O. Myreen さん、Ramana Kumar さん、Thomas Sewell さんです。
+  LIPIcs の237巻、3:1-3:17 で、DOI は 10.4230/LIPIcs.ITP.2022.3 です。
+  出典: [ITP 2022 の論文の頁 https://drops.dagstuhl.de/opus/volltexte/2022/16712/]
+ HOL Light は小さなカーネルを信じる作りですが、そのカーネルを動かす OCaml の処理系やコンパイラーは信じたままです。
+  Candle は、そこまで証明の中に入れようとしたものだ……と理解しているです。
+  これは私のまとめで、論文の本文の言葉ではないです。
+
+mlkem-native での出てき方
+ mlkem-native の SOUNDNESS.md は、HOL Light のカーネルと OCaml の実行環境を信じる所で、Candle と HOLTrace が別の安心を与えうる、と書いているです。
+  脚注は、Candle を「Formally Verified clone of HOL-Light」として、cakeml.org の頁を指しているです。
+  再生のカーネルとして実際に使うと書かれているのは、HOL Light と HolLean で、Candle を使っているとは書かれていないです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+似た概念との違い
+ HOLTrace は、証明の記録を別のカーネルで再生して、カーネルを2つにするやり方です。
+ Candle は、カーネルを2つにするのではなく、1つの実装を機械語まで証明して信じられるようにするやり方です。
+  2つの違いは、私の読み方です。
+
+まだわからないこと
+ mlkem-native や s2n-bignum の証明が、Candle でそのまま通るのかは、わからないです。
+ 健全性の定理が、どの意味論(高階論理のどのモデル)に対して言われているのかは、論文の本文を読めておらず、わからないです。
+ Candle が動く CPU は、頁では x86_64 の Linux、README では x86_64 か AArch64 の Linux か macOS で、書き方が食い違っているです。
+
+出会った記事
+ [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+関連
+ [HOL Light] [HOLTrace] [mlkem-native] [s2n-bignum] [Lean]

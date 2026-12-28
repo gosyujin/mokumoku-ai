@@ -370,6 +370,7 @@
     "mlkem-native.txt": "56261e95747d6fa2cc22a6db309b7accaaa8e880f8c23a219d88af1306b654e9",
     "SLOTHY.txt": "9802af17c64e4df078a4fe9586910039ca20b0a19145eb3b43f18b86f550b39d",
     "clangover.txt": "e9e85e94e503b8f658fcd4dd47c40ba592cb9a80590c22330190b9eb99d26747",
-    "HOLTrace.txt": "f04fcb3aa9c5fdf3f52c9250892e101d1b8d7cb1a9f51872cbf35decb666cfa4"
+    "HOLTrace.txt": "f04fcb3aa9c5fdf3f52c9250892e101d1b8d7cb1a9f51872cbf35decb666cfa4",
+    "Candle.txt": "458d98a88d74a16ef719d41e1dfb8101c1b19bc4fecc7986d8d29c9902d0a075"
   }
 }

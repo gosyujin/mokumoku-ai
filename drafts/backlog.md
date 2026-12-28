@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Candle(HOL Light の)
+- CakeML
   - 残した日: 2026-12-28
-  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md
-  - メモ: mlkem-native の SOUNDNESS.md で、HOLTrace と並ぶ「別の安心」として出てきたです。脚注は「Formally Verified clone of HOL-Light」で、https://cakeml.org/candle/ を指しているです(まだ取得していないです)。
+  - 出会った記事: https://cakeml.org/candle/
+  - メモ: Candle を掘ったときに、Candle が動く土台として出てきたです。機械語まで証明された ML のコンパイラーだと思うですが、まだ確かめていないです。Candle の REPL は、中で CakeML のコンパイラーを動かすと書かれていたです。
+- HOL4
+  - 残した日: 2026-12-28
+  - 出会った記事: https://cakeml.org/candle/
+  - メモ: Candle を掘ったときに、Candle の証明を行った定理証明系として出てきたです。HOL Light との関係(同じ HOL の系統か)を見るです。
 - HolLean
   - 残した日: 2026-12-28
   - 出会った記事: https://github.com/hol-light-family/HolLean
