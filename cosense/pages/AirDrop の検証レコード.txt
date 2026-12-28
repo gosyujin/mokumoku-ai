@@ -1,0 +1,56 @@
+定義
+ AirDrop で、送る側のアカウントが、受け取る側の連絡先の誰かと結び付くかを確かめるための、Apple が署名した記録です。
+  英語では validation record と呼ばれていて、OpenDrop の README は「Apple ID validation record」と書いているです。
+  出典: [OpenDrop README https://raw.githubusercontent.com/seemoo-lab/opendrop/master/README.md]
+ Calif の調べでは、数キロバイトの、Apple が署名した入れ物で、中は小さな property list です。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+ 中身は、アカウントの識別子と、そのアカウントの確かめ済みのメールアドレスと電話番号のハッシュです。
+  識別子は、証明書の subject にあるものと同じだと書かれているです。
+  証明書・鍵・端末を指すものは何も入っておらず、アカウントの名前だけを持つ、と書かれているです。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+ 署名する証明書の名前は AppleIDValidationRecordSigning05 で、Apple しか作れないです。
+  有効な期間は30日(2,592,000秒)です。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+
+仕組みの中での位置
+ Apple Platform Security の AirDrop の頁は、BLE の短いハッシュ、Wi-Fi の長いハッシュ、TLS での iCloud の身元の証明書の交換、の順で説明しているです。
+  証明書の中の身元を、受け取る側の連絡先と照らす、と書かれているです。
+  出典: [AirDrop security https://support.apple.com/guide/security/airdrop-security-sec2261183f4/web]
+ Apple の頁には、validation record という語は出てこなかったです。
+  Apple のプライバシーの頁(AirDrop & Privacy)にも、出てこなかったです。
+  出典: [AirDrop & Privacy https://www.apple.com/legal/privacy/data/en/air-drop/]
+ Calif の説明では、送る側が最初の要求にこの記録を入れ、受け取る側の sharingd が確かめるです。
+  Apple の署名を確かめ、識別子を証明書のものと比べ、記録の中のハッシュを持つ連絡先を探す、の3段です。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+ 記録は「どのアカウントか」を、証明書と TLS の鍵は「その相手がそのアカウントか」を受け持つ……分け方だと読めたです。
+  これは私の読み方で、Apple の文書で確かめたものではないです。
+
+弱いところ
+ 記録は鍵を指さないので、証明書の側の確かめが破れると、記録だけでは身元を守れないです。
+  CVE-2026-114015 では、壊した先頭の証明書の鍵が握手に使われ、記録はそのまま通ったです。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+ Calif は、連絡先に入れた相手なら、近くにいるだけで、こちらの証明書と記録を集められると書いているです。
+  Contacts Only の既定の設定でも、こちらの端末は連絡先の相手の問い合わせには記録を付けて答えるためです。
+  出典: [AirDrop Me If You Can https://calif.io/research/airdrop]
+ 2021年に、TU Darmstadt の人たちが、AirDrop の相互認証のハッシュから電話番号とメールアドレスが分かると発表したです。
+  ハッシュは総当たりのような簡単なやり方で戻せる、と書かれているです。
+  Apple には2019年5月に知らせた、と書かれているです。
+  出典: [Apple AirDrop shares more than files https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/archiv_2/2021/2021quartal2/news_archiv_de_311168.en.jsp]
+ 論文は USENIX Security 2021 の PrivateDrop で、private set intersection で置き換える案を出しているです。
+  出典: [PrivateDrop https://www.usenix.org/conference/usenixsecurity21/presentation/heinrich]
+  論文の PDF は、文字が取り出せず、検証レコードの節は読めていないです。
+
+似た概念との違い
+ 証明書とは、鍵を持たず、期間が30日と短い所が違う、と Calif の説明から読めたです。
+ Apple が署名して、属性を後から足す形は、属性証明書に似ている気がするですが、比べた出典はまだ見ていないです。
+
+まだわからないこと
+ 記録の中のハッシュの方式(SHA-256 か、塩を入れているか)は、一次の出典で確かめていないです。
+ 記録を Apple に取りに行く間隔と、取りに行く条件はわからないです。
+
+出会った記事
+ [AirDrop Me If You Can https://calif.io/research/airdrop]
+ [AAPL Ch. の記事 https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html]
+
+関連
+ [BoringSSL] [Lockdown Mode]

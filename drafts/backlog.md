@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- AirDrop の検証レコード(validation record)
-  - 残した日: 2026-12-28
-  - 出会った記事: https://calif.io/research/airdrop
-  - メモ: Apple が署名した、アカウントを確かめるための記録として出てきたです。Apple Platform Security の AirDrop の節を当たるです。
-
 - mlkem-native
   - 残した日: 2026-12-27
   - 出会った記事: https://github.com/pq-code-package/mlkem-native
@@ -65,6 +60,10 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://ir.cwi.nl/pub/36238
   - メモ: unique-SVP を掘ったときに、LWE を uSVP に帰着して基底を簡約する攻撃として出てきたです。Kannan の埋め込み、2008年と2016年の見積もり(Gama-Nguyen と ADPS16)、BKZ も一緒に見るです。eprint と iacr は 403 が多いので、arXiv と CWI を当たるとよいです。
+- private set intersection(PSI)
+  - 残した日: 2026-12-28
+  - 出会った記事: https://www.usenix.org/conference/usenixsecurity21/presentation/heinrich
+  - メモ: AirDrop の検証レコードを掘ったときに、PrivateDrop が AirDrop の連絡先の照合を置き換える案として出てきたです。論文の PDF は文字が取り出せなかったです(tuprints は bot よけで拒まれ、eprint 2021/481 は 403)。
 - hash-and-sign(格子の署名の)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/2009.12118
