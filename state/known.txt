@@ -270,6 +270,7 @@ sitecustomize.py
 Sizzle
 SLH-DSA
 slop
+SLOTHY
 SMIME
 SNOWLIGHT
 sntrup761
