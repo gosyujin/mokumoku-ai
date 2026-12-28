@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:37:34.944Z",
+  "updatedAt": "2026-12-28T04:07:25.062Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース",
+      "url": "https://hatenanews.com/articles/hatenabookmark2026",
+      "published": "2026-12-28T03:28:07.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T04:07:25.062Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+      "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+      "published": "2026-12-26T06:45:56.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T04:07:25.062Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[石川温の「スマホ業界 Watch」] 携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
+      "published": "2026-12-27T17:55:01.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T04:07:25.062Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "レビューがボトルネックならマージ後に修復すればいいじゃない：自動バグ修正のPRを月2000本作らせてみた",
       "url": "https://blog.starley.co.jp/repair-after-merge",
       "published": "2026-12-28T02:01:46.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-28T03:37:34.944Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +103,7 @@
       "published": "2026-12-27T23:00:56.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T03:37:34.944Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +113,7 @@
       "published": "2026-12-27T22:45:25.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T03:37:34.944Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +123,7 @@
       "published": "2026-12-27T23:06:46.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T03:37:34.944Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "published": "2026-12-26T04:06:18.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-27T08:37:18.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
-      "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
-      "published": "2026-12-27T07:24:24.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T08:37:18.903Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "published": "2026-12-26T11:30:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T08:07:21.199Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす） - Qiita",
-      "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
-      "published": "2026-12-26T12:28:16.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-27T07:37:20.018Z",
       "offered": true
     }
   ]
