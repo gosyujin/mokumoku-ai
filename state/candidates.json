@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:07:21.770Z",
+  "updatedAt": "2026-12-28T09:37:22.803Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,26 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Androidスマホを買ったら、まずこの設定を変える。たった1分で操作が軽快に",
+      "url": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
+      "published": "2026-12-27T12:46:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T09:37:22.803Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIは患者が反論を繰り返すと安全な医療アドバイスを撤回して危険な回答をすることが判明",
+      "url": "https://gigazine.net/news/20261228-chatbot-drop-safe-health-recommendations/",
+      "published": "2026-12-28T02:18:39.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T09:37:22.803Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
       "published": "2026-12-27T15:58:36.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）",
-      "url": "https://github.com/satoru-net/kome-tts/",
-      "published": "2026-12-27T07:26:59.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
-      "url": "https://kindou.info/27814.html",
-      "published": "2026-12-27T14:24:23.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
     }
