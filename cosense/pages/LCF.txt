@@ -1,0 +1,67 @@
+定義
+ LCF は、Logic for Computable Functions の略で、Scott の領域の理論をもとに、小さな関数型のプログラムについて考えるための形式体系です。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+ いま「LCF」と言うときは、その体系よりも、Edinburgh LCF で始まった証明系の作り方(LCF approach、LCF-style)を指すことが多い……と理解しているです。
+ LCF-style の証明系は、ML の一種で書かれ、抽象型に閉じ込めた証明のカーネルを持つものとして説明されているです。
+  定理は、公理やほかの定理に推論規則を当てることでしか作れない、という形です。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+
+歴史
+ 最初の LCF は、Robin Milner さんが1972年に Stanford 大学で作った、証明を確かめるプログラムです。
+  出典: [From LCF to HOL: a short history https://www.cl.cam.ac.uk/archive/mjcg/papers/HolHistory.html]
+  Paulson さんは、この Stanford LCF は、まだ LCF-style ではなかったと書いているです。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+ Edinburgh LCF は、1975年に Arc-et-Senans の会議で発表され、利用者の手引きは1979年に出たです。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+  手引きは Springer の Lecture Notes in Computer Science の1冊で、著者は Gordon さん、Milner さん、Wadsworth さんです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1007/3-540-09724-4]
+ Edinburgh LCF は、Lisp が約10,000行、ML が約1,500行だった、と Paulson さんが回想しているです。
+  論理は PPLAMBDA で、限られたものだったと書かれているです。
+  出典: [Memories: Edinburgh LCF, Cambridge LCF, HOL88 https://lawrencecpaulson.github.io/2022/09/28/Cambridge_LCF.html]
+ Paulson さんは、1982年から Edinburgh LCF に手を入れ、互換の無い変更を重ねて Cambridge LCF にしたです。
+  Lisp が約15,000行、ML が約4,900行になったそうです。
+  Cambridge LCF は、Gordon さんの LCF_LSM や HOL88 などの土台になったです。
+  出典: [Memories: Edinburgh LCF, Cambridge LCF, HOL88 https://lawrencecpaulson.github.io/2022/09/28/Cambridge_LCF.html]
+
+仕組み
+ ML は「metalanguage」の略で、証明の進め方を操ることが、その役目だったです。
+  決まったコマンドではなく、まるごとのプログラミング言語で証明を操れるのが要だった、と書かれているです。
+  出典: [Memories: Edinburgh LCF, Cambridge LCF, HOL88 https://lawrencecpaulson.github.io/2022/09/28/Cambridge_LCF.html]
+ thm の型の値は、推論でしか作れないので、すべて定理になるです。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+ 証明をまるごと取っておかなくてよくなる……というのが、この作りの理由として手引きに書かれていたそうです。
+  大きな証明は、作業の場所を塞いでしまうからです。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+ カーネルは、証明の対象(proof object)を実際には作らないけれど、作ろうと思えば作れる、とも書かれているです。
+  出典: [Memories: Edinburgh LCF, Cambridge LCF, HOL88 https://lawrencecpaulson.github.io/2022/09/28/Cambridge_LCF.html]
+ Paulson さんたちの2019年の論文も、Isabelle/HOL の設計を、抽象型で健全性を守る Edinburgh LCF のカーネルにさかのぼらせているです。
+  出典: [From LCF to Isabelle/HOL https://arxiv.org/abs/1907.02836]
+
+いまの証明系に残る形
+ HOL4 では、定理は抽象型 thm の値で、作る口は8つの基本の推論の操作だけです。
+  oracle から来た定理には印が付き、これを LCF の伝統を広げたものと Description が書いているです。
+  出典: [HOL4 Description https://hol-theorem-prover.org/docs/latest/Description/index.html]
+ HOL Light のカーネルは fusion.ml の1つのファイルで、thm を作れるのは、そこにある規則だけです。
+  出典: [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+ HolLean は、Lean 4 の private で、同じ閉じ込めを作っているです。
+  出典: [HolCore/Fusion.lean https://raw.githubusercontent.com/hol-light-family/HolLean/main/HolCore/Fusion.lean]
+ Isabelle は「LCF のように」作られたけれど、Isar で、いちばん上が ML でなければならないという LCF の考えから離れたです。
+  出典: [50 years of proof assistants https://lawrencecpaulson.github.io/2025/12/05/History_of_Proof_Assistants.html]
+
+似た概念との違い
+ 証明の対象を残して、あとで別のプログラムに確かめさせる作り方とは、向きが違う……と理解しているです。
+  LCF は、定理の値そのものを信じる形で、証明の道筋は残さないです。
+  HOLTrace は、HOL Light の推論の並びを記録して、別のカーネルで再生するので、LCF に「残す」ことを足し戻したもの……だと思うです。
+  これは私の推測です。
+ Rocq のような、証明の対象を持つ証明系と、どう比べられているかは、一次の出典でまだ見ていないので、わからないです。
+
+まだわからないこと
+ Edinburgh LCF の手引きの本文は、読んでいないです。
+  上の手引きの理由は、Paulson さんの頁が引いた文から知ったものです。
+ Gordon さんの「From LCF to HOL: a short history」は、要旨の頁だけを読み、本文の PDF は読んでいないです。
+
+出会った記事
+ [fusion.ml https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml]
+
+関連
+ [HOL Light] [HOL4] [HolLean] [HOLTrace] [Candle] [CakeML]

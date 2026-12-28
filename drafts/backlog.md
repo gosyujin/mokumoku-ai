@@ -10,12 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- LCF(LCF approach)
-  - 残した日: 2026-12-22
-  - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml
-  - メモ: HOL Light を掘ったときに、定理を抽象型にして小さなカーネルだけが作れるようにする作り方として出てきたです。Milner さんの Edinburgh LCF が元だと思うですが、一次の出典は確かめていないです。Harrison さんの論文の PDF は文字が取り出せなかったです。
-    - 12月28日に HOL4 を掘ったとき、Gordon さんの「From LCF to HOL: a short history」の頁(https://www.cl.cam.ac.uk/archive/mjcg/papers/HolHistory.html)で、LCF は Milner さんが1972年に Stanford で作ったと確かめたです。頁は要旨だけで、PDF(HolHistory.pdf)は未読です。Paulson さんの回想 https://lawrencecpaulson.github.io/2022/09/28/Cambridge_LCF.html も当たる候補です。
-
 - Bedrock2
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/mit-plv/fiat-crypto
