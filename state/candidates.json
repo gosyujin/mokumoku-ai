@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:07:21.498Z",
+  "updatedAt": "2026-12-28T13:37:33.898Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,36 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Raspberry Pi 5でmacOS 27をネイティブに動かす「アップルパイ」化に成功。オープンソースの「Project Malum」「Pectin」が1コマンドで導入可能に | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/28/6191.html",
+      "published": "2026-12-28T07:47:19.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T13:37:33.898Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+      "published": "2026-12-28T06:08:50.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T13:37:33.898Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "10年ぶりに復帰したグラブルがヤバい｜ジスロマック",
+      "url": "https://note.com/yomooog/n/nab6dae2d7e64",
+      "published": "2026-12-28T05:48:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T13:37:33.898Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-27T22:26:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T03:07:16.890Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "高校数学の前提知識で「金融工学の全体地図」を全部つなげてみる ── SDE・VaR・コピュラ・HFTはどうつながるのか？ - Qiita",
-      "url": "https://qiita.com/etale_cohomology/items/e5fde88c5bd2d5ca50e6",
-      "published": "2026-12-27T13:00:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T02:37:39.695Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「セキュリティ人材はいくら出せば来てくれるのか？」という嘆きに「年1000万円はジュニア」との声→例外的な給与テーブルを作れず裁量も与えないJTCの構造的問題の指摘も",
-      "url": "https://togetter.com/li/2790590",
-      "published": "2026-12-27T10:21:00.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T02:37:39.695Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "型落ちのiPhone/iPadでLinuxがネイティブ動作する事実 | bunkei +ech",
-      "url": "https://bunkei.tech/pcs-computing-20261227-440/",
-      "published": "2026-12-27T22:57:39.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T02:07:36.538Z",
       "offered": true
     }
   ]

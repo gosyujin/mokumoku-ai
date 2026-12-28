@@ -67,6 +67,7 @@ CPE(Common Platform Enumeration)
 Cryptographic Algorithm Validation Program
 cryptographic bill of materials
 Cryptographic Module Validation Program
+CryptOpt
 CSAF(Common Security Advisory Framework)
 CSPRNG
 CSRF
