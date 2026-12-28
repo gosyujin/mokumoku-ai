@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:37:20.955Z",
+  "updatedAt": "2026-12-28T12:07:25.004Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "デザインシステム・ガイドライン集 2026",
+      "url": "https://zenn.dev/15/articles/1899635124a266",
+      "published": "2026-12-28T08:20:14.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T12:07:25.004Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96760",
+      "published": "2026-12-28T03:18:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T12:07:25.004Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "How to secure AI agent access to your Tailscale network",
       "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
       "published": "2026-12-28T05:08:14.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T11:37:20.955Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html",
       "published": "2026-12-27T21:59:02.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-28T01:07:19.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
-      "published": "2026-12-27T00:33:40.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-28T01:07:19.388Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
-      "published": "2026-12-27T17:54:38.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-28T01:07:19.388Z",
       "offered": true
     }
