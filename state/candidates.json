@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:37:24.081Z",
+  "updatedAt": "2026-12-28T07:07:39.893Z",
   "items": [
     {
       "feed": "piyolog",
@@ -56,12 +56,13 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
-      "published": "2026-12-25T06:43:45.000Z",
-      "foundAt": "2026-12-25T07:07:17.196Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ",
+      "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+      "published": "2026-12-28T04:35:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T07:07:39.893Z",
       "offered": true
     },
     {
@@ -72,7 +73,7 @@
       "published": "2026-12-27T22:11:25.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T06:37:24.081Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
