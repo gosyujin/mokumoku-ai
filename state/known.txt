@@ -197,6 +197,7 @@ Mimikatz
 MITRE ATT&CK
 ML-DSA
 ML-KEM
+mlkem-native
 MLS(Messaging Layer Security)
 Module-LWE
 Module-SIS

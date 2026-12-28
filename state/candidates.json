@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:07:36.538Z",
+  "updatedAt": "2026-12-28T02:37:39.695Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,26 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "高校数学の前提知識で「金融工学の全体地図」を全部つなげてみる ── SDE・VaR・コピュラ・HFTはどうつながるのか？ - Qiita",
+      "url": "https://qiita.com/etale_cohomology/items/e5fde88c5bd2d5ca50e6",
+      "published": "2026-12-27T13:00:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T02:37:39.695Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「セキュリティ人材はいくら出せば来てくれるのか？」という嘆きに「年1000万円はジュニア」との声→例外的な給与テーブルを作れず裁量も与えないJTCの構造的問題の指摘も",
+      "url": "https://togetter.com/li/2790590",
+      "published": "2026-12-27T10:21:00.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T02:37:39.695Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-27T01:28:11.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-27T04:37:24.690Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
-      "published": "2026-12-26T23:37:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T03:37:22.189Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
-      "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
-      "published": "2026-12-26T01:25:00.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-27T02:37:38.726Z",
       "offered": true
     }
   ]
