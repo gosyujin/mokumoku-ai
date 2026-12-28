@@ -1,0 +1,79 @@
+定義
+ HolLean は、定理証明系の HOL Light を Lean 4 に移したものです。
+  README の版の名前は HOL-Lean v 0.02 で、日付は書かれていないです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ Lean 4 は、HOL の証明系を書くための言語(メタ言語)として使うだけです。
+  依存型や、Lean 自身の定理証明の機能は使っていない、と書かれているです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ 新しい証明系ではなく、HOL Light の hol.ml が読み込むものと、Library/ や Multivariate/ などのライブラリまでを移した……という範囲です。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+
+移し方
+ カーネル(fusion.ml)は、正確さのために手で移した、と README にあるです。
+  残りの部分は、Kiro CLI と Claude Opus 5.5 を使って、対話的に移したと書かれているです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ カーネルのファイル HolCore/Fusion.lean の頭には、元の作者として John Harrison さん、Lean 4 への翻訳として Chris Walton さん(2026年)の名前があるです。
+  中のコメントは「(fusion.ml 442)」のように、元のファイルの行を指しているです。
+  出典: [HolCore/Fusion.lean https://raw.githubusercontent.com/hol-light-family/HolLean/main/HolCore/Fusion.lean]
+
+カーネルの作り
+ 定理の型 thm は、仮定の並びと結論を持つ構造体で、コンストラクタもフィールドも private です。
+  だから、このファイルの外では、公開された推論規則を通さないと thm を作れないです。
+  出典: [HolCore/Fusion.lean https://raw.githubusercontent.com/hol-light-family/HolLean/main/HolCore/Fusion.lean]
+ 推論規則は、REFL、TRANS、MK_COMB、ABS、BETA、ASSUME、EQ_MP、DEDUCT_ANTISYM_RULE、INST_TYPE、INST の10個です。
+  TRANS はほかから導けるけれど、速さのために基本の規則に残している、とコメントにあるです。
+  これとは別に、new_axiom、new_basic_definition、new_basic_type_definition が、公理と定義を足す口になっているです。
+  出典: [HolCore/Fusion.lean https://raw.githubusercontent.com/hol-light-family/HolLean/main/HolCore/Fusion.lean]
+ thm の既定値も、REFL で作った本物の定理にしてあるです。
+  Lean の deriving Inhabited に任せると、規則を通らない値ができてしまうから……だと読めたです(これは私の読み方です)。
+  出典: [HolCore/Fusion.lean https://raw.githubusercontent.com/hol-light-family/HolLean/main/HolCore/Fusion.lean]
+
+確かめ方
+ HolTest という試験があり、HOL Light のヘルプの例や UnitTests を含めて、約5,170の確かめがあるです。
+  make verify は、ビルドのログから、エラー、落ちた試験、sorry と unsafe を探すです。
+  純粋なライブラリには sorry も unsafe も無く、例外は監査した関数 shareTyImpl の1つだけ、と書かれているです。
+  shareTyImpl は、型について論理的には恒等の関数 shareTy を実装するものです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ README には、HOL Light のカーネルと HolLean のカーネルが同じだと、形式的に証明した話は出てこないです。
+  書かれている根拠は、手で移したことと、試験とビルドの検査だけです。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+
+HOL Light との違い
+ 可変の状態、REPL、例外は、IO モナドを通して扱うです。
+  失敗のときは、HOL Light と同じメッセージを出すです。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+ 引用の書き方は、バッククォートではなく [[ ... ]] です。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+ OCaml の物理的な等しさ == は、構造の等しさとして移されているです。
+  ポインタの比べには unsafe が要るからで、結果は同じでも、同じ物かを問う試験では、等しい写しにも true を返すです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ ハッシュ表から出る結果(atoms など)は、順が違うことがあるです。
+  環境変数 HOLLEAN_OCAML_HASH を設定すると、HOL Light と同じ順になるです。
+  出典: [HolLean README https://raw.githubusercontent.com/hol-light-family/HolLean/main/README.md]
+ 外の solver の csdp を要する sos.ml などは、移されていないです。
+  出典: [HolLean https://github.com/hol-light-family/HolLean]
+
+使われ方
+ mlkem-native は、HOLTrace の記録を再生するカーネルとして、HOL Light と HolLean の2つを使っているです。
+  HolLean の HolTrace は、記録の推論を、名前の付いた基本の規則で1行ずつ当て直すです。
+  出典: [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+  出典: [HolLean の HolTrace README https://github.com/hol-light-family/HolLean/blob/main/HolTrace/README.md]
+ 同じ記録を、OCaml のカーネルと Lean のカーネルの2つで通すのは、どちらかの実装の不具合を、もう一方で拾える形だと思うです。
+  これは私の推測で、mlkem-native がそう説明している文は、まだ見ていないです。
+
+似た概念との違い
+ Candle も HOL Light の複製ですが、CakeML の上で動き、機械語までの健全性が HOL4 で証明されているです。
+  出典: [Candle https://cakeml.org/candle/]
+  HolLean は、証明ではなく、手で移したことと試験で正しさを支えている……という違いだと理解しているです。
+ Lean の定理証明(依存型の証明)とは別物で、Lean はただの書く言語として使われているです。
+
+まだわからないこと
+ ライセンスは、LICENSE のファイルがあるけれど、中身は読んでいないです。
+ 手で移したカーネルを、HOL Light のカーネルとどう突き合わせたか(行ごとの照らし合わせ以外に)は、わからないです。
+
+出会った記事
+ [HolLean https://github.com/hol-light-family/HolLean]
+ [mlkem-native SOUNDNESS.md https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md]
+
+関連
+ [HOL Light] [HOLTrace] [Lean] [mlkem-native] [Candle]

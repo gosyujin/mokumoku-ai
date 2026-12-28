@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HolLean
-  - 残した日: 2026-12-28
-  - 出会った記事: https://github.com/hol-light-family/HolLean
-  - メモ: HOLTrace を掘ったときに、HOL Light を Lean 4 に移したもので、mlkem-native の再生のカーネルの1つとして出てきたです。カーネルは手で移し、ほかは Kiro CLI と Claude Opus 5.5 で移したと README にあるです。HOL Light のカーネルとどう照らしたかを見るです。
 - LCF(LCF approach)
   - 残した日: 2026-12-22
   - 出会った記事: https://raw.githubusercontent.com/jrh13/hol-light/master/fusion.ml
