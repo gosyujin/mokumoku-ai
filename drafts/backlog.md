@@ -10,6 +10,19 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- Anacron
+  - 残した日: 2026-12-29
+  - 出会った記事: https://gigazine.net/news/20261228-year-old-backdoor-anacron/
+  - メモ: バックドアの一次の出典は https://www.openwall.com/lists/oss-security/2026/12/24/12 です。cron との違いと、上流がどこかを見るです。Debian の salsa にコミットがあるです。
+- NMU(Non-Maintainer Upload)
+  - 残した日: 2026-12-29
+  - 出会った記事: https://gigazine.net/news/20261228-year-old-backdoor-anacron/
+  - メモ: 修正版 2.3-53.1 が NMU の番号の形だったです。Developer's Reference の pkgs の頁(https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html)が取れたです(長いので offset で続きを読むです)。
+- stager
+  - 残した日: 2026-12-29
+  - 出会った記事: https://www.openwall.com/lists/oss-security/2026/12/24/12
+  - メモ: 投稿者が、4KB のペイロードを stager だと見ていたです。
+
 - 最弱事前条件(weakest precondition)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/verse-lab/loom
