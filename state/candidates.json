@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:37:21.787Z",
+  "updatedAt": "2026-12-28T13:07:21.498Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "published": "2026-12-28T08:11:31.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-28T13:07:21.498Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
+      "published": "2026-12-28T09:27:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T13:07:21.498Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "published": "2026-12-28T03:38:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T13:07:21.498Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
       "published": "2026-12-28T11:04:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +94,7 @@
       "published": "2026-12-28T03:11:53.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +104,7 @@
       "published": "2026-12-28T04:05:16.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-27T22:57:39.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T02:07:36.538Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_1005/",
-      "published": "2026-12-28T01:22:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T02:07:36.538Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
-      "published": "2026-12-28T00:17:52.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-28T01:37:22.763Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
-      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
-      "published": "2026-12-27T23:54:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T01:37:22.763Z",
       "offered": true
     }
   ]
