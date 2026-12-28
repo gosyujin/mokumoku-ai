@@ -1,0 +1,65 @@
+定義
+ HOL4 は、高階論理(higher-order logic)のための対話的な定理証明系です。
+  定理を証明する場であると同時に、証明の道具を自分で作るためのプログラミングの環境でもある、と説明されているです。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+ 決定手続きや自動の証明器が組み込まれていて、簡単な定理の多くは自動で示せるです。
+  oracle の仕組みで、SMT や BDD のような外の道具の答えも取り込めるです。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+ ライセンスは、修正 BSD(3条項)です。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+
+仕組み
+ HOL4 は Standard ML で書かれていて、いくつかの SML の処理系で動くです。
+  勧められているのは Poly/ML で、Moscow ML 2.10 でも動くです。
+  MLton があれば、Holmake などの道具を MLton で作るです。
+  出典: [HOL README https://raw.githubusercontent.com/HOL-Theorem-Prover/HOL/develop/README.md]
+ 定理は、ML の抽象型 thm の値として表され、作る口は推論規則だけです。
+  thm には、外から値を作る構成子が無いです。
+  定理を返す基本の操作は、ASSUME、REFL、BETA_CONV、SUBST、ABS、INST_TYPE、DISCH、MP の8つです。
+  出典: [HOL Description https://hol-theorem-prover.org/docs/latest/Description/index.html]
+ oracle から来た定理には印(tag)が付き、推論規則だけで作った定理と見分けられるです。
+  Description は、これを「LCF の伝統を広げたもの」と書いているです。
+  出典: [HOL Description https://hol-theorem-prover.org/docs/latest/Description/index.html]
+
+登場背景
+ LCF は、Robin Milner さんが1972年に Stanford で作った、証明を確かめるプログラムです。
+  Milner さんは、LCF の作り方と、その土台の ML という言語を考えたです。
+  HOL は LCF の子孫の1つで、もとはハードウェアについて考えるために作られたです。
+  LCF から HOL への途中に、LCF_LSM というハードウェア検証の系があったです。
+  出典: [From LCF to HOL: a short history https://www.cl.cam.ac.uk/archive/mjcg/papers/HolHistory.html]
+ HOL は、1980年代の初めの Mike Gordon さんの仕事にさかのぼるです。
+  HOL88 は1988年に出た、整理された版です。
+  hol90 は、1990年代の初めに Konrad Slind さんが Calgary 大学で作り始めた版で、Lisp ではなく Standard ML で書かれたです。
+  出典: [HOL の歴史(Cambridge) https://www.cl.cam.ac.uk/research/hvg/HOL/history.html]
+ HOL4 は、HOL88(Cambridge)、HOL90(Calgary と Bell Labs)、HOL98(Cambridge、Glasgow、Utah)の後を継ぐもので、HOL98 をもとにしているです。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+ リリースには名前が付いていて、Kananaskis-1 から Kananaskis-14(2021年2月)まで続いたあと、Trindemossen-1(2024年4月)、Trindemossen-2(2025年8月)になったです。
+  名前の由来は、リリースの一覧には書かれていないです。
+  出典: [HOL release notes https://hol-theorem-prover.org/release-notes.html]
+
+使われている所
+ About の頁は、主な企てとして CakeML を挙げているです。
+  ほかに、P4 を形にした HOL4P4、ARMv8・RISC-V・Cortex-M0 のバイナリを調べる HolBA、Ethereum のスマートコントラクトを検証する Verifereum が並んでいるです。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+ Candle(CakeML の上の HOL Light の複製)の健全性の証明も、HOL4 で行われたです。
+  出典: [Candle https://cakeml.org/candle/]
+
+似た概念との違い
+ HOL Light も HOL の系統ですが、論理の核がずっと簡単な HOL の系だと説明されているです。
+  出典: [HOL の歴史(Cambridge) https://www.cl.cam.ac.uk/research/hvg/HOL/history.html]
+ HOL4 は、HOL Light の考えや道具を取り込んでいる、と About の頁に書かれているです。
+  出典: [About HOL https://hol-theorem-prover.org/about.html]
+ HOL Light は OCaml、HOL4 は Standard ML で動くです……同じ LCF の作り方でも、土台の言語は違うです。
+  HOL Light が OCaml で動くことは、HOL Light の用語ページを書いたときに確かめたことで、今回は取得していないです。
+ HOL4 と HOL Light の論理(公理や基本の規則)が、どこまで同じかは、まだわからないです。
+
+まだわからないこと
+ HOL88 を作った人の名前と、HOL98 が出た年は、取得した頁には書かれていなかったです。
+ Gordon さんの論文の本文(PDF)は読んでいないです。
+ Description の「公理は4つ」は単純にした言い方だと書かれていて、正確な数え方はわからないです。
+
+出会った記事
+ [Candle https://cakeml.org/candle/]
+
+関連
+ [HOL Light] [Candle] [CakeML] [HOLTrace] [Lean]
