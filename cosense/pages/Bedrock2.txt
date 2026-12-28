@@ -1,0 +1,54 @@
+定義
+ Bedrock2 は、検証された低水準のプログラムを書くための、作りかけの言語とコンパイラーです。
+  README は、まだ多くの用途には使える段階ではない、と自分で書いているです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ 元の言語は C に似た命令型の言語で、データの型は word(32ビットか64ビット)の1つだけです。
+  メモリは、word からバイトへの部分写像として扱われるです。
+  関数ポインター、再帰する関数、止まらないプログラムは持たないです(いちばん外のイベントのループだけは別です)。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ 元の言語には、プログラムの正しさを証明するための、簡単なプログラム論理が付いているです。
+  意味論は big-step の omnisemantics で書かれている、と README のコードの説明にあるです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ 検証されたコンパイラーは、RISC-V に向けて翻訳するです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+
+目指しているもの
+ bedrock2 のプログラムを、そのプログラム論理で検証し、そのコンパイラーで翻訳し、パイプラインのあるプロセッサーで動かしたときの、入出力の振る舞いについての端から端までの定理を証明するのが目標です。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ プロセッサーは Kami の4段のパイプラインの RISC-V で、Bluespec から Verilog にして FPGA で動かせるです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ その実例が、Ethernet 越しに電球のリレーを操る IoT の電球のデモです。
+  Ethernet のカードそのものは検証されていない、と README に書かれているです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ この電球の系の論文は、PLDI 2021 の「Integration verification across software and hardware for a simple embedded system」です。
+  著者は Erbsen さん、Gruetter さん、Choi さん、Wood さん、Chlipala さんで、604-619ページです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.1145/3453483.3454065]
+  アプリ、デバイスドライバー、コンパイラー、RISC-V のプロセッサーを、Coq の中で1つの数学の対象として表して、機能の正しさを証明した、と要旨にあるです。
+  層と層の継ぎ目での思い違いを、共通の形式的なモデルで捕まえるのが狙いです。
+  出典: [論文の頁 https://adam.chlipala.net/papers/LightbulbPLDI21/]
+
+Fiat-Crypto と BoringSSL での使われ方
+ Fiat-Crypto は、出力先の1つとして bedrock2 を持ち、bedrock2 の C の backend で C として書き出すです。
+  Fiat-Crypto の内部の構文木と、意味が一致すると証明されているのは、bedrock2 の backend だけです。
+  ただ、C の文字列に書き出す所の正しさは証明されていない、と README が断っているです。
+  出典: [fiat-crypto https://github.com/mit-plv/fiat-crypto]
+ BoringSSL では、アセンブリで詰める必要のない処理を Bedrock2 で書いて、C に翻訳しているです。
+  P-256 の点の2倍と加算が、その形で p256_point.br.c.inc に入っているです。
+  出典: [boringssl third_party/fiat https://github.com/google/boringssl/tree/main/third_party/fiat]
+
+似た概念との違い
+ 前の Bedrock とは目標が似ているけれど、作りが違い、コードは共有していない、と README に書かれているです。
+  出典: [bedrock2 README https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md]
+ CompCert のような、C を検証つきで翻訳するコンパイラーとの比べは、一次の出典でまだ見ていないので、わからないです。
+  bedrock2 は、C の全体ではなく、word だけの小さな言語を選んでいる所が違う……と読めるです。
+  これは私の読み方で、作った人たちの説明ではないです。
+
+まだわからないこと
+ 論文の本文の PDF は読んでいないので、どの部分を仮定に置いたかの一覧は、わからないです。
+ omnisemantics が何かは、まだ調べていないです。
+
+出会った記事
+ [fiat-crypto https://github.com/mit-plv/fiat-crypto]
+
+関連
+ [Fiat-Crypto] [BoringSSL] [P-256] [Rocq] [Vale]

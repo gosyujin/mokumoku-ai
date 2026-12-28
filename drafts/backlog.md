@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Bedrock2
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/mit-plv/fiat-crypto
-  - メモ: Fiat-Crypto を掘ったときに、内部の構文木との意味の一致が証明された、ただ1つの出力先として出てきた研究用の言語です。BoringSSL の P-256 の点の計算も Bedrock2 から C にしたものです。
 - CryptOpt
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/google/boringssl/tree/main/third_party/fiat
@@ -55,3 +51,11 @@
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/2009.12118
   - メモ: Fiat-Shamir with Aborts を掘ったときに、格子の署名のもう1つの作り方として違いを確かめたかった語です。Falcon(FN-DSA)と GPV の trapdoor も一緒に見るです。論文の書誌は Crossref の API(api.crossref.org/works/DOI)で取れるです。
+- Kami
+  - 残した日: 2026-12-28
+  - 出会った記事: https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md
+  - メモ: Bedrock2 を掘ったときに、端から端までの証明で使う4段のパイプラインの RISC-V のプロセッサーとして出てきたです。Bluespec から Verilog にして FPGA で動かせるそうです。
+- omnisemantics
+  - 残した日: 2026-12-28
+  - 出会った記事: https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md
+  - メモ: Bedrock2 の意味論の書き方として、README に「big-step omnisemantics」と出てきたです。中身はまだ調べていないです。
