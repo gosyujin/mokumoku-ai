@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- clangover
-  - 残した日: 2026-12-28
-  - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md
-  - メモ: mlkem-native を掘ったときに、KyberSlash と並ぶ、コンパイラーが持ち込む時間の漏れとして出てきたです。12月23日の KyberSlash の流れに近いです。
 - HOLTrace
   - 残した日: 2026-12-28
   - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/SOUNDNESS.md

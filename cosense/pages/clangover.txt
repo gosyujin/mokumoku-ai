@@ -1,0 +1,59 @@
+定義
+ clangover は、Kyber の参照実装を Clang で翻訳したときに生まれる、時間の漏れを突く実証のコードの名前です。
+  コードは Antoon Purnal さんの GitHub のリポジトリにあり、対象は pq-crystals/kyber の commit b628ba7 です。
+  出典: [clangover README https://raw.githubusercontent.com/antoonpurnal/clangover/main/README.md]
+ 漏れそのものには CVE-2024-37880 が付いているです。
+  説明は、poly.c の poly_frommsg が、Clang が秘密に依る分岐を出すのを防げていなかった、というものです。
+  出典: [Debian security tracker の CVE-2024-37880 https://security-tracker.debian.org/tracker/CVE-2024-37880]
+
+仕組み
+ poly_frommsg は、32バイトのメッセージの各ビットを、多項式の係数(0 か (KYBER_Q+1)/2)に変える関数です。
+  カプセル化と、カプセル化の解除の両方で使われるです。
+  出典: [PQShield の2024年6月3日の記事 https://pqshield.com/pqshield-plugs-timing-leaks-in-kyber-ml-kem-to-improve-pqc-implementation-maturity/]
+ 元のソースは、ビットから全部0か全部1のマスクを作り、分岐せずに値を選ぶ書き方だったです。
+  Clang は、マスクが2通りしかないと見抜いて、x86 ではそのほうが速いと判断し、分岐に戻したです。
+  出典: [PQShield の2024年6月3日の記事 https://pqshield.com/pqshield-plugs-timing-leaks-in-kyber-ml-kem-to-improve-pqc-implementation-maturity/]
+ 分岐が出たのは、x86 の Clang 15 から 18 で、-Os、-O1、-fno-vectorize を付けた -O2 と -O3 のときです。
+  ふつうの -O2 と -O3 では、分岐のコードとベクトル化したコードの両方が入り、動いたのはベクトル化した側に見えた、と書かれているです。
+  出典: [pqc-forum の Purnal さんの投稿 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/hqbtIGFKIpU]
+ 攻撃は plaintext-checking oracle の形で、カプセル化の解除にかかる時間を外から測るです。
+  Intel Core i7-13700H と Clang 16.0.6 で、ML-KEM-512 の秘密鍵の全部が5分から10分で漏れた、と README は書いているです。
+  出典: [clangover README https://raw.githubusercontent.com/antoonpurnal/clangover/main/README.md]
+
+登場背景
+ Purnal さんは、2024年6月3日に pqc-forum で知らせたです。
+  漏れは小さいけれど使える、という書き方です。
+  出典: [pqc-forum の Purnal さんの投稿 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/hqbtIGFKIpU]
+ 直しは、Kyber のチームの Peter Schwabe さんと一緒に、参照実装に入れたです。
+  commit 9b8d306 は、マスクの計算を、verify.c に新しく作った cmov_int16 の呼び出しに置き換えたです。
+  出典: [pq-crystals/kyber の commit 9b8d306 https://github.com/pq-crystals/kyber/commit/9b8d306]
+  条件つきの代入を別のファイルの関数に出すことで、Clang がパターンに気付けないようにした、と PQShield は説明しているです。
+  出典: [PQShield の2024年6月3日の記事 https://pqshield.com/pqshield-plugs-timing-leaks-in-kyber-ml-kem-to-improve-pqc-implementation-maturity/]
+ liboqs、aws-lc、pq-code-package、WolfSSL には先に知らせ、PQClean と rustpq/pqcrypto には公開のときに知らせたそうです。
+  参照実装を書き換えて使っているライブラリは、まだ危ないかもしれない、とも書かれているです。
+  出典: [PQShield の2024年6月3日の記事 https://pqshield.com/pqshield-plugs-timing-leaks-in-kyber-ml-kem-to-improve-pqc-implementation-maturity/]
+
+その後の議論
+ 同じ日に、Daniel J. Bernstein さんが、-flto でリンクのときに最適化すると、ファイルを分けた直しも崩れるのでは、と返したです。
+  代わりに、0 で初期化した volatile の大域変数と XOR する「optblocker」を勧めていたです。
+  出典: [pqc-forum の返信 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/hqbtIGFKIpU]
+ 今の参照実装の verify.c の cmov_int16 には、GCC と Clang だけで効くインラインアセンブリの壁が入っているです。
+  コンパイラーに、条件が 0 か 1 だと思わせないためのものです。
+  出典: [pq-crystals/kyber の verify.c https://raw.githubusercontent.com/pq-crystals/kyber/main/ref/verify.c]
+  この壁が、いつ、-flto の心配に応えて入ったのかは、わからないです。
+
+似た概念との違い
+ KyberSlash は、ソースに書かれた割り算そのものが、CPU で時間の変わる命令になる漏れです。
+ clangover は、ソースは定数時間に書かれていたのに、コンパイラーが分岐を足した漏れです。
+  どちらも、mlkem-native の README が、備える相手として並べているです。
+  出典: [mlkem-native README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md]
+ ソースを読んで確かめるだけでは足りず、翻訳したあとの機械語を確かめる必要がある……という例だと思うです。
+  PQShield も、翻訳したあとの定数時間の検査を勧めているです。
+  出典: [PQShield の2024年6月3日の記事 https://pqshield.com/pqshield-plugs-timing-leaks-in-kyber-ml-kem-to-improve-pqc-implementation-maturity/]
+ NVD には CVE-2024-36405 という別の番号もあり、同じ件を指すかは確かめていないです。
+
+出会った記事
+ [mlkem-native README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md]
+
+関連
+ [KyberSlash] [ML-KEM] [mlkem-native] [plaintext-checking oracle] [Valgrind(秘密の値の検査)] [SUPERCOP]
