@@ -30,6 +30,7 @@ C2
 C4ISR
 CAA
 Calculus of Constructions
+Candle
 CAPEC
 CBC のパディングオラクル攻撃
 CBMC
