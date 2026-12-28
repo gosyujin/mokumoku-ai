@@ -2,6 +2,7 @@
 ACME
 Aeneas
 AGENTS.md
+AirDrop の検証レコード
 AKS 素数判定法
 ALC_FLR
 ALC_TAT

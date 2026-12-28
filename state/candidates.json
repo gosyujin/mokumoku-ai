@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:07:19.388Z",
+  "updatedAt": "2026-12-28T01:37:22.763Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,46 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
+      "published": "2026-12-28T00:17:52.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T01:37:22.763Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+      "published": "2026-12-27T23:54:58.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T01:37:22.763Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+      "published": "2026-12-28T00:06:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T01:37:22.763Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ラピダスがNVIDIAと挑む「世界で最も速い半導体製造」、どう実現する？ その構想は",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news044.html",
+      "published": "2026-12-27T20:51:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T01:37:22.763Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -553,46 +593,6 @@
       "published": "2026-12-25T11:12:19.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-27T02:07:28.093Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "テストが上手な開発組織をつくるQAエンジニアへ - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
-      "published": "2026-12-25T02:33:27.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-27T02:07:28.093Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ベネッセ、全てのデジタルサービス停止 不正アクセスを受け詳細調査 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
-      "published": "2026-12-26T11:23:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T00:07:18.907Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Antimemetics（反AI言説は反ミームか）｜roncele",
-      "url": "https://note.com/roncele/n/na4704c55280a",
-      "published": "2026-12-25T15:04:02.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-26T23:37:35.176Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "さよならローカルCLI、Claude Projectsへようこそ",
-      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "published": "2026-12-26T10:29:39.000Z",
-      "bookmarks": 41,
-      "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
     }
   ]
