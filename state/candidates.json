@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:37:22.763Z",
+  "updatedAt": "2026-12-28T02:07:36.538Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "型落ちのiPhone/iPadでLinuxがネイティブ動作する事実 | bunkei +ech",
+      "url": "https://bunkei.tech/pcs-computing-20261227-440/",
+      "published": "2026-12-27T22:57:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T02:07:36.538Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_1005/",
+      "published": "2026-12-28T01:22:42.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T02:07:36.538Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
       "published": "2026-12-28T00:17:52.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-28T01:37:22.763Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +93,7 @@
       "published": "2026-12-27T23:54:58.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T01:37:22.763Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +103,7 @@
       "published": "2026-12-28T00:06:49.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-28T01:37:22.763Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +113,7 @@
       "published": "2026-12-27T20:51:41.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T01:37:22.763Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -573,26 +593,6 @@
       "published": "2026-12-26T01:25:00.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-27T02:37:38.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog",
-      "url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
-      "published": "2026-12-26T10:58:36.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-27T02:37:38.726Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "published": "2026-12-25T11:12:19.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-27T02:07:28.093Z",
       "offered": true
     }
   ]
