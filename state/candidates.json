@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:07:25.132Z",
+  "updatedAt": "2026-12-28T10:37:19.161Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,26 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
+      "url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
+      "published": "2026-12-28T03:01:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T10:37:19.161Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "LayerX のコーポレートデータ基盤の 2026 年を振り返る - LayerX エンジニアブログ",
+      "url": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
+      "published": "2026-12-28T02:20:36.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T10:37:19.161Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-27T22:00:39.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-27T23:37:19.659Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代、若手エンジニアの未来は思っている以上に明るい｜gaijineers",
-      "url": "https://note.com/gaijineers/n/n8812444dfd43",
-      "published": "2026-12-26T16:44:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T22:37:20.559Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？",
-      "url": "https://togetter.com/li/2790734",
-      "published": "2026-12-27T15:10:45.000Z",
-      "bookmarks": 17,
-      "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
     }
   ]

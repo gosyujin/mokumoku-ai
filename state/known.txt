@@ -152,6 +152,7 @@ High Value Asset
 higher inductive types
 HOL Light
 HOL4
+HolLean
 HOLTrace
 host filtering(ASP.NET Core)
 HOTL
