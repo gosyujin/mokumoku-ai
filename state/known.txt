@@ -178,6 +178,7 @@ Lean
 LemmaScript
 LFI
 localhost.run
+Lockdown Mode
 Loom
 low assurance PP
 Low*

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:07:21.249Z",
+  "updatedAt": "2026-12-28T00:37:19.993Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,6 +54,16 @@
       "published": "2026-12-25T06:43:45.000Z",
       "foundAt": "2026-12-25T07:07:17.196Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "published": "2026-12-22T21:26:39.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T00:37:19.993Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168247.html",
       "published": "2026-12-25T23:52:57.000Z",
       "bookmarks": 16,
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Give your cursor a purrsonality",
-      "url": "https://www.catcursor.space/",
-      "published": "2026-12-25T08:38:54.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
     }
