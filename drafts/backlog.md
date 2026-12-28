@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- CryptOpt
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/google/boringssl/tree/main/third_party/fiat
-  - メモ: Fiat-Crypto を掘ったときに、BoringSSL の asm の下のアセンブリを作った道具として出てきたです。「翻訳の検証器」で確かめたと書かれていたです。Vale との違いを見るです。
 - Boogie(中間検証言語)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/boogie-org/boogie
@@ -59,3 +55,11 @@
   - 残した日: 2026-12-28
   - 出会った記事: https://raw.githubusercontent.com/mit-plv/bedrock2/master/README.md
   - メモ: Bedrock2 の意味論の書き方として、README に「big-step omnisemantics」と出てきたです。中身はまだ調べていないです。
+- E-graph
+  - 残した日: 2026-12-28
+  - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
+  - メモ: CryptOpt を掘ったときに、等価性の確かめの道具の中の小さな証明器として出てきたです。egg などの等式飽和(equality saturation)との関係も見るです。
+- Bet-and-Run
+  - 残した日: 2026-12-28
+  - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
+  - メモ: CryptOpt の探し方(Random Local Search)に足された工夫として出てきたです。20の候補を少しずつ磨いて、良いものだけを続ける段取りだったです。元の論文はまだ見ていないです。

@@ -1,0 +1,58 @@
+定義
+ CryptOpt は、Fiat Cryptography の出力から、速い x86-64 のアセンブリを探して作る道具です。
+  対象は、有限体の算術(Curve25519、P-256、secp256k1 など)です。
+  作ったアセンブリは、Fiat Cryptography に戻して、端から端まで形式的に検証する、と README に書かれているです。
+  出典: [CryptOpt (GitHub) https://github.com/0xADE1A1DE/CryptOpt]
+ 論文は PLDI 2023 のもので、Proceedings of the ACM on Programming Languages の7巻、1268-1292ページです。
+  著者は Kuepper さん、Erbsen さん、Gross さん、Chlipala さん、Genkin さん、Yarom さんたち12人です。
+  出典: [Crossref 10.1145/3591272 https://api.crossref.org/works/10.1145/3591272]
+  出典: [arXiv 2211.10665 https://arxiv.org/abs/2211.10665]
+
+仕組み
+ 探し方は、Random Local Search に、Bet-and-Run という工夫を足したものです。
+  20の候補を1,000回ずつ変えてみて、いちばん良いものを続けて磨く、という段取りです。
+  1回の実行の予算は、200,000回の変化です。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+ 変え方は2種類です。
+  命令の並べ替え: 1つの演算を選んで、ほかの正しい位置に動かすです。
+  命令の選び直し: 1つの演算を選んで、同じ計算をする別の命令の型に取り替えるです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+ 良し悪しは、CPU の模型で予想せず、目標の CPU で実際に走らせて測るです。
+  候補を混ぜて順にランダムに走らせ、中央値を取る、と書かれているです。
+  悪くならなかった変化だけを残すです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+
+検証の仕方
+ 探す側(optimizer)は信じなくてよく、検証されているのは Fiat Cryptography と、等価性の確かめの道具だけです。
+  確かめの道具は、Fiat の中間表現と x86-64 のアセンブリが同じ関数を計算することを、記号実行と小さな E-graph の証明器で確かめるです。
+  この道具自身も Coq の中で実装され、検証されているです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+ BoringSSL の third_party/fiat では、asm の下のファイルを CryptOpt で作り、CryptOpt の translation validator で正しさを確かめた、と書かれているです。
+  呼び出しの巻き戻し(unwinding)のために手で直した所は、単体テストで確かめた、と書かれているです。
+  出典: [BoringSSL third_party/fiat https://github.com/google/boringssl/tree/main/third_party/fiat]
+ README には、BoringSSL が rbp をスタックに向けておくことを求めるので、少し手で直した、とも書かれているです。
+  出典: [CryptOpt (GitHub) https://github.com/0xADE1A1DE/CryptOpt]
+
+届かない所
+ 確かめの道具が受け付けるのは、x86-64 の一部の命令と、引数かスタックの位置からの定数のずれで書けるメモリの読み書きだけです。
+  呼び出しの決まりや、配列が連続していることは、前提として置いているです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+ 定数時間(サイドチャネル)は、等価性の確かめでは検査しないです。
+  秘密に依る分岐やメモリの読み書きが、作りの上で出ないようにしている、と論文は説明しているです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+ libsecp256k1 向けの道筋で作ったコードは、確かめの道具では検証できない、と論文が自分で書いているです。
+  出典: [CryptOpt の論文 (ar5iv) https://ar5iv.arxiv.org/html/2211.10665]
+
+似た概念との違い
+ SLOTHY も手書きのアセンブリを詰める道具ですが、制約を解く道具に解かせるです。
+  CryptOpt は、実機で測りながらランダムに探すので、やり方が逆向きに見えるです。
+  ここは、2つの説明を並べた私の読みです。
+ Vale との違いは、まだ分からないです。
+  Vale は人がアセンブリと証明を書く側で、CryptOpt は機械が探した結果をあとから確かめる側……と思っているですが、一次の出典で比べていないです。
+
+出会った記事
+ [BoringSSL third_party/fiat https://github.com/google/boringssl/tree/main/third_party/fiat]
+  2026年12月21日に Fiat-Crypto を掘ったときに出会ったです。
+
+関連
+ [Fiat-Crypto] [BoringSSL] [Bedrock2] [SLOTHY] [Vale] [s2n-bignum] [Rocq] [SUPERCOP]
