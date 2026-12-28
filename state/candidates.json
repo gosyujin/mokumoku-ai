@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:37:29.805Z",
+  "updatedAt": "2026-12-28T05:07:18.522Z",
   "items": [
     {
       "feed": "piyolog",
@@ -58,12 +58,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+      "published": "2026-12-28T01:33:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T05:07:18.522Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "イラストそっくりの3DキャラがAIで作れる驚き 2027年は3Dアニメ制作が大きく変わりそうだ (1/5)",
+      "url": "https://ascii.jp/elem/000/004/464/4464708/",
+      "published": "2026-12-28T01:43:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T05:07:18.522Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "published": "2026-12-28T02:39:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T05:07:18.522Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "published": "2026-12-28T01:07:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T05:07:18.522Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Nova Launcherの代替を目指す無料・オープンソースのホームアプリ「Super Launcher」がGoogle Playで公開",
+      "url": "https://orefolder.jp/2026/12/super-launcher-play-store/",
+      "published": "2026-12-25T02:25:51.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T05:07:18.522Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
       "published": "2026-12-27T07:47:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T04:37:29.805Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -543,56 +593,6 @@
       "published": "2026-12-27T00:49:28.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-27T10:37:21.138Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
-      "url": "https://togetter.com/li/2790548",
-      "published": "2026-12-27T08:02:05.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る",
-      "url": "https://www.cnn.co.jp/tech/35257074.html",
-      "published": "2026-12-27T08:31:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Hollyland Lark M2S コンボ（カメラRX / USB-C RX / Lightningケーブル付属）iPhone、カメラ、Android、PCに対応するワイヤレスラベリアマイク、チタニウム仕様のクリップ、ノイズキャンセリング搭載、最大30時間使用可能、Vlog、インタビュー、コンテンツ制作に最適な1台。",
-      "url": "https://jp.hollyland.com/products/lark-m2s",
-      "published": "2026-12-26T15:32:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T10:07:23.950Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
-      "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
-      "published": "2026-12-27T05:32:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T09:37:20.580Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DFDガイドライン",
-      "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
-      "published": "2026-12-27T05:13:26.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T09:37:20.580Z",
       "offered": true
     }
   ]
