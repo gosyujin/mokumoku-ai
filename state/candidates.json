@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28T05:37:21.086Z",
+  "updatedAt": "2026-12-28T06:07:21.490Z",
   "items": [
+    {
+      "feed": "piyolog",
+      "priority": 2,
+      "title": "「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
+      "published": "2026-12-28T05:56:22.000Z",
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
     {
       "feed": "piyolog",
       "priority": 2,
@@ -58,12 +67,62 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響",
+      "url": "https://gigazine.net/news/20261228-year-old-backdoor-anacron/",
+      "published": "2026-12-28T05:07:08.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976",
+      "published": "2026-12-27T23:27:05.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」",
+      "url": "https://gigazine.net/news/20261228-dope-os-linux-doom-png/",
+      "published": "2026-12-28T03:21:10.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "20年かけて培った経験が、AIによって参入障壁ではなくなる―『Elin』開発者が「かなり打撃を受けました」と吐露、変わりゆくゲーム開発への葛藤 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "url": "https://www.gamespark.jp/article/2026/12/28/176592.html",
+      "published": "2026-12-28T02:30:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Tell HN: Everyone is building something and no one is using anything | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "published": "2026-12-26T16:46:31.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "浜学園の会員サイトに不正アクセス、最大約27万人分の電話番号と続柄が漏えい 一部は成績や支払い履歴も、マイページは停止中 | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/28/6179.html",
       "published": "2026-12-28T01:45:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-28T05:37:21.086Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +132,7 @@
       "published": "2026-12-26T13:17:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T05:37:21.086Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -533,66 +592,6 @@
       "published": "2026-12-27T08:58:02.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-27T13:07:20.567Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39",
-      "url": "https://note.com/howdy39/n/n993b2da71f36",
-      "published": "2026-12-26T13:57:38.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T13:07:20.567Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-      "url": "https://gigazine.net/news/20261227-sculta/",
-      "published": "2026-12-27T06:16:22.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T12:37:23.237Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
-      "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
-      "published": "2026-12-27T08:46:58.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-27T12:07:21.639Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データモデリングでドメインを駆動するために葛藤した話 - BASEプロダクトチームブログ",
-      "url": "https://devblog.thebase.in/entry/2026/12/23/110000",
-      "published": "2026-12-26T11:57:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-27T12:07:21.639Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "published": "2026-12-27T09:26:20.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-27T11:37:20.736Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた - Qiita",
-      "url": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc",
-      "published": "2026-12-24T14:26:42.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T11:37:20.736Z",
       "offered": true
     }
   ]
