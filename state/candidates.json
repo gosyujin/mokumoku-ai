@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:37:22.803Z",
+  "updatedAt": "2026-12-28T10:07:25.132Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
+      "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
+      "published": "2026-12-28T07:53:29.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-28T10:07:25.132Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "あらゆるものを Go にする - Route54",
+      "url": "https://goccy54.hatenablog.com/entry/2026/12/28/153631",
+      "published": "2026-12-28T07:18:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-28T10:07:25.132Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メインバンクに続き、ゆうちょ銀行や地方銀行/信用金庫もiPhoneアプリのシステム要件を12月28日から「iOS 18 (v18.7.7)」以降へ変更。",
+      "url": "https://applech2.com/archives/20261227-japan-post-bank-iphone-app-update.html",
+      "published": "2026-12-27T23:10:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T10:07:25.132Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Androidスマホを買ったら、まずこの設定を変える。たった1分で操作が軽快に",
       "url": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
       "published": "2026-12-27T12:46:14.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T09:37:22.803Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +94,7 @@
       "published": "2026-12-28T02:18:39.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-28T09:37:22.803Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -563,36 +593,6 @@
       "url": "https://togetter.com/li/2790734",
       "published": "2026-12-27T15:10:45.000Z",
       "bookmarks": 17,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年末のマシン・開発環境まとめ | ik-fib's page",
-      "url": "https://ik-fib.com/posts/dev-env-2026/",
-      "published": "2026-12-27T10:11:55.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート 「使い道は後から考えればいい」と割り切って衝動買い",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html",
-      "published": "2026-12-27T10:02:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
-      "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
-      "published": "2026-12-27T15:58:36.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
     }
