@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:37:24.934Z",
+  "updatedAt": "2026-12-28T09:07:21.770Z",
   "items": [
     {
       "feed": "piyolog",
@@ -47,12 +47,33 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
-      "published": "2026-12-25T08:37:26.000Z",
-      "foundAt": "2026-12-25T09:07:20.580Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
+      "published": "2026-12-28T06:01:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T09:07:21.770Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み",
+      "url": "https://gigazine.net/news/20261228-llm-jp-live-v1/",
+      "published": "2026-12-28T02:33:09.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-28T09:07:21.770Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "使わなくなったiPhoneも“音楽専用機”に。「reTONE」iOS版登場",
+      "url": "https://av.watch.impress.co.jp/docs/news/2168498.html",
+      "published": "2026-12-28T04:07:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-28T09:07:21.770Z",
       "offered": true
     },
     {
@@ -63,7 +84,7 @@
       "published": "2026-12-28T03:35:44.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -73,7 +94,7 @@
       "published": "2026-12-27T23:13:11.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -83,7 +104,7 @@
       "published": "2026-12-28T06:05:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -93,7 +114,7 @@
       "published": "2026-12-28T01:06:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -572,26 +593,6 @@
       "url": "https://kindou.info/27814.html",
       "published": "2026-12-27T14:24:23.000Z",
       "bookmarks": 13,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。",
-      "url": "https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html",
-      "published": "2026-12-27T09:24:21.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-27T22:07:19.489Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "各社のオントロジーは何が違うのか：Palantir、Microsoft、Snowflake、AWS、NVIDIA、Databricks を比べる｜Steven Valentain",
-      "url": "https://note.com/engorgio/n/nf28ecd4a0ce1",
-      "published": "2026-12-26T08:04:33.000Z",
-      "bookmarks": 10,
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
     }
