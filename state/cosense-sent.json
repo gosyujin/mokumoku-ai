@@ -367,6 +367,7 @@
     "BoringSSL.txt": "190e05ea233c6077ffe5db91c1568b3b08a52c5ff7c0fced9fda6f27f37bd35e",
     "Lockdown Mode.txt": "720114956a82e6962a2cae54d3fd9d657305b5822c6252d13654971f7c77c4a4",
     "AirDrop の検証レコード.txt": "6427acc2a15d0e86903ebd9267571376f8b5826f45a22b5697abdf0ba4b1ac4f",
-    "mlkem-native.txt": "56261e95747d6fa2cc22a6db309b7accaaa8e880f8c23a219d88af1306b654e9"
+    "mlkem-native.txt": "56261e95747d6fa2cc22a6db309b7accaaa8e880f8c23a219d88af1306b654e9",
+    "SLOTHY.txt": "9802af17c64e4df078a4fe9586910039ca20b0a19145eb3b43f18b86f550b39d"
   }
 }

@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SLOTHY
-  - 残した日: 2026-12-27
-  - 出会った記事: https://github.com/awslabs/s2n-bignum
-  - メモ: s2n-bignum を掘ったときに、アセンブリを詰める超最適化器として出てきたです。mlkem-native の README に、AArch64 のアセンブリを SLOTHY で自動で詰めたと書かれていたです(12月28日に確かめたです)。2024年12月17日の pqc-forum の告知は、SLOTHY で詰めた NTT の HOL Light の証明を John Harrison さんが進めていると書いていたです。
 - clangover
   - 残した日: 2026-12-28
   - 出会った記事: https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md

@@ -1,0 +1,60 @@
+定義
+ SLOTHY は、手で書いたアセンブリを、CPU の型に合わせて自動で詰める道具です。
+  README は、自分を「assembly-level superoptimizer」と呼んでいるです。
+  出典: [SLOTHY README https://raw.githubusercontent.com/slothy-optimizer/slothy/main/README.md]
+ 名前は「Super (Lazy) Optimization of Tricky Handwritten assemblY」の頭の文字です。
+  Lazy は、細かい手詰めを人がしなくてよい、という意味だと説明されているです。
+  出典: [SLOTHY のドキュメント https://slothy-optimizer.github.io/slothy/]
+ 詰めるのは、命令の並べ替え、レジスタの割り当て、ループの周期的な重ね合わせ(software pipelining)の3つです。
+  出典: [SLOTHY README https://raw.githubusercontent.com/slothy-optimizer/slothy/main/README.md]
+
+仕組み
+ 入力のアセンブリを、データの流れのグラフに変えるです。
+  そこから、正しい並べ方・レジスタの付け替え・ループの重ね方の、制約のモデルを作るです。
+  制約を解くのは外の解き手で、今は Google OR-Tools を使っているです。
+  解き手が見つけた答えを、もう一度アセンブリに戻すです。
+  出典: [SLOTHY のドキュメント https://slothy-optimizer.github.io/slothy/]
+ 時間の目安は、50命令までなら数秒から数分、150命令までなら数分から数時間です。
+  それより大きい部品では、発見的なやり方が要る、と書かれているです。
+  出典: [SLOTHY README https://raw.githubusercontent.com/slothy-optimizer/slothy/main/README.md]
+ 対象は、Armv8.1-M+Helium(Cortex-M55、Cortex-M85)、AArch64(Cortex-A55 など)、RISC-V(XuanTie C908)です。
+  Cortex-A72 や Apple M1 は、試しの扱いです。
+  出典: [SLOTHY README https://raw.githubusercontent.com/slothy-optimizer/slothy/main/README.md]
+
+登場背景
+ 速さのために手で詰めたアセンブリは、読みにくく、確かめにくくなるです。
+  SLOTHY は、人が「きれいな」アセンブリを書き、CPU ごとの手詰めを道具に任せる……という分け方をねらっているです。
+  そうすると、形式的な検証も、きれいなコードの検証と、手詰めの検証に分けられる、と書かれているです。
+  出典: [SLOTHY のドキュメント https://slothy-optimizer.github.io/slothy/]
+ 元の論文は「Fast and Clean: Auditable high-performance assembly via constraint solving」です。
+  著者は Amin Abdulrahman さん、Hanno Becker さん、Matthias J. Kannwischer さん、Fabien Klein さんです。
+  TCHES の 2024年 Issue 1 の 87-132 ページで、2023年12月4日に出たです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/tches.v2024.i1.87-132]
+  論文は、FFT、Kyber と Dilithium の NTT、X25519 のスカラー倍に当てて、これまでの実装と同じか、それより速くなったと書いているです。
+  出典: [Crossref の書誌 https://api.crossref.org/works/10.46586/tches.v2024.i1.87-132]
+  eprint 2022/1303 は 403 で、TCHES の頁は bot よけで拒まれ、本文は読めていないです。
+
+使われている所
+ mlkem-native は、AArch64 の ML-KEM のアセンブリを SLOTHY で自動で詰めているです。
+  出典: [mlkem-native README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md]
+ s2n-bignum は、SLOTHY で詰めた楕円曲線の実装を、HOL Light の等価性の確かめで検証しているです。
+  SLOTHY で詰めた X25519 は、検証されてから s2n-bignum に入ったと書かれているです。
+  出典: [SLOTHY README https://raw.githubusercontent.com/slothy-optimizer/slothy/main/README.md]
+ 2024年12月17日の pqc-forum の告知は、SLOTHY で詰めた NTT の HOL Light の証明を、John Harrison さんが進めていると書いていたです。
+  出典: [pqc-forum の告知 https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/lHKjNPZIXa0]
+
+似た概念との違い
+ SLOTHY の正しさは、道具そのものの証明ではなく、出てきたコードをあとから確かめる形で守られている……と読めたです。
+  出力のたびに self-check が走るようで、例の記録には「slothy.selfcheck:OK!」の行があるです。
+  出典: [SLOTHY のドキュメント https://slothy-optimizer.github.io/slothy/]
+  self-check が何を比べているのかは、まだ分からないです。
+ ふつうの superoptimizer は、最短の命令の列を探すものだと思っていたです。
+  SLOTHY が命令そのものを入れ替えるかは、README にもドキュメントにも書かれておらず、わからないです。
+  古典的な superoptimizer との違いは、一次の出典で確かめていないです。
+
+出会った記事
+ [s2n-bignum https://github.com/awslabs/s2n-bignum]
+ [mlkem-native README https://raw.githubusercontent.com/pq-code-package/mlkem-native/main/README.md]
+
+関連
+ [s2n-bignum] [mlkem-native] [HOL Light] [NTT (数論変換)] [ML-KEM] [ML-DSA] [X25519]
