@@ -1,0 +1,64 @@
+定義
+ CakeML は、関数型のプログラミング言語と、その言語のまわりに作られた証明と道具の集まりです。
+  公式の頁は、自分自身をブートストラップできる、正しさが証明されたコンパイラーを含む、と書いているです。
+  出典: [CakeML https://cakeml.org/]
+ README は、CakeML を Standard ML のかなりの部分集合の、検証された実装だと書いているです。
+  > CakeML is a verified implementation of a significant subset of Standard ML.
+   出典: [CakeML README https://raw.githubusercontent.com/CakeML/cakeml/master/README.md]
+ ソースと証明は、HOL4 という定理証明系の中で作られているです。
+  出典: [CakeML README https://raw.githubusercontent.com/CakeML/cakeml/master/README.md]
+
+何が証明されているか
+ コンパイラーの backend は、型の無い構文木を、6つの対象のアーキテクチャのどれかの機械語に変えるです。
+  backend は、元のプログラムと同じ振る舞いの機械語だけを出す、と証明されているです。
+  出典: [CakeML https://cakeml.org/]
+ README は、対象として x86 と ARM の名前を出し、「and more」と書いているです。
+  6つの全部の名前は、今回読んだ頁には書かれておらず、わからないです。
+  出典: [CakeML README https://raw.githubusercontent.com/CakeML/cakeml/master/README.md]
+ 前の側(frontend)にも証明があり、構文の解析と型の推論は、健全で完全だと証明されているです。
+  出典: [CakeML https://cakeml.org/]
+
+ブートストラップ
+ CakeML のコンパイラーは、HOL の中でブートストラップされた、と頁は書いているです。
+  ブートストラップは、コンパイラーが自分自身を翻訳したという意味だ、と頁が説明しているです。
+  コンパイラーを HOL の関数として扱い、それを翻訳して、コンパイラーそのものの検証された実行ファイルを作る……という順です。
+  出典: [CakeML https://cakeml.org/]
+ ふつうのコンパイラーは、翻訳に使ったコンパイラーの正しさを信じるしかないです。
+  自分自身を証明の中で翻訳すると、その「翻訳に使ったコンパイラー」まで証明の範囲に入る……と理解しているです。
+  これは私のまとめで、論文の本文では確かめていないです。
+
+登場背景
+ 最初の論文は「CakeML: a verified implementation of ML」で、2014年1月の POPL '14 に載ったです。
+  著者は Ramana Kumar さん、Magnus O. Myreen さん、Michael Norrish さん、Scott Owens さんです。
+  出典: [Crossref の書誌 https://api.crossref.org/works?query.bibliographic=CakeML%20a%20verified%20implementation%20of%20ML&rows=3]
+ 2016年の ICFP には、「A new verified compiler backend for CakeML」が載ったです。
+  著者は Yong Kiam Tan さんたち6人で、間に8つの中間言語を通す今の backend の元だと思うです。
+  出典: [Crossref の書誌 https://api.crossref.org/works?query.bibliographic=A%20new%20verified%20compiler%20backend%20for%20CakeML&rows=2]
+  8つの中間言語という数は、公式の頁に書かれているです。
+   出典: [CakeML https://cakeml.org/]
+  2016年の論文が今の backend の元かは、題からの私の推測です。
+ POPL 2014 の論文の PDF は、文字が取り出せず、本文は読めていないです。
+
+Candle とのつながり
+ Candle は、CakeML の上で動く HOL Light の複製で、CakeML のリポジトリの candle のディレクトリにあるです。
+  出典: [CakeML README https://raw.githubusercontent.com/CakeML/cakeml/master/README.md]
+ Candle の REPL は、中で CakeML のコンパイラーを動かすと書かれているです。
+  出典: [Candle https://cakeml.org/candle/]
+ CakeML が機械語まで証明されているから、Candle も機械語まで証明できた……という積み重ねだと読めたです。
+  これは私の読み方です。
+ 2023年の ITP には、「Fast, verified computation for Candle」という論文も出ているです。
+  出典: [CakeML https://cakeml.org/]
+
+似た概念との違い
+ C の検証されたコンパイラーとして CompCert の名前を聞いたことがあるですが、一次の出典で比べてはいないです。
+  CakeML との違いは、まだ分からないです。
+
+まだわからないこと
+ 6つの対象のアーキテクチャの全部の名前です。
+ 証明が前提にしている、CPU の命令の意味のモデルを、どこから持ってきているかです。
+
+出会った記事
+ [Candle https://cakeml.org/candle/]
+
+関連
+ [Candle] [HOL Light] [HOLTrace] [Lean]
