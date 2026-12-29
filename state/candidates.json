@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:37:51.620Z",
+  "updatedAt": "2026-12-29T00:07:20.543Z",
   "items": [
     {
       "feed": "piyolog",
@@ -44,6 +44,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）",
+      "url": "https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
+      "published": "2026-12-28T05:58:10.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-29T00:07:20.543Z",
       "offered": true
     },
     {
@@ -584,16 +594,6 @@
       "published": "2026-12-26T16:46:31.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-28T06:07:21.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "浜学園の会員サイトに不正アクセス、最大約27万人分の電話番号と続柄が漏えい 一部は成績や支払い履歴も、マイページは停止中 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/28/6179.html",
-      "published": "2026-12-28T01:45:47.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T05:37:21.086Z",
       "offered": true
     }
   ]
