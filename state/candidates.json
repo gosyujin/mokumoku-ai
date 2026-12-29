@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:07:22.397Z",
+  "updatedAt": "2026-12-29T09:37:23.851Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,16 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プロが選ぶ「2026年を代表するスマホ」は？ ハイエンド／コスパ部門で厳選した5機種を語り尽くす",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html",
+      "published": "2026-12-29T05:01:47.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-29T09:37:23.851Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
       "published": "2026-12-28T09:27:11.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-28T13:07:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "published": "2026-12-28T03:38:36.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-28T13:07:21.498Z",
       "offered": true
     }
