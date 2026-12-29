@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:37:19.392Z",
+  "updatedAt": "2026-12-29T06:07:18.886Z",
   "items": [
     {
       "feed": "piyolog",
@@ -44,6 +44,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "転職をしました｜chihiroxx",
+      "url": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
+      "published": "2026-12-29T04:19:00.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-29T06:07:18.886Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【西川和久の不定期コラム】 コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
+      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html",
+      "published": "2026-12-28T21:07:58.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T06:07:18.886Z",
       "offered": true
     },
     {
@@ -574,26 +594,6 @@
       "published": "2026-12-27T12:46:14.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T09:37:22.803Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIは患者が反論を繰り返すと安全な医療アドバイスを撤回して危険な回答をすることが判明",
-      "url": "https://gigazine.net/news/20261228-chatbot-drop-safe-health-recommendations/",
-      "published": "2026-12-28T02:18:39.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-28T09:37:22.803Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
-      "published": "2026-12-28T06:01:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T09:07:21.770Z",
       "offered": true
     }
   ]
