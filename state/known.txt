@@ -251,6 +251,7 @@ Post-Compromise Security
 Post-Quantum Cryptography Alliance
 PP-Configuration
 PQXDH
+Project Everest
 Project Zero の開示の期限
 prompt injection
 Proof-Carrying Code
