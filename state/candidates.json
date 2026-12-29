@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:07:20.543Z",
+  "updatedAt": "2026-12-29T00:37:22.027Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,46 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プロの味！簡単にして激ウマな豚汁の秘密 by こじまぽん助【分子調理学研究家】",
+      "url": "https://cookpad.com/jp/recipes/19944624?ref=cookpad_news",
+      "published": "2026-12-28T15:25:57.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-29T00:37:22.027Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "デジタル庁、個人情報約6.1万件が漏えいか マイナポータルとは別件",
+      "url": "https://japan.cnet.com/article/35257116/",
+      "published": "2026-12-28T22:01:58.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-29T00:37:22.027Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "LINE MUSICに不正アクセス “使っていない人”も被害",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168675.html",
+      "published": "2026-12-28T14:57:20.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-29T00:37:22.027Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+      "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+      "published": "2026-12-28T10:29:56.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T00:37:22.027Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -553,46 +593,6 @@
       "url": "https://gigazine.net/news/20261228-year-old-backdoor-anacron/",
       "published": "2026-12-28T05:07:08.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-28T06:07:21.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976",
-      "published": "2026-12-27T23:27:05.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-28T06:07:21.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」",
-      "url": "https://gigazine.net/news/20261228-dope-os-linux-doom-png/",
-      "published": "2026-12-28T03:21:10.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T06:07:21.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "20年かけて培った経験が、AIによって参入障壁ではなくなる―『Elin』開発者が「かなり打撃を受けました」と吐露、変わりゆくゲーム開発への葛藤 | Game*Spark - 国内・海外ゲーム情報サイト",
-      "url": "https://www.gamespark.jp/article/2026/12/28/176592.html",
-      "published": "2026-12-28T02:30:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T06:07:21.490Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Tell HN: Everyone is building something and no one is using anything | Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "published": "2026-12-26T16:46:31.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
     }

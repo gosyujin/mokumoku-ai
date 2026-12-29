@@ -7,6 +7,7 @@ AKS 素数判定法
 ALC_FLR
 ALC_TAT
 ALC_TDA
+Anacron
 AOF(Agentic Offensive Framework)
 ARI(ACME Renewal Information)
 ARTEX
