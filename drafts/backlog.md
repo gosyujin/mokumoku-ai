@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Ring-LWE
-  - 残した日: 2026-12-14
-  - 出会った記事: https://arxiv.org/abs/2105.03219
-  - メモ: イデアル格子を掘ったときに、安全性の還元が Ideal-SVP からの一方向だけ、と書かれていたです。Lyubashevsky さんたちの2010年の論文は、eprint・iacr・Springer がどれも取れなかったです(eprint と iacr は 403、Springer はログインへの転送)。Module-LWE との違い(Module-SVP とは同じ難しさ)も見るです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564

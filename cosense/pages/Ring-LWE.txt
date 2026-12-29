@@ -1,0 +1,50 @@
+定義
+ Ring-LWE は、LWE の問題を、多項式の環の上に移したものです。
+  計算は、F_q[x]/Φ(x) の中で行われるです。
+   q はふつう素数で、Φ(x) は次数 n の既約多項式です。
+   出典: [Ring learning with errors - Wikipedia https://en.wikipedia.org/wiki/Ring_learning_with_errors]
+  標本は b = a・s + e の形で、a は公開された一様な多項式、s は小さな秘密、e は小さな誤差です。
+   出典: [Ring learning with errors - Wikipedia https://en.wikipedia.org/wiki/Ring_learning_with_errors]
+ 探す版は、組 (a_i, b_i) から秘密 s を求める問題です。
+ 決める版は、b_i が a・s + e から来たのか、一様な乱数なのかを見分ける問題です。
+  出典: [Ring learning with errors - Wikipedia https://en.wikipedia.org/wiki/Ring_learning_with_errors]
+
+登場背景
+ 名前を付けたのは、Lyubashevsky さん、Peikert さん、Regev さんの3人の論文 On Ideal Lattices and Learning with Errors over Rings です。
+  会議の版は、EUROCRYPT 2010 の LNCS の1〜23ページです。
+   出典: [Crossref 10.1007/978-3-642-13190-5_1 https://api.crossref.org/works/10.1007/978-3-642-13190-5_1]
+  雑誌の版は、2013年11月の Journal of the ACM の60巻6号です。
+   出典: [Crossref 10.1145/2535925 https://api.crossref.org/works/10.1145/2535925]
+  Wikipedia の年表は、この論文を2012年の項に置いているです。
+   Crossref の会議の版は2010年なので、どの版を指しているのかは、わからないです。
+ 要旨は、イデアル格子の最悪の場合の問題が量子計算機でも難しいなら、Ring-LWE の分布は擬似乱数に見える、と述べているです。
+  そのうえで、実用的な格子の公開鍵暗号が得られると書いているです。
+  出典: [Crossref 10.1145/2535925 https://api.crossref.org/works/10.1145/2535925]
+ ねらいは、鍵の大きさです。
+  Wikipedia は、Ring-LWE の鍵は、LWE の鍵のおよそ平方根の大きさだと書いているです。
+  128ビットの安全性で、Ring-LWE の公開鍵は約7,000ビットという数が挙がっているです。
+   LWE の側の数(約4900万ビット)には、Wikipedia 自身が「確かめられない」という印を付けているです。
+   出典: [Ring learning with errors - Wikipedia https://en.wikipedia.org/wiki/Ring_learning_with_errors]
+
+安全性の還元
+ 還元は、最悪の場合の Ideal-SVP から、平均の場合の Ring-LWE への一方向だけです。
+  出典: [arXiv 2105.03219 https://arxiv.org/abs/2105.03219]
+ その論文は、Ideal-SVP を解きやすくする工夫を示しても、Ring-LWE が破れるわけではないと書いているです。
+  逆向きの還元が無いので、Ideal-SVP が易しくなっても、Ring-LWE が易しいとは言えない……と私は読んだです。
+  出典: [arXiv 2105.03219 https://arxiv.org/abs/2105.03219]
+
+使われ方
+ Wikipedia は、鍵交換、BLISS のような署名、完全準同型暗号を挙げているです。
+  NewHope は、Ring-LWE に基づく耐量子の方式として挙がっているです。
+  出典: [Ring learning with errors - Wikipedia https://en.wikipedia.org/wiki/Ring_learning_with_errors]
+
+似た概念との違い
+ Module-LWE は、Ring-LWE の環の元を、小さな行列やベクトルに並べたものだと理解しているです。
+  ここは私の理解で、今回は一次の出典を当たっていないです。
+ Ring-LWE と Module-LWE の安全性の還元の違いは、まだわからないです。
+
+出会った記事
+ [arXiv 2105.03219 Subfield Algorithms for Ideal- and Module-SVP Based on the Decomposition Group https://arxiv.org/abs/2105.03219]
+
+関連
+ [Module-LWE] [イデアル格子(ideal lattice)] [GapSVP] [unique-SVP]
