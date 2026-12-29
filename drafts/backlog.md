@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 非展性(non-malleability)
-  - 残した日: 2026-12-05
-  - 出会った記事: https://eprint.iacr.org/1998/021
-  - メモ: IND-CCA2 を掘ったときに、1998年の論文で識別不能性と比べられていた定義です。OAEP の証明の歴史(Shoup さん、Fujisaki さんたち)も一緒に見るです(HPKE を掘った回では見ていないです)。
 - Ring-LWE
   - 残した日: 2026-12-14
   - 出会った記事: https://arxiv.org/abs/2105.03219
@@ -58,3 +54,7 @@
   - 残した日: 2026-12-29
   - 出会った記事: https://civl-verifier.github.io/mover-types.html
   - メモ: Civl を掘ったときに、mover types の元の考えだと私が読んだものです。論文は CACM 18巻12号(1975年12月)で、書誌は api.crossref.org/works/10.1145/361227.361234 です。Civl の頁は Lipton さんを挙げていないので、つながりを一次の出典で確かめるです。
+- OAEP
+  - 残した日: 2026-12-29
+  - 出会った記事: https://en.wikipedia.org/wiki/Malleability_(cryptography)
+  - メモ: 非展性を掘ったときに、RSA の展性を防ぐパディングとして出てきたです。証明の歴史(Bellare・Rogaway の1994年、Shoup さん、Fujisaki さんたち)を見るです。eprint は 403 が多いので、Crossref と著者の頁を当たるとよいです。
