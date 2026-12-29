@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:07:25.375Z",
+  "updatedAt": "2026-12-29T02:37:21.558Z",
   "items": [
     {
       "feed": "piyolog",
@@ -44,6 +44,46 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "個人が電子部品216種の3Dデータを無料公開、秋月電子通商の取扱品が中心 - FabScene（ファブシーン）",
+      "url": "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
+      "published": "2026-12-28T09:10:43.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-29T02:37:21.558Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - sin1n24/electronic-parts-3d: 電子部品 合計303種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (M5Stack/ is MIT)",
+      "url": "https://github.com/sin1n24/electronic-parts-3d",
+      "published": "2026-12-28T07:01:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T02:37:21.558Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
+      "published": "2026-12-28T00:06:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T02:37:21.558Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
+      "published": "2026-12-28T07:11:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T02:37:21.558Z",
       "offered": true
     },
     {
@@ -554,46 +594,6 @@
       "published": "2026-12-28T00:19:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T07:37:21.353Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい",
-      "url": "https://blog.takuros.net/entry/2026/12/28/101151",
-      "published": "2026-12-28T05:38:53.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T07:37:21.353Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ",
-      "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
-      "published": "2026-12-28T04:35:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T07:07:39.893Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "published": "2026-12-27T22:11:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T06:37:24.081Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響",
-      "url": "https://gigazine.net/news/20261228-year-old-backdoor-anacron/",
-      "published": "2026-12-28T05:07:08.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
     }
   ]
