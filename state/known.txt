@@ -299,6 +299,7 @@ SSBD
 SSRF
 SSTI
 SSVC
+stager
 stateful hash-based signatures
 store now, decrypt later
 Strong Certificate Mapping

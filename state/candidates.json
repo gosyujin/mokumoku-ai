@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:37:21.558Z",
+  "updatedAt": "2026-12-29T03:07:20.896Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,36 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい",
+      "url": "https://blog.takuros.net/entry/2026/12/06/184945",
+      "published": "2026-12-28T17:33:28.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T03:07:20.896Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "電子部品の3Dデータ 303種 (STEP / STL)",
+      "url": "https://sin1.studio/electronic-parts-3d/",
+      "published": "2026-12-28T07:00:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T03:07:20.896Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか - サーバーワークスエンジニアブログ",
+      "url": "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
+      "published": "2026-12-28T13:08:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T03:07:20.896Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-28T06:05:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
-      "published": "2026-12-28T01:06:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "イオンネットスーパー 不正アクセスで注文できず 復旧めど立たず（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/967b4436b27b4529818b2753fdc30bd5c5878b3f",
-      "published": "2026-12-28T07:27:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T08:07:20.028Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI",
-      "url": "https://note.com/uzumaki_inc/n/n1b9123a55fad",
-      "published": "2026-12-28T00:19:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T07:37:21.353Z",
       "offered": true
     }
   ]
