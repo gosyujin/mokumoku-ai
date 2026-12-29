@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:07:19.371Z",
+  "updatedAt": "2026-12-29T12:37:22.101Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,16 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+      "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
+      "published": "2026-12-29T06:13:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T12:37:22.101Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -583,16 +593,6 @@
       "url": "https://github.com/OrchardLinux/linux",
       "published": "2026-12-28T06:29:53.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-28T22:07:41.531Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
-      "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
-      "published": "2026-12-28T10:16:11.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-28T22:07:41.531Z",
       "offered": true
     }
