@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Mathlib
-  - 残した日: 2026-12-30
-  - 出会った記事: https://www.anthropic.com/research/tools-for-a-golden-library
-  - メモ: golden library が Lean と一緒に使っていたライブラリです。known.txt に Lean はあるですが、Mathlib は無かったです。リポジトリの README は Mathlib v4.33.1 に固定と書いていたです。
 - cobordism hypothesis
   - 残した日: 2026-12-30
   - 出会った記事: https://www.anthropic.com/research/tools-for-a-golden-library

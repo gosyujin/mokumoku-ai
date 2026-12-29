@@ -1,0 +1,67 @@
+定義
+ Mathlib は、定理証明支援系 Lean 4 のための、利用者たちが保っている数学のライブラリです。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+ 中身は、形式化した数学と、プログラミングの基盤と、数学を書くための tactic です。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+ ライセンスは Apache-2.0 です。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+ 2019年の論文は、Lean で形式化した数学を1つにまとめる、コミュニティ主導の取り組みだと説明しているです。
+  論文の題は The Lean mathematical library で、著者名は「The mathlib Community」です。
+  出典: [arXiv 1910.09336 https://arxiv.org/abs/1910.09336]
+  会議の版は、2020年1月の CPP 2020 の予稿集の367から381ページです。
+  出典: [Crossref 10.1145/3372885.3373824 https://api.crossref.org/works/10.1145/3372885.3373824]
+ 特徴として、依存型の土台、古典的な数学への重心、構造の大きな階層、自動化、分散した組織の5つが挙げられているです。
+  出典: [arXiv 1910.09336 https://arxiv.org/abs/1910.09336]
+
+広さ
+ 一覧の頁は、一般の代数、線形代数、位相、解析、確率論、幾何、組合せ論、力学系、データ構造、論理と計算、の節に分けているです。
+  出典: [Mathlib Overview https://mathlib.org/mathlib-overview.html]
+ 統計の頁には、定義が147206、定理が301380、貢献者が772と出ていたです。
+  2026年12月30日に取得したときの数で、頁には、いつの数かは書かれていなかったです。
+  出典: [Mathlib statistics https://mathlib.org/mathlib_stats.html]
+ 2025年の論文は、Mathlib を2017年に作られたライブラリとし、コードはおよそ190万行だと書いているです。
+  出典: [Growing Mathlib https://arxiv.org/html/2508.21593]
+ README には、いまのメンテナーが28人、過去のメンテナーが6人、並んでいたです。
+  2025年の論文は「around 30」と書いていて、数はほぼ合うです。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+
+Lean 3 から Lean 4 へ
+ Mathlib は、2021年から2023年にかけて、Lean 3 から Lean 4 へ移されたです。
+  大がかりな移植は2022年の10月から11月に始まり、2023年の夏に終わったと書かれているです。
+  10か月で、およそ100万行を、1日に十数ファイルの速さで移したそうです。
+  出典: [Growing Mathlib https://arxiv.org/html/2508.21593]
+ 移植には、Mario Carneiro さんが書いた mathport という道具が使われたです。
+  Lean 3 のコードを、できる範囲で Lean 4 に自動で訳す道具です。
+  出典: [Growing Mathlib https://arxiv.org/html/2508.21593]
+ 2021年12月22日の投稿では、mathport は binport と synport の2つに分かれていたです。
+  binport は、Lean 3 の .olean から Lean 4 の .olean を作るです。
+  synport は、Lean 4 のソースを「best effort」で作り、人が手で直す出発点にするものです。
+  tactic は自動で訳そうとしない、とも書かれていたです。
+  出典: [Update on mathport (Dec 2021) https://leanprover-community.github.io/blog/posts/intro-to-mathport]
+ 移植が終わったとき、Mathlib 4 には5000を大きく超える porting note が残っていたです。
+  2025年の論文を書いた時点で、およそ1500が残っていると書かれているです。
+  出典: [Growing Mathlib https://arxiv.org/html/2508.21593]
+
+保ち方
+ 2025年の論文は、メンテナーが倒れないように育てるための工夫を挙げているです。
+  破壊的な変更のための deprecation の仕組み、つまずきやすい所を知らせる linter、ビルドを速くする設計の見直し、技術的負債の管理、投稿を仕分ける道具、の5つです。
+  出典: [Growing Mathlib https://arxiv.org/abs/2508.21593]
+ 変更は pull request で出し、bors という道具でマージされるです。
+  話し合いは Zulip のチャットで行われるです。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+
+似た概念との違い
+ Lean は証明を確かめる言語とカーネルで、Mathlib はその上に積まれた数学の蓄えです。
+  Mathlib の lean-toolchain というファイルが、使う Lean の版を固定しているです。
+  出典: [leanprover-community/mathlib4 https://github.com/leanprover-community/mathlib4]
+ Rocq など、ほかの証明支援系の数学ライブラリとの違いは、まだ調べていないです。
+
+出会った記事
+ Anthropic と David Jordan さんの golden library は、Lean 4.33.1 と Mathlib v4.33.1 に固定して、その上に量子トポロジーを積んでいたです。
+  出典: [formal-math-library/quantum-topology https://github.com/formal-math-library/quantum-topology]
+ golden library の定義は24,957、Mathlib の統計の頁の定義は147206で、桁が1つ違うです。
+  ただ、数え方が同じかは、わからないです。
+ [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+
+関連
+ [Lean] [Rocq]
