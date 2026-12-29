@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:37:23.851Z",
+  "updatedAt": "2026-12-29T10:07:21.753Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+      "published": "2026-12-29T04:29:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T10:07:21.753Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
+      "published": "2026-12-29T06:17:23.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T10:07:21.753Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare WorkersのRate Limitを設定する",
+      "url": "https://anarchysticky.com/stacks/4e2f0958-084b-41ef-a814-896112c1510a",
+      "published": "2026-12-28T21:23:01.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T10:07:21.753Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "プロが選ぶ「2026年を代表するスマホ」は？ ハイエンド／コスパ部門で厳選した5機種を語り尽くす",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html",
       "published": "2026-12-29T05:01:47.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-29T09:37:23.851Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -564,36 +594,6 @@
       "published": "2026-12-28T06:08:50.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T13:37:33.898Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "10年ぶりに復帰したグラブルがヤバい｜ジスロマック",
-      "url": "https://note.com/yomooog/n/nab6dae2d7e64",
-      "published": "2026-12-28T05:48:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T13:37:33.898Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
-      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
-      "published": "2026-12-28T08:11:31.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-28T13:07:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
-      "published": "2026-12-28T09:27:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T13:07:21.498Z",
       "offered": true
     }
   ]
