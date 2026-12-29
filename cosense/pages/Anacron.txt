@@ -1,0 +1,60 @@
+定義
+ Anacron は、日を単位にした間隔で、コマンドを定期的に動かす道具です。
+  cron と違って、計算機がずっと動いているとは考えないです。
+  だから、1日中は動いていない計算機で、毎日・毎週・毎月の仕事を回すのに使えるです。
+  出典: [anacron(8) Debian unstable https://manpages.debian.org/unstable/anacron/anacron.8.en.html]
+ コマンドが終わると、その仕事の日付を、仕事ごとの印のファイルに書き残すです。
+  時間の計算に使うのは日付だけで、時刻は使わないです。
+  印のファイルは /var/spool/anacron に置かれ、anacron が自分で消すことはないです。
+  出典: [anacron(8) Debian unstable https://manpages.debian.org/unstable/anacron/anacron.8.en.html]
+
+書き方
+ 設定は anacrontab で、1行が period delay job-identifier command の形です。
+  period は日数で、delay は分です。
+  period の代わりに、@ を付けて daily、weekly、monthly、yearly とも書けるです。
+  monthly は、月の日数に関わらず、月に1回だけ動かす意味です。
+  出典: [anacrontab(5) Debian unstable https://manpages.debian.org/unstable/anacron/anacrontab.5.en.html]
+ job-identifier は、空白とスラッシュ以外の文字で書くです。
+  出典: [anacrontab(5) Debian trixie https://manpages.debian.org/trixie/anacron/anacrontab.5.en.html]
+
+来歴
+ 最初に考えて作ったのは Christian Schwarz さんで、いまの実装は Itai Tzur さんが書き直したものです。
+  そのあと Sean Perry さん、Pascal Hakim さん(2004年から2006年)、Peter Eisentraut さん(2009年から2014年)が保守したです。
+  いまの Debian の anacron は、Debian の何人もの開発者が一緒に保守している、と書かれているです。
+  出典: [anacron(8) Debian unstable https://manpages.debian.org/unstable/anacron/anacron.8.en.html]
+ 上流として挙げられているのは SourceForge の頁で、最後の更新は2009年7月16日、版は 2.3 です。
+  出典: [anacron SourceForge https://sourceforge.net/projects/anacron/]
+  出典: [anacron tracker.debian.org https://tracker.debian.org/pkg/anacron]
+ Debian では、1996年8月23日の 1.0-1 が最初の版です。
+  出典: [anacron changelog unstable https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog]
+ 上流が止まったあとの手直しは、Debian の版の番号(2.3-43、2.3-53.1 など)の中で続いている……と読めたです。
+  これは私の読みで、そう書いた出典は見ていないです。
+
+2026年12月のバックドア
+ 2.3-46 の変更は、スクリプトを確かめる機能を足すもので、Debian のバグ #1120956 を閉じたです。
+  anacrontab の書式にも、job-identifier のあとにスラッシュとハッシュを付ける形が足されたです。
+  ハッシュは、コマンドの中のファイルが変わっていないかを確かめるため、と説明されているです。
+  出典: [anacron changelog unstable https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog]
+  出典: [anacrontab(5) Debian unstable https://manpages.debian.org/unstable/anacron/anacrontab.5.en.html]
+ 2.3-46 から 2.3-53 には、ハッシュの合う 4KB のファイルを root で動かすバックドアが入っていたです。
+  出典: [oss-security 2026年12月24日 https://www.openwall.com/lists/oss-security/2026/12/24/12]
+ 2.3-53.1 は Security Team による NMU で、「add support for checking scripts」を元に戻すものです。
+  緊急度は high です。
+  出典: [anacron changelog unstable https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog]
+ Debian の stable(trixie)は 2.3-43 で、こちらの anacrontab の書式にはハッシュの形が無いです。
+  出典: [anacron tracker.debian.org https://tracker.debian.org/pkg/anacron]
+  出典: [anacrontab(5) Debian trixie https://manpages.debian.org/trixie/anacron/anacrontab.5.en.html]
+ manpages.debian.org の unstable の anacrontab(5) は、2.3-53.1 と出ていても、まだハッシュの形を載せているです。
+  元に戻した変更が man ページにも及んでいるのかは、わからないです。
+
+似た概念との違い
+ cron は、決まった時刻に仕事を動かし、その時刻に計算機が止まっていれば、その回は動かないです。
+  Anacron は、前に動かした日付を覚えておいて、間隔が過ぎていれば、起動したあとに動かすです。
+  cron の側の説明は、anacron(8) の「cron と違って」の一文から読んだもので、cron の man ページは見ていないです。
+ cronie は、元の vixie-cron をもとにした cron で、版 1.5.5 から anacron を既定で作るようになったです。
+  cronie の anacron と Debian の anacron が、同じコードからどれだけ離れているかは、まだわからないです。
+  出典: [cronie GitHub https://github.com/cronie-crond/cronie]
+
+出会った記事
+ [Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響 https://gigazine.net/news/20261228-year-old-backdoor-anacron/]
+  2026年12月29日の日記で読んだ記事です(日記はまだ公開前です)。
