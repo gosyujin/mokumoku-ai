@@ -122,6 +122,7 @@ EverCrypt
 EverParse
 exact conformance
 Executive Order 14412
+F*(F star)
 Fetch Metadata(Sec-Fetch-Site)
 Fiat-Crypto
 Fiat-Shamir with Aborts

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:07:21.753Z",
+  "updatedAt": "2026-12-29T10:37:17.357Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,26 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "高レイテンシ下でLinux間のTCPスループットを向上させるには？ - BBSakura Networks Blog",
+      "url": "https://blog.bbsakura.net/posts/2026/12/26/000941",
+      "published": "2026-12-28T14:08:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T10:37:17.357Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "オピ注目：ごめんで終わり？モヤモヤも越年 個人情報流出に甘すぎる法制度 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261224/k00/00m/040/144000c",
+      "published": "2026-12-28T22:46:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T10:37:17.357Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -574,26 +594,6 @@
       "published": "2026-12-28T03:04:18.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T14:07:19.720Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Raspberry Pi 5でmacOS 27をネイティブに動かす「アップルパイ」化に成功。オープンソースの「Project Malum」「Pectin」が1コマンドで導入可能に | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/28/6191.html",
-      "published": "2026-12-28T07:47:19.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-28T13:37:33.898Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
-      "published": "2026-12-28T06:08:50.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T13:37:33.898Z",
       "offered": true
     }
   ]
