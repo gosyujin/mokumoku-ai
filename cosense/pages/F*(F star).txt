@@ -1,0 +1,64 @@
+定義
+ F* は、依存型を持つ、証明に向けたプログラミング言語です。
+  > F* is a dependently typed programming language that aims to play several roles:
+   出典: [F* の本の Introduction https://fstar-lang.org/tutorial/book/intro.html]
+ 公式の頁は、関数型のプログラミング、精密な仕様、機械で確かめる証明を1つにしたもの、と説明しているです。
+  出典: [F* https://fstar-lang.org/]
+ F* は、ふだんは入力のコードを確かめるだけで、コンパイルも実行もしないです。
+  > By default F* only verifies the input code, it does not compile or execute it.
+   出典: [FStarLang/FStar の README https://raw.githubusercontent.com/FStarLang/FStar/master/README.md]
+ ライセンスは Apache 2.0 です。
+  出典: [FStarLang/FStar の README https://raw.githubusercontent.com/FStarLang/FStar/master/README.md]
+
+仕組み
+ 証明の問題は、SMT ソルバーの Z3 に渡されるです。
+  渡す形は、一階述語論理に、解釈しない関数と整数の算術を合わせたものです。
+  出典: [F* の本の Introduction https://fstar-lang.org/tutorial/book/intro.html]
+ Z3 で片づかない所は、tactic で証明を組むです。
+  F* の tactic は、F* の証明の状態をいじる、ただの F* のプログラムだと書かれているです。
+  この仕組みを Meta-F* と呼び、F* を F* 自身のメタプログラミングの言語にするものです。
+  出典: [F* の本の Introduction https://fstar-lang.org/tutorial/book/intro.html]
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+ 確かめたプログラムは、OCaml か F# に、さらに C や Wasm にも訳して動かせるです。
+  出典: [F* の本の Introduction https://fstar-lang.org/tutorial/book/intro.html]
+
+効果と Dijkstra monad
+ F* の大きな工夫の1つは、状態、例外、入出力のような効果を、型理論の中に書き込むことだと説明されているです。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+ そのための考えが Dijkstra monad で、2013年の論文で F* に入れられたと書かれているです。
+  効果の意味を、Dijkstra の最弱事前条件のような述語変換子で与えるです。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+  2013年の論文そのものは、まだ当たっていないです。
+ 2016年1月の POPL '16 に、Dependent types and multi-monadic effects in F* が載ったです(256-270ページ、著者は12人です)。
+  出典: [Crossref 10.1145/2837614.2837655 https://api.crossref.org/works/10.1145/2837614.2837655]
+  この論文の要旨は、自分では読んでいないです。
+
+使われている所
+ Project Everest では、F* が証明の言語で道具だったです。
+  2019年9月のブログでは、10万7000行の F* のコードと証明から取り出したもの、と書かれているです。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+ 公式の頁は、Firefox の HACL*、Windows と Azure の EverParse、Linux の WireGuard などを、使われている所として挙げているです。
+  出典: [F* https://fstar-lang.org/]
+ F* の上には、Low*、Vale、Steel などの言語が作られたです。
+  本は、これらの多くが、いまは盛んに保守されていないと書いているです。
+  出典: [F* の本の Introduction https://fstar-lang.org/tutorial/book/intro.html]
+ いまの公式の頁は、Pulse で書いて C に取り出す例を載せているです。
+  出典: [F* https://fstar-lang.org/]
+
+似た概念との違い
+ Lean や Rocq も依存型の証明支援系ですが、F* は SMT ソルバーを証明の中心に置いている所が違う……と私は読んだです。
+  これは私の読みで、比べた出典はまだ当たっていないです。
+ Dafny や Boogie も Z3 に頼るですが、依存型を持つかどうかで、どう書き味が違うかは、まだ分からないです。
+
+わからないこと
+ F* が最初に公開された年は、わからないです。
+  README にも公式の頁にも、版の歴史は書かれていなかったです。
+ 2019年のブログの「now nearly a decade」から、2010年ごろに始まったと読めるですが、確かな年ではないです。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+
+出会った記事
+ [Project Everest https://project-everest.github.io/]
+ [2026年12月29日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-29.html]
+
+関連
+ [Project Everest] [miTLS] [Low*] [KaRaMeL] [HACL*] [EverParse] [Vale] [Pulse] [依存型] [Lean] [Rocq] [Dafny] [Boogie] [最弱事前条件(weakest precondition)]
