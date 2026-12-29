@@ -1,0 +1,56 @@
+定義
+ Dijkstra monad は、効果のあるコードの意味を、述語変換子で与えるモナドです。
+  述語変換子は、事後条件を受け取って、事前条件を返す関数です。
+  出典: [Verifying Higher-order Programs with the Dijkstra Monad https://www.microsoft.com/en-us/research/publication/verifying-higher-order-programs-with-the-dijkstra-monad/]
+ 2016年の論文は、依存型の型理論で、効果のあるコードを書いて確かめられるようにするもの、と説明しているです。
+  > Dijkstra monads enable a dependent type theory to be enhanced with support for specifying and verifying effectful code
+   出典: [Dijkstra Monads for Free https://www.arxiv.org/abs/1608.06499]
+
+登場背景
+ 2012年4月の技術報告 MSR-TR-2012-45 で、Hoare state monad の変種として Dijkstra state monad が出てきたです。
+  Hoare の版は、事前条件、返り値の型、事後条件の3つを組にするです。
+  Dijkstra の版は、返り値の型と、述語変換子の2つを組にするです。
+  著者は Schlesinger さんと Swamy さんの2人です。
+  出典: [Verification Condition Generation with the Dijkstra State Monad https://www.microsoft.com/en-us/research/publication/verification-condition-generation-with-the-dijkstra-state-monad/]
+ 2013年6月の PLDI '13 の論文で、高階で状態のあるプログラムを確かめる方法として、F* に入れられたです。
+  ページは387-398で、2013年6月16日に出たです。
+  出典: [Crossref 10.1145/2491956.2491978 https://api.crossref.org/works/10.1145/2491956.2491978]
+  要旨は、このモナドから最弱事前条件の計算が得られ、事後条件は1つの状態についてだけ書けばよい、と説明しているです。
+  例外やヒープの不変条件にも、型推論を変えずに広げられると書かれているです。
+  JavaScript の一部を F* に訳し、SMT ソルバーで確かめる道具で評価したです。
+  出典: [Verifying Higher-order Programs with the Dijkstra Monad https://www.microsoft.com/en-us/research/publication/verifying-higher-order-programs-with-the-dijkstra-monad/]
+ 著者の数は、出典で食い違っていたです。
+  Crossref は Swamy さん、Weinberger さん、Schlesinger さん、Chen さん、Livshits さんの5人です。
+  Microsoft Research の頁は、Swamy さん、Chen さん、Livshits さんの3人だけを載せているです。
+  頁が Microsoft の所属の人だけを載せているのかは、わからないです(私の推測です)。
+
+その後の広がり
+ 2016年8月23日に出た Dijkstra Monads for Free は、ふつうのモナドの定義に CPS 変換をかけると、Dijkstra monad が自動で得られると示したです。
+  著者は Ahman さんたち8人で、POPL 2017 の論文の長い版です。
+  新しい計算体系 EMF* で形式的に証明し、F* に試作を入れたです。
+  F* の効果の仕組みを、そろった、広げやすいものにする、と書かれているです。
+  出典: [Dijkstra Monads for Free https://www.arxiv.org/abs/1608.06499]
+ 2019年の Dijkstra Monads for All は、計算のモナドから仕様のモナドへのモナド射があれば、Dijkstra monad が得られると示したです。
+  著者は Maillard さんたち7人で、ICFP'19 の論文の長い版です。
+  例外、非決定性、状態、入出力、一般の再帰を、Coq と F* で扱えるようにしたです。
+  出典: [Dijkstra Monads for All https://arxiv.org/abs/1903.01237]
+ 2013年から2019年で、F* のための工夫から、モナドの効果一般の枠組みへと広がった……と私は読んだです。
+
+似た概念との違い
+ Hoare monad は、事前条件と事後条件を別々に持つです。
+  Dijkstra monad は、その2つを1つの述語変換子にまとめるです。
+  出典: [Verification Condition Generation with the Dijkstra State Monad https://www.microsoft.com/en-us/research/publication/verification-condition-generation-with-the-dijkstra-state-monad/]
+ 2016年の論文は、Hoare monad を使う道具として、F*、Hoare Type Theory(HTT)、Ynot を挙げているです。
+  出典: [Dijkstra Monads for Free https://www.arxiv.org/abs/1608.06499]
+ 最弱事前条件の wp(S, R) は文の意味で、Dijkstra monad はそれを型の中に入れたもの……と私は理解しているです。
+  これは私の読みで、論文の本文では確かめていないです。
+
+わからないこと
+ 論文の本文(PDF)は読んでいないので、モナドの演算の式の形は確かめていないです。
+ いまの F* の効果の仕組みが、2017年と2019年のどちらの形に近いかは、わからないです。
+
+出会った記事
+ [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+
+関連
+ [F*(F star)] [最弱事前条件(weakest precondition)] [依存型] [Rocq] [Project Everest]
