@@ -1,0 +1,50 @@
+定義
+ stager は、攻撃で送り込む中身(ペイロード)を段に分けたときの、最初の小さな段です。
+  通信の道を作って、次の段(stage)に実行を渡すのが役目です。
+  出典: [How payloads work https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+ Metasploit の文書は、stager を「小さな stub」と説明しているです。
+  > Stagers are a small stub designed to create some form of communication and then pass execution to the next stage.
+   出典: https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html
+ ここで書いた定義は、Metasploit の用語としてのものです。
+  ほかの道具や報告で、同じ語がどこまで同じ意味で使われているかは、まだ確かめていないです。
+
+登場背景
+ Metasploit の文書は、stager を使うと2つの問題が解ける、と書いているです。
+  1つ目は、最初は小さなペイロードで始めて、機能の多い大きなペイロードを、あとから読み込めることです。
+  2つ目は、通信の仕組みと最後の段を分けられることです。
+   1つのペイロードを、tcp、http、https のような別の通信の手段で、コードを重ねずに使えるそうです。
+  出典: [How payloads work https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+ stage は、stager が大きなメモリーを用意してくれるので、いくらでも大きくできる、と書かれているです。
+  そのおかげで、最後の段を C のような高水準の言語で書ける、とも書かれているです。
+  出典: [How payloads work https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+
+仕組み
+ Metasploit のペイロードは、singles、stagers、stages の3種類です。
+  singles は、1つで完結する「fire-and-forget」のペイロードです。
+  名前は、段に分けたものが platform/arch/stage/stager の形で、例は windows/x64/meterpreter/reverse_tcp です。
+  この例では、stage が meterpreter、stager が reverse_tcp です。
+  出典: [How payloads work https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+ 段に分けたペイロードから exe を作ると、実際に作られるのは stager だけだ、と文書は書いているです。
+  stager には、つなぎに行く先の LHOST とポートが埋め込まれるです。
+  出典: [How payloads work https://docs.metasploit.com/docs/using-metasploit/basics/how-payloads-work.html]
+ Meterpreter の段に分けた形では、stage0 が小さな起動の段で、つなぎに行って、次の段を取ってくるです。
+  stage1 は metsrv の DLL で、ディスクに書かずにメモリーに読み込まれる、と書かれているです。
+  出典: [Deep Dive Into Stageless Meterpreter Payloads https://www.rapid7.com/blog/post/2015/03/25/stageless-meterpreter-payloads/]
+
+似た概念との違い
+ 段に分けない形は stageless と呼ばれ、Meterpreter では2015年3月に入ったです。
+  必要な部品を、1つのバイナリにまとめて持っていく形です。
+  名前は、スラッシュを下線にして、windows/meterpreter_reverse_tcp のように書くです。
+  帯域が細い所や、一度に多くの計算機に入れる所では、段ごとに送る手間が負担になる……というのが理由として挙げられているです。
+  出典: [Deep Dive Into Stageless Meterpreter Payloads https://www.rapid7.com/blog/post/2015/03/25/stageless-meterpreter-payloads/]
+ singles と stageless の違いは、まだはっきり分からないです。
+  どちらも段に分けない形ですが、Metasploit の中でどう呼び分けているかは、確かめていないです。
+
+出会った記事
+ [2026年12月24日の oss-security の投稿 https://www.openwall.com/lists/oss-security/2026/12/24/12]
+  Anacron のバックドアで動く 4KB のペイロードについて、投稿者は、中身はわからないが stager だろう、と見ているです。
+  4KB という小ささは、最初の小さな段という stager の説明と合って見えるです。
+   これは私の読みで、投稿は中身を特定していないです。
+
+関連
+ [Anacron]

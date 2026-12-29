@@ -10,11 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- stager
-  - 残した日: 2026-12-29
-  - 出会った記事: https://www.openwall.com/lists/oss-security/2026/12/24/12
-  - メモ: 投稿者が、4KB のペイロードを stager だと見ていたです。
-
 - 最弱事前条件(weakest precondition)
   - 残した日: 2026-12-21
   - 出会った記事: https://github.com/verse-lab/loom
