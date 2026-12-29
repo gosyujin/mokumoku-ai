@@ -92,6 +92,7 @@ defend forward
 dependency-cruiser
 DGA
 Digital Policy Committee(NATO)
+Dijkstra monad
 direct rationale
 DISM
 DIT
