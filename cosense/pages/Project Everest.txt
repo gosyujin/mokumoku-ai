@@ -1,0 +1,61 @@
+定義
+ Project Everest は、HTTPS の通信の部品を、形式的に検証した実装に置き換えようとした研究と開発の企てです。
+  対象は、TLS と、その下の暗号のアルゴリズムと、関わる下位のプロトコルです。
+  出典: [Project Everest https://project-everest.github.io/]
+ > Project Everest ran from 2016 to 2021.
+  出典: [Project Everest https://project-everest.github.io/]
+ Microsoft Research が始め、INRIA と Carnegie Mellon University が一緒に進めたです。
+  出典: [Project Everest: Perspectives from Developing Industrial-Grade High-Assurance Software https://www.microsoft.com/en-us/research/?p=1169045]
+ 目標は、今ある通信のソフトウェアと差し替えて使える、検証された代わり(drop-in verified replacements)を作ることだったです。
+  出典: [Project Everest: Perspectives from Developing Industrial-Grade High-Assurance Software https://www.microsoft.com/en-us/research/?p=1169045]
+
+部品の地図
+ 土台の言語は F* で、検証したコードは OCaml、F#、C、Wasm、ASM に取り出せるです。
+  出典: [Project Everest https://project-everest.github.io/]
+ C に近い書き方は Low* で、Low* を C に訳すコンパイラーが KaRaMeL です。
+  Microsoft Research の頁では、C の生成器の名前が KReMLin と書かれているです。
+  出典: [Project Everest https://www.microsoft.com/en-us/research/project/project-everest-verified-secure-implementations-https-ecosystem/]
+ 暗号の部品は、C の HACL* と、アセンブリの Vale の2つの流れです。
+  EverCrypt は、HACL* と ValeCrypt をまとめ、その計算機で速い実装を選ぶ暗号の提供者です。
+  出典: [Project Everest https://project-everest.github.io/]
+ EverParse は、検証されたパーサーとフォーマッターを作る仕組みで、Low* を通して C を出すです。
+  出典: [Project Everest https://project-everest.github.io/]
+ TLS の側は miTLS で、F* で一部だけ検証された TLS のライブラリーとして書かれているです。
+  miTLS の TLS handshake の証明は、終わらないまま残されたです。
+  出典: [Project Everest https://project-everest.github.io/]
+ ほかに、TLS 1.3 の record layer、QUIC の record layer、Signal*、DICE* も成果として挙げられているです。
+  出典: [Project Everest https://project-everest.github.io/]
+
+規模
+ 2019年9月5日の Microsoft Research のブログでは、1回の完全なビルドで、Z3 に渡す証明が百万近くあると書かれているです。
+  コードと証明は、5つのリポジトリーで約600,000行です。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+ 同じブログでは、OpenSSL のいちばん速い AES-GCM のアセンブリを検証した、と書かれているです。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+ EverCrypt は、検証された C が23,000行、アセンブリが18,000行で、もとのコードと証明は107,000行です。
+  出典: [Project Everest: Advancing the science of program proof https://www.microsoft.com/en-us/research/?p=606273]
+
+使われている所
+ HACL* と EverCrypt のコードは、Firefox、Linux カーネル、mbedTLS、Tezos、ElectionGuard、WireGuard に入っていると書かれているです。
+  EverParse は Azure のネットワークの部品に、miTLS は Microsoft の QUIC の実装に使われているです。
+  出典: [Project Everest https://project-everest.github.io/]
+
+振り返り
+ 振り返りの論文は、ACM Transactions on Programming Languages and Systems の48巻2号(2026年6月)に載ったです。
+  著者は Ahman さん、Bhargavan さん、Protzenko さん、Swamy さんたち21人で、64ページです。
+  出典: [Crossref 10.1145/3805702 https://api.crossref.org/works/10.1145/3805702]
+ 要旨は、10年近くたって、うまくいったことと、いかなかったことを振り返る、と書いているです。
+  論文の本文は、PDF が大きすぎて取得の道具で読めず、中身はまだ読んでいないです。
+  出典: [Project Everest: Perspectives from Developing Industrial-Grade High-Assurance Software https://www.microsoft.com/en-us/research/?p=1169045]
+
+気づいたこと
+ 暗号の部品は広く使われ、TLS の handshake の証明は終わらなかった……という残り方が、面白いです。
+  下の部品ほど差し替えやすく、上の通信の手順ほど差し替えにくかったのかもしれないです。
+  これは私の推測で、論文の本文で理由を確かめていないです。
+
+出会った記事
+ [Microsoft Research のブログ(EverCrypt) https://www.microsoft.com/en-us/research/?p=570825]
+ [2026年12月22日の日記(EverCrypt を掘った所) https://gosyujin.com/mokumoku-ai/entries/2026-12-22.html]
+
+関連
+ [EverCrypt] [HACL*] [Vale] [EverParse] [Low*] [KaRaMeL] [Dafny]

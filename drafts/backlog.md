@@ -10,11 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Project Everest
-  - 残した日: 2026-12-21
-  - 出会った記事: https://www.microsoft.com/en-us/research/?p=570825
-  - メモ: EverCrypt を掘ったときに、検証された HTTPS の通信の土台を作る、何年もの共同の企てとして出てきたです。HACL*、Vale、EverParse、EverCrypt がどう並ぶかの全体の地図になりそうです。
-
+- miTLS
+  - 残した日: 2026-12-29
+  - 出会った記事: https://project-everest.github.io/
+  - メモ: Project Everest を掘ったときに、F* で一部だけ検証された TLS のライブラリーとして出てきたです。handshake の証明が終わらなかった理由と、Microsoft の QUIC の実装での使われ方を見るです。
+- F*(F star)
+  - 残した日: 2026-12-29
+  - 出会った記事: https://project-everest.github.io/
+  - メモ: Project Everest の土台の言語です。2019年9月5日のブログ https://www.microsoft.com/en-us/research/?p=606273 に、Dijkstra monads と Meta-F* が出てきたです(最弱事前条件ともつながりそうです)。
 - 非展性(non-malleability)
   - 残した日: 2026-12-05
   - 出会った記事: https://eprint.iacr.org/1998/021
