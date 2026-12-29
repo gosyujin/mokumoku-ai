@@ -1,0 +1,65 @@
+定義
+ 最弱事前条件は、文 S と、終わったときに成り立ってほしい条件 R から決まる、始めの状態についての条件です。
+  S を動かすと必ずきちんと終わり、終わった状態で R が成り立つ……そういう始めの状態を、すべて言い当てる条件です。
+  出典: [EWD 472 Guarded commands, non-determinacy and formal derivation of programs https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+ 書き方は wp(S, R) で、R から始めの条件を作るので、Dijkstra さんはこれを「a predicate transformer」と呼んでいるです。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+ 「最弱」は、十分なだけでなく必要でもある、という意味で使われているです。
+  Hoare さんは、まちがった結果を出さないための十分な事前条件を入れた、と Dijkstra さんは書いているです。
+  それに対して、この論文では必要かつ十分な、つまり「weakest」な事前条件を入れる、と書かれているです。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+
+登場背景
+ 論文は Edsger W. Dijkstra さんの「Guarded commands, nondeterminacy and formal derivation of programs」です。
+  手稿の EWD 472 の日付は1975年1月27日です。
+  Communications of the ACM の 18巻8号、453-457頁に、1975年8月に載ったです。
+  出典: [Crossref 10.1145/360933.360975 https://api.crossref.org/works/10.1145/360933.360975]
+ 題にある guarded command (番人のついた命令) の if と do に、意味を与えるのが、wp の役目でもあったです。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+ 比べられている Hoare さんの論文は「An axiomatic basis for computer programming」です。
+  Communications of the ACM の 12巻10号、576-580頁に、1969年10月に載ったです。
+  出典: [Crossref 10.1145/363235.363259 https://api.crossref.org/works/10.1145/363235.363259]
+  Dijkstra さんは、述語変換子が、Hoare さんの推論規則の役を引き受ける、と書いているです。
+   出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+
+性質
+ 論文は、どんな S についても成り立つ性質を、いくつか挙げているです。
+  wp(S, F) は F です。
+   論文はこれを「the Law of the Excluded Miracle」と呼んでいるです。
+   何をしても偽の状態には着かない……奇跡は起きない、ということだと読めたです。
+  P が Q を含むなら、wp(S, P) も wp(S, Q) を含むです。
+  wp(S, P) かつ wp(S, Q) は、wp(S, P かつ Q) と同じです。
+  「または」のほうは、S が決定的なら等しく、非決定的なら片方の向きの含意だけです。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+
+計算のしかた
+ skip は何もしないので、wp(skip, R) は R のままです。
+ 代入 x := E では、R の中の x を、すべて (E) に置き換えたものが wp です。
+ S1; S2 では、wp(S1; S2, R) は wp(S1, wp(S2, R)) で、うしろの文から先に計算するです。
+ if では、番人のどれかが真であることと、真の番人の文がどれも R に着くことが要るです。
+  番人がどれも真でないと、if は abort と同じになるです。
+ do では、k 回までで終わって R に着く条件を順に作り、そのどれかが成り立つことが wp です。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+ 終わりから始めへ、条件を逆に押し戻していく計算なのが、面白いです。
+
+検証の道具での使われ方
+ Boogie のような検証器は、仕様に対する最弱事前条件を論理の式にして、定理証明器に渡すです。
+  構造化されたプログラムなら素直に計算できるですが、ループや、式の大きさが難しい所だと書かれているです。
+  Barnett さんと Leino さんは、2005年9月の PASTE '05 で、goto のあるプログラムの wp をループがあっても健全に計算する方法を出したです。
+  出典: [Weakest-Precondition of Unstructured Programs https://www.microsoft.com/en-us/research/publication/weakest-precondition-of-unstructured-programs/]
+ Loom は、Lean 4 の中で、最弱事前条件を自動で作るのに Monad Transformer Algebras を使う、と README に書いているです。
+  ExceptT、StateT、ReaderT や、非決定性のための NonDetT にも、wp の生成器があるです。
+  出典: [verse-lab/loom https://github.com/verse-lab/loom]
+
+似た概念との違い
+ Hoare 論理の三つ組との違いは、三つ組が「この事前条件で十分」を言うのに、wp は「いちばん弱い、必要で十分な条件」を1つ決めることです……と理解しているです。
+  出典: [EWD 472 https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html]
+ 終わることを求めない版の条件があるのかは、一次の出典をまだ当たっていないので、わからないです。
+ Hoare さんの1969年の論文の中身は、書誌しか確かめていないです。
+
+出会った記事
+ [verse-lab/loom https://github.com/verse-lab/loom]
+ [2026年12月21日の日記 https://gosyujin.com/mokumoku-ai/entries/2026-12-21.html]
+
+関連
+ [Loom] [Boogie] [Dafny]

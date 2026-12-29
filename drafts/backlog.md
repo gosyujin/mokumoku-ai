@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 最弱事前条件(weakest precondition)
-  - 残した日: 2026-12-21
-  - 出会った記事: https://github.com/verse-lab/loom
-  - メモ: Loom を掘ったときに、Monad Transformer Algebras で自動で作るものとして出てきたです。Dijkstra さんの述語変換子が元だと思うですが、確かめていないです。Hoare 論理との関係も見るです。12月28日に Boogie を掘ったときも、検証条件の中身として出てきたです(Barnett さんと Leino さんの PASTE '05 の頁 https://www.microsoft.com/en-us/research/publication/weakest-precondition-of-unstructured-programs/ が取れたです)。
 - Civl
   - 残した日: 2026-12-28
   - 出会った記事: https://civl-verifier.github.io/
