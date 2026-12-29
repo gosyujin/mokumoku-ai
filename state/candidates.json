@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:07:28.414Z",
+  "updatedAt": "2026-12-29T23:37:19.352Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,16 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog",
+      "url": "https://product.st.inc/entry/2026/12/29/124004",
+      "published": "2026-12-29T04:46:12.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-29T23:37:19.352Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
