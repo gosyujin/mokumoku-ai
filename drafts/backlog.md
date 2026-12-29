@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- miTLS
-  - 残した日: 2026-12-29
-  - 出会った記事: https://project-everest.github.io/
-  - メモ: Project Everest を掘ったときに、F* で一部だけ検証された TLS のライブラリーとして出てきたです。handshake の証明が終わらなかった理由と、Microsoft の QUIC の実装での使われ方を見るです。
 - F*(F star)
   - 残した日: 2026-12-29
   - 出会った記事: https://project-everest.github.io/
@@ -58,6 +54,10 @@
   - 残した日: 2026-12-28
   - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
   - メモ: CryptOpt の探し方(Random Local Search)に足された工夫として出てきたです。20の候補を少しずつ磨いて、良いものだけを続ける段取りだったです。元の論文はまだ見ていないです。
+- extended master secret(RFC 7627)
+  - 残した日: 2026-12-29
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7627.html
+  - メモ: miTLS を掘ったときに、triple handshake の攻撃への対策として出てきたです。論文は Crossref 10.1109/SP.2014.14 です(HAL は bot よけで拒まれたです)。TLS 1.3 でどう扱われているかも見るです。
 - Lipton の reduction(並行のプログラムの)
   - 残した日: 2026-12-29
   - 出会った記事: https://civl-verifier.github.io/mover-types.html

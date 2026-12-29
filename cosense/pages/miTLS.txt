@@ -1,0 +1,53 @@
+定義
+ miTLS は、TLS を、暗号の安全性の証明と一緒に実装しようとした、検証つきの参照実装です。
+  初めは F# で書かれ、いまの mitls-fstar のリポジトリーは、それを F* に移す作業の場です。
+  出典: [project-everest/mitls-fstar https://github.com/project-everest/mitls-fstar]
+ Project Everest の頁では、F* で一部だけ検証された TLS のライブラリーとして書かれているです。
+  TLS handshake の証明は、終わらないまま残されたです。
+  出典: [Project Everest https://project-everest.github.io/]
+ mitls-fstar の README は、移す作業がまだ途中だと書いているです。
+  > Most files have been ported and fully typecheck; others only lax typecheck or still need to be ported.
+   出典: [project-everest/mitls-fstar https://github.com/project-everest/mitls-fstar]
+
+流れ
+ 2008年10月の CCS'08 で、Bhargavan さん、Corin さん、Fournet さん、Zalinescu さんが、小さな関数型の TLS の実装を作って検証したです。
+  > We intend to narrow the gap between concrete implementations of cryptographic protocols and their verified models.
+   出典: [Cryptographically verified implementations for TLS https://www.microsoft.com/en-us/research/?p=157082]
+ 2013年5月の IEEE S&P に、Implementing TLS with Verified Cryptographic Security が載ったです(445-459ページ、著者は5人です)。
+  出典: [Crossref 10.1109/SP.2013.37 https://api.crossref.org/works/10.1109/SP.2013.37]
+  この論文の要旨は、自分では取得できていないです。
+ 2017年5月の IEEE S&P では、TLS 1.3 の record layer を F* で実装して証明し、miTLS に組み込んだと書かれているです。
+  Chrome と Firefox との相互接続も試したと書かれているです。
+  AES-128-GCM、AES-256-GCM、ChaCha20-Poly1305 について、鍵を替えるまでに送ってよい量の目安も出しているです。
+  出典: [Implementing and Proving the TLS 1.3 Record Layer https://www.microsoft.com/en-us/research/publication/implementing-proving-tls-1-3-record-layer/]
+
+同じ研究者たちの、攻撃の論文
+ 2014年5月の IEEE S&P の Triple Handshakes and Cookie Cutters は、TLS の認証を破って直す論文です(98-113ページ)。
+  著者5人のうち4人(Bhargavan さん、Fournet さん、Pironti さん、Strub さん)は、2013年の miTLS の論文と同じです。
+  出典: [Crossref 10.1109/SP.2014.14 https://api.crossref.org/works/10.1109/SP.2014.14]
+  この論文と miTLS の実装がどうつながるかは、本文を読んでいないので、わからないです。
+ この「triple handshake」の攻撃への対策として、2015年9月に RFC 7627 の extended master secret が出たです。
+  master secret を、それを計算した handshake 全体の記録に結び付ける拡張です。
+  > contextually binds the master secret to a log of the full handshake that computes it
+   出典: [RFC 7627 https://www.rfc-editor.org/rfc/rfc7627.html]
+  RFC 7627 の編者は Bhargavan さんで、序文で [TRIPLE-HS] として論文を挙げているです。
+   出典: [RFC 7627 https://www.rfc-editor.org/rfc/rfc7627.html]
+ 実装を検証する人たちが、仕様の側の穴を見つけて、RFC が1本増えた……という順に見えるです。
+  これは私の読みで、論文の本文では確かめていないです。
+
+使われている所
+ Project Everest の頁では、miTLS は Microsoft の QUIC の実装に使われている、と書かれているです。
+  出典: [Project Everest https://project-everest.github.io/]
+  いまの MsQuic が miTLS を使っているかは、確かめられなかったです(MsQuic の TLS の説明の頁は 404 だったです)。
+
+わからないこと
+ handshake の証明が終わらなかった理由は、わからないです。
+  Project Everest の振り返りの論文に書かれていそうですが、PDF が読めていないです。
+ F# 版の miTLS と、F* 版の違いの細かいところも、わからないです。
+  mitls.org は、取得のときに名前が引けなかったです。
+
+出会った記事
+ [Project Everest https://project-everest.github.io/]
+
+関連
+ [Project Everest] [EverParse] [Low*] [KaRaMeL]
