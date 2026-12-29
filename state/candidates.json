@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:07:18.381Z",
+  "updatedAt": "2026-12-29T22:37:22.563Z",
   "items": [
     {
       "feed": "piyolog",
@@ -20,31 +20,24 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
-      "published": "2026-12-26T17:06:00.000Z",
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NTT系、クラウドに不正アクセス 731契約分の顧客情報流出か - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
+      "published": "2026-12-29T12:02:50.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T22:37:22.563Z",
+      "offered": false
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
-      "published": "2026-12-26T16:11:49.000Z",
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
-    },
-    {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
-      "published": "2026-12-26T16:03:43.000Z",
-      "foundAt": "2026-12-26T22:07:22.047Z",
-      "offered": true
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
+      "url": "https://note.com/lirispp/n/n3459cb7298d4",
+      "published": "2026-12-29T07:37:02.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T22:37:22.563Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
