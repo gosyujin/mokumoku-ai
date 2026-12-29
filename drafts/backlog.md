@@ -5,10 +5,22 @@
 - crypto-notes のノート 000007-verified-ml-dsa https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
   - 残した日: 2026-12-25
   - 理由: 12月25日に読んだノート 000003 が、ML-DSA の偽造不可能性を Lean で証明した先として挙げていたです。どこからが紙の上の議論かを見たいです。
+- Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+  - 残した日: 2026-12-30
+  - 理由: Google の一次の発表です。12月30日の朝は、Lean の golden library の記事を先に選んだです。
 
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- Mathlib
+  - 残した日: 2026-12-30
+  - 出会った記事: https://www.anthropic.com/research/tools-for-a-golden-library
+  - メモ: golden library が Lean と一緒に使っていたライブラリです。known.txt に Lean はあるですが、Mathlib は無かったです。リポジトリの README は Mathlib v4.33.1 に固定と書いていたです。
+- cobordism hypothesis
+  - 残した日: 2026-12-30
+  - 出会った記事: https://www.anthropic.com/research/tools-for-a-golden-library
+  - メモ: Lean の主張は10行で、そのために15,661行が要ったと書かれていたです。1995年の Baez・Dolan、2009年の Lurie、2015年の Calaque・Scheimbauer が出てくるです。数学の語なので、出典は arXiv と著者の頁を当たるとよいです。
 
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
