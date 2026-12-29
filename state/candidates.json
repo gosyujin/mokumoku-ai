@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:37:17.357Z",
+  "updatedAt": "2026-12-29T11:07:23.788Z",
   "items": [
     {
       "feed": "piyolog",
@@ -54,7 +54,7 @@
       "published": "2026-12-28T14:08:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T10:37:17.357Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +64,7 @@
       "published": "2026-12-28T22:46:59.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T10:37:17.357Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
