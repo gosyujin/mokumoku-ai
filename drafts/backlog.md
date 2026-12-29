@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Civl
-  - 残した日: 2026-12-28
-  - 出会った記事: https://civl-verifier.github.io/
-  - メモ: Boogie を掘ったときに、Boogie を保守的に広げた並行のプログラムの検証器として出てきたです。layered refinement、mover types、yield invariants が中身の語です。
 - Project Everest
   - 残した日: 2026-12-21
   - 出会った記事: https://www.microsoft.com/en-us/research/?p=570825
@@ -59,3 +55,7 @@
   - 残した日: 2026-12-28
   - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
   - メモ: CryptOpt の探し方(Random Local Search)に足された工夫として出てきたです。20の候補を少しずつ磨いて、良いものだけを続ける段取りだったです。元の論文はまだ見ていないです。
+- Lipton の reduction(並行のプログラムの)
+  - 残した日: 2026-12-29
+  - 出会った記事: https://civl-verifier.github.io/mover-types.html
+  - メモ: Civl を掘ったときに、mover types の元の考えだと私が読んだものです。論文は CACM 18巻12号(1975年12月)で、書誌は api.crossref.org/works/10.1145/361227.361234 です。Civl の頁は Lipton さんを挙げていないので、つながりを一次の出典で確かめるです。

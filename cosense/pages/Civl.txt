@@ -1,0 +1,70 @@
+定義
+ Civl は、並行のプログラムを検証する道具で、逐次のプログラムの検証器 Boogie を保守的に広げたものです。
+  SMT ソルバーには Z3 を使い、証明の確かめを、モジュールごとの検証条件に分けるです。
+  Civl は Boogie の一部として配られていて、別に入れる必要はないです。
+  出典: [Civl https://civl-verifier.github.io/]
+
+仕組み
+ 中心は、層を重ねた詳細化(layered refinement)で、1つの層が、プログラムを簡単にする1つの変形に当たるです。
+  低い実装から高い仕様まで、どの層も同じ構造化されたプログラムの言語で書き、1つの「layered concurrent program」にまとめるです。
+  出典: [Civl https://civl-verifier.github.io/]
+ Civl は、層ごとの検証と、となりの層とのつながりの検証を、別々に行うです。
+  > Civl verifies a layered concurrent program by verifying each layer and the connection between adjacent layers separately.
+   出典: [Layered Concurrent Programs https://civl-verifier.github.io/layered-concurrent-programs.html]
+ yield する手続きには、自分がある最も高い層の印と、高い層で置き換わる原子的な動作を書く refines の節が付くです。
+  refines の節が無い手続きは、SKIP を詳細化するものとして扱われるです。
+  実行の道のそれぞれで、yield から yield までのちょうど1つの断片が、抽象の動作のように振る舞うことを確かめるです。
+  出典: [Layered Concurrent Programs https://civl-verifier.github.io/layered-concurrent-programs.html]
+ 各層では、文脈の切り替えが yield の所でしか起きない、割り込まれない意味論で考えるです。
+  高い層ほど yield の所が少なく、考えるのが楽になるです。
+  出典: [Layered Concurrent Programs https://civl-verifier.github.io/layered-concurrent-programs.html]
+
+mover types
+ 割り込まれない意味論で考えてよい根拠は、原子的な動作どうしの可換性です。
+  原子的な動作には、atomic、left、right、both のどれかの型を付けるです。
+  right は、ほかのスレッドの動作より後ろへ、left は前へ動かせる動作で、both はその両方です。
+  yield から yield までの断片は、right の並び、多くて1つの非 mover、left の並び、の形でなければならないです。
+  型が正しいかは、同じ層にある原子的な動作の、すべての組の可換性を確かめて調べるです。
+  出典: [Mover Types https://civl-verifier.github.io/mover-types.html]
+ 動かせる動作をまとめて1つの原子的な動作とみなす考えは、Lipton さんの1975年の論文「Reduction」にさかのぼる……と私は理解しているです。
+  Lipton さんの論文は Communications of the ACM の18巻12号(1975年12月)に載ったです。
+  出典: [Crossref 10.1145/361227.361234 https://api.crossref.org/works/10.1145/361227.361234]
+  Civl の頁は Lipton さんの論文を挙げていないので、つながりは私の読みです。
+ Civl の頁が背景に挙げる論文には、Flanagan さんと Qadeer さんの PLDI 2003 の論文と、Elmas さんたちの POPL 2009 の論文があるです。
+  [Crossref 10.1145/781131.781169 https://api.crossref.org/works/10.1145/781131.781169]
+  [Crossref 10.1145/1480881.1480885 https://api.crossref.org/works/10.1145/1480881.1480885]
+
+yield invariants
+ yield invariant は、手続きが起こしうる干渉を、名前と引数の付いた1つの仕様にまとめたものです。
+  例では、yield_x(n: int) が「x は n より小さくない」を表し、requires call yield_x(old(x)) のように呼んで使うです。
+  > Invariants are useful to express the possible interference and thus set up the context for refinement checking.
+   出典: [Yield Invariants https://civl-verifier.github.io/yield-invariants.html]
+ Owicki-Gries や rely-guarantee との関係は、この頁に書かれていないので、まだわからないです。
+
+登場背景
+ 2015年2月の Microsoft Research の報告 MSR-TR-2015-8 で、CIVL は Boogie を広げた言語と検証器として出てきたです。
+  例として、現実的な並行のごみ集めを、簡単な仕様から、メモリーの1つ1つの読み書きの水準まで詳細化したです。
+  出典: [Automated and modular refinement reasoning for concurrent programs https://www.microsoft.com/en-us/research/publication/automated-and-modular-refinement-reasoning-for-concurrent-programs/]
+  報告の著者は Hawblitzel さん、Qadeer さん、Tasiran さんの3人で、Civl の頁の CAV 2015 の版は Petrank さんを加えた4人です。
+ 層を重ねる形は、Kragl さんと Qadeer さんの CAV 2018 の論文「Layered Concurrent Programs」で出てきたです。
+  出典: [Crossref 10.1007/978-3-319-96145-3_5 https://api.crossref.org/works/10.1007/978-3-319-96145-3_5]
+ 道具の論文は、Kragl さんと Qadeer さんの FMCAD 2021 の「The Civl verifier」で、最も新しいものは ESOP 2026 の論文です。
+  出典: [Civl https://civl-verifier.github.io/]
+  FMCAD 2021 の PDF は、取得の道具で文字が取り出せず、中身は読んでいないです。
+ Civl の頁の例のプログラムには、ごみ集め、spinlock、ticket、seqlock、Treiber stack、Paxos、2相コミットが並んでいるです。
+  出典: [Civl https://civl-verifier.github.io/]
+  Boogie のリポジトリの samples には、ticket.bpl や 2pc.bpl、peterson.bpl が置かれているです。
+  出典: [Civl samples https://github.com/boogie-org/boogie/tree/master/Test/civl/samples]
+
+似た概念との違い
+ Boogie が1本の逐次のプログラムの検証条件を作るのに対して、Civl は層ごとに検証条件を作り、層の間の詳細化も確かめるです。
+  Civl は、-civlDesugaredFile の選択で、ふつうの Boogie のプログラムに直したものを書き出せるです。
+  出典: [Civl https://civl-verifier.github.io/]
+ ほかの並行のプログラムの検証の道具との違いは、まだ分からないです。
+
+出会った記事
+ Boogie を掘ったときに、Civl の頁で出会ったです。
+  [Civl https://civl-verifier.github.io/]
+
+関連
+ [Boogie] [最弱事前条件(weakest precondition)] [Dafny]
