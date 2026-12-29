@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- NMU(Non-Maintainer Upload)
-  - 残した日: 2026-12-29
-  - 出会った記事: https://gigazine.net/news/20261228-year-old-backdoor-anacron/
-  - メモ: 修正版 2.3-53.1 が NMU の番号の形だったです。changelog に「Non-maintainer upload from the Security Team」とあったです(https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog)。Developer's Reference の pkgs の頁(https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html)が取れたです(長いので offset で続きを読むです)。
 - stager
   - 残した日: 2026-12-29
   - 出会った記事: https://www.openwall.com/lists/oss-security/2026/12/24/12

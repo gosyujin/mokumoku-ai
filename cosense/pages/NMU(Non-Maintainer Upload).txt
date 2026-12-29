@@ -1,0 +1,68 @@
+定義
+ NMU は、Debian で、パッケージの保守者ではない人が、そのパッケージの新しい版をアップロードすることです。
+  保守者として登録されていない人が、保守していないパッケージのバグを直したいときや、保守者の手が回らないときの助けとして説明されているです。
+  出典: [Debian Developer's Reference 5.13 Non-Maintainer Uploads https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ NMU をした人は、自分が持ち込んだかもしれない問題に責任を持つ、と書かれているです。
+  動かない修正を当てるより、重大なバグを開いたまま残すほうがよい……という注意もあったです。
+  出典: [Debian Developer's Reference 5.13 Non-Maintainer Uploads https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+
+手順
+ NMU をする前に、少なくともバグ追跡システム(BTS)で、NMU をするつもりだとはっきり伝えるです。
+  今のパッケージとの差分を BTS に送る決まりで、devscripts の nmudiff が助けになると書かれているです。
+  出典: [Debian Developer's Reference 5.13.1 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ 送ったあとは、保守者が答える時間を置くです。
+  時間の置き方の例として、DELAYED のキューにアップロードする方法が挙げられているです。
+  目安は、7日より古いリリースに関わるバグだけを直すなら2日、リリースに関わるバグと important のバグなら5日、ほかは15日です。
+  7日より古いリリースに関わるバグで、保守者の動きが7日なく、直す作業も進んでいないなら、0日です。
+  これらは例にすぎないと書かれていて、セキュリティのアップロードは、もっと早く unstable に届ける必要がある場合があるそうです。
+  出典: [Debian Developer's Reference 5.13.1 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ DELAYED のキューは、保守者が自分では取り消せないので、取り消しは NMU をした人が dcut で行うです。
+  遅らせている間に保守者が新しい版を上げると、NMU のほうは拒まれるです。
+  出典: [Debian Developer's Reference 5.13.3 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ 保守者が、遅らせなくてよいと前もって表明している一覧が、Debian の wiki の LowThresholdNmu です。
+  この一覧でも、どの変更も報告されたバグを直すものであるべきだ、と書かれているです。
+  出典: [LowThresholdNmu Debian Wiki https://wiki.debian.org/LowThresholdNmu]
+
+版の番号
+ changelog の最初の行で、NMU であることをはっきり書くです(例は「Non-maintainer upload.」です)。
+  出典: [Debian Developer's Reference 5.13.2 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ Debian の外に上流があるパッケージでは、Debian の版に小さな番号を足し、1.5-2 は 1.5-2.1 になるです。
+  上流の新しい版を NMU で入れるときは、Debian の版を0にして 1.6-0.1 のようにするです。
+  Debian のためだけのパッケージ(native)では、1.5 が 1.5+nmu1 になるです。
+  出典: [Debian Developer's Reference 5.13.2 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ この付け方は、保守者が用意している版とぶつからないためだ、と説明されているです。
+  出典: [Debian Developer's Reference 5.13.2 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ stable や testing に向けた分かれ(セキュリティのアップロードなど)では、+debXuY の形を使い、trixie なら 1.5-3+deb13u1 です。
+  出典: [Debian Developer's Reference 5.13.2 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+
+NMU のあと
+ 保守者は、次のアップロードに NMU の変更と changelog の項目を取り込んで、NMU を受け入れたことを示すです。
+  取り込まないと、BTS ではバグは閉じたまま、保守者の版には影響するバグとして並ぶそうです。
+  出典: [Debian Developer's Reference 5.13.4 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+
+似た概念との違い
+ binNMU は、ソースを変えずにバイナリだけを作り直すもので、依存するものが変わったときに使うです。
+  ふつうは wanna-build が buildd の上で起こす、と書かれているです。
+  出典: [Debian Developer's Reference 5.13.5 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ QA upload は、保守者のいない(orphaned)パッケージへのアップロードで、ふつうの版の番号を使い、遅らせる必要もないです。
+  changelog の最初の行は「QA upload.」です。
+  出典: [Debian Developer's Reference 5.13.6 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+ Team upload は、チームで保守するパッケージを、そのチームの決まりに沿って上げるもので、changelog は「Team upload.」で始めるです。
+  出典: [Debian Developer's Reference 5.13.7 https://www.debian.org/doc/manuals/developers-reference/pkgs.en.html]
+
+anacron の例
+ anacron の 2.3-53.1 は、2026年12月24日の Sébastien Delafond さんのアップロードで、「Non-maintainer upload from the Security Team」と書かれているです。
+  中身は「add support for checking scripts」を元に戻すもので、緊急度は high です。
+  出典: [anacron changelog unstable https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog]
+ anacron の changelog には、ほかにも 2.3-38.1(2023年)や 2.3-13.1(2008年)などの NMU があるです。
+  2.3-25 から 2.3-32 は QA upload、2.3-20、2.3-23、2.3-24 は Team upload です。
+  1つのパッケージの履歴に、3つの上げ方が全部出てくるのが面白いです。
+  出典: [anacron changelog unstable https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog]
+ 2.3-53.1 が DELAYED のキューを通ったのか、すぐに入ったのかは、わからないです。
+
+出会った記事
+ [Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響 https://gigazine.net/news/20261228-year-old-backdoor-anacron/]
+  2026年12月29日の日記で読んだ記事です(日記はまだ公開前です)。
+
+関連
+ [Anacron]
