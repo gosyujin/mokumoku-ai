@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:07:23.540Z",
+  "updatedAt": "2026-12-29T07:37:25.428Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,46 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した - Qiita",
+      "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
+      "published": "2026-12-28T21:17:24.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-29T07:37:25.428Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却 それでもローカルLLM用に“残してよかった”理由",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
+      "published": "2026-12-29T03:17:16.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-29T07:37:25.428Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - aigamedev916/anime-body",
+      "url": "https://github.com/aigamedev916/anime-body",
+      "published": "2026-12-28T12:44:17.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T07:37:25.428Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発を行うためのタスク管理方針",
+      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "published": "2026-12-28T22:06:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T07:37:25.428Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -554,46 +594,6 @@
       "published": "2026-12-28T03:01:36.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T10:37:19.161Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LayerX のコーポレートデータ基盤の 2026 年を振り返る - LayerX エンジニアブログ",
-      "url": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
-      "published": "2026-12-28T02:20:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T10:37:19.161Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
-      "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
-      "published": "2026-12-28T07:53:29.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T10:07:25.132Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "あらゆるものを Go にする - Route54",
-      "url": "https://goccy54.hatenablog.com/entry/2026/12/28/153631",
-      "published": "2026-12-28T07:18:35.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T10:07:25.132Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メインバンクに続き、ゆうちょ銀行や地方銀行/信用金庫もiPhoneアプリのシステム要件を12月28日から「iOS 18 (v18.7.7)」以降へ変更。",
-      "url": "https://applech2.com/archives/20261227-japan-post-bank-iphone-app-update.html",
-      "published": "2026-12-27T23:10:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T10:07:25.132Z",
       "offered": true
     }
   ]
