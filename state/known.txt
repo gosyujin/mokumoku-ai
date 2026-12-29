@@ -45,6 +45,7 @@ Certificate Transparency
 Charon
 China Chopper
 CIRG
+Civl
 clangover
 claude -p
 CLE(Common Lifecycle Enumeration)
