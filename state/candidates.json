@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:07:22.610Z",
+  "updatedAt": "2026-12-29T08:37:19.018Z",
   "items": [
     {
       "feed": "piyolog",
@@ -45,6 +45,56 @@
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
+      "published": "2026-12-29T03:34:12.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T08:37:19.018Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/",
+      "published": "2026-12-29T01:35:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T08:37:19.018Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由 - Timee Product Team Blog",
+      "url": "https://tech.timee.co.jp/entry/2026/12/04/090000",
+      "published": "2026-12-05T15:43:10.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T08:37:19.018Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "published": "2026-12-29T05:17:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T08:37:19.018Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AIこんな感じで使ってます】 スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html",
+      "published": "2026-12-28T21:06:38.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T08:37:19.018Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -544,56 +594,6 @@
       "published": "2026-12-28T11:04:37.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "パスキーを保存する「YubiKey」で直面した意外な限界--対応策は？",
-      "url": "https://japan.zdnet.com/article/35256918/",
-      "published": "2026-12-28T03:11:53.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意 - すまほん!!",
-      "url": "https://smhn.info/202612-meta-muse-network-real-name-visible",
-      "published": "2026-12-28T04:05:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T12:37:21.787Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "デザインシステム・ガイドライン集 2026",
-      "url": "https://zenn.dev/15/articles/1899635124a266",
-      "published": "2026-12-28T08:20:14.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T12:07:25.004Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96760",
-      "published": "2026-12-28T03:18:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T12:07:25.004Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "How to secure AI agent access to your Tailscale network",
-      "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
-      "published": "2026-12-28T05:08:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T11:37:20.955Z",
       "offered": true
     }
   ]
