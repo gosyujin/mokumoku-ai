@@ -158,14 +158,15 @@
         "https://voluntas.ghost.io/jisaku-ime/",
         "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
         "https://www.watch.impress.co.jp/docs/news/2168675.html",
-        "https://blog.takuros.net/entry/2026/12/06/184945",
         "https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c",
-        "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
+        "https://blog.takuros.net/entry/2026/12/06/184945",
+        "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
         "https://sin1.studio/electronic-parts-3d/",
+        "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
         "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
+        "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
         "https://github.com/sin1n24/electronic-parts-3d",
         "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
-        "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
         "https://x.com/studio_yebisu/status/2137349136320229473",
         "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89",
         "https://blood-lang.org/",
@@ -174,8 +175,8 @@
         "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
         "https://note.com/yomooog/n/nab6dae2d7e64",
         "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-        "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
         "https://engineer.crowdworks.jp/entry/2026/09/07/100000",
+        "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
         "https://tech.kickflow.co.jp/entry/2026/12/28/143407",
         "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
         "https://www.techno-edge.net/article/2026/12/28/6191.html",
@@ -647,8 +648,7 @@
         "https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry",
         "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
         "https://forest.watch.impress.co.jp/docs/news/2167074.html",
-        "https://anond.hatelabo.jp/20261221201602",
-        "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli"
+        "https://anond.hatelabo.jp/20261221201602"
       ]
     }
   }

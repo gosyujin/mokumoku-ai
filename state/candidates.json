@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:07:20.896Z",
+  "updatedAt": "2026-12-29T03:37:18.153Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published": "2026-12-29T03:07:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T03:37:18.153Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい",
       "url": "https://blog.takuros.net/entry/2026/12/06/184945",
       "published": "2026-12-28T17:33:28.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +74,7 @@
       "published": "2026-12-28T07:00:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +84,7 @@
       "published": "2026-12-28T13:08:40.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -582,16 +592,6 @@
       "title": "「やじうまWatch」が伝えた“サ終”ネタで2026年を振り返る……jigブラウザ、Yahoo!きっず、uploader.jp、ベッコアメなど全32記事 - INTERNET Watch",
       "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165559.html",
       "published": "2026-12-27T23:13:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T08:37:24.934Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "RubyKaigi 2026 の参加日記 - Re: 醤油の一升瓶じゃあ戦えない",
-      "url": "https://uvb-76.hatenablog.com/entry/2026/12/28/125853",
-      "published": "2026-12-28T06:05:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T08:37:24.934Z",
       "offered": true
