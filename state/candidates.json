@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:37:19.018Z",
+  "updatedAt": "2026-12-29T09:07:22.397Z",
   "items": [
     {
       "feed": "piyolog",
@@ -49,12 +49,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "published": "2026-12-29T07:30:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T09:07:22.397Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
       "published": "2026-12-29T03:34:12.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -64,7 +74,7 @@
       "published": "2026-12-29T01:35:06.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -74,7 +84,7 @@
       "published": "2026-12-05T15:43:10.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -84,7 +94,7 @@
       "published": "2026-12-29T05:17:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -94,7 +104,7 @@
       "published": "2026-12-28T21:06:38.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -584,16 +594,6 @@
       "published": "2026-12-28T03:38:36.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-28T13:07:21.498Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
-      "published": "2026-12-28T11:04:37.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-28T12:37:21.787Z",
       "offered": true
     }
   ]
