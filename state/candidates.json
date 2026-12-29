@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:37:24.019Z",
+  "updatedAt": "2026-12-29T12:07:19.371Z",
   "items": [
     {
       "feed": "piyolog",
@@ -44,6 +44,26 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "みんなの買ってよかったもの 2026",
+      "url": "https://minnano-best-buy-2026.yusuke.run/",
+      "published": "2026-12-29T00:03:27.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-29T12:07:19.371Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた - Qiita",
+      "url": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356",
+      "published": "2026-12-28T11:41:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T12:07:19.371Z",
       "offered": true
     },
     {
@@ -574,26 +594,6 @@
       "published": "2026-12-28T10:16:11.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-28T22:07:41.531Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-      "published": "2026-12-28T12:01:45.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-28T14:07:19.720Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【edama 開発後記】米中の大規模言語モデルにそろそろ追いつけそうな気がしてきた話",
-      "url": "https://third-intelligence.com/ja/posts/edama-dev-notes",
-      "published": "2026-12-28T03:04:18.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T14:07:19.720Z",
       "offered": true
     }
   ]
