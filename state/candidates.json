@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:37:34.929Z",
+  "updatedAt": "2026-12-29T07:07:23.540Z",
   "items": [
     {
       "feed": "piyolog",
@@ -44,6 +44,16 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
       "published": "2026-12-26T16:03:43.000Z",
       "foundAt": "2026-12-26T22:07:22.047Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
+      "url": "https://japan.cnet.com/article/35257123/",
+      "published": "2026-12-29T04:24:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-29T07:07:23.540Z",
       "offered": true
     },
     {
@@ -584,16 +594,6 @@
       "published": "2026-12-27T23:10:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-28T10:07:25.132Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Androidスマホを買ったら、まずこの設定を変える。たった1分で操作が軽快に",
-      "url": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
-      "published": "2026-12-27T12:46:14.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-28T09:37:22.803Z",
       "offered": true
     }
   ]
