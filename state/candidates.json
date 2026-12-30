@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:07:21.918Z",
+  "updatedAt": "2026-12-30T02:37:20.733Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,26 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
+      "url": "https://japan.cnet.com/article/35257137/",
+      "published": "2026-12-29T23:47:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T02:37:20.733Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PC価格高騰で需要低迷 ASUS・Acer・MSIの在庫が約3.3兆円に急増",
+      "url": "https://sumahodigest.com/?p=79624",
+      "published": "2026-12-29T08:02:40.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T02:37:20.733Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "published": "2026-12-29T04:19:00.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-29T06:07:18.886Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【西川和久の不定期コラム】 コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
-      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html",
-      "published": "2026-12-28T21:07:58.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T06:07:18.886Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2168364.html",
-      "published": "2026-12-28T23:57:59.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T05:07:23.553Z",
       "offered": true
     }
   ]
