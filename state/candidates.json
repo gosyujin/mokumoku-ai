@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:07:23.052Z",
+  "updatedAt": "2026-12-30T22:37:21.662Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録",
+      "url": "https://upura.hatenablog.com/entry/2026/12/30/114242",
+      "published": "2026-12-30T07:45:45.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T22:37:21.662Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
+      "url": "https://kindou.info/28030.html",
+      "published": "2026-12-30T19:59:39.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T22:37:21.662Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
       "published": "2026-12-29T16:55:56.000Z",
       "bookmarks": 13,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
-      "published": "2026-12-29T13:53:59.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
-      "published": "2026-12-29T17:55:05.000Z",
-      "bookmarks": 15,
       "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }
