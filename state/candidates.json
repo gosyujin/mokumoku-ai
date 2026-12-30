@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:37:19.366Z",
+  "updatedAt": "2026-12-30T10:07:21.174Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "published": "2026-12-29T09:50:43.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T10:07:21.174Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
       "url": "https://anond.hatelabo.jp/20261229224136",
       "published": "2026-12-29T13:46:13.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T09:37:19.366Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-30T00:20:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T09:37:19.366Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-28T22:46:59.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T10:37:17.357Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "published": "2026-12-29T04:29:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T10:07:21.753Z",
       "offered": true
     }
   ]
