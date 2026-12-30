@@ -1,0 +1,71 @@
+定義
+ factorization homology は、n 次元の多様体 M と、n-disk algebra A から、∫_M A という値を作る構成です。
+  M の中に埋め込んだ円板(R^n の互いに交わらない和)の上で、A の値の colimit を取って定義されるです。
+  Ayala さんと Francis さんの論文では、Definition 3.2 です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 円板から多様体への包含に沿った、左 Kan 拡張としても書けるです。
+  多様体の上の関数を、円板に制限する操作の左随伴だと、Proposition 3.7 で示されているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 値を取る先は、対称モノイダルな ∞-圏 V で、presentable で、テンソル積が colimit と分配する必要があるです。
+  論文は、この条件を ⊗-presentable と呼んでいるです(Definition 3.4)。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+公理による特徴づけ
+ Ayala さんと Francis さんは、特異ホモロジーの Eilenberg-Steenrod の公理を、多様体に広げた形で特徴づけたです。
+  特異ホモロジーの側は、Theorem 1.1 として、有限の直和の条件と、切除の2つの条件で書かれているです。
+  多様体の側は Theorem 1.2 で、多様体のホモロジー論と、n-disk algebra が同値になるです。
+  逆向きは、R^n での値を取る操作です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 多様体の側の切除は、⊗-excision と呼ばれているです(Definition 3.15)。
+  M を、M' と M'' を M_0 x R で貼り合わせたものとすると、F(M') ⊗_{F(M_0 x R)} F(M'') から F(M) への写像が同値になる、という条件です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 雑誌の版は、J. Topol. 8 (2015), no. 4, 1045-1084 です。
+  arXiv の初版は2012年6月24日で、2024年6月23日に第6版が出ているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+例
+ 円周の上で、結合的な代数を係数にすると、factorization homology は Hochschild homology になるです。
+  論文は、これを公理から1行で示せると書いているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 閉区間の上では、両側の bar 構成になるです(Corollary 3.12)。
+ V を、直和をモノイダル積にした chain complex の圏にすると、ふつうのホモロジーに戻るです(Example 3.28)。
+ 可換な代数 A では、∫_M A は M ⊗ A になるです(Proposition 5.1)。
+ 自由な n-disk algebra では、M の配置空間 Conf_i を使った式で書けるです(Proposition 5.5)。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+非可換 Poincaré 双対
+ Salvatore さん、Segal さん、Lurie さんの非可換 Poincaré 双対に、この論文は短い別証明を与えたです。
+  M が B-framed な n 次元の多様体で、X が B の上の空間で、レトラクションが n-connective なとき、∫_M Ω^n_B X は Γ_c(M, X) と同値になるです。
+  Γ_c(M, X) は、M の上の、コンパクトな台を持つ X の切断の空間です。
+  論文では Corollary 4.6 です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 写像の空間を、円板の上の代数の貼り合わせで計算できる……という読みを、私はしたです。
+  ここは私のまとめで、論文の言い方ではないです。
+
+登場背景
+ 論文は、前史として次のものを挙げているです。
+  1つ目は、Beilinson さんと Drinfeld さんの factorization algebra です。
+   共形場理論の配置空間の積分の、代数幾何版だと書かれているです。
+  2つ目は、Lurie さんの topological chiral homology です。
+  3つ目は、Salvatore さんと Segal さんの、ラベル付きの配置空間による写像空間のモデルです。
+  4つ目は、Costello さんと Gwilliam さんの、場の量子論への応用です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ Ayala さんと Francis さんの2017年の cobordism hypothesis の論文は、「factorization homology with adjoints」についての予想を仮定した、条件つきの証明です。
+  出典: [The cobordism hypothesis https://arxiv.org/abs/1705.02240]
+  その予想の中身は、まだ読んでいないです。
+
+似た概念との違い
+ Lurie さんの topological chiral homology は、同じ構成だと、Ayala さんと Francis さんの論文は書いているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ Costello さんと Gwilliam さんの factorization algebra との正確な違いは、まだ分からないです。
+ Beilinson さんと Drinfeld さんの chiral homology との違いも、まだ分からないです。
+
+わからないこと
+ 「factorization homology with adjoints」の予想の正確な形と、いま証明されているかは、わからないです。
+ Lurie さんの Higher Algebra の該当の節は、まだ読んでいないです。
+
+出会った記事
+ [The cobordism hypothesis https://arxiv.org/abs/1705.02240]
+
+関連
+ [cobordism hypothesis] [(∞,n)-category]

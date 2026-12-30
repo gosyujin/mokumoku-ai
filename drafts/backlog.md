@@ -13,11 +13,18 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- factorization homology
+- n-disk algebra(E_n-algebra)
   - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1705.02240
-  - メモ: Ayala・Francis の The cobordism hypothesis が、「factorization homology with adjoints」の予想を仮定した条件つきの証明だったです。
-
+  - 出会った記事: https://arxiv.org/abs/1206.5522
+  - メモ: factorization homology を掘ったときに、係数になる代数として出てきたです。E_n-algebra との関係、little disks operad も一緒に見るです。
+- factorization algebra(Costello・Gwilliam)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1206.5522
+  - メモ: factorization homology の前史と、場の量子論への応用として出てきたです。Beilinson・Drinfeld の chiral algebra との違いも見るです。
+- Hochschild homology
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1206.5522
+  - メモ: 円周の上の factorization homology が、これになると書かれていたです。元の定義の論文から当たるです(年はまだ確かめていないです)。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564
