@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:37:23.655Z",
+  "updatedAt": "2026-12-30T09:07:21.906Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..",
+      "url": "https://anond.hatelabo.jp/20261230144428",
+      "published": "2026-12-30T05:48:04.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-30T09:07:21.906Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "振る舞いを保証するテストツールの比較",
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "published": "2026-12-30T03:00:23.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T09:07:21.906Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年に最も読まれたニュースはこの記事でした！ INTERNET Watch ニュース年間アクセスランキング［2026/1/5～12/28］",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2166873.html",
+      "published": "2026-12-30T05:21:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T09:07:21.906Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin",
       "url": "https://note.com/kudasai/n/n106c7c829ed3",
       "published": "2026-12-29T22:53:44.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T08:37:23.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +67,7 @@
       "published": "2026-12-26T06:44:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T08:37:23.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -47,7 +77,7 @@
       "published": "2026-12-29T09:16:21.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T08:37:23.655Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -567,36 +597,6 @@
       "published": "2026-12-28T21:23:01.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T10:07:21.753Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プロが選ぶ「2026年を代表するスマホ」は？ ハイエンド／コスパ部門で厳選した5機種を語り尽くす",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html",
-      "published": "2026-12-29T05:01:47.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-29T09:37:23.851Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
-      "published": "2026-12-29T07:30:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T09:07:22.397Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
-      "published": "2026-12-29T03:34:12.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T08:37:19.018Z",
       "offered": true
     }
   ]
