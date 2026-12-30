@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- (∞,n)-category
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1509.08906
-  - メモ: cobordism hypothesis を掘ったときに、Calaque・Scheimbauer が cobordism の (∞,n) 圏を complete n-fold Segal spaces で作っていたです。Lurie の Theorem 1.2.16 は「n 圏」と書いていて、2つの言い方の関係が分からなかったです。nLab より arXiv の解説を当たるとよいです。
 - factorization homology
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1705.02240

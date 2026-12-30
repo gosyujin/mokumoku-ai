@@ -1,0 +1,61 @@
+定義
+ (∞,n)-category は、どの段の射も持ち、n より上の段の射がすべて可逆な、高次の圏です。
+  Bergner さんと Rezk さんは、i > n の i-射が可逆な ∞-圏として説明しているです。
+  出典: [Comparison of models for (∞, n)-categories, I https://arxiv.org/abs/1204.2013]
+ Lurie さんの2009年の論文では、(n,m)-category を、m < k <= n の k-射が可逆な n-category として定義しているです。
+  n を ∞ にした場合が、(∞,m)-category です。
+  (n,0)-category は n-groupoid で、(n,n)-category は n-category です。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 同じ論文では、(∞,n)-category を、対象と、対象の組ごとの (∞,n-1)-category の射の集まりで、帰納的に描いているです。
+  ただし、これは「Definition Sketch」で、正確な定義ではないと断っているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ Lurie さんの論文は、位相空間を (∞,0)-category として扱う約束をしているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ Lurie さんの論文の2.1節は、(∞,1)-category を complete Segal space として定義しているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+
+いろいろなモデル
+ (∞,n)-category には、正確な定義の仕方(モデル)がいくつもあるです。
+  Segal n-category(Hirschowitz・Simpson、Pelissier)、n-fold complete Segal space(Barwick)、Θn-space(Rezk)などです。
+  出典: [Comparison of models for (∞, n)-categories, I https://arxiv.org/abs/1204.2013]
+ complete Segal space の元は、1998年の Rezk さんの論文で、「ホモトピー論のホモトピー論」のモデルとして出てきたです。
+  雑誌の版は Trans. Amer. Math. Soc. 353 (2001), 973-1007 です。
+  出典: [A model for the homotopy theory of homotopy theory https://arxiv.org/abs/math/9811037]
+ 2012年の Bergner さんと Rezk さんの論文は、いくつかのモデルの間に Quillen 同値を示したです。
+  雑誌の版は Geom. Topol. 17 (2013) 2163-2202 です。
+  出典: [Comparison of models for (∞, n)-categories, I https://arxiv.org/abs/1204.2013]
+ Barwick さんと Schommer-Pries さんは、(∞,n)-category の理論が満たすべき公理を立てたです。
+  それを満たす理論どうしは同値で、同値の仕方は (Z/2)^n の作用を除いて一つに決まると示したです。
+  (Z/2)^n は、各段で射の向きを逆にする(opposite を取る)n 個の操作から来るです。
+  出典: [On the Unicity of the Homotopy Theory of Higher Categories https://arxiv.org/abs/1112.0040]
+ だから、モデルが違っても、同じものを別の形で書いている……と読んでよさそうです。
+  ただ、この論文の公理と証明の中身は、私はまだ読んでいないです。
+
+cobordism hypothesis との関係
+ Lurie さんの論文の Theorem 1.2.16 は、対称モノイダルな n-category について述べているです。
+  この論文の n-category は、弱い n-category の意味だと、用語の節で断っているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ Theorem 1.4.9 は、同じ主張を、対称モノイダルな (∞,n)-category に広げた版です。
+  導入は、微分同相群のホモトピー型まで取り込むための精密化だと説明しているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 2015年に Calaque さんと Scheimbauer さんは、cobordism の (∞,n)-category を complete n-fold Segal space で作ったです。
+  出典: [A note on the (∞,n)-category of cobordisms https://arxiv.org/abs/1509.08906]
+ Theorem 1.2.16 の「n-category」と、Calaque さんたちの「(∞,n)-category」の関係は、1.2.16 と 1.4.9 の違いとして読めたです。
+
+似た概念との違い
+ n-category は、n 段までの射しか持たないです。
+ (∞,n)-category は、すべての段の射を持つですが、n より上は可逆なので、ホモトピーの情報として扱われるです。
+  ここは、上の出典の定義から私がまとめた読みです。
+ 厳密な (strict) n-category は、n > 2 で扱いにくいと、Lurie さんの論文は注意しているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+
+わからないこと
+ Barwick さんの n-fold complete Segal space の正確な定義は、まだ読んでいないです。
+ どのモデルが、いちばん広く使われているかは、わからないです。
+
+出会った記事
+ [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+ [A note on the (∞,n)-category of cobordisms https://arxiv.org/abs/1509.08906]
+
+関連
+ [cobordism hypothesis] [Mathlib]
