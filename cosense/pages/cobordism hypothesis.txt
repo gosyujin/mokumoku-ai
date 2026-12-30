@@ -1,0 +1,69 @@
+定義
+ cobordism hypothesis は、拡張された位相的場の理論(extended TQFT)を分類する、という主張です。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ Lurie さんの2009年の論文では、枠付き(framed)の場合が Theorem 1.2.16 として書かれているです。
+  対称モノイダルな n 圏 C を値にとる、枠付きの拡張された場の理論 Z を考えるです。
+  Z を、1点での値 Z(*) に送る対応が、場の理論と、C の「fully dualizable」な対象とを、同型を除いて1対1に結ぶ……という主張です。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 言い換えると、枠付きの cobordism の n 圏は、1つの点という、fully dualizable な対象1つで自由に生成される、と説明されているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ fully dualizable は、n 圏の中での自然な有限性の条件だと、論文は説明しているです。
+  ベクトル空間の圏では、有限次元のベクトル空間のことだと書かれているです。
+  正確な定義は、論文の2.3節にあるそうですが、私はそこまで読んでいないです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+
+低い次元の例
+ 1次元の場の理論は、正の向きの1点に割り当てた、1つの有限次元のベクトル空間 V で決まると書かれているです。
+  円周に割り当てた値は、V の次元になるです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 2次元の場の理論の圏は、可換なフロベニウス代数の圏と同値だと書かれているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 点に割り当てた値だけで、高い次元の値まで決まってしまう……というのが、この仮説の驚きだと私は読んだです。
+  ここは私の読みです。
+
+登場背景
+ 1995年に、Baez さんと Dolan さんが、Higher-dimensional Algebra and Topological Quantum Field Theory で予想したです。
+  雑誌は J. Math. Phys. 36 (1995) 6073-6105 です。
+  arXiv の初版は1995年3月5日です。
+  出典: [arXiv q-alg/9503002 https://arxiv.org/abs/q-alg/9503002]
+ Baez さんと Dolan さんは、ユニタリな拡張された TQFT を、「n-Hilbert spaces」の n 圏への弱い n 関手として書くことを提案していたです。
+  出典: [arXiv q-alg/9503002 https://arxiv.org/abs/q-alg/9503002]
+ 2009年5月4日に、Lurie さんが、証明の概略を arXiv に出したです。
+  論文は111ページで、正確な定義や注意深い証明は、多くの場合、試みていないと、断り書きに書いているです。
+  出典: [On the Classification of Topological Field Theories https://arxiv.org/abs/0905.0465]
+ 2015年に、Calaque さんと Scheimbauer さんが、cobordism の (∞,n) 圏を、complete n-fold Segal spaces で作ったです。
+  Lurie さん流の fully extended な場の理論に、正確な定義を与えると書かれているです。
+  雑誌は Algebr. Geom. Topol. 19 (2019) 533-655 です。
+  出典: [A note on the (∞,n)-category of cobordisms https://arxiv.org/abs/1509.08906]
+
+その後
+ 2017年に、Ayala さんと Francis さんが、The cobordism hypothesis という論文を arXiv に出したです。
+  factorization homology with adjoints についての予想を仮定したうえで、cobordism hypothesis を証明する、という形です。
+  つまり、条件つきの証明です。
+  出典: [arXiv 1705.02240 https://arxiv.org/abs/1705.02240]
+ 2021年に、Grady さんと Pavlov さんが、The geometric cobordism hypothesis を arXiv に出したです。
+  Riemann 計量や接続のような、幾何の構造を持つ bordism に広げた一般化を証明する、と書いているです。
+  出典: [arXiv 2111.01095 https://arxiv.org/abs/2111.01095]
+ 2026年12月の Anthropic の記事は、cobordism hypothesis を、まだ開いた予想として扱っていたです。
+  Lurie さんの概略には開示された穴があり、当時、定理として証明したとは主張しなかった、と書かれているです。
+  出典: [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+ いま数学の人たちの間で、完全に証明された定理と見なされているかどうかは、わからないです。
+
+形式化
+ golden library では、Lean の主張は10行で、そのために83のモジュールで15,661行の Lean が要ったと書かれているです。
+  主張を書くだけで、その量です。
+  出典: [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+ 記事は、Baez さんと Dolan さんが求めていたのは定理ではなく定義だった、と書いているです。
+  正しい主張を見つけること自体が、20年の研究だったそうです。
+  出典: [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+
+似た概念との違い
+ cobordism hypothesis と、Atiyah さんの TQFT の公理との関係は、まだ一次の出典で確かめていないです。
+ Lurie さんの論文の Theorem 1.2.16 は「n 圏」と書いていて、Calaque さんたちは「(∞,n) 圏」と書いているです。
+  2つの言い方の関係は、まだ分からないです。
+
+出会った記事
+ [Tools for building a golden library for all of mathematics https://www.anthropic.com/research/tools-for-a-golden-library]
+
+関連
+ [Lean] [Mathlib]
