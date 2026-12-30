@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:07:20.183Z",
+  "updatedAt": "2026-12-30T01:37:21.227Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,26 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【やじうまミニレビュー】 E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html",
+      "published": "2026-12-29T21:16:23.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T01:37:21.227Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
+      "published": "2026-12-29T21:53:36.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T01:37:21.227Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -577,26 +597,6 @@
       "published": "2026-12-29T01:20:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T04:07:23.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Ruby の Ractor がすごくよくなったご報告（2026） - STORES Product Blog",
-      "url": "https://product.st.inc/entry/2026/12/29/114618",
-      "published": "2026-12-29T02:52:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T04:07:23.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "published": "2026-12-29T03:07:07.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T03:37:18.153Z",
       "offered": true
     }
   ]

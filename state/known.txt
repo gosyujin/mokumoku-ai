@@ -1,4 +1,5 @@
 -dSAFER
+(∞,n)-category
 ACME
 Aeneas
 AGENTS.md
