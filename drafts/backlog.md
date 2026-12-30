@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- n-disk algebra(E_n-algebra)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1206.5522
-  - メモ: factorization homology を掘ったときに、係数になる代数として出てきたです。E_n-algebra との関係、little disks operad も一緒に見るです。
 - factorization algebra(Costello・Gwilliam)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1206.5522
@@ -25,6 +21,14 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1206.5522
   - メモ: 円周の上の factorization homology が、これになると書かれていたです。元の定義の論文から当たるです(年はまだ確かめていないです)。
+- recognition principle(iterated loop space の)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1307.5213
+  - メモ: n-disk algebra を掘ったときに、E_n-algebra が iterated loop space を調べるために導入されたと出てきたです。May さんの1972年の本(Crossref 10.1007/BFb0067491)の PDF は画像で読めなかったです。Boardman・Vogt の1968年の論文は AMS の頁が 403 だったです。
+- A∞-algebra
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1307.5213
+  - メモ: E_1-algebra がほとんど A∞-algebra と同じだと出てきたです。Stasheff さんの元の論文から当たるです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564

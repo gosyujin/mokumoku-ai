@@ -1,0 +1,64 @@
+定義
+ n-disk algebra は、n 次元の円板 (R^n の互いに交わらない有限の和) の圏から、値の圏への対称モノイダルな関手です。
+  Ayala さんと Francis さんの論文では、Definition 3.1 で、対称モノイダルな関手の ∞-圏として定義されているです。
+  円板の圏は Definition 2.9 で、B-framed な R^n の互いに交わらない和だけを対象にした、多様体の圏の部分圏です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ E_n-algebra は、E_n operad の上の代数です。
+  E_n operad の代表は、Boardman さんと Vogt さんの little n-cubes operad です。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+2つの言い方の関係
+ 枠付き (framed) の円板の圏は、E_n operad から作った PROP と、ホモトピー同値だと書かれているです。
+  Ayala さんと Francis さんの論文では、Remark 2.10 です。
+  直線的な埋め込みで、little cubes の空間から枠付きの埋め込みの空間への写像がホモトピー同値になる……というのが理由です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ だから、枠付きの n-disk algebra は、E_n-algebra と同じものです。
+  枠を一般の B-framed にすると、E_n-algebra に、R^n の自己同型の作用が両立する形で加わったものになるです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 円板の言い方は、多様体への埋め込みと並べやすいです。
+  factorization homology は、n-disk algebra を、円板の圏から多様体の圏へ左 Kan 拡張したものとして定義されているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+  E_n-algebra をそのまま多様体の上に広げるより、円板の圏で書くほうが自然だから……と私は読んだです。
+   ここは私の読みで、論文がそう書いているかは確かめていないです。
+
+n による違い
+ E_1-algebra は、ほとんど A∞-algebra、つまりホモトピーの意味で結合的な代数と同じだと説明されているです。
+ E_∞-algebra は、ホモトピーの意味で可換な代数です。
+ n が大きくなるほど、可換に近い構造が段々に並ぶ、と説明されているです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ 対称モノイダルな ∞-圏では、可換な代数と E_∞-algebra は同値だと書かれているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+例
+ n 回のループ空間 Ω^n(Y) の特異鎖 C_*(Ω^n(Y)) は、E_n-algebra の構造を持つです。
+  Ginot さんのノートでは、Example 17 です。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ R^n の上の局所定数な factorization algebra は、E_n-algebra と同値だという Lurie さんの定理があるです。
+  Ginot さんのノートでは Theorem 9 で、逆向きの関手は factorization homology です。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+登場背景
+ E_n-algebra は、ループ空間を繰り返したもの (iterated loop space) や配置空間を調べるために導入されたと書かれているです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ Boardman さんと Vogt さんの論文「Homotopy-everything H-spaces」は、1968年の Bulletin of the AMS の74巻6号、1117-1122ページです。
+  出典: [Crossref 10.1090/S0002-9904-1968-12070-1 https://api.crossref.org/works/10.1090/S0002-9904-1968-12070-1]
+ May さんの本「The Geometry of Iterated Loop Spaces」は、1972年に Springer の Lecture Notes in Mathematics から出たです。
+  出典: [Crossref 10.1007/BFb0067491 https://api.crossref.org/works/10.1007/BFb0067491]
+  operad という語は、May さんが operations と monad を合わせて作ったと説明されているです。
+  出典: [Operad - Wikipedia https://en.wikipedia.org/wiki/Operad]
+ Lurie さんは2009年10月30日の論文で、little cubes operad の上の代数を、高次の圏の言葉で調べ直したです。
+  出典: [Derived Algebraic Geometry VI: E_k Algebras https://arxiv.org/abs/0911.0018]
+ E_m operad と E_n operad のテンソル積が E_{m+n} operad になるか、という問いがあるです。
+  素朴な期待は簡単な場合でも成り立たず、Fiedorowicz さんと Vogt さんは、cofibrant なもの同士なら成り立つと示したです。
+  出典: [An Additivity Theorem for the Interchange of E_n Structures https://arxiv.org/abs/1102.1311]
+
+わからないこと
+ May さんの本の PDF は、文字の層が無い画像で、認識の定理 (recognition principle) の正確な形は読めていないです。
+ Boardman さんと Vogt さんの論文の本文は、取得が拒まれて読めていないです。
+ Lurie さんの Higher Algebra の該当の節は、まだ読んでいないです。
+
+出会った記事
+ [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+関連
+ [factorization homology] [(∞,n)-category] [cobordism hypothesis]
