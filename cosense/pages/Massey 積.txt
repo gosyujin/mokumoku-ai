@@ -1,0 +1,64 @@
+定義
+ Massey 積は、コホモロジーの積が0になったところに出てくる、高次の積です。
+  3つの類 a, b, c で、ab = 0 と bc = 0 のときに、三重の積 <a, b, c> が定義されるです。
+  a, b, c の代表 u, v, w を取ると、uv と vw は exact (境界) になるです。
+  ds = uv、dt = vw となる s, t を選び、それで新しいコサイクルを作るです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ 三重の Massey 積は、1つの類ではなく、類の集まりです。
+  s と t の選び方が一つに決まらないので、その分のずれ (indeterminacy) が残るです。
+  ずれは、a を掛けたものと c を掛けたもので張られる部分で、その商の中で1つの元になるです。
+  集まりが0を含むとき、その Massey 積は自明だと言うです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ 次数は、|a| + |b| + |c| - 1 です。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ n 個の類の Massey 積 <a_1, ..., a_n> もあり、2つのときはふつうのカップ積、3つのときが三重の積です。
+  三重の積は、二次の (secondary) 演算として説明されているです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+
+登場背景
+ Massey さんが1958年に、メキシコシティの代数的トポロジーの国際シンポジウムで導入したです。
+  論文は「Some higher order cohomology operations」で、予稿集の145-154ページです。
+  DOI は見つけられず、本文も読んでいないです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ その前の1957年に、上原さんと Massey さんは、三重の積を使って Whitehead 積の Jacobi 恒等式を示したと書かれているです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ May さんは1969年に、行列の形に広げた「Matric Massey products」を書いているです。
+  Journal of Algebra の12巻4号、533-568ページです。
+  出典: [Crossref 10.1016/0021-8693(69)90027-1 https://api.crossref.org/works/10.1016/0021-8693(69)90027-1]
+
+何がうれしいか
+ Borromean rings は、どの2つの輪もほどけているのに、3つではほどけない絡み方です。
+  補空間のカップ積は2つずつではどれも0ですが、三重の Massey 積が0でない……それが3つの絡みを捉えると説明されているです。
+  > The complement of the Borromean rings has a non-trivial Massey product.
+   出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+  Massey さんは1998年に「Higher Order Linking Numbers」を書いているです。
+   Journal of Knot Theory and Its Ramifications の7巻3号、393-414ページです。
+   出典: [Crossref 10.1142/S0218216598000206 https://api.crossref.org/works/10.1142/S0218216598000206]
+   中身は読んでいないので、Borromean rings の話とどうつながるかは、わからないです。
+ 多様体が formal なら、Massey 積はすべて消えるです。
+  だから、0でない Massey 積が1つ見つかれば、formal でないと言えるです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ Longoni さんと Salvatore さんは、レンズ空間 L(7,1) と L(7,2) の2点の配置空間が、ホモトピー同値でないことを示したです。
+  2つの配置空間の普遍被覆で、Massey 積が違うことを使ったと書かれているです。
+  2つのレンズ空間そのものはホモトピー同値なので、配置空間はホモトピー不変ではない……という結論です。
+  出典: [Configuration spaces are not homotopy invariant https://arxiv.org/abs/math/0401075]
+  レンズ空間どうしがホモトピー同値であることは、Wikipedia の頁の説明と論文の題から私が読んだもので、論文の本文では確かめていないです。
+
+A∞-algebra とのつながり
+ A∞-algebra の極小模型の高次の積 m_n は、Massey 積が定義されるときには、それを持ち上げたものになると書かれているです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+  m_3 の値は1つに決まり、Massey 積は集まり……なので、m_3 は集まりの中から1つを選んだもの、と私は読んだです (推測です)。
+ Muro さんは2021年に、Koszul な operad の上の代数に Massey 積を広げる論文を出しているです。
+  結合的な場合と Lie の場合を、まとめて広げたものとして説明されているです。
+  極小模型とのつながりも扱われているです。
+  出典: [Massey products for algebras over operads https://arxiv.org/abs/2106.14996]
+
+わからないこと
+ Massey さんの1958年の論文の、元の定義の形です。
+ 4つ以上の Massey 積が「定義される」条件の正確な形です。
+
+出会った記事
+ [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+関連
+ [極小模型(A∞-algebra)] [A∞-algebra] [Hochschild homology]

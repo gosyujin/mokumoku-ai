@@ -29,10 +29,10 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
   - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
-- Massey 積
+- 高次の絡み数(higher order linking numbers)
   - 残した日: 2026-12-30
-  - 出会った記事: https://en.wikipedia.org/wiki/Massey_product
-  - メモ: 極小模型を掘ったときに、高次の積が持ち上げるもの、formal でないことの目印として出てきたです。Massey さんの1958年の導入、Borromean rings の例、A∞ との関係を見るです。
+  - 出会った記事: https://api.crossref.org/works/10.1142/S0218216598000206
+  - メモ: Massey 積を掘ったときに、Borromean rings の3つでの絡みを捉える話として出てきたです。Massey さんの1998年の同名の論文は書誌だけ見たです。Massey 積とどう対応するのか、ほかの人の定義があるのかを確かめるです。
 - Sullivan の極小模型(有理ホモトピー論)
   - 残した日: 2026-12-30
   - 出会った記事: https://api.crossref.org/works/10.1007/bf01389853
