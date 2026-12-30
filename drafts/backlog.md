@@ -2,9 +2,6 @@
 
 ## 読む
 
-- crypto-notes のノート 000007-verified-ml-dsa https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
-  - 残した日: 2026-12-25
-  - 理由: 12月25日に読んだノート 000003 が、ML-DSA の偽造不可能性を Lean で証明した先として挙げていたです。どこからが紙の上の議論かを見たいです。
 - Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
   - 残した日: 2026-12-30
   - 理由: Google の一次の発表です。12月30日の朝は、Lean の golden library の記事を先に選んだです。
@@ -12,6 +9,35 @@
 ## 掘る
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
+
+- Hertzbleed
+  - 残した日: 2026-12-31
+  - 出会った記事: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/
+  - メモ: Zen 5 で ML-DSA の署名が最大4サイクル速くなる件を、レビューがデータに依る周波数の変化(Hertzbleed)のせいだと書いていたです。GoFetch・DIT の用語ページとつなぐです。
+- MSIS(SelfTargetMSIS)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
+  - メモ: ノート 000007 の仮定です。レビューは、強い偽造不可能性で MSIS のノルムの上限が17%ゆるむと書いていたです。FIPS 204 と Dilithium の論文を当たるとよいです。
+- QRACM(QRAM)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
+  - メモ: ノート 000007 が、速い重ね合わせの読み出しに要るものとして、追加の仮定に置いていたです。QRAM との違いを見るです。
+- OPRF(Oblivious pseudorandom function)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://gigazine.net/news/20261230-anthropic-crypto-dump/
+  - メモ: ノート 000005 の Sylvanite の話で出てきたです。RFC 9497 があるはずですが、まだ確かめていないです。
+- FAEST
+  - 残した日: 2026-12-31
+  - 出会った記事: https://gigazine.net/news/20261230-anthropic-crypto-dump/
+  - メモ: ノート 000006 が FAEST v3 を改変していたと書かれていたです。NIST の追加の署名の募集との関係を確かめるです。
+- Wycheproof
+  - 残した日: 2026-12-31
+  - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
+  - メモ: ノート 000007 の試験に使われていた名前です。
+- Sail(命令セットの仕様の言語)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
+  - メモ: ノート 000007 が「No theorem composes our calls with runs of Sail.」と書いていたです。何のことかを確かめるです。
 
 - chiral algebra(Beilinson・Drinfeld)
   - 残した日: 2026-12-30
