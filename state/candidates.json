@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:07:21.906Z",
+  "updatedAt": "2026-12-30T09:37:19.366Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,26 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
+      "url": "https://anond.hatelabo.jp/20261229224136",
+      "published": "2026-12-29T13:46:13.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T09:37:19.366Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アンソロピック、隠しコードで端末情報収集 スパイウエアと批判も - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
+      "published": "2026-12-30T00:20:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T09:37:19.366Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -576,26 +596,6 @@
       "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
       "published": "2026-12-29T04:29:56.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-29T10:07:21.753Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
-      "published": "2026-12-29T06:17:23.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T10:07:21.753Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflare WorkersのRate Limitを設定する",
-      "url": "https://anarchysticky.com/stacks/4e2f0958-084b-41ef-a814-896112c1510a",
-      "published": "2026-12-28T21:23:01.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-29T10:07:21.753Z",
       "offered": true
     }
