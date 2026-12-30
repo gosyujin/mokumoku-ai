@@ -1,0 +1,61 @@
+定義
+ 有理数の上の可換な次数付き微分代数で、空間の有理ホモトピー型を代数に写したものです。
+  土台は、次数付きの空間 V の上の自由な次数付き可換代数 ΛV です。
+  微分 d には、生成元を順に並べたとき、前の生成元だけで書ける……という条件が付くです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+ V の次数0と1が0のときは、dV が ΛV の2次以上の部分に入ることが、極小の条件だと書かれているです。
+  Hess さんのノートでは Remark 1.11 です。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+
+空間との対応
+ 単連結で、有理ホモロジーが各次数で有限次元の空間 X には、極小モデルが同型を除いて一つあるです。
+  X の上の多項式の微分形式の代数 A_PL(X) の極小モデルとして定義されるです(Hess さんのノートの Definition 1.27)。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+ 生成元 V の双対が、X のホモトピー群に Q をテンソルしたものと同型です。
+  Hess さんのノートは、モデルの生成元から、ホモトピー群の捩れでない部分が読み取れると説明しているです。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+ 2つの空間の有理ホモトピー型が同じなのは、極小モデルが同型のときだけです。
+  d の2次の部分は、Whitehead 積の双対だと書かれているです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+例
+ 奇数次元の球面 S^(2n+1) の極小モデルは、生成元が1つで微分が0です。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+ 偶数次元の球面 S^(2n) の極小モデルは、次数 2n の y と次数 4n-1 の z で、dz = y^2 です。
+  そのため、有理ホモトピー群は次数 2n と 4n-1 に1つずつ残るです。
+  y の2乗が0にならない分を、z が打ち消しているように見えたです……ここは私の読みです。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+
+登場背景
+ Sullivan さんの論文「Infinitesimal computations in topology」は、1977年の Publications Mathématiques de l'IHÉS の47巻、269-331ページです。
+  出典: [Crossref Infinitesimal computations in topology https://api.crossref.org/works/10.1007/BF02684341]
+ それより前の1969年に、Quillen さんが「Rational Homotopy Theory」を Annals of Mathematics の90巻2号に書いているです。
+  出典: [Crossref Rational Homotopy Theory https://api.crossref.org/works/10.2307/1970725]
+  Quillen さんの側は、微分次数付きの Lie 代数で有理ホモトピー圏を表すと説明されているです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+ どちらの論文も、本文は読んでいないです。
+
+formal と Massey 積
+ 可換な微分次数付き代数が、そのコホモロジーと擬同型のジグザグでつながるとき、formal と呼ぶです(Hess さんのノートの Definition 2.1)。
+  球面、複素射影空間、コンパクトな Kähler 多様体は formal です。
+  出典: [arXiv math/0604626 Rational homotopy theory: a brief introduction https://arxiv.org/abs/math/0604626]
+  Kähler 多様体の結果は、1975年の Deligne さん、Griffiths さん、Morgan さん、Sullivan さんの論文です。
+  出典: [Crossref Real homotopy theory of Kähler manifolds https://api.crossref.org/works/10.1007/bf01389853]
+ formal なら高次の Massey 積はすべて消えるですが、逆は成り立たないと書かれているです。
+  Borromean rings の補空間は、0でない三重の Massey 積を持つので formal でないです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+似た概念との違い
+ A∞-algebra の極小模型は、m_1 = 0 の構造をコホモロジーに載せたものです。
+ Sullivan の極小模型は、自由な可換代数の上で、微分の1次の部分が0のものです。
+ どちらも「微分の線形な部分を消し、残りを高次の構造に押し込む」形に見えたです。
+  ここは私の読みで、推測です。
+  2つを正確に結ぶ定理には、まだ当たれていないです。
+ Hess さんのノートは、Massey 積には触れていなかったです。
+
+出会った記事
+ 2026年12月30日に、極小模型(A∞-algebra)を掘ったときに、同じ名前の別の概念として出てきたです。
+  [Crossref Real homotopy theory of Kähler manifolds https://api.crossref.org/works/10.1007/bf01389853]
+
+関連
+ [極小模型(A∞-algebra)] [Massey 積] [A∞-algebra]
