@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- A∞-algebra
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1307.5213
-  - メモ: E_1-algebra がほとんど A∞-algebra と同じだと出てきたです。Stasheff さんの元の論文から当たるです。
 - chiral algebra(Beilinson・Drinfeld)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1307.5213
@@ -33,6 +29,10 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
   - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
+- 極小模型(A∞-algebra の、Kadeishvili の定理)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/math/9910179
+  - メモ: A∞-algebra を掘ったときに、コホモロジーに m_1 = 0 の構造が同型を除いて一つ入る定理として出てきたです(Keller さんのノートの3.3節)。Kadeishvili さんの元の論文と年は、まだ当たっていないです。formal、Massey 積とのつながりも見るです。
 - group completion(grouplike)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/2402.03649

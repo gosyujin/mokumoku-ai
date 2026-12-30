@@ -1,0 +1,74 @@
+定義
+ A∞-algebra は、次数付きの空間 A と、n >= 1 ごとの写像 m_n: A^{⊗n} → A の族です。
+  m_n の次数は 2 - n です。
+  m_n の族は、Koszul の符号の決まりを付けた、一つの大きな恒等式の族を満たすです。
+  Keller さんの入門のノートでは、3.1節です。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ m_1 は微分で、m_1 を2回続けると0になるです。
+  m_2 は掛け算で、m_1 は m_2 に対して導分として振る舞うです。
+  m_3 は、m_2 の結合法則のずれを打ち消すホモトピーです。
+  だから、掛け算 m_2 は、ホモトピーを除いてだけ結合的です。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ strongly homotopy associative algebra、略して sha-algebra とも呼ばれると書かれているです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+特別な場合
+ m_n が n >= 3 で全部0なら、ただの dg algebra (微分付き次数付き代数) です。
+  逆に、どの dg algebra も、この形で A∞-algebra と見なせるです。
+ A が次数0だけに集まっているなら、ふつうの結合的な代数です。
+ m_1 についてのコホモロジー H*A は、m_2 から来る掛け算で、結合的な次数付き代数になるです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+登場背景
+ Stasheff さんが1960年代の初めに、A∞-space と A∞-algebra を導入したと書かれているです。
+  群に近い位相空間を調べる道具として……という説明です。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ ループ空間 ΩX では、ループのつなぎ合わせは、ホモトピーを除いてだけ結合的です。
+  そのずれを埋めるホモトピーが、m_3、m_4、……の役をするです。
+  ホモトピーの添字は、Stasheff さんの多面体 K_n で、次元は n - 2 です。
+   K_2 は1点、K_3 は区間 [0,1] で、その上に五角形が続くです。
+   この多面体は、ふつう associahedron と呼ばれているです (ノートの中では、この名前は使われていないです)。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ A∞-space の構造を持ち、連結成分が群になる空間は、ループ空間とホモトピー同値だと書かれているです。
+  これは、recognition principle の n = 1 の場合に当たる……と私は読んだです (推測です)。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ Stasheff さんの論文「Homotopy associativity of H-spaces」は2部に分かれているです。
+  I は、1963年の Transactions of the AMS の108巻2号、275-292ページです。
+  出典: [Crossref 10.1090/S0002-9947-1963-99936-3 https://api.crossref.org/works/10.1090/S0002-9947-1963-99936-3]
+  II は、同じ号の293-312ページです。
+  出典: [Crossref 10.1090/S0002-9947-1963-0158400-5 https://api.crossref.org/works/10.1090/S0002-9947-1963-0158400-5]
+ 1990年代に、Kontsevich さんの1994年の ICM の講演のあとで、使われる場面がまた増えたと書かれているです。
+  鏡映対称性を、A∞-category から来る2つの三角圏の同値の「影」として見る予想です。
+  楕円曲線の場合は、Polishchuk さんと Zaslow さんが示したと書かれているです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+極小模型
+ A∞-algebra A のコホモロジー H*A には、m_1 = 0 の A∞-algebra の構造が入るです。
+  その m_2 は A から来る掛け算で、H*A から A への擬同型が作れるです。
+  この構造は、同型を除いて一つに決まるです (ノートの3.3節の定理)。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ m_1 が0の A∞-algebra は minimal と呼ばれ、H*A に入る構造は極小模型 (minimal model) と呼ばれるです。
+ 極小模型で n >= 3 の m_n を全部0にできるとき、A は formal と呼ばれるです。
+ 高次の積 m_n は、Massey 積が定義されるときには、それを持ち上げたものになると書かれているです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ この定理は、ふつう Kadeishvili さんの名前で呼ばれるですが、元の論文はまだ当たっていないです。
+
+似た概念との違い
+ E_1-algebra は、ほとんど A∞-algebra と同じだと説明されているです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+  「ほとんど」が何を指すのかは、まだわからないです。
+ A∞-category は、対象が何個もある版です。
+  合成は結合的でなくてもよく、恒等射が無くてもよいと書かれているです。
+  m_n が n >= 3 で0のものが、dg category です。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+わからないこと
+ Stasheff さんの1963年の論文の本文は、まだ読んでいないです。
+ Kadeishvili さんの元の論文と、その年です。
+ Fukaya category の定義は、Keller さんのノートには書かれていなかったです。
+
+出会った記事
+ [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+関連
+ [n-disk algebra(E_n-algebra)] [recognition principle(iterated loop space)] [Hochschild homology]
