@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:37:18.366Z",
+  "updatedAt": "2026-12-30T04:07:22.289Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "GitHub - fournarin/claymation: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "url": "https://github.com/fournarin/claymation",
+      "published": "2026-12-28T18:37:41.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T04:07:22.289Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "「Ryzenベース」が当たり前だった1年 苦戦のIntelは次世代LGA1954で空気を変えられるか",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
       "published": "2026-12-29T21:18:34.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T03:37:18.366Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://github.com/aigamedev916/anime-body",
       "published": "2026-12-28T12:44:17.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-29T07:37:25.428Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI駆動開発を行うためのタスク管理方針",
-      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "published": "2026-12-28T22:06:59.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-29T07:37:25.428Z",
       "offered": true
     }
