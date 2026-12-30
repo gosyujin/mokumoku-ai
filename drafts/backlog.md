@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- factorization algebra(Costello・Gwilliam)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1206.5522
-  - メモ: factorization homology の前史と、場の量子論への応用として出てきたです。Beilinson・Drinfeld の chiral algebra との違いも見るです。
 - Hochschild homology
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1206.5522
@@ -29,6 +25,18 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1307.5213
   - メモ: E_1-algebra がほとんど A∞-algebra と同じだと出てきたです。Stasheff さんの元の論文から当たるです。
+- chiral algebra(Beilinson・Drinfeld)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1307.5213
+  - メモ: factorization algebra を掘ったときに、名前の元として出てきたです。本は2004年の AMS Colloquium Publications 51巻(Crossref 10.1090/coll/051)です。代数曲線の上の factorization algebra との対応を見るです。
+- vertex algebra
+  - 残した日: 2026-12-30
+  - 出会った記事: https://www.cambridge.org/core/books/factorization-algebras-in-quantum-field-theory/9597AFE8E8767F8F38A73C74B8F2501B
+  - メモ: Costello・Gwilliam の第1巻に「Holomorphic Field Theories and Vertex Algebras」の章があったです。chiral algebra と一緒に見るとよいです。
+- Batalin-Vilkovisky formalism
+  - 残した日: 2026-12-30
+  - 出会った記事: https://api.crossref.org/works/10.1017/9781316678664
+  - メモ: Costello・Gwilliam の第2巻が、これを作り直すと abstract に書いていたです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564

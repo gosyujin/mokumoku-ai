@@ -1,0 +1,68 @@
+定義
+ prefactorization algebra は、空間の開集合 U ごとに chain complex F(U) を割り当てるものです。
+  V の中の互いに交わらない開集合 U_1, ..., U_n に、F(U_1)⊗...⊗F(U_n) から F(V) への写像が与えられるです。
+  この写像は、並べ替えについて対称で、結合的である必要があるです。
+  Ginot さんのノートでは Definition 12 です。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ factorization algebra は、prefactorization algebra に、貼り合わせの条件を足したものです。
+  U の被覆が「factorizing」とは、U の有限個の相異なる点が、どれも被覆の互いに交わらない有限個の開集合に収まることです。
+  どの factorizing な被覆についても、Čech 複体から F(U) への写像が擬同型になることを求めるです(Definition 13)。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ 層は開集合を制限で結ぶですが、factorization algebra は、交わらない開集合をテンソル積で「掛け合わせる」です。
+  Ginot さんは、cosheaf の「乗法的で非可換な」類似と呼んでいるです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+局所定数と E_n-algebra
+ 円板 U が円板 V に入るとき、F(U) から F(V) への写像がいつも擬同型なら、局所定数と呼ぶです(Definition 14)。
+  局所定数な prefactorization algebra は、自動的に factorization algebra になるです(Remark 24)。
+ R^n の上の局所定数な factorization algebra は、E_n-algebra と同値です。
+  Ginot さんのノートでは Theorem 9 で、Lurie さんの定理として挙げられているです。
+  E_n-algebra への向きは大域切断で、逆向きは factorization homology です。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ 局所定数なものは、位相的場の理論の観測量に当たると書かれているです。
+
+場の理論の観測量
+ Costello さんと Gwilliam さんは、場の理論の観測量が factorization algebra をなす、という枠組みを作ったです。
+  > Factorization algebras were introduced to describe observables of Quantum Field Theories
+   出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+  開集合 U の観測量は、U の中だけで測れる量で、離れた場所の測定を合わせる操作が、構造の写像になる……と私は読んだです。
+   ここは私の読みで、本の本文では確かめていないです。
+ 量子の観測量は「存在するときには」factorization algebra をなす、と Ginot さんは慎重に書いているです(Example 23)。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+本
+ Costello さんと Gwilliam さんの本は、Cambridge University Press から2巻で出ているです。
+  第1巻は New Mathematical Monographs の31番で、印刷は2016年、398ページです。
+  第1巻には「Holomorphic Field Theories and Vertex Algebras」という章があるです。
+  出典: [Factorization Algebras in Quantum Field Theory, Volume 1 https://www.cambridge.org/core/books/factorization-algebras-in-quantum-field-theory/9597AFE8E8767F8F38A73C74B8F2501B]
+  > Factorization algebras are local-to-global objects that play a role in classical and quantum field theory
+   出典: [Factorization Algebras in Quantum Field Theory, Volume 1 https://www.cambridge.org/core/books/factorization-algebras-in-quantum-field-theory/9597AFE8E8767F8F38A73C74B8F2501B]
+ 第2巻は2021年9月に出て、相互作用のある場の理論から factorization algebra が出てくることを示すです。
+  Batalin-Vilkovisky の形式を作り直す話も入っているです。
+  出典: [Crossref の第2巻の書誌 https://api.crossref.org/works/10.1017/9781316678664]
+ 本文は読んでいないです。
+  Gwilliam さんの頁にある草稿の PDF は、取得が応えなかったです。
+  Cambridge の抜粋の PDF は、文字が取り出せなかったです。
+
+登場背景
+ factorization algebra という名前と考えは、Beilinson さんと Drinfeld さんから来ているです。
+  交わらない和についての写像が同値になる性質を「factorization property」と呼ぶのは、2人に倣ったものだと書かれているです(Remark 20)。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+  2人の本「Chiral Algebras」は、2004年に AMS の Colloquium Publications の51巻として出たです。
+  出典: [Crossref の Chiral Algebras の書誌 https://api.crossref.org/works/10.1090/coll/051]
+ Ayala さんと Francis さんは、Beilinson さんと Drinfeld さんの factorization algebra を、共形場理論の配置空間の積分の代数幾何版と説明しているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+似た概念との違い
+ factorization homology は、E_n-algebra から多様体の値を作る構成で、factorization algebra は、その値を開集合ごとに並べたもの……と私は読んだです。
+  Ginot さんは、2つの関係を、層係数のコホモロジーと特異コホモロジーの関係に例えているです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+ Costello さんたちの factorization algebra は位相空間の上のもので、Beilinson さんたちのものは代数曲線の上のものです。
+  ただ、2つの正確な対応は、まだ分からないです。
+ vertex algebra との関係は、第1巻の章の題で見ただけで、中身はわからないです。
+
+出会った記事
+ [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+関連
+ [factorization homology] [n-disk algebra(E_n-algebra)] [cobordism hypothesis]
