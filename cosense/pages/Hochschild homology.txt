@@ -1,0 +1,63 @@
+定義
+ Hochschild homology は、結合的な代数 A と、A の両側加群 M から作るホモロジーです。
+  体 k の上の代数では、HH_n(A,M) は、包絡代数 A^e = A ⊗ A^op の上の Tor として定義されるです。
+  両側加群は、包絡代数の上の加群とほとんど同じものだ、と説明されているです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+ 具体的には、C_n(A,M) = M ⊗ A^{⊗n} の複体(Hochschild complex)のホモロジーとして計算できるです。
+  面写像 d_0 から d_n の交代和を境界 b にすると、b を2回続けると0になるです。
+  面写像は単体的な加群をなし、Hochschild homology は、その単体的な加群のホモロジーです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+ cohomology の側は、Tor の代わりに Ext で定義されるです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+
+登場背景
+ 1945年に、Hochschild さんが、体の上の代数について Hochschild cohomology を入れたと書かれているです。
+  論文は「On the Cohomology Groups of an Associative Algebra」で、The Annals of Mathematics の46巻1号(1945年1月)です。
+  出典: [Crossref 10.2307/1969145 https://api.crossref.org/works/10.2307/1969145]
+  この論文は cohomology の題で、homology の側をいつ、誰が最初に書いたかは、わからないです。
+ 1956年に、Cartan さんと Eilenberg さんが、本「Homological Algebra」で、もっと一般の環の上の代数に広げたです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+
+HKR の定理
+ なめらかな可換代数 A では、HH_n(A/k) は、n 次の Kähler 微分形式と同型になるです。
+  Hochschild さん、Kostant さん、Rosenberg さんの名前から、HKR の定理と呼ばれているです。
+  同型は、反対称化の写像で具体的に書けるです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+ 論文は「Differential forms on regular affine algebras」で、Transactions of the AMS の102巻3号、383-408ページ(1962年)です。
+  出典: [Crossref 10.1090/S0002-9947-1962-0142598-8 https://api.crossref.org/works/10.1090/S0002-9947-1962-0142598-8]
+ 有理数の上の多項式環では、HH_* は、多項式環と dx_1 から dx_n の外積代数のテンソル積になるです。
+  代数の上の「微分形式」を、なめらかでない代数や非可換な代数にまで広げる道具……と私は読んだです。
+  ここは私の読みで、出典の言い方ではないです。
+ なめらかでない代数では、cotangent complex を使った、フィルトレーションつきの形になるです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+
+factorization homology との関係
+ Ayala さんと Francis さんは、円周の上の factorization homology が、Hochschild complex と同値だと示したです。
+  論文では Theorem 3.19 で、別の証明として Lurie さんの仕事を挙げているです。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 証明は、円周を2つの半円に分けて貼り合わせ、⊗-excision を使うです。
+  ∫_{S^1} A は A ⊗_{A⊗A^op} A と同値になり、これは上の Tor の式と同じ形です。
+  出典: [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+ 円周を2つに切って、その境目で A を両側から掛け合わせる……Hochschild homology を、そう絵で見られるのが面白いです。
+  ここは私の読みです。
+
+topological Hochschild homology
+ 同じ構成は、spectra のような ∞-圏の中でもでき、環 R の Eilenberg-MacLane spectrum から THH(R) が得られるです。
+  THH(R) から HH(R) への自然な写像は、0、1、2次では同型ですが、一般には違うです。
+  F_p では、HH_* は divided power の代数になり、THH_* は2次の変数の多項式環 F_p[x] になるです。
+  出典: [Hochschild homology - Wikipedia https://en.wikipedia.org/wiki/Hochschild_homology]
+
+わからないこと
+ cyclic homology との関係は、Wikipedia の頁には書かれていなかったです。
+  Connes さんの「Non-commutative differential geometry」(Publ. IHES 62巻、1985年)が手がかりになりそうです。
+   出典: [Crossref 10.1007/BF02698807 https://api.crossref.org/works/10.1007/BF02698807]
+  Jones さんの「Cyclic homology and equivariant homology」(Invent. Math. 87巻2号、1987年)も、題だけを見たです。
+   出典: [Crossref 10.1007/BF01389424 https://api.crossref.org/works/10.1007/BF01389424]
+  どちらも本文は読んでいないので、中身は、わからないです。
+ 自由ループ空間のホモロジーとのつながりも、一次の出典では確かめていないです。
+
+出会った記事
+ [Factorization homology of topological manifolds https://arxiv.org/abs/1206.5522]
+
+関連
+ [factorization homology] [n-disk algebra(E_n-algebra)] [factorization algebra]

@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Hochschild homology
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1206.5522
-  - メモ: 円周の上の factorization homology が、これになると書かれていたです。元の定義の論文から当たるです(年はまだ確かめていないです)。
 - recognition principle(iterated loop space の)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1307.5213
@@ -37,6 +33,10 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://api.crossref.org/works/10.1017/9781316678664
   - メモ: Costello・Gwilliam の第2巻が、これを作り直すと abstract に書いていたです。
+- cyclic homology
+  - 残した日: 2026-12-30
+  - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
+  - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564
