@@ -24,7 +24,7 @@
   出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
  May さんは1969年に、行列の形に広げた「Matric Massey products」を書いているです。
   Journal of Algebra の12巻4号、533-568ページです。
-  出典: [Crossref 10.1016/0021-8693(69)90027-1 https://api.crossref.org/works/10.1016/0021-8693(69)90027-1]
+  出典: [Crossref Matric Massey products https://api.crossref.org/works/10.1016/0021-8693%2869%2990027-1]
 
 何がうれしいか
  Borromean rings は、どの2つの輪もほどけているのに、3つではほどけない絡み方です。
