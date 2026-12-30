@@ -223,6 +223,7 @@ Module-SIS
 MPIC
 multi-assurance evaluation
 mutation testing
+n-disk algebra(E_n-algebra)
 NATO Cyber Security Centre
 NATO D32
 NATO Integrated Cyber Defence Centre

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:07:21.477Z",
+  "updatedAt": "2026-12-30T03:37:18.366Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,16 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Ryzenベース」が当たり前だった1年 苦戦のIntelは次世代LGA1954で空気を変えられるか",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
+      "published": "2026-12-29T21:18:34.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T03:37:18.366Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-28T22:06:59.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T07:37:25.428Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
-      "url": "https://japan.cnet.com/article/35257123/",
-      "published": "2026-12-29T04:24:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T07:07:23.540Z",
       "offered": true
     }
   ]
