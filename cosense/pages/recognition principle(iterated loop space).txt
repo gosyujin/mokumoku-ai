@@ -1,0 +1,69 @@
+定義
+ recognition principle は、ある空間が n 回のループ空間 Ω^n Y と弱同値になるのは、どんな内部の構造を持つときか……を言い当てる定理です。
+ 答えは、little n-cubes operad C_n の上の代数の構造 (C_n-space、E_n-space) です。
+  Mandell さんの解説では、C_n が、連結な空間について、n 回のループ空間の構造と本質的に同じ構造を決める、と説明されているです。
+  出典: [Operads and Operadic Algebras in Homotopy Theory https://arxiv.org/abs/1912.13047]
+ Ω^n Y が C_n の代数になる向きは、やさしい側です。
+  recognition principle は、その逆向き (ホモトピーの意味の逆) だと書かれているです。
+  出典: [A recognition principle for iterated suspensions as coalgebras over the little cubes operad https://arxiv.org/abs/2210.00839]
+
+条件のつき方
+ 書き方は、出典ごとに少しずつ違ったです。
+  Mandell さんの解説は「連結な空間について」と書いているです。
+  出典: [Operads and Operadic Algebras in Homotopy Theory https://arxiv.org/abs/1912.13047]
+  Flynn-Connolly さんたちの論文の序文は、条件を付けずに「every little n-cubes algebra」と短く書いているです。
+  出典: [A recognition principle for iterated suspensions as coalgebras over the little cubes operad https://arxiv.org/abs/2210.00839]
+  Kong さん、May さん、Zou さんの論文では、単位の写像は group completion で、grouplike なら同値だ、と書かれているです (Theorem 0.1)。
+  出典: [Group completions and the homotopical monadicity theorem https://arxiv.org/abs/2402.03649]
+ 連結な空間は grouplike になるので、3つの書き方は同じことを言っている……と私は読んだです。
+  ここは私の読みです。
+  grouplike の正確な定義 (Kong さんたちの Definition 2.6、2.8) は、まだ読んでいないです。
+ n 回の場合の形は、(n-1) 回連結な空間についての主張として、Kong さんたちの Theorem 5.13 にまとめられているです。
+  n = 1 の場合は、Moore のループ空間を使い、Fiedorowicz さんの仕事の見直しだと書かれているです。
+  出典: [Group completions and the homotopical monadicity theorem https://arxiv.org/abs/2402.03649]
+
+近似定理
+ recognition principle と組になる定理に、approximation theorem があるです。
+  C_n から作るモナドが、Ω^n Σ^n と弱同値になる、という主張です。
+  May さんの本の Theorem 6.1 として引かれ、連結な空間の上で弱同値だと書かれているです。
+  出典: [A recognition principle for iterated suspensions as coalgebras over the little cubes operad https://arxiv.org/abs/2210.00839]
+ Kong さんたちは、近似定理には、いつもあるモナドの自然な写像が必要だと書いているです (2.4節)。
+  出典: [Group completions and the homotopical monadicity theorem https://arxiv.org/abs/2402.03649]
+
+登場背景
+ operad は、May さんの本「The Geometry of Iterated Loop Spaces」で初めて出てきたと書かれているです。
+  Boardman さんと Vogt さんは、それより前に、同じものを「PROP in standard form」として暗に定義していたそうです。
+  出典: [Operads and Operadic Algebras in Homotopy Theory https://arxiv.org/abs/1912.13047]
+  本は1972年に Springer の Lecture Notes in Mathematics から出たです。
+  出典: [Crossref 10.1007/BFb0067491 https://api.crossref.org/works/10.1007/BFb0067491]
+ Mandell さんの解説は、operad が最初に役立ったのが、この n 回のループ空間の話だったと書いているです。
+  出典: [Operads and Operadic Algebras in Homotopy Theory https://arxiv.org/abs/1912.13047]
+
+その後の広がり
+ Guillou さんと May さんは、群 G の作用のある場合に、V 回のループ G 空間の recognition principle を作ったです。
+  論文は2017年の Algebraic & Geometric Topology の17巻、3259-3339ページです。
+  出典: [Equivariant iterated loop space theory and permutative G-categories https://arxiv.org/abs/1207.3459]
+ Flynn-Connolly さんたちは、逆の側……n 回の懸垂を、little cubes operad の上の余代数として見分ける定理を示したです。
+  出典: [A recognition principle for iterated suspensions as coalgebras over the little cubes operad https://arxiv.org/abs/2210.00839]
+ Kong さんたちの論文は、2024年2月6日に出て、2026年7月14日に第2版が出ているです。
+  50年たっても、同じ定理の形を整え直す仕事が続いているのが、面白いです。
+  出典: [Group completions and the homotopical monadicity theorem https://arxiv.org/abs/2402.03649]
+
+ほかの語とのつながり
+ n 回のループ空間の特異鎖 C_*(Ω^n Y) は、E_n-algebra の構造を持つです。
+ Lurie さんの非可換 Poincaré 双対 (Ginot さんのノートの Theorem 7) は、(n-1) 回連結な Y について、factorization homology とループ空間を結ぶです。
+  n = 1 で Y が連結なら、Goodwillie さんの擬同型 HH(C_*(ΩY)) と C_*(LY) の同値になると書かれているです。
+  LY は自由ループ空間で、Hochschild homology と自由ループ空間がここでつながるです。
+  出典: [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+わからないこと
+ May さんの本の本文は、PDF に文字の層が無く、今回も読めていないです。
+  本の中の認識の定理の番号と、正確な形は、わからないです。
+ Boardman さんと Vogt さんの側の証明の形は、わからないです。
+ grouplike の正確な定義は、一次の出典では、まだ確かめていないです。
+
+出会った記事
+ [Notes on factorization algebras, factorization homology and applications https://arxiv.org/abs/1307.5213]
+
+関連
+ [n-disk algebra(E_n-algebra)] [factorization homology] [Hochschild homology]

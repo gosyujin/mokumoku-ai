@@ -13,10 +13,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- recognition principle(iterated loop space の)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1307.5213
-  - メモ: n-disk algebra を掘ったときに、E_n-algebra が iterated loop space を調べるために導入されたと出てきたです。May さんの1972年の本(Crossref 10.1007/BFb0067491)の PDF は画像で読めなかったです。Boardman・Vogt の1968年の論文は AMS の頁が 403 だったです。
 - A∞-algebra
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/1307.5213
@@ -37,6 +33,10 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
   - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
+- group completion(grouplike)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/2402.03649
+  - メモ: recognition principle を掘ったときに、単位の写像が group completion で、grouplike なら同値だと出てきたです(Theorem 0.1)。grouplike の定義は Definition 2.6、2.8、3.28 にあるですが、まだ読んでいないです。ar5iv は後半で切れるので、arxiv.org/html を offset で読むとよいです。May さんの本の PDF(Ravenel さんの頁のものも)は画像で読めないです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564
