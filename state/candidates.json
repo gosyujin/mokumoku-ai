@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:07:20.782Z",
+  "updatedAt": "2026-12-30T13:37:18.767Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,16 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～",
+      "url": "https://www.nicovideo.jp/watch/sm47232010",
+      "published": "2026-12-29T13:52:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T13:37:18.767Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://www.techno-edge.net/article/2026/12/29/6196.html",
       "published": "2026-12-29T03:04:51.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
-      "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "published": "2026-12-29T12:47:13.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }

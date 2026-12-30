@@ -274,6 +274,7 @@ Pulse
 QNAME minimization
 QROM(quantum random oracle model)
 Quantum-resistant Root Store
+Quillen モデル(有理ホモトピー論)
 ransomware-as-a-service
 recognition principle(iterated loop space)
 ReDoS
