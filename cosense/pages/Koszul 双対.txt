@@ -1,0 +1,65 @@
+定義
+ Koszul 双対は、2つの代数(や operad)の加群や代数の圏を、互いに行き来させる双対の一族です。
+  表現論、代数、トポロジーにまたがる双対の総称として説明されているです。
+  名前は Jean-Louis Koszul さんから来ているです。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+ 代数の場合は、2次の関係だけで書ける代数 A = T(V)/R が出発点です。
+  双対 A! は、V の双対空間の上で、R に直交する関係で割った代数です。
+  Koszul な代数の双対もまた Koszul で、A! の反対環は Ext_A(k,k) になるです。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+ いちばん基本の例は、対称代数 S(V) と、双対空間の外積代数 Λ(V*) の組です。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+
+主な主張
+ A が Koszul なら、A の次数付き加群と A! の次数付き加群の導来圏の、ある部分圏どうしが同値になるです。
+  どの部分圏かは、有界性の条件で決まると書かれているです。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+ 外積代数の加群と、射影空間の上の連接層を結ぶ BGG 対応も、この形の例として挙げられているです。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+
+operad の場合
+ Ginzburg さんと Kapranov さんは、2次の operad に双対を定義して、この考えを operad に広げたです。
+  論文「Koszul duality for Operads」は、1994年の Duke Math. J. の76巻1号、203-272ページです。
+  出典: [arXiv 0709.1228 https://arxiv.org/abs/0709.1228]
+ 結合的な代数の operad は自分自身と双対で、可換代数の operad と Lie 代数の operad は互いに双対です。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+ Heuts さんの解説では、可換の cooperad の cobar 構成が、次数をずらした Lie の operad になると書かれているです(Example 4.5)。
+  逆向きに、Lie の operad の bar 構成は、次数をずらした可換の cooperad になるです。
+  Ginzburg さん・Kapranov さんと、Getzler さん・Jones さんの名前が添えられているです。
+  出典: [arXiv 1907.13055 https://arxiv.org/abs/1907.13055]
+ Getzler さんと Jones さんの1994年の論文は、2次元の位相的場の理論のために operad の背景をまとめたものです。
+  出典: [arXiv hep-th/9403055 https://arxiv.org/abs/hep-th/9403055]
+
+有理ホモトピー論とのつながり
+ Heuts さんの解説の Remark 4.9 では、有理数の上で Lie の operad に当てはめると、Quillen さんの定理(Theorem 2.8)が戻ってくるとされているです。
+  Lie 代数のモデルと余可換余代数のモデルの同値が、この双対の一つの姿……と読めたです。
+  出典: [arXiv 1907.13055 https://arxiv.org/abs/1907.13055]
+ 同じ解説の Remark 4.4 では、可換の場合に André-Quillen homology、結合的な場合に Hochschild homology の仲間が出てくると書かれているです。
+  出典: [arXiv 1907.13055 https://arxiv.org/abs/1907.13055]
+
+歴史
+ 1970年に Priddy さんが「Koszul resolutions」を書いているです。
+  Transactions of the AMS の152巻1号、39-60ページです。
+  出典: [Crossref Koszul resolutions https://api.crossref.org/works/10.1090/S0002-9947-1970-0265437-8]
+  本文は読んでいないので、そこで何が示されたかは、わからないです。
+ 原型の例は、1978年の Bernstein さん、I. Gelfand さん、S. Gelfand さんのものだと書かれているです。
+  出典: [Wikipedia Koszul duality https://en.wikipedia.org/wiki/Koszul_duality]
+ 1996年には、Beilinson さん、Ginzburg さん、Soergel さんが表現論の中で枠組みを整えたです。
+  論文「Koszul Duality Patterns in Representation Theory」は、J. Amer. Math. Soc. の9巻2号、473-527ページです。
+  出典: [Crossref Koszul Duality Patterns in Representation Theory https://api.crossref.org/works/10.1090/S0894-0347-96-00192-0]
+
+似た概念との違い
+ Quillen モデルは、有理ホモトピー論の中での具体的な同値です。
+  Koszul 双対は、それを含む、もっと広い型の名前だと私は読んだです(推測です)。
+ Koszul 複体(可換環論の)との正確な関係は、まだ分からないです。
+
+わからないこと
+ Koszul な代数の正確な定義(Koszul 分解が線形になる、という条件の形)は、一次の出典で確かめていないです。
+ Priddy さんの論文と、Ginzburg さん・Kapranov さんの論文の本文は、読んでいないです。
+
+出会った記事
+ [Heuts さんの解説 Lie algebra models for unstable homotopy theory https://arxiv.org/abs/1907.13055]
+ [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+関連
+ [Quillen モデル(有理ホモトピー論)] [Sullivan の極小模型(有理ホモトピー論)] [A∞-algebra] [Hochschild homology] [Massey 積]

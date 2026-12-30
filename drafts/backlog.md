@@ -37,10 +37,10 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Rational_homotopy_theory
   - メモ: Quillen モデルを掘ったときに、可換代数から Lie 代数へ移る道具として出てきたです。Wikipedia は、Lie 代数のコホモロジーとの行き来を Koszul 双対の一種と呼んでいたです。
-- Koszul 双対
+- BGG 対応(Bernstein-Gelfand-Gelfand)
   - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1907.13055
-  - メモ: Quillen モデルを掘ったときに、Lie 代数と余可換余代数の同値の背景として出てきたです。Heuts さんの解説の4節(bar-cobar、Example 4.5 の Ginzburg-Kapranov、Getzler-Jones)が手がかりです。ar5iv は100000字で切れるので、offset で後半を読むとよいです。
+  - 出会った記事: https://en.wikipedia.org/wiki/Koszul_duality
+  - メモ: Koszul 双対を掘ったときに、外積代数の加群と射影空間の上の連接層を結ぶ例として出てきたです。1978年が原型と書かれていたです。Koszul 複体(可換環論の)との関係も一緒に見るです。AMS の頁は 403 なので、Crossref の書誌を使うとよいです。
 - group completion(grouplike)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/2402.03649
