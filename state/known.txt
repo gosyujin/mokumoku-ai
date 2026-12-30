@@ -190,6 +190,7 @@ Kerberos v5
 Kestrel
 KEV
 Knip
+Koszul 双対
 KyberSlash
 Language Server Protocol(LSP)
 large elimination

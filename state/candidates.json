@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:07:33.201Z",
+  "updatedAt": "2026-12-30T22:07:23.052Z",
   "items": [
     {
       "feed": "piyolog",
@@ -11,12 +11,63 @@
       "offered": true
     },
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "majicaのポイント不正付与についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/005831",
-      "published": "2026-12-27T15:58:31.000Z",
-      "foundAt": "2026-12-27T22:07:19.489Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
+      "published": "2026-12-15T09:45:03.000Z",
+      "bookmarks": 25,
+      "foundAt": "2026-12-30T22:07:23.052Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+      "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+      "published": "2026-12-30T12:35:21.000Z",
+      "bookmarks": 23,
+      "foundAt": "2026-12-30T22:07:23.052Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.",
+      "url": "https://github.com/gitkb/meta",
+      "published": "2026-12-08T06:10:40.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-30T22:07:23.052Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
+      "published": "2026-12-30T14:08:28.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-30T22:07:23.052Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQL",
+      "url": "https://github.com/Cloto-dev/CPersona",
+      "published": "2026-12-30T03:31:48.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-30T22:07:23.052Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
+      "published": "2026-12-30T06:09:35.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T22:07:23.052Z",
       "offered": true
     },
     {
@@ -546,56 +597,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
       "published": "2026-12-29T17:55:05.000Z",
       "bookmarks": 15,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "published": "2026-12-29T14:54:12.000Z",
-      "bookmarks": 22,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年のLinuxを振り返る | gihyo.jp",
-      "url": "https://gihyo.jp/article/2026/12/daily-linux-261229",
-      "published": "2026-12-29T07:36:18.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
-      "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
-      "published": "2026-12-29T09:18:36.000Z",
-      "bookmarks": 19,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "主要企業3割がAIで｢社員減らす」、経営改革へ活用広がる 日経調査 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/",
-      "published": "2026-12-29T09:20:39.000Z",
-      "bookmarks": 20,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/29/6196.html",
-      "published": "2026-12-29T03:04:51.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }
