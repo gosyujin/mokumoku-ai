@@ -161,6 +161,7 @@ HAFNIUM
 HexStrike
 High Value Asset
 higher inductive types
+Hochschild homology
 HOL Light
 HOL4
 HolLean
