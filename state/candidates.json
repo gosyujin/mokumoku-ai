@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:07:22.289Z",
+  "updatedAt": "2026-12-30T04:37:19.141Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,16 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "published": "2026-12-30T04:01:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T04:37:19.141Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -586,16 +596,6 @@
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
       "published": "2026-12-29T03:17:16.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-29T07:37:25.428Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - aigamedev916/anime-body",
-      "url": "https://github.com/aigamedev916/anime-body",
-      "published": "2026-12-28T12:44:17.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-29T07:37:25.428Z",
       "offered": true
     }
