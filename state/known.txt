@@ -321,6 +321,7 @@ store now, decrypt later
 Strong Certificate Mapping
 strong name
 SUF-CMA
+Sullivan の極小模型(有理ホモトピー論)
 SUPERCOP
 SymCrypt
 test oracle

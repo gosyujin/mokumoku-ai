@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:07:29.295Z",
+  "updatedAt": "2026-12-30T12:37:20.520Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,46 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO",
+      "url": "https://webweb.hatenablog.com/blog/other/2026-end",
+      "published": "2026-12-30T05:49:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T12:37:20.520Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261230-487841/",
+      "published": "2026-12-30T07:48:07.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-30T12:37:20.520Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026 年の Web を振り返る | blog.jxck.io",
+      "url": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
+      "published": "2026-12-30T10:40:03.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T12:37:20.520Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "SSLストア — 自動更新対応のSSLサーバ証明書格安販売。低価格でSSLサーバ証明書をご提供。",
+      "url": "https://www.ssl-store.jp/",
+      "published": "2013-04-02T01:56:04.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-30T12:37:20.520Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -556,46 +596,6 @@
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
       "published": "2026-12-29T12:47:13.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
-      "published": "2026-12-28T01:06:30.000Z",
-      "bookmarks": 15,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - constantterm/gln",
-      "url": "https://github.com/constantterm/gln",
-      "published": "2026-12-29T13:40:46.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Raphire/Win11Debloat: A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and custom",
-      "url": "https://github.com/raphire/win11debloat",
-      "published": "2026-05-05T04:24:06.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
-      "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "published": "2026-12-29T06:20:10.000Z",
-      "bookmarks": 8,
       "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }
