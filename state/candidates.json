@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:37:20.733Z",
+  "updatedAt": "2026-12-30T03:07:21.477Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Critを導入したらコーディングAIへのフィードバックがとても楽になった",
+      "url": "https://zenn.dev/tenkei/articles/5ba5c993dfb8d6",
+      "published": "2026-07-13T22:25:33.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-30T03:07:21.477Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
       "url": "https://japan.cnet.com/article/35257137/",
       "published": "2026-12-29T23:47:33.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T02:37:20.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-29T08:02:40.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T02:37:20.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-29T04:24:10.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T07:07:23.540Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "転職をしました｜chihiroxx",
-      "url": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
-      "published": "2026-12-29T04:19:00.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-29T06:07:18.886Z",
       "offered": true
     }
   ]
