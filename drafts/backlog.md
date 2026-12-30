@@ -33,10 +33,14 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://api.crossref.org/works/10.1142/S0218216598000206
   - メモ: Massey 積を掘ったときに、Borromean rings の3つでの絡みを捉える話として出てきたです。Massey さんの1998年の同名の論文は書誌だけ見たです。Massey 積とどう対応するのか、ほかの人の定義があるのかを確かめるです。
-- Quillen モデル(有理ホモトピー論)
+- André-Quillen コホモロジー
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Rational_homotopy_theory
-  - メモ: Sullivan の極小模型を掘ったときに、微分次数付きの Lie 代数の側のモデルとして出てきたです。論文は Annals of Mathematics 90巻2号(1969年、Crossref 10.2307/1970725)です。Sullivan の側との双対が Koszul 双対の一種だと Wikipedia に書かれていたので、A∞ の極小模型との関係もここで見えるかもしれないです。
+  - メモ: Quillen モデルを掘ったときに、可換代数から Lie 代数へ移る道具として出てきたです。Wikipedia は、Lie 代数のコホモロジーとの行き来を Koszul 双対の一種と呼んでいたです。
+- Koszul 双対
+  - 残した日: 2026-12-30
+  - 出会った記事: https://arxiv.org/abs/1907.13055
+  - メモ: Quillen モデルを掘ったときに、Lie 代数と余可換余代数の同値の背景として出てきたです。Heuts さんの解説の4節(bar-cobar、Example 4.5 の Ginzburg-Kapranov、Getzler-Jones)が手がかりです。ar5iv は100000字で切れるので、offset で後半を読むとよいです。
 - group completion(grouplike)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/2402.03649

@@ -1,0 +1,53 @@
+定義
+ 単連結な有理空間のホモトピー論を、有理数の上の微分次数付き Lie 代数で表したものです。
+  Quillen さんの定理では、単連結な有理空間のホモトピー圏が、連結な微分次数付き Lie 代数のホモトピー圏と同値です。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+  Heuts さんの解説では Theorem 1.1 で、空間から Lie 代数への関手を L_Q と書いているです。
+  出典: [arXiv 1907.13055 Lie algebra models for unstable homotopy theory https://arxiv.org/abs/1907.13055]
+ 同じ空間の圏は、単連結な微分次数付き余可換余代数のホモトピー圏とも同値だと書かれているです。
+  Wikipedia は、これを Quillen さんの論文の Corollary II.6.2 として引いているです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+ホモトピー群との対応
+ Lie 代数のモデルのホモロジーは、空間のホモトピー群に Q をテンソルしたものを、次数を1つずらしたものです。
+  Heuts さんの解説では、H_*(L_Q(X)) が π_{*+1}X ⊗ Q と同型だと書かれているです。
+  そのホモロジーに入る括弧積は、古典的な Whitehead 積に対応するです。
+  出典: [arXiv 1907.13055 Lie algebra models for unstable homotopy theory https://arxiv.org/abs/1907.13055]
+ 次数のずれは、ループ空間に移ったぶんだと読めたです。
+  ループ空間の有理ホモロジーは、有理ホモトピーの Lie 代数の普遍包絡代数と同型だと書かれているです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+登場背景
+ Quillen さんの論文「Rational Homotopy Theory」は、1969年9月の Annals of Mathematics の90巻2号、205ページからです。
+  出典: [Crossref Rational Homotopy Theory https://api.crossref.org/works/10.2307/1970725]
+  Sullivan さんの1977年の論文より前です。
+ この同値は、Quillen さんのモデル圏の理論の、最初期の応用の一つだと書かれているです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+ 2025年に、Chatzitheodoridis さんが、Quillen さんのモデル構造を単体的集合の局所化として作り直す論文を出しているです。
+  単連結でない空間にも広げる話だと、abstract からは読めたです……本文は読んでいないです。
+  出典: [arXiv 2505.23322 A modern perspective on rational homotopy theory https://arxiv.org/abs/2505.23322]
+
+Sullivan の極小模型との関係
+ Lie 代数から可換代数へは Lie 代数のコホモロジーで、可換代数から Lie 代数へは André-Quillen コホモロジーで移れるです。
+  Wikipedia は、この行き来を Koszul 双対の一種と呼んでいるです。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+ Lie 代数と余可換余代数の同値は、Chevalley-Eilenberg の関手 CE で与えられるです(Heuts さんの解説の Theorem 2.8)。
+  逆向きは、導来の原始元を取り、次数を1つ下げるものです。
+  出典: [arXiv 1907.13055 Lie algebra models for unstable homotopy theory https://arxiv.org/abs/1907.13055]
+ Sullivan の側では、微分の2次の部分が Whitehead 積の双対です。
+  Quillen の側では、Whitehead 積がそのまま括弧積に出るので……同じ積を、表と裏から見ているように見えたです。
+  ここは私の読みで、推測です。
+  出典: [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+似た概念との違い
+ Sullivan の極小模型は可換代数で、コホモロジーの側から空間を見るです。
+ Quillen モデルは Lie 代数で、ループ空間のホモトピー群の側から空間を見るです。
+ Quillen さんの元の論文で、単体的集合から単体的群などを経て Lie 代数に至る、途中の段の形は、まだわからないです。
+ Quillen の極小モデルの正確な定義も、まだ当たれていないです。
+
+出会った記事
+ 2026年12月30日に、Sullivan の極小模型を掘ったときに、Lie 代数の側のモデルとして出てきたです。
+  [Wikipedia Rational homotopy theory https://en.wikipedia.org/wiki/Rational_homotopy_theory]
+
+関連
+ [Sullivan の極小模型(有理ホモトピー論)] [Massey 積] [A∞-algebra] [recognition principle(iterated loop space)]
