@@ -1,0 +1,63 @@
+定義
+ A∞-algebra で、微分 m_1 が0のものは minimal (極小) と呼ばれるです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ A∞-algebra A のコホモロジー H*A には、m_1 = 0 の A∞-algebra の構造が入るです。
+  その m_2 は、A の m_2 から来る、ふつうの掛け算です。
+  H*A から A への A∞-algebra の擬同型で、H*A の恒等写像を持ち上げるものが作れるです。
+  このときの H*A を、A の極小模型 (minimal model) と呼ぶです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ 構造は、同型を除いて一つに決まるです……ただし、その同型そのものは一つではないです。
+  > Moreover, this structure is unique up to (non unique) isomorphism of A∞-algebras.
+   出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ Keller さんの入門のノートでは、3.3節の定理です。
+  ふつう、Kadeishvili さんの定理と呼ばれているです。
+
+何がうれしいか
+ コホモロジーは小さいですが、m_2 だけでは、元の A の情報が落ちるです。
+  落ちた情報を、m_3、m_4、……の高次の積が持っている……と私は読んだです (推測です)。
+ 高次の積 m_n は、Massey 積が定義されるときには、それを持ち上げたものになると書かれているです。
+  ノートには、関係 γβα = 0 の箙の例で、m_3(a, b, c) = e だけが0でない高次の積になる例があるです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+formal
+ 極小模型で、n >= 3 の m_n を全部0にできるとき、A は formal と呼ばれるです。
+  そのとき、極小模型は、ふつうの結合的な次数付き代数になるです。
+ 次数付き代数 B で、コホモロジーが B と同型な A∞-algebra がどれも formal になるとき、B は intrinsically formal と呼ばれるです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ 多様体の formal では、Massey 積がすべて消えると説明されているです。
+  0でない Massey 積が見つかれば、formal でないと言えるです。
+  Borromean rings の補空間には、0でない Massey 積があると書かれているです。
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ Deligne さん、Griffiths さん、Morgan さん、Sullivan さんは、コンパクトな Kähler 多様体が formal だと示したです。
+  論文「Real homotopy theory of Kähler manifolds」は、1975年の Inventiones Mathematicae 29巻3号、245-274ページです。
+  出典: [Crossref 10.1007/bf01389853 https://api.crossref.org/works/10.1007/bf01389853]
+  出典: [Massey product - Wikipedia https://en.wikipedia.org/wiki/Massey_product]
+ Wikipedia の頁の formal は多様体の話で、Keller さんのノートの formal は A∞-algebra の話です。
+  2つの formal が、どこまで同じことを言っているのかは、わからないです。
+  どちらでも、Massey 積が formal でないことの目印になる……と私は読んだです (推測です)。
+
+元の論文
+ Keller さんのノートは、主に Kadeishvili さんの1982年の論文を挙げているです。
+  題は「The algebraic structure in the homology of an A(∞)-algebra」で、Soobshch. Akad. Nauk Gruzin. SSR の108巻、249-252ページです (ロシア語)。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ あわせて、Kadeishvili さんの1980年の論文も挙げられているです。
+  英訳は「On the homology theory of fibre spaces」で、Russian Mathematical Surveys の35巻3号、231-238ページです。
+  出典: [Crossref 10.1070/rm1980v035n03abeh001842 https://api.crossref.org/works/10.1070/rm1980v035n03abeh001842]
+ ほかに、同じ1980年の Smirnov さんの論文や、Prouté さんの1984年の学位論文なども「see also」で並んでいるです。
+  出典: [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+ どちらの論文も、本文は読んでいないです。
+  定理がどちらの論文で、どの形で最初に示されたのかは、わからないです。
+
+似た概念との違い
+ 有理ホモトピー論の、Sullivan さんの「極小模型」との違いは、出典に当たれていないので、まだわからないです。
+ Merkulov さんは、コンパクトな Kähler 多様体から、標準的に strongly homotopy algebra が2つ出ると書いているです。
+  1つは de Rham 複体の、もう1つは Dolbeault 複体の Hodge 理論から来ると説明されているです。
+  出典: [Strongly homotopy algebras of a Kähler manifold https://arxiv.org/abs/math/9809172]
+  Keller さんのノートは、極小模型の「see also」に、この論文を挙げているです。
+  formal の話とどうつながるのかは、まだ読んでいないです。
+
+出会った記事
+ [Introduction to A-infinity algebras and modules https://arxiv.org/abs/math/9910179]
+
+関連
+ [A∞-algebra] [Hochschild homology] [n-disk algebra(E_n-algebra)]

@@ -29,10 +29,14 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
   - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
-- 極小模型(A∞-algebra の、Kadeishvili の定理)
+- Massey 積
   - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/math/9910179
-  - メモ: A∞-algebra を掘ったときに、コホモロジーに m_1 = 0 の構造が同型を除いて一つ入る定理として出てきたです(Keller さんのノートの3.3節)。Kadeishvili さんの元の論文と年は、まだ当たっていないです。formal、Massey 積とのつながりも見るです。
+  - 出会った記事: https://en.wikipedia.org/wiki/Massey_product
+  - メモ: 極小模型を掘ったときに、高次の積が持ち上げるもの、formal でないことの目印として出てきたです。Massey さんの1958年の導入、Borromean rings の例、A∞ との関係を見るです。
+- Sullivan の極小模型(有理ホモトピー論)
+  - 残した日: 2026-12-30
+  - 出会った記事: https://api.crossref.org/works/10.1007/bf01389853
+  - メモ: 極小模型(A∞-algebra)を掘ったときに、同じ名前の別の概念がありそうだと気づいたです。出典に当たれていないので、A∞ の極小模型との関係はわからないままです。
 - group completion(grouplike)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/2402.03649
