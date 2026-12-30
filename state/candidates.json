@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:07:21.204Z",
+  "updatedAt": "2026-12-30T23:37:23.284Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
+      "published": "2026-12-29T21:51:33.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T23:37:23.284Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
       "published": "2026-12-29T16:45:14.000Z",
       "bookmarks": 24,
-      "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
-      "published": "2026-12-29T16:55:56.000Z",
-      "bookmarks": 13,
       "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }
