@@ -57,6 +57,7 @@ CNSA 1.0
 CNSSP 11
 CNSSP 15
 Cobalt Strike
+cobordism hypothesis
 collaborative Protection Profile
 Commercial National Security Algorithm Suite 2.0
 Common Criteria

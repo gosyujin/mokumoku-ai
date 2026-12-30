@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:07:17.929Z",
+  "updatedAt": "2026-12-30T00:37:20.659Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,46 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "published": "2026-12-29T21:06:24.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-30T00:37:20.659Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "published": "2026-12-29T11:59:23.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-30T00:37:20.659Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2024年から2026年にかけての振り返り - Magnolia Tech",
+      "url": "https://blog.magnolia.tech/entry/2026/12/29/230119",
+      "published": "2026-12-29T17:20:57.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T00:37:20.659Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
+      "url": "https://news.mynavi.jp/techplus/article/20261229-5520300/",
+      "published": "2026-12-29T03:07:05.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T00:37:20.659Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,46 +597,6 @@
       "published": "2026-12-29T03:07:07.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T03:37:18.153Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい",
-      "url": "https://blog.takuros.net/entry/2026/12/06/184945",
-      "published": "2026-12-28T17:33:28.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "電子部品の3Dデータ 303種 (STEP / STL)",
-      "url": "https://sin1.studio/electronic-parts-3d/",
-      "published": "2026-12-28T07:00:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか - サーバーワークスエンジニアブログ",
-      "url": "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
-      "published": "2026-12-28T13:08:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T03:07:20.896Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "個人が電子部品216種の3Dデータを無料公開、秋月電子通商の取扱品が中心 - FabScene（ファブシーン）",
-      "url": "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
-      "published": "2026-12-28T09:10:43.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-29T02:37:21.558Z",
       "offered": true
     }
   ]
