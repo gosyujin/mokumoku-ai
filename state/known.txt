@@ -208,6 +208,7 @@ machine user
 machineKey
 Mallox
 Mark-of-the-Web
+Massey 積
 Mathlib
 MCP(Model Context Protocol)
 Merkle Tree Certificates
