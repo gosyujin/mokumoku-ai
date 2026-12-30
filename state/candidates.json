@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:07:23.052Z",
+  "updatedAt": "2026-12-30T08:37:23.655Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,36 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin",
+      "url": "https://note.com/kudasai/n/n106c7c829ed3",
+      "published": "2026-12-29T22:53:44.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T08:37:23.655Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - qu8n/mddog: Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
+      "url": "https://github.com/qu8n/mddog",
+      "published": "2026-12-26T06:44:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T08:37:23.655Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AWS幹部「光技術で日本企業と連携拡大」 NTTとも協力 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN251BZ0V21C26A2000000/",
+      "published": "2026-12-29T09:16:21.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T08:37:23.655Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -566,36 +596,6 @@
       "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
       "published": "2026-12-29T03:34:12.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/",
-      "published": "2026-12-29T01:35:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由 - Timee Product Team Blog",
-      "url": "https://tech.timee.co.jp/entry/2026/12/04/090000",
-      "published": "2026-12-05T15:43:10.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "published": "2026-12-29T05:17:47.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-29T08:37:19.018Z",
       "offered": true
     }

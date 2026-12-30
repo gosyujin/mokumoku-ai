@@ -1,5 +1,6 @@
 -dSAFER
 (∞,n)-category
+A∞-algebra
 ACME
 Aeneas
 AGENTS.md
