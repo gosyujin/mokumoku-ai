@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:37:19.352Z",
+  "updatedAt": "2026-12-30T00:07:17.929Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
+      "published": "2026-12-29T21:20:30.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-30T00:07:17.929Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "published": "2026-12-29T22:57:22.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-30T00:07:17.929Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog",
       "url": "https://product.st.inc/entry/2026/12/29/124004",
       "published": "2026-12-29T04:46:12.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-29T23:37:19.352Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -576,26 +596,6 @@
       "url": "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
       "published": "2026-12-28T09:10:43.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-29T02:37:21.558Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - sin1n24/electronic-parts-3d: 電子部品 合計303種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (M5Stack/ is MIT)",
-      "url": "https://github.com/sin1n24/electronic-parts-3d",
-      "published": "2026-12-28T07:01:33.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T02:37:21.558Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
-      "published": "2026-12-28T00:06:47.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-29T02:37:21.558Z",
       "offered": true
     }
