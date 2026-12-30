@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:37:18.179Z",
+  "updatedAt": "2026-12-30T11:07:34.781Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
+      "url": "https://japan.cnet.com/article/35257133/",
+      "published": "2026-12-29T23:48:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T11:07:34.781Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ ｜株式会社SHIFT",
       "url": "https://www.shiftinc.jp/news/20261225/",
       "published": "2026-12-27T08:16:50.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +47,7 @@
       "published": "2026-12-30T08:22:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -47,7 +57,7 @@
       "published": "2026-12-30T01:39:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "published": "2026-12-29T06:13:42.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-29T12:37:22.101Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みんなの買ってよかったもの 2026",
-      "url": "https://minnano-best-buy-2026.yusuke.run/",
-      "published": "2026-12-29T00:03:27.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T12:07:19.371Z",
       "offered": true
     }
   ]
