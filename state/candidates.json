@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:37:20.633Z",
+  "updatedAt": "2026-12-30T12:07:29.295Z",
   "items": [
     {
       "feed": "piyolog",
@@ -22,12 +22,42 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "Inside the Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "published": "2026-12-30T03:27:29.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T12:07:29.295Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "私の AGENTS.md を紹介します - Qiita",
+      "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
+      "published": "2026-12-30T07:12:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T12:07:29.295Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "古本買取のVALUE BOOKS",
+      "url": "https://www.valuebooks.jp/notice/20261230",
+      "published": "2026-12-30T10:47:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T12:07:29.295Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
       "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
       "published": "2026-12-30T07:44:54.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T11:37:20.633Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -37,7 +67,7 @@
       "published": "2026-12-29T22:52:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T11:37:20.633Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -567,36 +597,6 @@
       "published": "2026-12-29T06:20:10.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-29T22:07:18.381Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ドコモが人混みコミケ109会場で“高速だった”理由 「Tri-Band Massive MIMO」首都圏初導入など対策を聞いた",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news029.html",
-      "published": "2026-12-29T09:31:36.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T13:37:19.356Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "大チェッカーのサービス停止の報告と閲覧専用でのサービス再開のおしらせ - はてラボ 開発者ブログ",
-      "url": "https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce",
-      "published": "2026-12-29T10:26:44.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T13:37:19.356Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
-      "published": "2026-12-28T23:15:30.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T13:37:19.356Z",
       "offered": true
     }
   ]
