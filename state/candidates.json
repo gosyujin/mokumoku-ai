@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:07:22.727Z",
+  "updatedAt": "2026-12-30T07:37:19.656Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,6 +18,46 @@
       "published": "2026-12-27T15:58:31.000Z",
       "foundAt": "2026-12-27T22:07:19.489Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "FFT のアルゴリズムを数学的に改善した話",
+      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "published": "2026-12-29T18:02:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T07:37:19.656Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AIこんな感じで使ってます】 「AI怖い(まんじゅう怖いじゃないよ)」50代ライターの超・消極的AI生活。ただし文字起こしだけは認める！",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html",
+      "published": "2026-12-29T21:16:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T07:37:19.656Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+      "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
+      "published": "2026-12-29T22:29:24.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-30T07:37:19.656Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - vflame6/leaker: Passive leak enumeration tool.",
+      "url": "https://github.com/vflame6/leaker",
+      "published": "2026-06-02T05:45:03.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-30T07:37:19.656Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -557,46 +597,6 @@
       "published": "2026-12-29T05:17:47.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AIこんな感じで使ってます】 スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html",
-      "published": "2026-12-28T21:06:38.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T08:37:19.018Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Removing a fraud prevention test from Claude | Claude Help Center",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "published": "2026-12-29T01:46:16.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-29T08:07:22.610Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
-      "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
-      "published": "2026-12-29T06:40:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-29T08:07:22.610Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "mise がすごい進化していた",
-      "url": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
-      "published": "2026-12-29T05:27:10.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T08:07:22.610Z",
       "offered": true
     }
   ]
