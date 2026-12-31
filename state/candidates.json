@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-31T12:07:17.966Z",
+  "updatedAt": "2026-12-31T12:37:20.727Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
+      "url": "https://gigazine.net/news/20261231-ladybird-windows/",
+      "published": "2026-12-31T08:52:21.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-31T12:37:20.727Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "published": "2026-12-31T01:23:30.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-31T12:37:20.727Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -578,26 +598,6 @@
       "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
       "published": "2026-12-30T14:08:28.000Z",
       "bookmarks": 12,
-      "foundAt": "2026-12-30T22:07:23.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQL",
-      "url": "https://github.com/Cloto-dev/CPersona",
-      "published": "2026-12-30T03:31:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-30T22:07:23.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
-      "published": "2026-12-30T06:09:35.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-30T22:07:23.052Z",
       "offered": true
     }
