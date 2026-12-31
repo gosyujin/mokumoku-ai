@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T09:07:24.366Z",
+  "updatedAt": "2026-12-31T09:37:18.040Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cryptographic Algorithm Transition Timelines | CSRC",
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "published": "2026-12-31T06:39:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T09:37:18.040Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -587,16 +597,6 @@
       "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
       "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
       "published": "2026-12-30T07:44:54.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T11:37:20.633Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Mac を買い替えたときのメモ 2026 - 大西ブログ",
-      "url": "https://onishi.hatenablog.com/entry/2026/12/30/075137",
-      "published": "2026-12-29T22:52:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T11:37:20.633Z",
       "offered": true
