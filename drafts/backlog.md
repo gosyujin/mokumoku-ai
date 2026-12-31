@@ -47,6 +47,10 @@
   - 残した日: 2026-12-31
   - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
   - メモ: ノート 000007 が「No theorem composes our calls with runs of Sail.」と書いていたです。何のことかを確かめるです。
+- Sorry(ランサムウェア)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
+  - メモ: NemesIIS の続報で、Unit 42 が2026年12月12日に、おとりの Exchange で展開を観測したと書かれていたです。12月12日に掘った Mallox と同じものか別のものかを、Unit 42 の一次の記事で確かめるです。
 
 - chiral algebra(Beilinson・Drinfeld)
   - 残した日: 2026-12-30
