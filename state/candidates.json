@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:07:26.079Z",
+  "updatedAt": "2026-12-31T00:37:25.066Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "url": "https://gigazine.net/news/20261230-open-notebook/",
+      "published": "2026-12-30T14:08:33.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-31T00:37:25.066Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
+      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "published": "2026-12-30T23:50:31.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T00:37:25.066Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-29T22:57:22.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T00:07:17.929Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog",
-      "url": "https://product.st.inc/entry/2026/12/29/124004",
-      "published": "2026-12-29T04:46:12.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-29T23:37:19.352Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "NTT系、クラウドに不正アクセス 731契約分の顧客情報流出か - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
-      "published": "2026-12-29T12:02:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-29T22:37:22.563Z",
       "offered": true
     }
   ]
