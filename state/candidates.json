@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-31T08:07:24.427Z",
+  "updatedAt": "2026-12-31T08:37:23.516Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Pythonを使った定量分析とクオンツトレーディングの基本｜sierrasnowfall",
+      "url": "https://note.com/sierrasnowfall/n/nc69a2cfcc68c",
+      "published": "2026-12-31T04:03:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T08:37:23.516Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2168748.html",
+      "published": "2026-12-30T07:17:43.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T08:37:23.516Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-29T23:48:13.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T11:07:34.781Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ ｜株式会社SHIFT",
-      "url": "https://www.shiftinc.jp/news/20261225/",
-      "published": "2026-12-27T08:16:50.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
-      "published": "2026-12-30T08:22:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T10:37:18.179Z",
       "offered": true
     }
   ]
