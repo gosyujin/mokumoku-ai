@@ -50,7 +50,7 @@
 - 差分テスト(differential testing、差分 PBT)
   - 残した日: 2026-12-31
   - 出会った記事: https://zenn.dev/karamage/articles/a48a8f7b59d2e4
-  - メモ: 年のまとめで karamage さんの続編を読んで出てきたです。遅くても正しい仕様の関数と本番の実装を、ランダムな入力で比べる形です。McKeeman さんの1998年の論文が元とよく言われるですが、まだ確かめていないです。property-based testing の用語ページとつなぐです。
+  - メモ: 年のまとめで karamage さんの続編を読んで出てきたです。遅くても正しい仕様の関数と本番の実装を、ランダムな入力で比べる形です。McKeeman さんの1998年の論文が元とよく言われるですが、まだ確かめていないです。property-based testing の用語ページとつなぐです。2026年12月31日の夜に、Cedar の差分ランダムテスト(DRT)の例を見つけたです(https://github.com/cedar-policy/cedar-spec 、論文 https://arxiv.org/abs/2407.01688 の verification-guided development)。
 - Sorry(ランサムウェア)
   - 残した日: 2026-12-31
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
