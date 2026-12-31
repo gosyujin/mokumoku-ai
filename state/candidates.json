@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:37:23.629Z",
+  "updatedAt": "2026-12-31T03:07:25.343Z",
   "items": [
     {
       "feed": "piyolog",
@@ -18,7 +18,7 @@
       "published": "2026-12-30T16:40:49.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +28,7 @@
       "published": "2026-12-31T00:11:13.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -38,7 +38,7 @@
       "published": "2026-12-31T01:57:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -48,7 +48,7 @@
       "published": "2026-12-30T21:41:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -58,7 +58,7 @@
       "published": "2026-12-30T02:52:43.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
