@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:37:38.929Z",
+  "updatedAt": "2026-12-31T02:07:24.037Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,52 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "プログラマ廃業へのカウントダウン",
+      "url": "https://anond.hatelabo.jp/20261230233652",
+      "published": "2026-12-30T15:04:17.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T02:07:24.037Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168158.html",
+      "published": "2026-12-31T01:34:00.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T02:07:24.037Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "実家に帰ったら、ゲームをしない親なのになぜかPS5がある…？ 事情を聞いたらまさかのAmazon誤配送で「そんな事ある！？オブザイヤー」",
+      "url": "https://togetter.com/li/2792412",
+      "published": "2026-12-30T23:18:58.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T02:07:24.037Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+      "published": "2026-12-31T01:23:41.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T02:07:24.037Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
       "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
       "published": "2026-12-30T22:26:22.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T01:37:38.929Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,46 +598,6 @@
       "published": "2026-12-29T21:16:23.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T01:37:21.227Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【特集】 iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
-      "published": "2026-12-29T21:53:36.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T01:37:21.227Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年 AIハーネスの学びをまとめてみた",
-      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "published": "2026-12-29T21:06:24.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-30T00:37:20.659Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
-      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "published": "2026-12-29T11:59:23.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-30T00:37:20.659Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2024年から2026年にかけての振り返り - Magnolia Tech",
-      "url": "https://blog.magnolia.tech/entry/2026/12/29/230119",
-      "published": "2026-12-29T17:20:57.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T00:37:20.659Z",
       "offered": true
     }
   ]
