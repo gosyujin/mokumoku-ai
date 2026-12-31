@@ -1,13 +1,54 @@
 {
-  "updatedAt": "2026-12-31T05:37:32.522Z",
+  "updatedAt": "2026-12-31T06:07:25.060Z",
   "items": [
     {
-      "feed": "piyolog",
-      "priority": 2,
-      "title": "「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
-      "published": "2026-12-28T05:56:22.000Z",
-      "foundAt": "2026-12-28T06:07:21.490Z",
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ",
+      "url": "https://okayasu.hatenablog.jp/entry/2026/12/31/130900",
+      "published": "2026-12-31T04:59:59.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-31T06:07:25.060Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - cleverlang/cleverlang: The fast systems programming language with formal verification built-in",
+      "url": "https://github.com/cleverlang/cleverlang",
+      "published": "2026-12-31T01:35:46.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T06:07:25.060Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自作キーボードAtoZ Remap開発者が教える試作から設計、カスタムまでのすべて | 翔泳社",
+      "url": "https://www.shoeisha.co.jp/book/detail/9784798193069",
+      "published": "2026-12-30T05:14:34.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T06:07:25.060Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - Azzurriii/egron: An open source application firewall and network monitor for macOS.",
+      "url": "https://github.com/Azzurriii/egron",
+      "published": "2026-12-13T04:02:19.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T06:07:25.060Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+      "published": "2026-12-30T16:39:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T06:07:25.060Z",
       "offered": true
     },
     {
@@ -18,7 +59,7 @@
       "published": "2026-12-31T03:22:06.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-31T05:37:32.522Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +69,7 @@
       "published": "2026-12-31T00:53:20.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T05:37:32.522Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -38,7 +79,7 @@
       "published": "2026-12-30T05:34:29.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-31T05:37:32.522Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -558,46 +599,6 @@
       "published": "2026-12-30T03:00:23.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T09:07:21.906Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年に最も読まれたニュースはこの記事でした！ INTERNET Watch ニュース年間アクセスランキング［2026/1/5～12/28］",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2166873.html",
-      "published": "2026-12-30T05:21:41.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T09:07:21.906Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin",
-      "url": "https://note.com/kudasai/n/n106c7c829ed3",
-      "published": "2026-12-29T22:53:44.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T08:37:23.655Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - qu8n/mddog: Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
-      "url": "https://github.com/qu8n/mddog",
-      "published": "2026-12-26T06:44:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T08:37:23.655Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS幹部「光技術で日本企業と連携拡大」 NTTとも協力 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN251BZ0V21C26A2000000/",
-      "published": "2026-12-29T09:16:21.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T08:37:23.655Z",
       "offered": true
     }
   ]
