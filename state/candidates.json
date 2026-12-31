@@ -1,6 +1,156 @@
 {
-  "updatedAt": "2026-12-31T14:07:22.476Z",
+  "updatedAt": "2026-12-31T22:07:19.383Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+      "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+      "published": "2026-12-31T13:25:49.000Z",
+      "bookmarks": 108,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+      "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
+      "published": "2026-12-31T14:55:57.000Z",
+      "bookmarks": 43,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+      "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+      "published": "2026-12-31T15:17:27.000Z",
+      "bookmarks": 12,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claudeやめた - まいの雑記帳",
+      "url": "https://mq1.dev/entry/P3T88MOdMBMY",
+      "published": "2026-12-31T10:52:06.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "published": "2026-12-31T10:28:50.000Z",
+      "bookmarks": 30,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記",
+      "url": "https://mookie.hatenablog.com/entry/2026/12/31/225357",
+      "published": "2026-12-31T14:12:29.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア",
+      "url": "https://note.com/joyful_toucan209/n/na2961dee9c61",
+      "published": "2026-12-30T23:59:08.000Z",
+      "bookmarks": 21,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/",
+      "published": "2026-12-30T11:10:53.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ",
+      "url": "https://devblog.lac.co.jp/entry/20261218",
+      "published": "2026-12-21T22:47:38.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造",
+      "url": "https://anond.hatelabo.jp/20261231134748",
+      "published": "2026-12-31T05:09:45.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
+      "url": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
+      "published": "2026-12-31T06:53:22.000Z",
+      "bookmarks": 14,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - duckdb/dux: Prototype builds of the DUX desktop app and their update feeds",
+      "url": "https://github.com/duckdb/dux",
+      "published": "2026-12-17T06:54:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Proxmox仮想化環境構築入門 | 技術評論社",
+      "url": "https://gihyo.jp/book/2027/978-4-297-16097-5",
+      "published": "2026-12-31T06:34:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PMBOKはじめの一歩 PMBOKガイド第8版対応 スッキリわかるプロジェクトマネジメントの基本 | 翔泳社",
+      "url": "https://www.shoeisha.co.jp/book/detail/9784825200500",
+      "published": "2026-12-31T05:30:12.000Z",
+      "bookmarks": 11,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Center stage: Best practices for staging environments – Increment: Development",
+      "url": "https://increment.com/development/center-stage-best-practices-for-staging-environments/",
+      "published": "2017-10-24T11:10:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T22:07:19.383Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -449,156 +599,6 @@
       "published": "2026-12-30T21:41:54.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "セルラー版iPadを中心とした生活⑤INFOBAR ZEROで完成したiPhone無しの生活｜アニヤマ2",
-      "url": "https://note.com/alert_guppy2242/n/n5f19daa4758e",
-      "published": "2026-12-30T02:52:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T02:37:23.629Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "プログラマ廃業へのカウントダウン",
-      "url": "https://anond.hatelabo.jp/20261230233652",
-      "published": "2026-12-30T15:04:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T02:07:24.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168158.html",
-      "published": "2026-12-31T01:34:00.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T02:07:24.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "実家に帰ったら、ゲームをしない親なのになぜかPS5がある…？ 事情を聞いたらまさかのAmazon誤配送で「そんな事ある！？オブザイヤー」",
-      "url": "https://togetter.com/li/2792412",
-      "published": "2026-12-30T23:18:58.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T02:07:24.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
-      "published": "2026-12-31T01:23:41.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T02:07:24.037Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
-      "published": "2026-12-30T22:26:22.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T01:37:38.929Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "published": "2026-12-30T23:27:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T01:07:22.834Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "published": "2026-12-30T08:00:15.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-31T01:07:22.834Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "url": "https://gigazine.net/news/20261230-open-notebook/",
-      "published": "2026-12-30T14:08:33.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-31T00:37:25.066Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
-      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
-      "published": "2026-12-30T23:50:31.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T00:37:25.066Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ",
-      "url": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
-      "published": "2026-12-29T12:47:47.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-31T00:07:26.079Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
-      "url": "https://www.cnn.co.jp/business/35257154.html",
-      "published": "2026-12-30T09:00:34.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T00:07:26.079Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
-      "published": "2026-12-29T21:51:33.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T23:37:23.284Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録",
-      "url": "https://upura.hatenablog.com/entry/2026/12/30/114242",
-      "published": "2026-12-30T07:45:45.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T22:37:21.662Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
-      "url": "https://kindou.info/28030.html",
-      "published": "2026-12-30T19:59:39.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T22:37:21.662Z",
       "offered": true
     }
   ]
