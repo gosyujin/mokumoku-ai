@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T08:37:23.516Z",
+  "updatedAt": "2026-12-31T09:07:24.366Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル",
+      "url": "https://businesslaw.livedoor.blog/archives/52654746.html",
+      "published": "2026-12-30T23:21:55.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T09:07:24.366Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2026-12-31T04:03:39.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T08:37:23.516Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2026-12-30T07:17:43.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-31T08:37:23.516Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -589,16 +599,6 @@
       "published": "2026-12-29T22:52:29.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T11:37:20.633Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
-      "url": "https://japan.cnet.com/article/35257133/",
-      "published": "2026-12-29T23:48:13.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T11:07:34.781Z",
       "offered": true
     }
   ]
