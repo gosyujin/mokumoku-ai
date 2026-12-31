@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:37:25.066Z",
+  "updatedAt": "2026-12-31T01:07:22.834Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "published": "2026-12-30T23:27:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T01:07:22.834Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "published": "2026-12-30T08:00:15.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-31T01:07:22.834Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
       "url": "https://gigazine.net/news/20261230-open-notebook/",
       "published": "2026-12-30T14:08:33.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-31T00:37:25.066Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +48,7 @@
       "published": "2026-12-30T23:50:31.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T00:37:25.066Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-29T03:07:05.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T00:37:20.659Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
-      "published": "2026-12-29T21:20:30.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-30T00:07:17.929Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "published": "2026-12-29T22:57:22.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T00:07:17.929Z",
       "offered": true
     }
   ]
