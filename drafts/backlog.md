@@ -10,6 +10,15 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
+- ペアリング暗号(pairing-based cryptography)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography
+  - メモ: 2026年12月30日の米政府の続きの声明が、DSA・古い DH の組と並べて「いちばん弱く、すぐ手当てする」ものに挙げていたです。どこで使われているか(BLS 署名など)を一次の出典で確かめるです。12月のまとめ・年のまとめにも効くです。
+- MQV
+  - 残した日: 2026-12-31
+  - 出会った記事: https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition
+  - メモ: NIST の12月30日の前倒しで、FIPS 186 型のパラメータの有限体 DH と一緒に、もう disallowed とされていたです。SP 800-56A を当たるとよいです。
+
 - Hertzbleed
   - 残した日: 2026-12-31
   - 出会った記事: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/
