@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:37:22.062Z",
+  "updatedAt": "2026-12-31T05:07:22.185Z",
   "items": [
     {
       "feed": "piyolog",
@@ -8,6 +8,56 @@
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/110247",
+      "published": "2026-12-30T21:06:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T05:07:22.185Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年、変わったこと・変わらなかったこと - しゅみは人間の分析です",
+      "url": "https://non117.com/entry/2026/12/31/040905",
+      "published": "2026-12-30T21:09:37.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T05:07:22.185Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "published": "2026-12-31T02:01:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T05:07:22.185Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "published": "2026-12-31T01:45:15.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T05:07:22.185Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【大河原克行の「パソコン業界、東奔西走」】 顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
+      "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
+      "published": "2026-12-30T21:56:32.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T05:07:22.185Z",
       "offered": true
     },
     {
@@ -548,56 +598,6 @@
       "published": "2026-12-29T22:29:24.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T07:37:19.656Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - vflame6/leaker: Passive leak enumeration tool.",
-      "url": "https://github.com/vflame6/leaker",
-      "published": "2026-06-02T05:45:03.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T07:37:19.656Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で（ロイター） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
-      "published": "2026-12-30T02:37:32.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T07:07:22.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - poteto/noodle: Orchestrate agents using skills",
-      "url": "https://github.com/poteto/noodle",
-      "published": "2026-04-01T19:04:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T06:07:22.463Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - tomasz-tomczyk/crit: Your feedback loop with the agent",
-      "url": "https://github.com/tomasz-tomczyk/crit",
-      "published": "2026-06-25T21:10:42.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-30T05:07:27.340Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
-      "published": "2026-12-30T04:01:48.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T04:37:19.141Z",
       "offered": true
     }
   ]
