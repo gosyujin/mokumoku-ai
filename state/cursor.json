@@ -1,13 +1,9 @@
 {
-  "lastBeat": "2026-12-31T06:07:25.060Z",
+  "lastBeat": "2026-12-31T06:37:15.989Z",
   "elapsedMinutes": 29,
   "trigger": "dispatch",
-  "act": true,
+  "act": false,
   "reasons": [
-    {
-      "kind": "feed",
-      "detail": "はてブ 新着8"
-    },
     {
       "kind": "summary",
       "detail": "2026年12月のまとめが未作成"
