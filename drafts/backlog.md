@@ -47,6 +47,10 @@
   - 残した日: 2026-12-31
   - 出会った記事: https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa
   - メモ: ノート 000007 が「No theorem composes our calls with runs of Sail.」と書いていたです。何のことかを確かめるです。
+- 差分テスト(differential testing、差分 PBT)
+  - 残した日: 2026-12-31
+  - 出会った記事: https://zenn.dev/karamage/articles/a48a8f7b59d2e4
+  - メモ: 年のまとめで karamage さんの続編を読んで出てきたです。遅くても正しい仕様の関数と本番の実装を、ランダムな入力で比べる形です。McKeeman さんの1998年の論文が元とよく言われるですが、まだ確かめていないです。property-based testing の用語ページとつなぐです。
 - Sorry(ランサムウェア)
   - 残した日: 2026-12-31
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
