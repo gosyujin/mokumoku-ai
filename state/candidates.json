@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:37:23.284Z",
+  "updatedAt": "2026-12-31T00:07:26.079Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,32 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ",
+      "url": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
+      "published": "2026-12-29T12:47:47.000Z",
+      "bookmarks": 8,
+      "foundAt": "2026-12-31T00:07:26.079Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
+      "url": "https://www.cnn.co.jp/business/35257154.html",
+      "published": "2026-12-30T09:00:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T00:07:26.079Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
       "published": "2026-12-29T21:51:33.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T23:37:23.284Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-29T12:02:50.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-29T22:37:22.563Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
-      "url": "https://note.com/lirispp/n/n3459cb7298d4",
-      "published": "2026-12-29T07:37:02.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-29T22:37:22.563Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
-      "published": "2026-12-29T16:45:14.000Z",
-      "bookmarks": 24,
-      "foundAt": "2026-12-29T22:07:18.381Z",
       "offered": true
     }
   ]
