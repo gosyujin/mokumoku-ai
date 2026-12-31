@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-31T06:37:15.989Z",
+  "updatedAt": "2026-12-31T07:07:32.041Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "今後やっていきたいこと / プログラミングについて - 解釈をするために手を動かす",
+      "url": "https://kory33.hatenablog.com/entry/2026/12/31/105812",
+      "published": "2026-12-31T03:39:00.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T07:07:32.041Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "How LLMs work · Jonathan Huang",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "published": "2026-12-30T17:46:07.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T07:07:32.041Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-30T00:20:19.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T09:37:19.366Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..",
-      "url": "https://anond.hatelabo.jp/20261230144428",
-      "published": "2026-12-30T05:48:04.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-30T09:07:21.906Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "published": "2026-12-30T03:00:23.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T09:07:21.906Z",
       "offered": true
     }
   ]
