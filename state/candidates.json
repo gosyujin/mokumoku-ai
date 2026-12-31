@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:07:25.343Z",
+  "updatedAt": "2026-12-31T03:37:23.986Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,26 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開発環境現状確認 2026/12",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "published": "2026-12-31T01:29:21.000Z",
+      "bookmarks": 10,
+      "foundAt": "2026-12-31T03:37:23.986Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
+      "url": "https://studiomasakaki.com/articles/13180167/",
+      "published": "2026-12-30T19:52:52.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T03:37:23.986Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "published": "2026-12-28T18:37:41.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-30T04:07:22.289Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「Ryzenベース」が当たり前だった1年 苦戦のIntelは次世代LGA1954で空気を変えられるか",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
-      "published": "2026-12-29T21:18:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T03:37:18.366Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Critを導入したらコーディングAIへのフィードバックがとても楽になった",
-      "url": "https://zenn.dev/tenkei/articles/5ba5c993dfb8d6",
-      "published": "2026-07-13T22:25:33.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-30T03:07:21.477Z",
       "offered": true
     }
   ]
