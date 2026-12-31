@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-31T07:07:32.041Z",
+  "updatedAt": "2026-12-31T07:37:19.971Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Spinelのしくみ",
+      "url": "https://yuuu.github.io/spinel-book/",
+      "published": "2026-12-31T02:24:44.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T07:37:19.971Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Code で使う ccstatusline を Rust に移植して高速化した - めもちょう。",
+      "url": "https://dominion525.hatenablog.jp/entry/2026/12/30/212817",
+      "published": "2026-12-30T13:13:21.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T07:37:19.971Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー",
+      "url": "https://gigazine.net/news/20261229-programmable-key-400-skb085/",
+      "published": "2026-12-29T08:35:27.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-31T07:37:19.971Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -569,36 +599,6 @@
       "published": "2026-12-30T01:39:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
-      "published": "2026-12-29T09:50:43.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T10:07:21.174Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
-      "url": "https://anond.hatelabo.jp/20261229224136",
-      "published": "2026-12-29T13:46:13.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T09:37:19.366Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "アンソロピック、隠しコードで端末情報収集 スパイウエアと批判も - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
-      "published": "2026-12-30T00:20:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T09:37:19.366Z",
       "offered": true
     }
   ]
