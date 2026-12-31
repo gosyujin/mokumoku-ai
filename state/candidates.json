@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-31T11:07:23.511Z",
+  "updatedAt": "2026-12-31T11:37:20.899Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "はてなスターランキング2026 - ゆとりずむ",
+      "url": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
+      "published": "2026-12-31T10:57:39.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "published": "2026-12-30T10:25:46.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2606/15/1260615028/",
+      "published": "2026-12-31T04:25:42.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "スタァライト・学マス・超かぐや姫！",
+      "url": "https://s01.ninja/ja/starlight-gakumas-cpk.html",
+      "published": "2026-12-31T04:16:01.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+      "published": "2026-12-31T03:05:59.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「AIくささ」の指摘まとめ 2026年版 - Qiita",
+      "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+      "published": "2026-12-30T06:11:34.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T11:37:20.899Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -539,66 +599,6 @@
       "published": "2026-12-30T06:09:35.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T22:07:23.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～",
-      "url": "https://www.nicovideo.jp/watch/sm47232010",
-      "published": "2026-12-29T13:52:09.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T13:37:18.767Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO",
-      "url": "https://webweb.hatenablog.com/blog/other/2026-end",
-      "published": "2026-12-30T05:49:10.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T12:37:20.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261230-487841/",
-      "published": "2026-12-30T07:48:07.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-30T12:37:20.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026 年の Web を振り返る | blog.jxck.io",
-      "url": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
-      "published": "2026-12-30T10:40:03.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T12:37:20.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "SSLストア — 自動更新対応のSSLサーバ証明書格安販売。低価格でSSLサーバ証明書をご提供。",
-      "url": "https://www.ssl-store.jp/",
-      "published": "2013-04-02T01:56:04.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-30T12:37:20.520Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Inside the Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "published": "2026-12-30T03:27:29.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T12:07:29.295Z",
       "offered": true
     }
   ]
