@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:07:22.834Z",
+  "updatedAt": "2026-12-31T01:37:38.929Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,16 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+      "published": "2026-12-30T22:26:22.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T01:37:38.929Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "url": "https://blog.magnolia.tech/entry/2026/12/29/230119",
       "published": "2026-12-29T17:20:57.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-30T00:37:20.659Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
-      "url": "https://news.mynavi.jp/techplus/article/20261229-5520300/",
-      "published": "2026-12-29T03:07:05.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-30T00:37:20.659Z",
       "offered": true
     }
