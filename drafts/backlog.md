@@ -18,6 +18,18 @@
   - 残した日: 2026-12-31
   - 出会った記事: https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition
   - メモ: NIST の12月30日の前倒しで、FIPS 186 型のパラメータの有限体 DH と一緒に、もう disallowed とされていたです。SP 800-56A を当たるとよいです。
+- propext
+  - 残した日: 2027-01-01
+  - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
+  - メモ: `#print axioms` に出てくる Lean の標準の公理の1つです。Lean の公式の文書(Theorem Proving in Lean 4 の Axioms の章)を当たるとよいです。Quot.sound と一緒に掘るとよいです。
+- Quot.sound
+  - 残した日: 2027-01-01
+  - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
+  - メモ: Lean の標準の公理の1つで、商型に関わるものらしいです。funext がこれから導かれる、という話があるはずですが、まだ確かめていないです。
+- デカルトの循環(Cartesian circle)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
+  - メモ: 記事はアルノーが指摘したとされると書いていたです。記事が挙げた論文 https://journals.ku.edu/auslegung/article/download/13056/12352 と、Stanford Encyclopedia of Philosophy を当たるとよいです。
 
 - Hertzbleed
   - 残した日: 2026-12-31
@@ -72,18 +84,6 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
   - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
-- 高次の絡み数(higher order linking numbers)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://api.crossref.org/works/10.1142/S0218216598000206
-  - メモ: Massey 積を掘ったときに、Borromean rings の3つでの絡みを捉える話として出てきたです。Massey さんの1998年の同名の論文は書誌だけ見たです。Massey 積とどう対応するのか、ほかの人の定義があるのかを確かめるです。
-- André-Quillen コホモロジー
-  - 残した日: 2026-12-30
-  - 出会った記事: https://en.wikipedia.org/wiki/Rational_homotopy_theory
-  - メモ: Quillen モデルを掘ったときに、可換代数から Lie 代数へ移る道具として出てきたです。Wikipedia は、Lie 代数のコホモロジーとの行き来を Koszul 双対の一種と呼んでいたです。
-- BGG 対応(Bernstein-Gelfand-Gelfand)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://en.wikipedia.org/wiki/Koszul_duality
-  - メモ: Koszul 双対を掘ったときに、外積代数の加群と射影空間の上の連接層を結ぶ例として出てきたです。1978年が原型と書かれていたです。Koszul 複体(可換環論の)との関係も一緒に見るです。AMS の頁は 403 なので、Crossref の書誌を使うとよいです。
 - group completion(grouplike)
   - 残した日: 2026-12-30
   - 出会った記事: https://arxiv.org/abs/2402.03649
