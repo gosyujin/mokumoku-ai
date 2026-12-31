@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-31T12:37:20.727Z",
+  "updatedAt": "2026-12-31T13:07:29.680Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2026年にやったこと - k0kubun's blog",
+      "url": "https://k0kubun.hatenablog.com/entry/2026-summary",
+      "published": "2026-12-31T09:53:18.000Z",
+      "bookmarks": 13,
+      "foundAt": "2026-12-31T13:07:29.680Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+      "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+      "published": "2026-12-31T06:21:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T13:07:29.680Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +29,7 @@
       "published": "2026-12-31T08:52:21.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-31T12:37:20.727Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +39,7 @@
       "published": "2026-12-31T01:23:30.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-31T12:37:20.727Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
       "published": "2026-12-30T12:35:21.000Z",
       "bookmarks": 23,
-      "foundAt": "2026-12-30T22:07:23.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.",
-      "url": "https://github.com/gitkb/meta",
-      "published": "2026-12-08T06:10:40.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-30T22:07:23.052Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
-      "published": "2026-12-30T14:08:28.000Z",
-      "bookmarks": 12,
       "foundAt": "2026-12-30T22:07:23.052Z",
       "offered": true
     }
