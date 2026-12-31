@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:37:23.986Z",
+  "updatedAt": "2026-12-31T04:07:20.650Z",
   "items": [
     {
       "feed": "piyolog",
@@ -13,12 +13,22 @@
     {
       "feed": "hatebu",
       "priority": 3,
+      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "published": "2026-12-31T03:32:35.000Z",
+      "bookmarks": 4,
+      "foundAt": "2026-12-31T04:07:20.650Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
       "published": "2026-12-31T01:29:21.000Z",
       "bookmarks": 10,
       "foundAt": "2026-12-31T03:37:23.986Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -28,7 +38,7 @@
       "published": "2026-12-30T19:52:52.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T03:37:23.986Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -588,16 +598,6 @@
       "published": "2026-12-30T04:01:48.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-30T04:37:19.141Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - fournarin/claymation: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
-      "url": "https://github.com/fournarin/claymation",
-      "published": "2026-12-28T18:37:41.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T04:07:22.289Z",
       "offered": true
     }
   ]
