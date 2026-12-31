@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T07:37:19.971Z",
+  "updatedAt": "2026-12-31T08:07:24.427Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "url": "https://gigazine.net/news/20261231-crawl4ai/",
+      "published": "2026-12-31T06:08:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T08:07:24.427Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2026-12-31T02:24:44.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2026-12-30T13:13:21.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -29,7 +39,7 @@
       "published": "2026-12-29T08:35:27.000Z",
       "bookmarks": 9,
       "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -587,16 +597,6 @@
       "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
       "published": "2026-12-30T08:22:47.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T10:37:18.179Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
-      "published": "2026-12-30T01:39:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-30T10:37:18.179Z",
       "offered": true
