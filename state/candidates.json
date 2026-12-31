@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:07:24.037Z",
+  "updatedAt": "2026-12-31T02:37:23.629Z",
   "items": [
     {
       "feed": "piyolog",
@@ -9,6 +9,56 @@
       "published": "2026-12-28T05:56:22.000Z",
       "foundAt": "2026-12-28T06:07:21.490Z",
       "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp",
+      "url": "https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A",
+      "published": "2026-12-30T16:40:49.000Z",
+      "bookmarks": 9,
+      "foundAt": "2026-12-31T02:37:23.629Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル",
+      "url": "https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841",
+      "published": "2026-12-31T00:11:13.000Z",
+      "bookmarks": 7,
+      "foundAt": "2026-12-31T02:37:23.629Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大きめの地震の時、大人しめのエンジニアが咄嗟に背後のロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導、後にその女性と付き合った話がキュンとくる",
+      "url": "https://togetter.com/li/2792584",
+      "published": "2026-12-31T01:57:29.000Z",
+      "bookmarks": 6,
+      "foundAt": "2026-12-31T02:37:23.629Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【特集】 スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html",
+      "published": "2026-12-30T21:41:54.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T02:37:23.629Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "セルラー版iPadを中心とした生活⑤INFOBAR ZEROで完成したiPhone無しの生活｜アニヤマ2",
+      "url": "https://note.com/alert_guppy2242/n/n5f19daa4758e",
+      "published": "2026-12-30T02:52:43.000Z",
+      "bookmarks": 5,
+      "foundAt": "2026-12-31T02:37:23.629Z",
+      "offered": false
     },
     {
       "feed": "hatebu",
@@ -548,56 +598,6 @@
       "published": "2026-07-13T22:25:33.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-30T03:07:21.477Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
-      "url": "https://japan.cnet.com/article/35257137/",
-      "published": "2026-12-29T23:47:33.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T02:37:20.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PC価格高騰で需要低迷 ASUS・Acer・MSIの在庫が約3.3兆円に急増",
-      "url": "https://sumahodigest.com/?p=79624",
-      "published": "2026-12-29T08:02:40.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-30T02:37:20.733Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
-      "url": "https://togetter.com/li/2791883",
-      "published": "2026-12-30T01:21:16.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-30T02:07:21.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWS CodeBuild でサポートされた AWS Lambda MicroVM を GitHub Actions のランナーとして使う - kakakakakku blog",
-      "url": "https://kakakakakku.hatenablog.com/entry/2026/12/21/090923",
-      "published": "2026-12-29T16:32:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-30T02:07:21.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【やじうまミニレビュー】 E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた",
-      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html",
-      "published": "2026-12-29T21:16:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-30T01:37:21.227Z",
       "offered": true
     }
   ]
