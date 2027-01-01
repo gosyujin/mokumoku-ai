@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T12:07:17.013Z",
+  "updatedAt": "2027-01-01T12:37:15.302Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年、新言語Bloodで変わるAI駆動開発",
+      "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+      "published": "2027-01-01T10:16:24.000Z",
+      "bookmarks": 14,
+      "foundAt": "2027-01-01T12:37:15.302Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/",
+      "published": "2026-12-30T03:37:13.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T12:37:15.302Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-31T08:52:21.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-31T12:37:20.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "published": "2026-12-31T01:23:30.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-31T12:37:20.727Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "はてなスターランキング2026 - ゆとりずむ",
-      "url": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
-      "published": "2026-12-31T10:57:39.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-31T11:37:20.899Z",
       "offered": true
     }
   ]

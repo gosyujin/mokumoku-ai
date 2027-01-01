@@ -126,6 +126,7 @@ EverCrypt
 EverParse
 exact conformance
 Executive Order 14412
+exTNFS(extended tower number field sieve)
 F*(F star)
 factorization algebra
 factorization homology
