@@ -162,6 +162,7 @@ HAFNIUM
 HexStrike
 High Value Asset
 higher inductive types
+HMQV
 Hochschild homology
 HOL Light
 HOL4
