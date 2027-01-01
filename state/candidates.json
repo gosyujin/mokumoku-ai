@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T08:37:17.943Z",
+  "updatedAt": "2027-01-01T09:07:20.979Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)",
+      "url": "https://ascii.jp/elem/000/004/465/4465285/",
+      "published": "2027-01-01T07:19:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T09:07:20.979Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2164556.html",
+      "published": "2026-12-31T23:14:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T09:07:20.979Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +29,7 @@
       "published": "2027-01-01T01:10:06.000Z",
       "bookmarks": 12,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +39,7 @@
       "published": "2026-12-31T21:45:04.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -29,7 +49,7 @@
       "published": "2026-12-31T17:37:09.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -39,7 +59,7 @@
       "published": "2026-12-31T21:50:17.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -49,7 +69,7 @@
       "published": "2027-01-01T01:18:59.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -579,26 +599,6 @@
       "published": "2026-12-30T06:11:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙 「スマホ・オブ・ザ・イヤー2026」全配点と講評",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
-      "published": "2026-12-31T01:17:48.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T11:07:23.511Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる",
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145",
-      "published": "2026-12-31T04:22:54.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-31T10:07:19.690Z",
       "offered": true
     }
   ]
