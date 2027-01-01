@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T04:07:18.172Z",
+  "updatedAt": "2027-01-01T04:37:16.975Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI vs 驕れる人類 27年にも人知超え、「暴走」抑止・共存へ分岐点 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/",
+      "published": "2026-12-31T18:39:20.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-01T04:37:16.975Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -588,16 +598,6 @@
       "url": "https://github.com/Azzurriii/egron",
       "published": "2026-12-13T04:02:19.000Z",
       "bookmarks": 4,
-      "foundAt": "2026-12-31T06:07:25.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
-      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "published": "2026-12-30T16:39:43.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-31T06:07:25.060Z",
       "offered": true
     }
