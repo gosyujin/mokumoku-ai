@@ -304,6 +304,7 @@ SIGMA(SIGn-and-MAc)
 Signore
 sitecustomize.py
 Sizzle
+SKEME
 SLH-DSA
 slop
 SLOTHY
