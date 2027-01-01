@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2027-01-01T14:07:36.293Z",
+  "updatedAt": "2027-01-01T22:07:20.623Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+      "url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+      "published": "2027-01-01T14:48:35.000Z",
+      "bookmarks": 13,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ESP32-S3を小型サーバーにするOSを個人が開発 - FabScene（ファブシーン）",
+      "url": "https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/",
+      "published": "2027-01-01T06:03:52.000Z",
+      "bookmarks": 16,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+      "published": "2027-01-01T14:16:53.000Z",
+      "bookmarks": 15,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "組織観点から�IAM Identity CenterとIAMの設計を考える",
+      "url": "https://speakerdeck.com/nrinetcom/zu-zhi-guan-dian-kara-iam-identity-centertoiamnoshe-ji-wokao-eru",
+      "published": "2026-01-01T03:44:48.000Z",
+      "bookmarks": 26,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "人に見せるREADMEをもっとリッチにしよう",
+      "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+      "published": "2027-01-01T10:33:09.000Z",
+      "bookmarks": 17,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "typeretの紹介 — typeret",
+      "url": "https://typeret.app/blog/introducing-typeret/",
+      "published": "2026-12-31T06:51:08.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2冊目のKindleのEPUB、電子書籍が出ました！『すいすいすいようび2 今日も頑張りましょう！』TRI-CHILIAD // ver.54.772 - すいすいすいようび",
+      "url": "https://suisuisuiyoubi.hatenadiary.jp/entry/2026/12/31/075705",
+      "published": "2026-12-31T00:53:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した - Qiita",
+      "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+      "published": "2027-01-01T05:06:30.000Z",
+      "bookmarks": 13,
+      "foundAt": "2027-01-01T22:07:20.623Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -519,86 +599,6 @@
       "published": "2026-12-30T11:10:53.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ",
-      "url": "https://devblog.lac.co.jp/entry/20261218",
-      "published": "2026-12-21T22:47:38.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造",
-      "url": "https://anond.hatelabo.jp/20261231134748",
-      "published": "2026-12-31T05:09:45.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
-      "url": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
-      "published": "2026-12-31T06:53:22.000Z",
-      "bookmarks": 14,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - duckdb/dux: Prototype builds of the DUX desktop app and their update feeds",
-      "url": "https://github.com/duckdb/dux",
-      "published": "2026-12-17T06:54:52.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Proxmox仮想化環境構築入門 | 技術評論社",
-      "url": "https://gihyo.jp/book/2027/978-4-297-16097-5",
-      "published": "2026-12-31T06:34:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PMBOKはじめの一歩 PMBOKガイド第8版対応 スッキリわかるプロジェクトマネジメントの基本 | 翔泳社",
-      "url": "https://www.shoeisha.co.jp/book/detail/9784825200500",
-      "published": "2026-12-31T05:30:12.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Center stage: Best practices for staging environments – Increment: Development",
-      "url": "https://increment.com/development/center-stage-best-practices-for-staging-environments/",
-      "published": "2017-10-24T11:10:49.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "データ分析基盤を作ってみよう～設計編～",
-      "url": "https://speakerdeck.com/nrinetcom/detafen-xi-ji-pan-wozuo-tutemiyou-she-ji-bian",
-      "published": "2024-07-22T02:31:48.000Z",
-      "bookmarks": 8,
-      "foundAt": "2026-12-31T14:07:22.476Z",
       "offered": true
     }
   ]

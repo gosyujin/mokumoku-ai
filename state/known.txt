@@ -111,6 +111,7 @@ Double Ratchet
 eBPF
 ECPP
 Ed25519
+EDHOC(Ephemeral Diffie-Hellman Over COSE)
 EDNS(0)
 EJBCA
 eKYC
