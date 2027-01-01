@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SKEME
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7296.html
-  - メモ: RFC 7296 の Section 5 が、SIGMA と並べて、設計の理由を見てほしいと挙げていた Krawczyk さんの仕組みです。題は「SKEME: A Versatile Secure Key Exchange Mechanism for Internet」です。年と書誌は、まだ確かめていないです。
 - DAKEZ(と XZDH)
   - 残した日: 2027-01-01
   - 出会った記事: https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md
@@ -52,6 +48,10 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
   - メモ: Bound が FastMCP のモデルを制約として書いた道具です。Z3Prover の GitHub と、de Moura さん・Bjørner さんの2008年の TACAS の論文を当たるとよいです(Crossref で書誌を確かめるです)。
+- SAIF(Secure AI Framework)
+  - 残した日: 2027-01-02
+  - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+  - メモ: Google の試験の環境からの持ち出しの発表に、対策を重ねる枠組みとして出てきたです。Google の公式の頁を当たるとよいです。同じ発表の anti-distillation sampling は、30件に達したので、まだ足していないです。
 
 - Hertzbleed
   - 残した日: 2026-12-31

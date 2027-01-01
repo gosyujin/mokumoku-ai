@@ -1,0 +1,56 @@
+定義
+ SKEME は、Hugo Krawczyk さんが1996年に発表した、インターネット向けの鍵交換の仕組みです。
+  題は「SKEME: A Versatile Secure Key Exchange Mechanism for Internet」です。
+  NDSS-96(Internet Society の Network and Distributed Systems Security のシンポジウム、San Diego)の114〜127ページです。
+  出典: [Crossref 10.1109/NDSS.1996.492418 https://api.crossref.org/works/10.1109/NDSS.1996.492418]
+ NDSS の要旨は、SKEME を、いろいろな現実の場面と安全性のモデルに対応する、小さくまとまったプロトコルと説明しているです。
+  出典: [NDSS の要旨 https://www.ndss-symposium.org/wp-content/uploads/2017/09/krawczyk_abs.txt]
+ 論文の本文は、IBM の頁が 403 で、読めていないです。
+  メッセージの正確な形や、安全性の議論の中身は、わからないです。
+
+特徴
+ NDSS の要旨は、鍵を決める方法として、公開鍵、鍵配布センター、手で入れる方法の3つを挙げているです。
+  出典: [NDSS の要旨 https://www.ndss-symposium.org/wp-content/uploads/2017/09/krawczyk_abs.txt]
+ 同じ要旨は、鍵をすばやく安全に更新できることも挙げているです。
+  出典: [NDSS の要旨 https://www.ndss-symposium.org/wp-content/uploads/2017/09/krawczyk_abs.txt]
+ perfect forward secrecy は、選んで付けられる形だと書かれているです。
+  中で使う暗号の部品を、差し替えたり、交渉したりもできるそうです。
+  出典: [NDSS の要旨 https://www.ndss-symposium.org/wp-content/uploads/2017/09/krawczyk_abs.txt]
+ プライバシーの性質として、anonymity と repudiability を挙げているです。
+  出典: [NDSS の要旨 https://www.ndss-symposium.org/wp-content/uploads/2017/09/krawczyk_abs.txt]
+
+使われている所
+ 最初の IKE の RFC 2409(1998年11月)は、Oakley の一部と SKEME の一部を、ISAKMP と組み合わせたプロトコルです。
+  ただし、SKEME をまるごと実装したものではないと書かれているです。
+  取り入れたのは、公開鍵暗号で認証する方法と、nonce の交換ですばやく鍵を作り直す考えの2つです。
+  出典: [RFC 2409 Section 2 https://www.rfc-editor.org/rfc/rfc2409]
+ RFC 2409 の公開鍵暗号で認証する Phase 1 は、SKEME から着想を得たと書かれているです。
+  どちらの側も、nonce と自分の名前を、相手の公開鍵で暗号化して送るです。
+  相手が nonce を復号できたことは、ハッシュを作り直せるかどうかで確かめるです。
+  出典: [RFC 2409 Section 5.2 https://www.rfc-editor.org/rfc/rfc2409]
+ RFC 2409 は、この方法が、もっともらしく否認できる(plausibly deniable)交換になると書いているです。
+  署名と違って、両方の側が、やり取りの両側を作り直せるので、会話の証拠が残らないそうです。
+  出典: [RFC 2409 Section 5.2 https://www.rfc-editor.org/rfc/rfc2409]
+  要旨の repudiability は、この性質のことだと私は読んだです……論文で確かめてはいないです。
+ RFC 2409 の Quick Mode は、SA の交渉と nonce の交換で、新しい鍵の材料を作るです。
+  KE payload を付けない形は、Phase 1 の鍵から作り直すだけで、PFS にはならないです。
+  KE payload を付けると、もう1回べき乗をして、PFS が得られるです。
+  出典: [RFC 2409 Section 5.5 https://www.rfc-editor.org/rfc/rfc2409]
+  要旨の「すばやい鍵の更新」と「選べる PFS」が、この形に残っていると私は読んだです。
+ IKEv2 の RFC 7296 は、設計の選び方の理由として、SIGMA と SKEME を挙げているです。
+  > For information on the rationale of many of the cryptographic design choices in this protocol, see [SIGMA] and [SKEME].
+   出典: [RFC 7296 Section 5 https://www.rfc-editor.org/rfc/rfc7296.html]
+
+似た概念との違い
+ SIGMA は、同じ Krawczyk さんの2003年の仕事で、署名と MAC で Diffie-Hellman を認証する形です。
+  SKEME の Phase 1 の形は、署名を使わず、公開鍵暗号で nonce を届けて認証する形です。
+  署名を使わないことが、否認できる性質につながっていると私は読んだです。
+  ここは、RFC 2409 の説明と SIGMA のページを並べた、私の読みです。
+ OTR のような否認できる認証と、SKEME の repudiability が同じ定義かは、わからないです。
+
+出会った記事
+ SIGMA(SIGn-and-MAc)を掘ったときに、RFC 7296 の Section 5 で SIGMA と並んで出てきた語です。
+ [RFC 7296 https://www.rfc-editor.org/rfc/rfc7296.html]
+
+関連
+ [SIGMA(SIGn-and-MAc)] [forward secrecy] [否認できる認証] [OTR(Off-the-Record Messaging)] [HMQV]
