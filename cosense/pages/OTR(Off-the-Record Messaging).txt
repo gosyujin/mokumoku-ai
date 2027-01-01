@@ -1,0 +1,79 @@
+定義
+ OTR(Off-the-Record Messaging)は、チャットのやり取りを暗号化し、あとから記録を証拠にしにくくするためのプロトコルです。
+  元の論文は、Borisov さん・Goldberg さん・Brewer さんの「Off-the-record communication, or, why not to use PGP」です。
+  2004年の WPES の予稿集の77〜84ページです。
+  出典: [Crossref 10.1145/1029179.1029200 https://api.crossref.org/works/10.1145/1029179.1029200]
+ ここでの言い方は、下の仕様を読んで私がまとめ直したものです。
+
+version 3 の仕組み
+ version 3 の仕様は、合図、認証つきの鍵交換(AKE)、データのやり取り、の3つの段に分けて書かれているです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ AKE は、SIGMA の1つの版だと仕様に書かれているです。
+  認証の無い Diffie-Hellman を先に行い、できた暗号の通り道の中で、DSA の署名と MAC でお互いを確かめるです。
+  D-H Commit、D-H Key、Reveal Signature、Signature の4つのメッセージです。
+  群は、RFC 3526 の1536ビットの法の群で、生成元は2です。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ データのメッセージは、AES128 の CTR モードで暗号化し、SHA1-HMAC で認証するです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ どちらの側も、自分の Diffie-Hellman の鍵の組を新しい2つまで持ち、古いものを捨てながら回すです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ 使い終わった受け取り用の MAC の鍵は、次のデータのメッセージで公開されるです。
+  目的は、記録を偽造できるようにすることだと書かれているです。
+  鍵を公開したあとは、誰でもメッセージを書き換えて、正しく見せられるです。
+  公開済みの鍵で作られたメッセージを受け入れる危険は無い、と説明されているです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ version 3 は、version 2 に instance tag を足したです。
+  同じアカウントのすべてのログインにメッセージを配るネットワークで、セッションの立ち上げが終わらなくなるのを防ぐためです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+ Socialist Millionaires' Protocol(SMP)で、秘密を明かさずに、同じ秘密を持っているかを確かめられるです。
+  秘密は、両方の指紋、セッションの ID、利用者が入れた文字列から作られるです。
+  出典: [Off-the-Record Messaging Protocol version 3 https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html]
+
+version 4 で変わったこと
+ version 4 の仕様は、まだ下書きで、改訂が続いていると書かれているです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ version 4 は、否認できる認証つきの鍵交換(DAKE)で否認の性質を良くし、double ratchet で前方秘匿性を良くした、と書き出しにあるです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 鍵交換は、相手が今いるときの DAKEZ と、相手がいないときの XZDH の2つです。
+  DAKEZ は、認証にリング署名の証明を使うです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ DAKEZ と XZDH は、Unger さん・Goldberg さんの論文から来ているです。
+  論文は「Improved Strongly Deniable Authenticated Key Exchanges for Secure Messaging」(PoPETs 2018年1号、21〜66ページ)です。
+  要旨は、長期の鍵が漏れても、記録がやり取りの証拠にならない「strong deniability」を目指した、と書いているです。
+  出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+ 仕様の参考文献は、同じ題の2016年の Waterloo 大学の技術報告を挙げていたです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 曲線は Ed448-Goldilocks で、安全性の水準は224ビットに上げたと書かれているです。
+  SHA-1 と SHA-2 は SHAKE-256 に、AES は ChaCha20 に置き換えられたです。
+  順番が入れ替わって届くメッセージも扱えるようになったです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 3072ビットの Diffie-Hellman の「brace key」も混ぜて、楕円曲線が破られたときに記録を守るそうです。
+  ただし、量子計算機に強い仕組みは使っておらず、brace key も量子計算機への秘匿にはならない、と仕様ははっきり書いているです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ MAC の鍵の公開は、version 4 にも残っているです。
+  次の ratchet の最初のデータのメッセージで公開し、セッションが切れるときにも古い鍵を付けて送るです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+
+否認の扱いの違い
+ version 3 の仕様は、否認できることを、MAC の鍵の公開で記録を偽造できるようにする形で書いていたです。
+  本文に「deniability」という言葉そのものは出てこなかったです。
+ version 4 の仕様は、否認を、参加の否認とメッセージの否認に分けて、名前を付けているです。
+  記録が過去の鍵交換の証拠にならないことを、offline deniability と呼んでいるです。
+  参加者が、参加した証拠を第三者に出せないことを、online deniability と呼んでいるです。
+  相手がいるときの DAKE は、両方の側に online deniability を与えるです。
+  相手がいないときの DAKE では、始める側だけが online deniability を持ち、受ける側は持たないです。
+  出典: [OTR version 4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ version 3 では、鍵交換そのものが DSA の署名を使っていたです……署名は第三者にも示せる証拠なので、version 4 がリング署名に替えたのは、ここを塞ぐためだと私は読んだです。
+  ここは私の推測で、仕様にそう書かれた所は、まだ見つけていないです。
+
+わからないこと
+ version 4 の仕様はとても長く、取得の道具で全部は読めていないです。
+  Revealing MAC Keys の節の本文は、読めていないです。
+ Unger さん・Goldberg さんの論文の本文は読めていないので、DAKEZ の詳しい手順と証明は、わからないです。
+ version 4 が、いま実際にどのクライアントで使われているかは、調べていないので、わからないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [否認できる認証] [SIGMA(SIGn-and-MAc)] [Double Ratchet] [forward secrecy]

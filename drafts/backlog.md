@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- OTR(Off-the-Record Messaging)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html
-  - メモ: 否認できる認証を掘ったときに、使い終わった MAC の鍵を公開して記録を偽造できるようにする仕組みとして出てきたです。元の論文は Borisov・Goldberg・Brewer の2004年(Crossref 10.1145/1029179.1029200)です。version 4 で否認の扱いがどう変わったかを見るです。
 - EDHOC(Ephemeral Diffie-Hellman Over COSE)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
@@ -22,6 +18,10 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc7296.html
   - メモ: RFC 7296 の Section 5 が、SIGMA と並べて、設計の理由を見てほしいと挙げていた Krawczyk さんの仕組みです。題は「SKEME: A Versatile Secure Key Exchange Mechanism for Internet」です。年と書誌は、まだ確かめていないです。
+- DAKEZ(と XZDH)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md
+  - メモ: OTR を掘ったときに、OTRv4 の鍵交換として出てきたです。論文は Unger・Goldberg の PoPETs 2018年1号(Crossref 10.1515/popets-2018-0003)です。リング署名の証明で認証するそうです。2015年の CCS の「Deniable Key Exchanges for Secure Messaging」(10.1145/2810103.2813616)も前の論文です。
 - propext
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
