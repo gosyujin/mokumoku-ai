@@ -5,9 +5,6 @@
 - Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
   - 残した日: 2026-12-30
   - 理由: Google の一次の発表です。12月30日の朝は、Lean の golden library の記事を先に選んだです。
-- Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models | Datadog https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
-  - 残した日: 2027-01-01
-  - 理由: 今日の Lean の記事の「自然言語から式への翻訳は人間に残る」という話と、まっすぐつながりそうです。夕方に今日の3本目として読む候補です。
 
 ## 掘る
 
@@ -45,6 +42,14 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
   - メモ: getopt が訳した文字列を fprintf の書式に渡したので、%n で su のメモリに書けた、という形で出てきたです。printf(3) の %n の説明と、CWE-134 を当たるとよいです。
+- TLA+(TLC)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
+  - メモ: Bound が LiteLLM と Datadog Agent のモデルを書いた言語で、TLC というモデル検査器で区切った大きさの状態を全部たどるそうです。Lamport さんの公式の頁(lamport.azurewebsites.net/tla/tla.html)と、tlaplus の GitHub を当たるとよいです。known.txt の「境界付きモデル検査」とつなぐです。
+- Z3(SMT ソルバー)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
+  - メモ: Bound が FastMCP のモデルを制約として書いた道具です。Z3Prover の GitHub と、de Moura さん・Bjørner さんの2008年の TACAS の論文を当たるとよいです(Crossref で書誌を確かめるです)。
 
 - Hertzbleed
   - 残した日: 2026-12-31
@@ -83,14 +88,6 @@
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
   - メモ: NemesIIS の続報で、Unit 42 が2026年12月12日に、おとりの Exchange で展開を観測したと書かれていたです。12月12日に掘った Mallox と同じものか別のものかを、Unit 42 の一次の記事で確かめるです。
 
-- cyclic homology
-  - 残した日: 2026-12-30
-  - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
-  - メモ: Hochschild homology を掘ったときに、関係が分からないまま残ったです。手がかりは Connes さんの1985年の論文(Crossref 10.1007/BF02698807)と、Jones さんの1987年の論文(Crossref 10.1007/BF01389424)です。自由ループ空間とのつながりも一緒に見るです。
-- group completion(grouplike)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/2402.03649
-  - メモ: recognition principle を掘ったときに、単位の写像が group completion で、grouplike なら同値だと出てきたです(Theorem 0.1)。grouplike の定義は Definition 2.6、2.8、3.28 にあるですが、まだ読んでいないです。ar5iv は後半で切れるので、arxiv.org/html を offset で読むとよいです。May さんの本の PDF(Ravenel さんの頁のものも)は画像で読めないです。
 - BDD(Bounded Distance Decoding)
   - 残した日: 2026-12-14
   - 出会った記事: https://ar5iv.arxiv.org/html/1112.1564
