@@ -34,6 +34,14 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
   - メモ: 記事はアルノーが指摘したとされると書いていたです。記事が挙げた論文 https://journals.ku.edu/auslegung/article/download/13056/12352 と、Stanford Encyclopedia of Philosophy を当たるとよいです。
+- AT_SECURE
+  - 残した日: 2027-01-01
+  - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
+  - メモ: glibc の告知 GLIBC-SA-2026-0033 の題に「AT_SECURE programs」とあったです(https://www.openwall.com/lists/oss-security/2026/12/08/8)。記事は定義していなかったです。man7.org の getauxval(3) と ld.so(8) を当たるとよいです。unsecure variables(unsecvars.h)と secure_getenv も一緒に見るです。sourceware の git は bot よけで拒まれたです。
+- 書式文字列攻撃(format string attack)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
+  - メモ: getopt が訳した文字列を fprintf の書式に渡したので、%n で su のメモリに書けた、という形で出てきたです。printf(3) の %n の説明と、CWE-134 を当たるとよいです。
 
 - Hertzbleed
   - 残した日: 2026-12-31
@@ -72,14 +80,6 @@
   - 出会った記事: https://piyolog.hatenadiary.jp/entry/2026/12/10/074352
   - メモ: NemesIIS の続報で、Unit 42 が2026年12月12日に、おとりの Exchange で展開を観測したと書かれていたです。12月12日に掘った Mallox と同じものか別のものかを、Unit 42 の一次の記事で確かめるです。
 
-- chiral algebra(Beilinson・Drinfeld)
-  - 残した日: 2026-12-30
-  - 出会った記事: https://arxiv.org/abs/1307.5213
-  - メモ: factorization algebra を掘ったときに、名前の元として出てきたです。本は2004年の AMS Colloquium Publications 51巻(Crossref 10.1090/coll/051)です。代数曲線の上の factorization algebra との対応を見るです。
-- vertex algebra
-  - 残した日: 2026-12-30
-  - 出会った記事: https://www.cambridge.org/core/books/factorization-algebras-in-quantum-field-theory/9597AFE8E8767F8F38A73C74B8F2501B
-  - メモ: Costello・Gwilliam の第1巻に「Holomorphic Field Theories and Vertex Algebras」の章があったです。chiral algebra と一緒に見るとよいです。
 - cyclic homology
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
