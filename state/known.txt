@@ -338,6 +338,7 @@ TTPs
 UNC5174
 unique-SVP
 univalence の公理
+unknown key-share attack
 use-after-free
 Vale
 Valgrind(秘密の値の検査)
