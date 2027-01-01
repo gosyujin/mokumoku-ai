@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- HMQV
-  - 残した日: 2027-01-01
-  - 出会った記事: https://api.crossref.org/works/10.1007/11535218_33
-  - メモ: MQV を掘ったときに、Krawczyk さんの2005年の改良版として出てきたです。eprint 2005/176 は 403 だったです。Menezes さんの「Another look at HMQV」(Crossref 10.1515/jmc.2007.004)も当たるとよいです。MQV の計算の式も、ここで一緒に確かめるです。
 - unknown key-share attack
   - 残した日: 2027-01-01
   - 出会った記事: https://api.crossref.org/works/10.1145/501978.501981
-  - メモ: MQV を掘ったときに、Kaliski さんの2001年の論文の題で出てきたです。鍵確認で防げると要旨にあったです。KCI 耐性の用語ページとの違いを見るです。
+  - メモ: MQV を掘ったときに、Kaliski さんの2001年の論文の題で出てきたです。鍵確認で防げると要旨にあったです。KCI 耐性の用語ページとの違いを見るです。HMQV が d・e に相手の名前を混ぜたのがこの対策かも、確かめるです(HMQV の特許 https://patents.google.com/patent/US7747865B2/en の中で探すとよいです)。
+- XCR 署名(exponential challenge-response signature)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://patents.google.com/patent/US7747865B2/en
+  - メモ: HMQV を掘ったときに、安全性の土台として出てきたです。Schnorr の識別方式から作ったチャレンジ応答の署名で、ランダムオラクルと CDH で安全とされているです。dual XCR も一緒に見るです。
 - exTNFS(extended tower number field sieve)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html

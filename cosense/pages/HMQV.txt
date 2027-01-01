@@ -1,0 +1,73 @@
+定義
+ HMQV は、MQV の鍵合意にハッシュを足した改良版で、Hugo Krawczyk さんが2005年に出したものです。
+  論文の題は「HMQV: A High-Performance Secure Diffie-Hellman Protocol (Extended Abstract)」です。
+  CRYPTO 2005 の論文集の546〜566ページに載っているです。
+  出典: [Crossref 10.1007/11535218_33 https://api.crossref.org/works/10.1007/11535218_33]
+ 同じ考えは、IBM の米国特許 US7747865 にもなっていて、発明者は Krawczyk さん1人です。
+  優先日は2005年2月10日、出願は2006年2月7日、登録は2010年6月29日です。
+  特許は、料金の未納で失効していると表示されているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 論文の本文(eprint 2005/176 と IACR の PDF)は、どちらも 403 で読めなかったです。
+  そのため、このページの仕組みの話は、特許の本文から読んだものです。
+
+仕組み
+ MQV では、両者が、長い間使う鍵(A=g^a、B=g^b)と、使い捨ての鍵(X=g^x、Y=g^y)を出し合うです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ MQV の d と e は、X と Y の値を、群の位数の半分ほどのビット(l=|q|/2)に切り詰めて作ると説明されているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ HMQV は、d と e を、切り詰めではなくハッシュで作るです。
+  2往復の形では、d=H(X, B の名前)、e=H(Y, A の名前)と書かれているです。
+  つまり、自分の使い捨ての鍵と、相手の名前(identity)を一緒にハッシュするです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ A の側は σ=(Y・B^e)^(x+da) を計算し、B の側も同じ値を自分の秘密から計算するです。
+  セッションの鍵は、σ をもう一度ハッシュした K=H(σ) です。
+  名前も一緒にハッシュする形も、別の案として書かれているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+  取得した特許の本文は、記号の上の線や肩の数字が崩れていたので、式の細かいところは私の読み直しです。
+ 受け取った X や Y に対しては、0 でないかだけを確かめる、と書かれているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 片道(one-pass)の形もあって、受け手の長い間使う鍵 B を、使い捨ての鍵の代わりに使うです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+
+主張されたこと
+ 特許は、HMQV が MQV の性能を、通信でも計算でも保つと述べているです。
+  > HMQV preserves the outstanding performance of MQV both in terms of communication and computation.
+   出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+  MQV の計算の重さは、ふつうの Diffie-Hellman より25%ほど増えるだけだと説明されているです。
+ 安全性は、ランダムオラクルモデルと、計算 Diffie-Hellman(CDH)の仮定の上で示せる、とされているです。
+  その土台は、Schnorr の識別方式から作った XCR 署名という、チャレンジ応答の署名です。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 特許は、Canetti-Krawczyk のモデルでは、MQV の目標がほとんど示せない、とも書いているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ HMQV は KCI(鍵を盗まれた側へのなりすまし)にも強い、と主張されているです。
+  A の秘密鍵を知った攻撃者が、ほかの人になりすまして A と話すことはできない、という意味です。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ HMQV は、送られてきた値の位数の確かめ(prime-order test)を省けることを証明した、と主張されているです。
+  > HMQV provably dispenses with the need for costly prime-order tests on the DH values transmitted in the protocol.
+   出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+  ただし、使い捨ての秘密が漏れうる場合と、片道の形では、位数の確かめが要る、と同じ特許に書かれているです。
+  代わりに、σ を余因子(cofactor)で累乗してもよい、とされているです。
+
+反論
+ Alfred Menezes さんが、「Another look at HMQV」で、HMQV は安全でないと論じているです。
+  Journal of Mathematical Cryptology の1巻1号、47〜64ページです。
+  要旨では、Canetti-Krawczyk のモデルの中で、被害者の長い間使う秘密鍵を取り戻す攻撃を示したとされているです。
+  要旨は、直した版の HMQV-1 を出し、証明の穴と、モデルそのものの問題も指摘していると述べているです。
+  出典: [Crossref 10.1515/jmc.2007.004 https://api.crossref.org/works/10.1515/jmc.2007.004]
+ 攻撃が、位数の確かめを省いたことに関わるのかどうかは、論文の本文を読めていないので……わからないです。
+  検索の要約では、小さな部分群の攻撃と結びつける説明を見たですが、一次の出典では確かめていないです。
+ Krawczyk さんが、反論を受けて論文を直したかどうかも、eprint が読めず、わからないです。
+
+似た概念との違い
+ MQV との違いは、d と e の作り方が、値の切り詰めから、相手の名前を含むハッシュに変わったことです。
+  MQV には、2001年に Kaliski さんが unknown key-share attack を示しているです。
+   出典: [Crossref 10.1145/501978.501981 https://api.crossref.org/works/10.1145/501978.501981]
+  d と e に相手の名前を混ぜたのは、相手の取り違えを防ぐためだと私は思っているですが、特許の中でそう書かれた所は、まだ見つけていないです。
+ KCI 耐性は、HMQV が満たすと主張した性質の1つです。
+  MQV 自体が KCI に強いかどうかは、まだ調べていないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [MQV] [KCI 耐性(Key Compromise Impersonation)]
