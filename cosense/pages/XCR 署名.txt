@@ -1,0 +1,67 @@
+定義
+ XCR 署名(exponential challenge-response signature)は、検証する側が出したチャレンジに答える形の署名です。
+  Hugo Krawczyk さんが、HMQV の設計と安全性の解析の中心の道具として使ったものです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 署名する側の秘密鍵を b、公開鍵を B=g^b とするです。
+  検証する側は、秘密の x を選び、チャレンジ X=g^x を送るです。
+  署名する側は、乱数 y を選んで Y=g^y を作り、σ=X^(y+H(Y,m)・b) を計算して、(Y, σ) を返すです。
+  検証する側は、(Y・B^H(Y,m))^x が σ と等しければ受け入れるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 取得した特許の本文は、肩の数字が崩れていたので、式の細かいところは私の読み直しです。
+
+Schnorr の識別方式から
+ Schnorr の識別方式は、離散対数 b を知っていることを示す、3回のやり取りの証明です。
+  Fiat-Shamir の変換をかけると、(Y, y+H(Y,m)・b) の形の署名になるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+  Schnorr さんの論文は、Journal of Cryptology の4巻3号、161〜174ページ(1991年)です。
+  出典: [Crossref 10.1007/BF00196725 https://api.crossref.org/works/10.1007/BF00196725]
+ XCR は、その前に、検証する側からのチャレンジ X を1つ足すです。
+  最後の応答が s=y+eb そのものではなく、X^s になるので、「exponential」と呼ばれる、と説明されているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 特許は、このやり取りで、署名する側が任意の X について CDH(B, X) を計算できることを示せる、としているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+
+ふつうの署名との違い
+ 検証する側は、自分が選んだ x から、同じ σ を自分で計算できるです。
+  そのため、署名する側と検証する側の両方が、同じ署名を作れることになるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ XCR 署名は、やり取りの中でだけ意味を持ち、チャレンジごとに違い、第三者に見せても証拠にならないです。
+  特許は、否認防止(non-repudiation)には使えず、代わりに否認できる認証になる、と書いているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 検証する側は、署名する側と秘密を共有していなくてよい、とされているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+
+安全性の主張
+ XCR 署名は、ランダムオラクルモデルで、計算 Diffie-Hellman(CDH)の仮定の下で安全だと主張されているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+  詳しい解析は、この特許ではなく、関連する仮出願のほうにあると書かれているです。
+  その解析と、CRYPTO 2005 の論文の本文は、読めていないです。
+   出典: [Crossref 10.1007/11535218_33 https://api.crossref.org/works/10.1007/11535218_33]
+
+dual XCR(DCR)署名
+ dual XCR は、A(公開鍵 A=g^a)と B(公開鍵 B=g^b)の両方が、チャレンジを1つずつ出す形です。
+  A は X=g^x、B は Y=g^y を出し、d=H(X,m1)、e=H(Y,m2) とするです。
+  DCR 署名は g^((x+da)(y+eb)) で、(Y・B^e)^(x+da) と (X・A^d)^(y+eb) のどちらからでも計算できるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ DCR 署名は、チャレンジ Y・B^e に対する A の XCR 署名であり、同時に、チャレンジ X・A^d に対する B の XCR 署名でもある、と説明されているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+
+HMQV とのつながり
+ HMQV の σ=(Y・B^e)^(x+da) は、この DCR 署名の形そのものです。
+  m1、m2 に相手の名前を入れたものが、HMQV の d と e になる……と私は読んだです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ XCR は、DH の値と相手の名前の認証に使われ、同時にセッションの鍵の計算にも使われる、と書かれているです。
+  そのため、HMQV の検証する側は、署名をはっきり確かめる手順を持たず、同じ値を計算できたかで受け入れを決めるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ 片道の HMQV は、受け手の公開鍵をチャレンジにした、やり取りの無い XCR 署名から鍵を作るです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+
+わからないこと
+ XCR という名前が、特許と CRYPTO 2005 の論文より前に使われていたかは、わからないです。
+ Menezes さんの「Another look at HMQV」が、XCR の安全性の主張にも触れているかは、本文を読めていないので、わからないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [HMQV] [MQV] [Fiat-Shamir with Aborts]
