@@ -297,6 +297,7 @@ shadow traffic
 shallow embedding
 SHRINCS
 SIG(0)
+SIGMA(SIGn-and-MAc)
 Signore
 sitecustomize.py
 Sizzle

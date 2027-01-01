@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T11:07:17.456Z",
+  "updatedAt": "2027-01-01T11:37:16.287Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2027/01/01/6204.html",
+      "published": "2027-01-01T08:17:47.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T11:37:16.287Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -588,16 +598,6 @@
       "url": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
       "published": "2026-12-31T10:57:39.000Z",
       "bookmarks": 9,
-      "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "published": "2026-12-30T10:25:46.000Z",
-      "bookmarks": 7,
       "foundAt": "2026-12-31T11:37:20.899Z",
       "offered": true
     }
