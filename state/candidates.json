@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-01T07:07:16.136Z",
+  "updatedAt": "2027-01-01T07:37:16.159Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "目次 — AI駆動型セキュア設計・開発",
+      "url": "https://sorane.dev/books/security/toc",
+      "published": "2027-01-01T01:44:13.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T07:37:16.159Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
+      "url": "https://blog.64p.org/entry/2027/01/01/101550",
+      "published": "2027-01-01T03:00:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T07:37:16.159Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に／「.NET Framework 4.6.2」「Windows Server 2016」などは1月にサポート終了に【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168174.html",
+      "published": "2026-12-31T21:56:40.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T07:37:16.159Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -569,36 +599,6 @@
       "published": "2026-12-31T02:24:44.000Z",
       "bookmarks": 6,
       "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Code で使う ccstatusline を Rust に移植して高速化した - めもちょう。",
-      "url": "https://dominion525.hatenablog.jp/entry/2026/12/30/212817",
-      "published": "2026-12-30T13:13:21.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー",
-      "url": "https://gigazine.net/news/20261229-programmable-key-400-skb085/",
-      "published": "2026-12-29T08:35:27.000Z",
-      "bookmarks": 9,
-      "foundAt": "2026-12-31T07:37:19.971Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "今後やっていきたいこと / プログラミングについて - 解釈をするために手を動かす",
-      "url": "https://kory33.hatenablog.com/entry/2026/12/31/105812",
-      "published": "2026-12-31T03:39:00.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T07:07:32.041Z",
       "offered": true
     }
   ]
