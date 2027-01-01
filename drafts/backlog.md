@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 否認できる認証(deniable authentication)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://patents.google.com/patent/US7747865B2/en
-  - メモ: XCR 署名を掘ったときに、否認防止(non-repudiation)には使えない代わりの性質として出てきたです。検証する側も同じ署名を作れるので、第三者への証拠にならない、という話です。Dwork・Naor・Sahai の1998年の論文が元とよく言われるですが、まだ確かめていないです。
 - SIGMA(SIGn-and-MAc)
   - 残した日: 2027-01-01
   - 出会った記事: https://ar5iv.labs.arxiv.org/html/1902.07550
@@ -22,6 +18,10 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html
   - メモ: ペアリング暗号を掘ったときに、埋め込み次数が合成数の曲線の見積もりを下げた攻撃として出てきたです(BN254 は約100ビット、BLS12-381 は約126ビット)。draft の参考文献(Kim・Barbulescu の論文)を当たるとよいです。米政府の声明がペアリングを「いちばん弱い」側に入れた理由とつながるかも見るです。
+- OTR(Off-the-Record Messaging)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html
+  - メモ: 否認できる認証を掘ったときに、使い終わった MAC の鍵を公開して記録を偽造できるようにする仕組みとして出てきたです。元の論文は Borisov・Goldberg・Brewer の2004年(Crossref 10.1145/1029179.1029200)です。version 4 で否認の扱いがどう変わったかを見るです。
 - propext
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
