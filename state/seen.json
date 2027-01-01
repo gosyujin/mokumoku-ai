@@ -1,8 +1,8 @@
 {
   "feeds": {
     "publickey": {
-      "etag": "W/\"67cc-66361d0713924\"",
-      "lastModified": "Thu, 24 Dec 2026 14:13:40 GMT",
+      "etag": "W/\"67c8-663fcb02d1bd8\"",
+      "lastModified": "Fri, 01 Jan 2027 06:59:58 GMT",
       "seen": [
         "https://www.publickey1.jp/blog/26/2026publickey_10.html",
         "https://www.publickey1.jp/blog/26/ai3040.html",
@@ -153,22 +153,23 @@
         "https://www.techno-edge.net/article/2026/12/31/6200.html",
         "https://togetter.com/li/2793261",
         "https://ai-2027.com/ja",
-        "https://note.com/teba_eleven/n/n33d4e23ac125",
         "https://mq1.dev/entry/P3T88MOdMBMY",
+        "https://note.com/teba_eleven/n/n33d4e23ac125",
         "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
         "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
         "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
         "https://github.com/OWASP/CVE-Lite-CLI",
         "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
         "https://github.com/poteto/brainmaxxing",
+        "https://note.com/goroman/n/n6716ea83390b",
         "https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/",
         "https://codezine.jp/news/detail/30801",
-        "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
         "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
-        "https://fabscene.com/new/make/exhacked-word-casio-ex-word-linux/",
+        "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
         "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
-        "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
+        "https://fabscene.com/new/make/exhacked-word-casio-ex-word-linux/",
         "https://blog.yuuk.io/entry/2026/retrospective2026",
+        "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
         "https://github.com/nihui/h3-ncnn-vulkan",
         "https://zenn.dev/shougo/articles/ntw-window-manager",
         "https://fabscene.com/new/news/raspberry-pi-pico-2-w-picolinux-linux-no-psram/",
@@ -647,8 +648,7 @@
         "https://www.onamae.com/news/article/11744/",
         "https://speakerdeck.com/cyberagentdevelopers/2026-public",
         "https://www.afpbb.com/articles/-/3669035",
-        "https://zenn.dev/knowledgework/articles/e2e-coverage",
-        "https://kopek.jp/keychron-launcher-security-incident/"
+        "https://zenn.dev/knowledgework/articles/e2e-coverage"
       ]
     }
   }
