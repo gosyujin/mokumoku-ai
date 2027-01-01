@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T13:37:16.897Z",
+  "updatedAt": "2027-01-01T14:07:36.293Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "tldrTLS: TLS in plain English",
+      "url": "https://tldrtls.com/",
+      "published": "2026-12-18T14:33:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T14:07:36.293Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2027-01-01T07:35:39.000Z",
       "bookmarks": 7,
       "foundAt": "2027-01-01T13:37:16.897Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2027-01-01T12:39:48.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T13:37:16.897Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -589,16 +599,6 @@
       "published": "2024-07-22T02:31:48.000Z",
       "bookmarks": 8,
       "foundAt": "2026-12-31T14:07:22.476Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
-      "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
-      "published": "2026-12-31T11:37:01.000Z",
-      "bookmarks": 11,
-      "foundAt": "2026-12-31T13:37:20.809Z",
       "offered": true
     }
   ]
