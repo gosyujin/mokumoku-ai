@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T22:07:20.623Z",
+  "updatedAt": "2027-01-01T22:37:15.752Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+      "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+      "published": "2027-01-01T13:56:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T22:37:15.752Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -588,16 +598,6 @@
       "url": "https://note.com/joyful_toucan209/n/na2961dee9c61",
       "published": "2026-12-30T23:59:08.000Z",
       "bookmarks": 21,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/",
-      "published": "2026-12-30T11:10:53.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-31T22:07:19.383Z",
       "offered": true
     }
