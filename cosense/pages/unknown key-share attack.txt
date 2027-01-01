@@ -1,0 +1,75 @@
+定義
+ unknown key-share attack は、鍵を持つ相手を取り違えさせる、鍵交換への攻撃です。
+  略して UKS と書かれることもあるです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ RFC 8844 は、悪い参加者が、本当は別の誰かが持つ鍵を、自分の鍵だと言い張る攻撃として説明しているです。
+  > In an unknown key-share attack, a malicious participant in a protocol claims to control a key
+   出典: [RFC 8844 Section 2 https://www.rfc-editor.org/rfc/rfc8844.html]
+  起きるのは、鍵と、その鍵に結び付いた名前(identity)が、きちんと結び付けられていないときだ、と書かれているです。
+  > This arises when the identity associated with a key is not properly bound to the key.
+   出典: [RFC 8844 Section 2 https://www.rfc-editor.org/rfc/rfc8844.html]
+ 攻撃者は、被害者どうしの秘密を読めるようにはならないです。
+  > An unknown key-share attack does not result in the attacker having access to any confidential information
+   出典: [RFC 8844 Section 2 https://www.rfc-editor.org/rfc/rfc8844.html]
+  壊れるのは、互いを確かめること(相互認証)で、それが別の攻撃の足がかりになりうる、と書かれているです。
+   出典: [RFC 8844 Section 2 https://www.rfc-editor.org/rfc/rfc8844.html]
+
+具体例
+ RFC 8844 は、DTLS-SRTP と SDP を使う通話での例を挙げているです。
+  Mallory が、Patsy の証明書の指紋(fingerprint)に、自分の名前を結び付けた束縛を手に入れて、Norma に見せるです。
+  Patsy には、Norma の正しい束縛をそのまま渡すです。
+  DTLS の接続は、Norma と Patsy の間に直接できるです。
+  Patsy は Norma と話していると思い、Norma は Mallory と話していると思う……という食い違いが残るです。
+  出典: [RFC 8844 Section 3.1 https://www.rfc-editor.org/rfc/rfc8844.html]
+ そのせいで、Norma が、Patsy に渡すつもりのない話を Patsy にしてしまうおそれがある、と書かれているです。
+  出典: [RFC 8844 Section 3.1 https://www.rfc-editor.org/rfc/rfc8844.html]
+ RFC 8844 は、2021年1月に出た Standards Track の文書で、著者は Mozilla の M. Thomson さんと E. Rescorla さんです。
+  RFC 8122 を更新する文書です。
+  出典: [RFC 8844 https://www.rfc-editor.org/rfc/rfc8844.html]
+
+防ぎ方
+ RFC 8844 は、TLS の拡張を2つ決めているです。
+  external_id_hash は、名前の主張(identity assertion)の SHA-256 のハッシュを handshake に入れるです。
+  external_session_id は、SDP の tls-id の値を handshake に入れて、接続を合図の上のセッションに結び付けるです。
+  どちらも、食い違えば illegal_parameter の alert で handshake を止めるです。
+  出典: [RFC 8844 Section 3.2 と 4.3 https://www.rfc-editor.org/rfc/rfc8844.html]
+ Kaliski さんの2001年の論文の要旨は、MQV への攻撃は、鍵確認(key confirmation)の手順で防げると述べているです。
+  そのため、実際の影響は小さいとされているです。
+  出典: [Crossref 10.1145/501978.501981 https://api.crossref.org/works/10.1145/501978.501981]
+ HMQV は、鍵と参加者の名前を一意に結び付けることで、UKS を避けると特許に書かれているです。
+  d と e を作るハッシュに、自分の使い捨ての DH の値と、相手の名前を入れるのが、MQV との違いだとされているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ どの防ぎ方も、鍵と名前を結び付けるもので……RFC 8844 の「properly bound」と同じ向きだと、私は読んだです。
+
+登場背景
+ MQV への unknown key-share attack は、Burton S. Kaliski Jr. さんが、2001年8月に示したです。
+  題は「An unknown key-share attack on the MQV key agreement protocol」です。
+  ACM Transactions on Information and System Security の4巻3号、275〜288ページです。
+  出典: [Crossref 10.1145/501978.501981 https://api.crossref.org/works/10.1145/501978.501981]
+ 要旨は、この攻撃の意味を、設計の教訓のほうに置いているです。
+  小さな「効率の改善」が、プロトコルの安全の性質を大きく変えうる、と書かれているです。
+  ふだんオンラインでない参加者も含めて、すべての参加者とのやり取りを考える必要がある、とも書かれているです。
+  出典: [Crossref 10.1145/501978.501981 https://api.crossref.org/works/10.1145/501978.501981]
+ HMQV の特許は、MQV が名前を明示して確かめないことが、Kaliski さんの UKS につながったと書いているです。
+  出典: [US7747865B2 https://patents.google.com/patent/US7747865B2/en]
+ それより前に、Simon Blake-Wilson さんと Alfred Menezes さんが、STS(Station-to-Station)への UKS を発表しているです。
+  題は「Unknown Key-Share Attacks on the Station-to-Station (STS) Protocol」で、Public Key Cryptography(Springer、1999年)の154〜170ページです。
+  出典: [Crossref 10.1007/3-540-49162-7_12 https://api.crossref.org/works/10.1007/3-540-49162-7_12]
+  RFC 8844 も、この論文を参考文献 [UKS] に挙げているです。
+   出典: [RFC 8844 Section 8.2 https://www.rfc-editor.org/rfc/rfc8844.html]
+  論文の本文は読めていないので、この論文で名前や定義が初めて出たのかは……わからないです。
+ Kaliski さんの論文の本文も読めておらず、MQV への攻撃の手順は、わからないです。
+
+似た概念との違い
+ KCI は、だまされる側の秘密が盗まれたうえでの、なりすましです。
+  unknown key-share attack は、秘密を盗まずに、相手の名前の取り違えだけを起こすです。
+  ここは、KCI 耐性のページと RFC 8844 を並べた、私の読みです。
+ ふつうの中間者攻撃とも違って、攻撃者は鍵を持たず、通信の中身も読めないです。
+  出典: [RFC 8844 Section 2 https://www.rfc-editor.org/rfc/rfc8844.html]
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+ MQV を掘ったときに、Kaliski さんの論文の題で出てきた語です。
+
+関連
+ [MQV] [HMQV] [KCI 耐性(Key Compromise Impersonation)]

@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- unknown key-share attack
-  - 残した日: 2027-01-01
-  - 出会った記事: https://api.crossref.org/works/10.1145/501978.501981
-  - メモ: MQV を掘ったときに、Kaliski さんの2001年の論文の題で出てきたです。鍵確認で防げると要旨にあったです。KCI 耐性の用語ページとの違いを見るです。HMQV が d・e に相手の名前を混ぜたのがこの対策かも、確かめるです(HMQV の特許 https://patents.google.com/patent/US7747865B2/en の中で探すとよいです)。
 - XCR 署名(exponential challenge-response signature)
   - 残した日: 2027-01-01
   - 出会った記事: https://patents.google.com/patent/US7747865B2/en
   - メモ: HMQV を掘ったときに、安全性の土台として出てきたです。Schnorr の識別方式から作ったチャレンジ応答の署名で、ランダムオラクルと CDH で安全とされているです。dual XCR も一緒に見るです。
+- Station-to-Station プロトコル(STS)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8844.html
+  - メモ: unknown key-share attack を掘ったときに、Blake-Wilson さんと Menezes さんの1999年の論文の題で出てきたです(Crossref 10.1007/3-540-49162-7_12)。STS-MAC という形があるらしいです。Diffie さん・van Oorschot さん・Wiener さんの1992年の論文が元だとよく言われるですが、まだ確かめていないです。
 - exTNFS(extended tower number field sieve)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html
