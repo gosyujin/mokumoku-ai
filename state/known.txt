@@ -366,6 +366,7 @@ X-Wing(KEM)
 X25519
 X25519MLKEM768
 x402
+XCR 署名
 XEdDSA
 XMSS
 xp_cmdshell
