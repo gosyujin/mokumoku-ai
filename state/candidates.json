@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T22:37:15.752Z",
+  "updatedAt": "2027-01-01T23:07:15.778Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "How we exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "published": "2027-01-01T14:18:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T23:07:15.778Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2027-01-01T13:56:18.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T22:37:15.752Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -588,16 +598,6 @@
       "url": "https://mookie.hatenablog.com/entry/2026/12/31/225357",
       "published": "2026-12-31T14:12:29.000Z",
       "bookmarks": 10,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア",
-      "url": "https://note.com/joyful_toucan209/n/na2961dee9c61",
-      "published": "2026-12-30T23:59:08.000Z",
-      "bookmarks": 21,
       "foundAt": "2026-12-31T22:07:19.383Z",
       "offered": true
     }
