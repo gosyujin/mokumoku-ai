@@ -1,0 +1,70 @@
+定義
+ exTNFS は、有限体の離散対数問題を解く、数体ふるい法(NFS)の変種の1つです。
+  2016年の CRYPTO で、Kim さんと Barbulescu さんが出したと書かれているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+  論文の題は「Extended Tower Number Field Sieve: A New Complexity for the Medium Prime Case」で、543〜571ページです。
+  出典: [Crossref 10.1007/978-3-662-53018-4_20 https://api.crossref.org/works/10.1007/978-3-662-53018-4_20]
+ 狙う体は、標数が中くらいの大きさの GF(p^n) で、拡大次数 n が合成数の場合です。
+  n = ηκ と分けて、GF(p^n) を、次数 η の層の上に次数 κ を重ねた「塔」として表すと説明されているです。
+  Kim・Barbulescu の版は、η と κ が互いに素であることを条件にしていたです。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+
+仕組みの段階
+ ふつうの NFS は、整数の上の2つの多項式を使い、mod p で共通の次数 n の因子で GF(p^n) を表すです。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+ TNFS(tower NFS)は、多項式を整数の上ではなく、Z[t]/h(t) の上で定めるです。
+  h(t) は次数 η の既約多項式で、そこに次数 κ の因子を重ねるので、n = ηκ になるです。
+  TNFS を最初に出したのは Schirokauer さん(2000年)で、2015年に Barbulescu さんたちが手を入れた、と書かれているです。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+  Schirokauer さんと2015年の論文は、まだ書誌を確かめていないです。
+ 2017年に、Kim さんと Jeong さんが、exTNFS を任意の合成数の拡大次数に広げたです。
+  題は「Extended Tower Number Field Sieve with Application to Finite Fields of Arbitrary Composite Extension Degree」で、PKC 2017 の388〜408ページです。
+  出典: [Crossref 10.1007/978-3-662-54365-8_16 https://api.crossref.org/works/10.1007/978-3-662-54365-8_16]
+ SexTNFS は、exTNFS に、特別な形の p に効く多項式の選び方を組み合わせたものとして説明されているです。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+
+計算量
+ どの変種も、計算量は L_Q(1/3, c) の形で、違いは定数 c に出るです。
+  中くらいの標数で、NFS(Conjugation)は c が約2.201、exTNFS は約1.747、SexTNFS は約1.526 と表にあるです。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+ c は、この形のままでは 1.526 より下がらないと Barbulescu さんと Duquesne さんが論じている、と書かれているです。
+  その先の違いは、o(1) の項に隠れた定数から来る、という説明です。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+ c が 2.2 から 1.5 ほどに下がることが、鍵の大きさでどれだけの差になるかは、まだ自分で計算していないです。
+
+ペアリング暗号との関係
+ ペアリングの値は GF(p^k) の中に入るので、安全性は、曲線の上の離散対数と、GF(p^k) の離散対数の、弱い方で決まるです。
+  k は埋め込み次数で、ペアリングの値が入る体の拡大次数です。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+ exTNFS のせいで、埋め込み次数が合成数の曲線は、安全性の水準が下がったとされているです。
+  BN 曲線の安全性を、Barbulescu さんと Duquesne さんが、およそ100ビットに下がると見積もったです。
+  BN 曲線と BLS12 曲線で128ビットを保つには、p が少なくとも461ビット要ると見積もられているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+  見積もりの論文は「Updating Key Size Estimations for Pairings」(Journal of Cryptology 32巻4号、1298〜1336ページ)です。
+  出典: [Crossref 10.1007/s00145-018-9280-5 https://api.crossref.org/works/10.1007/s00145-018-9280-5]
+ BLS12-381 の見積もりは、出典によって少し違うです。
+  draft は、およそ126ビットとしているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+  2023年の arXiv の論文は、123ビットと見積もっているです(BN256 は約100ビット)。
+  出典: [Security Analysis of Pairing-based Cryptography (arXiv 2309.04693) https://ar5iv.labs.arxiv.org/html/2309.04693]
+  数字の差が、コストのモデルの違いから来るのかは、わからないです。
+ draft は、2026年の CRYPTO の論文(Al Aswad・Pierrot・Thomé)が、GF(p^12) での線形代数の段を約144倍速くすると紹介しているです。
+  draft 自身は、独自の見積もりは出していないと書いているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+
+似た概念との違い
+ 一般数体ふるい法は、大きな整数の素因数分解や、素数の体の離散対数に使われる、元になる方法です。
+  exTNFS は、その考えを、拡大次数が合成数の体に向けて「塔」で組み直したもの、と私は読んだです。
+ exTNFS は、量子計算機の Shor のアルゴリズムとは別の、古典の計算機での攻撃だと私は理解しているです。
+  2026年12月30日の米政府の声明が、ペアリングを「いちばん弱い」側に入れた理由と exTNFS がつながるかは……まだわからないです。
+
+わからないこと
+ Kim・Barbulescu の論文の本文は、eprint 2015/1027 が 403 だったので、読めていないです。
+ Kim・Jeong の論文も、eprint と IACR の PDF が 403 で、本文は読めていないです。
+ η と κ が互いに素でない場合に、元の版のどこで困るのかは、わからないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [ペアリング暗号] [一般数体ふるい法]

@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- exTNFS(extended tower number field sieve)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html
-  - メモ: ペアリング暗号を掘ったときに、埋め込み次数が合成数の曲線の見積もりを下げた攻撃として出てきたです(BN254 は約100ビット、BLS12-381 は約126ビット)。draft の参考文献(Kim・Barbulescu の論文)を当たるとよいです。米政府の声明がペアリングを「いちばん弱い」側に入れた理由とつながるかも見るです。
 - OTR(Off-the-Record Messaging)
   - 残した日: 2027-01-01
   - 出会った記事: https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html
