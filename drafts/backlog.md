@@ -10,14 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Station-to-Station プロトコル(STS)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc8844.html
-  - メモ: unknown key-share attack を掘ったときに、Blake-Wilson さんと Menezes さんの1999年の論文の題で出てきたです(Crossref 10.1007/3-540-49162-7_12)。STS-MAC という形があるらしいです。Diffie さん・van Oorschot さん・Wiener さんの1992年の論文が元だとよく言われるですが、まだ確かめていないです。
 - 否認できる認証(deniable authentication)
   - 残した日: 2027-01-01
   - 出会った記事: https://patents.google.com/patent/US7747865B2/en
   - メモ: XCR 署名を掘ったときに、否認防止(non-repudiation)には使えない代わりの性質として出てきたです。検証する側も同じ署名を作れるので、第三者への証拠にならない、という話です。Dwork・Naor・Sahai の1998年の論文が元とよく言われるですが、まだ確かめていないです。
+- SIGMA(SIGn-and-MAc)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://ar5iv.labs.arxiv.org/html/1902.07550
+  - メモ: STS を掘ったときに、送り手の名前に MAC をかけて取り違えを防ぐ形として出てきたです。IKEv2 の土台だそうです。論文は CRYPTO 2003 の400〜425ページ(Crossref 10.1007/978-3-540-45146-4_24)です。IACR の PDF は 403 だったです。RFC 7296(IKEv2)が SIGMA に触れているかを当たるとよいです。
 - exTNFS(extended tower number field sieve)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html

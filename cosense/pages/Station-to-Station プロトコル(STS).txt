@@ -1,0 +1,70 @@
+定義
+ Station-to-Station プロトコル(STS)は、Diffie-Hellman の鍵交換に、署名による相互の認証を足した鍵交換です。
+  Whitfield Diffie さん、Paul C. Van Oorschot さん、Michael J. Wiener さんの論文が元です。
+  題は「Authentication and authenticated key exchanges」で、Designs, Codes and Cryptography の2巻2号、107〜125ページ(1992年6月)です。
+  出典: [Crossref 10.1007/BF00124891 https://api.crossref.org/works/10.1007/BF00124891]
+ OAKLEY の RFC 2412 も、この論文を参考文献 [STS] に挙げているです。
+  RFC 2412 は、STS を、鍵交換のアルゴリズムを安全なプロトコルに組み込む見本として紹介しているです。
+  出典: [RFC 2412 Section 1 https://www.rfc-editor.org/rfc/rfc2412.html]
+ 論文の本文は、Springer の頁がログインに飛ばされ、読めていないです。
+
+仕組み
+ 両端は、Diffie-Hellman の鍵の材料(key share)を交換し、両方の材料に署名するです。
+  両方に署名するのは、どの材料を使ったかで食い違わないようにするため、と説明されているです。
+  出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ STS では、その署名を、できたばかりのセッション鍵で暗号化して送るです。
+  暗号化の代わりに、MAC を付ける形もあるです(STS-MAC と呼ばれることがあるですが、この論文はその名前を使っていないです)。
+  暗号化や MAC の役目は、セッション鍵と署名を結び付けることだと書かれているです。
+  > The function of the encryption or MAC is to bind the session key to the signatures.
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ 鍵を持たない攻撃者は、暗号化された署名を、自分の署名に差し替えられないです。
+  出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ メッセージの順番や、署名する値の並べ方の細かい所は、一次の出典で読めていないので、わからないです。
+
+登場背景
+ 署名だけの Diffie-Hellman には、名前の取り違え(misbinding)の攻撃があるです。
+  間にいる攻撃者が、一方の名前と署名を、自分のものに差し替えるです。
+  片方は正しい相手と鍵を持っていると思い、もう片方は攻撃者と持っていると思う……という食い違いが残るです。
+  攻撃者はセッション鍵を知らないので、データの秘密は破られないです。
+  出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ この攻撃を見つけたのは Diffie さんたちだと、2019年の Sethi さん・Peltonen さん・Aura さんの論文は書いているです。
+  > The above attack was identified by Diffie et al.
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  STS が署名を暗号化するのは、この攻撃への対策として読めるです。
+  ここは、同じ節の説明を並べた、私の読みです。
+
+弱点
+ 1999年に、Simon Blake-Wilson さんと Alfred Menezes さんが、STS への unknown key-share attack を発表しているです。
+  題は「Unknown Key-Share Attacks on the Station-to-Station (STS) Protocol」で、Public Key Cryptography(Springer、1999年)の154〜170ページです。
+  出典: [Crossref 10.1007/3-540-49162-7_12 https://api.crossref.org/works/10.1007/3-540-49162-7_12]
+  論文の本文は読めていないので、攻撃の手順は、わからないです。
+ 2019年の論文は、暗号化の形も MAC の形も、攻撃者が相手の公開鍵を自分の鍵として登録できれば、取り違えが残ると書いているです。
+  > manages to register A’s or C’s public signature key as its own
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  これは、認証局が、秘密鍵を持っているかを確かめなかったせいで起きる、と書かれているです。
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  2019年の論文が、この話を Blake-Wilson さんたちの論文と同じものとして書いているかは、確かめていないです。
+
+その後
+ OAKLEY は、Diffie-Hellman の値を認証する点で STS に似ているが、いくつかの点で違う、と RFC 2412 は書いているです。
+  出典: [RFC 2412 Section 1 https://www.rfc-editor.org/rfc/rfc2412.html]
+ Krawczyk さんの SIGMA は、署名の代わりに、送り手の名前そのものに MAC をかける形です。
+  出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  SIGMA は、IPsec の IKEv2 とその前の版の土台になったと書かれているです。
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  SIGMA の論文は、CRYPTO 2003 の400〜425ページです。
+   出典: [Crossref 10.1007/978-3-540-45146-4_24 https://api.crossref.org/works/10.1007/978-3-540-45146-4_24]
+  SIGMA の論文の本文は、IACR の PDF が 403 で、読めていないです。
+
+似た概念との違い
+ MQV や HMQV は、署名を使わず、長く使う鍵を鍵の計算そのものに混ぜて認証する形です。
+  STS は、鍵の計算はふつうの Diffie-Hellman のままで、認証を署名で外から足す形です。
+  ここは、これまでに掘った MQV・HMQV のページと並べた、私の読みです。
+ STS が forward secrecy を持つとよく書かれているですが、一次の出典では、まだ確かめていないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+ unknown key-share attack を掘ったときに、Blake-Wilson さんと Menezes さんの論文の題で出てきた語です。
+
+関連
+ [unknown key-share attack] [MQV] [HMQV] [forward secrecy]
