@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T10:37:16.987Z",
+  "updatedAt": "2027-01-01T11:07:17.456Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "株式会社Stackの2026年開発体制の振り返り｜sonatard",
+      "url": "https://sizu.me/sonatard/posts/w8wxxzo2cmm3",
+      "published": "2027-01-01T00:10:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T11:07:17.456Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2027-01-01T02:40:25.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T10:37:16.987Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2027-01-01T00:33:11.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T10:37:16.987Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -588,16 +598,6 @@
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "published": "2026-12-30T10:25:46.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
-      "url": "https://www.itmedia.co.jp/news/article/2606/15/1260615028/",
-      "published": "2026-12-31T04:25:42.000Z",
-      "bookmarks": 6,
       "foundAt": "2026-12-31T11:37:20.899Z",
       "offered": true
     }
