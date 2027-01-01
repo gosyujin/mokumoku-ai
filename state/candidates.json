@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2027-01-01T08:07:28.918Z",
+  "updatedAt": "2027-01-01T08:37:17.943Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+      "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+      "published": "2027-01-01T01:10:06.000Z",
+      "bookmarks": 12,
+      "foundAt": "2027-01-01T08:37:17.943Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Vol.10 第73回NHK紅白歌合戦に見るカメラバランスシステムの運用[Ready Steadi Go!] - PRONEWS : 動画制作のあらゆる情報が集まるトータルガイド",
+      "url": "https://jp.pronews.com/column/202304251200395267.html",
+      "published": "2026-12-31T21:45:04.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T08:37:17.943Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "published": "2026-12-31T17:37:09.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T08:37:17.943Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "published": "2026-12-31T21:50:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T08:37:17.943Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち",
+      "url": "https://proxia.hateblo.jp/entry/2027/01/01/084545",
+      "published": "2027-01-01T01:18:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T08:37:17.943Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -549,56 +599,6 @@
       "published": "2026-12-31T04:22:54.000Z",
       "bookmarks": 7,
       "foundAt": "2026-12-31T10:07:19.690Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI前提のプロダクト開発、難しすぎない？",
-      "url": "https://speakerdeck.com/hayatoyana/pmconf2026-slides-yana",
-      "published": "2026-12-23T22:38:43.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T10:07:19.690Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cryptographic Algorithm Transition Timelines | CSRC",
-      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
-      "published": "2026-12-31T06:39:27.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T09:37:18.040Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル",
-      "url": "https://businesslaw.livedoor.blog/archives/52654746.html",
-      "published": "2026-12-30T23:21:55.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T09:07:24.366Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Pythonを使った定量分析とクオンツトレーディングの基本｜sierrasnowfall",
-      "url": "https://note.com/sierrasnowfall/n/nc69a2cfcc68c",
-      "published": "2026-12-31T04:03:39.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T08:37:23.516Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2168748.html",
-      "published": "2026-12-30T07:17:43.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T08:37:23.516Z",
       "offered": true
     }
   ]

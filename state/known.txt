@@ -321,6 +321,7 @@ SSTI
 SSVC
 stager
 stateful hash-based signatures
+Station-to-Station プロトコル(STS)
 store now, decrypt later
 Strong Certificate Mapping
 strong name
