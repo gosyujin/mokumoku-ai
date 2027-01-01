@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2027-01-01T01:07:23.471Z",
+  "updatedAt": "2027-01-01T01:37:23.430Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ntw: タブだけの Wayland コンポジタを Go で作成した",
+      "url": "https://zenn.dev/shougo/articles/ntw-window-manager",
+      "published": "2026-12-31T05:42:44.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-01T01:37:23.430Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "published": "2026-12-31T01:15:38.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-01T01:37:23.430Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "大企業を辞めてFDEを一年やってみた【2026年振り返り】｜こやじま",
+      "url": "https://note.com/koyaaarr/n/n8f04fe9ebc08",
+      "published": "2026-12-31T12:27:10.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T01:37:23.430Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論",
+      "url": "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
+      "published": "2026-12-31T08:07:56.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-01T01:37:23.430Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -558,46 +598,6 @@
       "url": "https://forbesjapan.com/articles/detail/110247",
       "published": "2026-12-30T21:06:54.000Z",
       "bookmarks": 5,
-      "foundAt": "2026-12-31T05:07:22.185Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年、変わったこと・変わらなかったこと - しゅみは人間の分析です",
-      "url": "https://non117.com/entry/2026/12/31/040905",
-      "published": "2026-12-30T21:09:37.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T05:07:22.185Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
-      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
-      "published": "2026-12-31T02:01:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T05:07:22.185Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
-      "published": "2026-12-31T01:45:15.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T05:07:22.185Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【大河原克行の「パソコン業界、東奔西走」】 顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
-      "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
-      "published": "2026-12-30T21:56:32.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-31T05:07:22.185Z",
       "offered": true
     }

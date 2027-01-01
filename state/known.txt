@@ -226,6 +226,7 @@ MLS(Messaging Layer Security)
 Module-LWE
 Module-SIS
 MPIC
+MQV
 multi-assurance evaluation
 mutation testing
 n-disk algebra(E_n-algebra)
