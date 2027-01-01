@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-01T05:37:21.243Z",
+  "updatedAt": "2027-01-01T06:07:16.882Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models | Datadog",
+      "url": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
+      "published": "2026-12-31T21:01:20.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T06:07:16.882Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+      "published": "2026-12-16T09:56:16.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T06:07:16.882Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "「神の座」脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
+      "published": "2027-01-01T00:18:17.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-01T06:07:16.882Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -568,36 +598,6 @@
       "url": "https://okayasu.hatenablog.jp/entry/2026/12/31/130900",
       "published": "2026-12-31T04:59:59.000Z",
       "bookmarks": 8,
-      "foundAt": "2026-12-31T06:07:25.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - cleverlang/cleverlang: The fast systems programming language with formal verification built-in",
-      "url": "https://github.com/cleverlang/cleverlang",
-      "published": "2026-12-31T01:35:46.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T06:07:25.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "自作キーボードAtoZ Remap開発者が教える試作から設計、カスタムまでのすべて | 翔泳社",
-      "url": "https://www.shoeisha.co.jp/book/detail/9784798193069",
-      "published": "2026-12-30T05:14:34.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T06:07:25.060Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - Azzurriii/egron: An open source application firewall and network monitor for macOS.",
-      "url": "https://github.com/Azzurriii/egron",
-      "published": "2026-12-13T04:02:19.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-31T06:07:25.060Z",
       "offered": true
     }
