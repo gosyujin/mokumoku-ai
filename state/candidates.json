@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T10:07:20.289Z",
+  "updatedAt": "2027-01-01T10:37:16.987Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "published": "2027-01-01T02:40:25.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T10:37:16.987Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071",
+      "published": "2027-01-01T00:33:11.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T10:37:16.987Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -578,26 +598,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2606/15/1260615028/",
       "published": "2026-12-31T04:25:42.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "スタァライト・学マス・超かぐや姫！",
-      "url": "https://s01.ninja/ja/starlight-gakumas-cpk.html",
-      "published": "2026-12-31T04:16:01.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
-      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "published": "2026-12-31T03:05:59.000Z",
-      "bookmarks": 5,
       "foundAt": "2026-12-31T11:37:20.899Z",
       "offered": true
     }
