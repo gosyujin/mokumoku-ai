@@ -413,6 +413,7 @@
     "否認できる認証.txt": "e7e8edfa8417463eb473cb5fe1d04aff4aacf88901246a0aa13f78f58d445f55",
     "SIGMA(SIGn-and-MAc).txt": "7d972dd1328e054bb0c3585ce7012b7be34d82fc584e00ac4ca3afb2e378ec17",
     "exTNFS(extended tower number field sieve).txt": "c99fcf275c4652ea1b6e16bb194902fafe74356eb6c1ea75be439264ca30e3f5",
-    "OTR(Off-the-Record Messaging).txt": "8c4357ff1c0199dfcd3ae3984ca538dc59c1c6bae840e43f8015add990091e1b"
+    "OTR(Off-the-Record Messaging).txt": "8c4357ff1c0199dfcd3ae3984ca538dc59c1c6bae840e43f8015add990091e1b",
+    "EDHOC(Ephemeral Diffie-Hellman Over COSE).txt": "3b1e7d8b9d36448f20e9adc93f81a2cb77aa27f3f63de9e48b74e9fc0db516d3"
   }
 }

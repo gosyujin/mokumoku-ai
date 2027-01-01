@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- EDHOC(Ephemeral Diffie-Hellman Over COSE)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
-  - メモ: SIGMA を掘ったときに、SIGMA-I の MAC-then-Sign の形を使う鍵交換として出てきたです。RFC 9528(2024年3月)です。署名の鍵のほかに、静的な Diffie-Hellman の鍵で認証する方法もあるそうです。Section 9.1 の安全性の性質は、まだ読んでいないです。
 - SKEME
   - 残した日: 2027-01-01
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc7296.html
@@ -22,6 +18,14 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md
   - メモ: OTR を掘ったときに、OTRv4 の鍵交換として出てきたです。論文は Unger・Goldberg の PoPETs 2018年1号(Crossref 10.1515/popets-2018-0003)です。リング署名の証明で認証するそうです。2015年の CCS の「Deniable Key Exchanges for Secure Messaging」(10.1145/2810103.2813616)も前の論文です。
+- Noise Protocol Framework(XX のパターン)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
+  - メモ: EDHOC を掘ったときに、静的な DH の方式の下敷きとして「Noise XX pattern」と出てきたです。RFC 9528 の参考文献は、Perrin さんの Revision 34(2018年7月)、https://noiseprotocol.org/noise.html です。
+- Tamarin(Tamarin prover)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://arxiv.org/abs/2007.11427
+  - メモ: EDHOC の形式的な解析(Norrman さんたち、SECRYPT 2021)が使った道具です。記号の Dolev-Yao のモデルで調べるそうです。公式の頁と、injective agreement の意味も一緒に見るです。
 - propext
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195

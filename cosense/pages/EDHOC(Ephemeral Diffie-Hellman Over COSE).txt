@@ -1,0 +1,99 @@
+定義
+ EDHOC は、一時的な鍵を使う、認証つきの Diffie-Hellman の鍵交換です。
+  名前は「Ephemeral Diffie-Hellman Over COSE」の頭文字です。
+  RFC 9528 で、2024年3月に Standards Track として出たです。
+  著者は、Ericsson の Selander さん、Preuß Mattsson さん、Palombini さんの3人です。
+  出典: [RFC 9528 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 要旨は、相互認証、forward secrecy、名前の保護(identity protection)を持つと書いているです。
+  出典: [RFC 9528 Abstract https://www.rfc-editor.org/rfc/rfc9528.html]
+ おもな使い道は、OSCORE のセキュリティの文脈(鍵など)を作ることです。
+  出典: [RFC 9528 Abstract https://www.rfc-editor.org/rfc/rfc9528.html]
+
+登場背景
+ EDHOC は、メモリや電力の少ない IoT の機器と、遅くて落ちやすい回線を相手にしているです。
+  出典: [RFC 9528 Section 1.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 暗号は COSE、符号化は CBOR、運ぶのは CoAP を使い回すので、足すコードを小さくできるそうです。
+  出典: [RFC 9528 Abstract https://www.rfc-editor.org/rfc/rfc9528.html]
+ メッセージの合計の大きさは、静的な DH の鍵で101バイトと128バイト、署名の鍵で216バイトと242バイトと表にあるです。
+  2つずつあるのは、鍵を kid で指すか、証明書の x5t で指すかの違いです。
+  公開鍵をそのまま使う形では、DTLS 1.3 のハンドシェイクの7分の1より小さくなりうる、と書かれているです。
+  出典: [RFC 9528 Section 1.2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 作られた経緯の文書として、LAKE の要件の Internet-Draft(draft-ietf-lake-reqs-04、2020年6月8日)が参考文献にあるです。
+  出典: [RFC 9528 Section 11.2 https://www.rfc-editor.org/rfc/rfc9528.html]
+  RFC の本文で、どの作業部会が作ったかは、私の読んだ範囲では確かめていないです。
+
+仕組み
+ EDHOC は、3つのメッセージでできていて、4つ目は必要なときだけ送るです。
+  message_1 は、始める側(Initiator)が、方式(METHOD)、使える暗号の組、一時的な公開鍵 G_X などを送るです。
+  message_2 は、応じる側(Responder)が、一時的な公開鍵 G_Y と、暗号化した自分の credential の指し示しと署名か MAC を送るです。
+  message_3 は、始める側が、自分の credential の指し示しと署名か MAC を、AEAD で暗号化して送るです。
+  message_4 は、応じる側から守られたアプリのメッセージが流れないときに、送らなければならないです。
+  出典: [RFC 9528 Section 5 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 認証の方式は、0〜3の4つで、それぞれの側が署名か静的な DH かを選ぶです。
+  方式0は、両方が署名です。方式3は、両方が静的な DH です。方式1・2は、片方ずつです。
+  静的な DH の側は、一時的な鍵と静的な鍵の ECDH の共有の秘密から作った MAC で認証するので、メッセージが小さくなるです。
+  出典: [RFC 9528 Section 3.2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 署名の方式は、SIGMA-I の MAC-then-Sign の形の上に作られているです。
+  出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 静的な DH の方式の形は、Noise の XX のパターンを下敷きにしていると書かれているです。
+  出典: [RFC 9528 Section 1.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 事前に共有した鍵(PSK)での認証は、いまは持っていないです。
+  RFC は、静的な DH の鍵を指し示しで使えば、同じくらい小さいメッセージで、鍵の配り方も簡単になると説明しているです。
+  出典: [RFC 9528 Section 1.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 暗号の組(cipher suite)は、小さな機器向けの AES-CCM の組(0〜3)、ChaCha20 の組(4・5)、AES-GCM の組(6)などがあるです。
+  24番の組は、CNSA 1.0 に沿った、高い安全性向けのものです。
+  出典: [RFC 9528 Section 3.6 https://www.rfc-editor.org/rfc/rfc9528.html]
+
+安全性の性質
+ Section 9.1 は、SIGMA の言葉で、forward secrecy と、相互認証(aliveness、consistency、peer awareness)を持つと書いているです。
+  応じる側が相手に気づくのは message_3 で、始める側が気づくのは message_4 です。
+  出典: [RFC 9528 Section 9.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 名前の保護は、両側で同じではないです。
+  始める側の名前は、能動的な攻撃者からも守られるです。
+  応じる側の名前は、受け身の攻撃者からだけ守られるです。
+  出典: [RFC 9528 Section 9.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 署名の方式は、長く使う鍵か一時的な秘密鍵を持つ攻撃者への、KCI の守りがあると書かれているです。
+  静的な DH の方式の守りは、長く使う DH の鍵についてだけで、一時的な鍵については無いです。
+  出典: [RFC 9528 Section 9.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 否認については、方式で向きが分かれるです。
+  署名で認証した側は、相手に、やり取りがあったことを第三者に示されうるです。
+  静的な DH で認証した側は、やり取りに加わったことを否認できるです。
+  出典: [RFC 9528 Section 9.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ credential を transcript のハッシュに入れるのは、DSKS のような、名前の misbinding を防ぐためだと書かれているです。
+  出典: [RFC 9528 Section 9.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+  unknown key-share attack という言葉そのものは、私の読んだ範囲の RFC には出てこなかったです。
+ RFC は ECDH だけを定めているです。
+  方式0では、耐量子の KEM を含む、どの KEM も使えると書かれているです。
+  出典: [RFC 9528 Section 9.4 https://www.rfc-editor.org/rfc/rfc9528.html]
+
+形式的な解析
+ RFC は、前の版の EDHOC が形式的に解析され、その結果で仕様を直したと書いているです。
+  挙げられているのは、Bruni さんたちの2018年、Norrman さんたちの2020年、Cottier さん・Pointcheval さんの2022年、Jacomme さんたちの2022年、Günther さんたちの2022年の5本です。
+  出典: [RFC 9528 Section 9.1 と 11.2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ Norrman さんたちの論文は、Tamarin で、当時のすべての方式を調べたです。
+  すべての方式が implicit authentication と、セッションの鍵の forward secrecy を満たしたです。
+  ただし、injective agreement を満たさない方式もあったと書かれているです。
+  信頼しているが乗っ取られた別の相手と、鍵を作ってしまいうる、という弱点も挙げ、IETF に伝えたそうです。
+  出典: [Formal Analysis of EDHOC Key Establishment for Constrained IoT Devices https://arxiv.org/abs/2007.11427]
+ Cottier さん・Pointcheval さんの論文は、完全な破りは無かったが、約2^64回の計算で済む攻撃を示したです。
+  期待されていた128ビットの安全性と食い違う、という指摘です。
+  追加の費用なしで128ビットに届く直し方も出したと、要旨にあるです。
+  出典: [Security Analysis of the EDHOC protocol https://arxiv.org/abs/2209.03599]
+  その直しが RFC 9528 にどう入ったかは、論文と RFC を突き合わせていないので、わからないです。
+ Günther さんたちの論文の題は「Careful with MAc-then-SIGn」です。
+  中身は読んでいないので、わからないです。
+
+似た概念との違い
+ SIGMA は、鍵交換の一族の考え方で、EDHOC は、その1つ(SIGMA-I)を小さな機器向けに仕様にしたもの、と私は読んだです。
+ TLS 1.3 や DTLS 1.3 も同じく SIGMA の形ですが、EDHOC は、メッセージの小ささを第一にしているです。
+  ここは、SIGMA のページと並べた、私の読みです。
+ OTR や Signal の鍵交換は、否認を目的に置いていたです。
+  EDHOC は、否認を目的に置いていないですが、静的な DH の方式を選ぶと、結果として否認できる形になるです。
+  ここも、否認できる認証のページと並べた、私の読みです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+ SIGMA(SIGn-and-MAc)を掘ったときに、SIGMA-I を使う鍵交換として出てきた語です。
+
+関連
+ [SIGMA(SIGn-and-MAc)] [forward secrecy] [KCI 耐性(Key Compromise Impersonation)] [否認できる認証] [unknown key-share attack] [Station-to-Station プロトコル(STS)] [OTR(Off-the-Record Messaging)]
