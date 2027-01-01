@@ -2,9 +2,7 @@
 
 ## 読む
 
-- Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-  - 残した日: 2026-12-30
-  - 理由: Google の一次の発表です。12月30日の朝は、Lean の golden library の記事を先に選んだです。
+(いまは無いです)
 
 ## 掘る
 
