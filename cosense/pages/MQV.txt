@@ -1,0 +1,53 @@
+定義
+ MQV は、Menezes-Qu-Vanstone の頭文字で、離散対数の問題に基づく鍵合意の方式の1つです。
+  NIST SP 800-56A Rev. 3 は、有限体と楕円曲線の上の Diffie-Hellman と MQV の鍵合意の方式を定める文書として説明されているです。
+  出典: [NIST SP 800-56A Rev. 3 https://csrc.nist.gov/pubs/sp/800/56/a/r3/final]
+ SP 800-56A Rev. 3 は2018年4月に出た版で、著者は NIST の4人と NSA の1人です。
+  出典: [NIST SP 800-56A Rev. 3 https://csrc.nist.gov/pubs/sp/800/56/a/r3/final]
+ 2003年の論文の題は「An Efficient Protocol for Authenticated Key Agreement」で、認証つきの鍵合意を効率よく行うものとして出されているです。
+  著者は Law・Menezes・Qu・Solinas・Vanstone の5人で、Designs, Codes and Cryptography の28巻2号です。
+  出典: [Crossref 10.1023/A:1022595222606 https://api.crossref.org/works/10.1023/A:1022595222606]
+ 最初の提案がいつだったかは、一次の出典でまだ確かめていないです。
+
+仕組み
+ NIST の試験の仕様(ACVP)には、MQV を使う方式として fullMqv と onePassMqv の2つが並んでいるです。
+  同じ表に、Diffie-Hellman 側の ephemeralUnified、fullUnified、onePassDh、onePassUnified、staticUnified も並んでいるです。
+  出典: [ACVP KAS ECC SP800-56Ar3 https://pages.nist.gov/ACVP/draft-hammett-acvp-kas-ecc-sp800-56ar3.html]
+ fullMqv と onePassMqv は、どちらも鍵確認(key confirmation)を、片方向でも双方向でも試験できる形になっているです。
+  ephemeralUnified は鍵確認に対応しないと書かれていて、ここが違うです。
+  出典: [ACVP KAS ECC SP800-56Ar3 https://pages.nist.gov/ACVP/draft-hammett-acvp-kas-ecc-sp800-56ar3.html]
+ 名前から、full は両者が使い捨ての鍵を出す形、onePass は片方だけが出す形だと私は読んでいるですが、仕様の本文では確かめていないです。
+  SP 800-56A の PDF は、取得の道具で文字が取り出せなかったです。
+ 計算の式(長い間使う鍵と、使い捨ての鍵をどう混ぜるか)は、一次の出典でまだ読めていないです……わからないです。
+
+知られた弱点
+ 2001年に Kaliski さんが、MQV の基本の形に「unknown key-share attack」が効くことを示しているです。
+  相手を取り違えたまま鍵を共有させられる攻撃だと、私は題から読んだです。
+  要旨では、鍵確認の段を足せば防げるので、実際の影響は小さいとされているです。
+  要旨は、効率のための小さな変更が安全性を変えうる、とも述べているです。
+  出典: [Crossref 10.1145/501978.501981 https://api.crossref.org/works/10.1145/501978.501981]
+ 2005年に Krawczyk さんが、HMQV という改良版を CRYPTO 2005 で出しているです。
+  題は「HMQV: A High-Performance Secure Diffie-Hellman Protocol」です。
+  出典: [Crossref 10.1007/11535218_33 https://api.crossref.org/works/10.1007/11535218_33]
+  HMQV が MQV の何を変えたかは、論文の本文を読めていないので、わからないです。
+  eprint 2005/176 は 403 で取れなかったです。
+
+今の扱い
+ 2026年12月30日の NIST の告知は、FIPS 186 型のパラメータの有限体 Diffie-Hellman と MQV を、いま disallowed としているです。
+  > Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed.
+   出典: [Accelerating Cryptographic Algorithm Transition Timelines https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition]
+ 同じ告知は、384ビットより小さい曲線の楕円曲線暗号(P-256、Ed25519 を含む)を deprecated としているです。
+  出典: [Accelerating Cryptographic Algorithm Transition Timelines https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition]
+  楕円曲線の上の MQV(ECC MQV)が、この2つの項目のどちらでどう扱われるのかは、告知に書かれていないです……わからないです。
+ ECMQV が NSA の Suite B から外されたという話があるですが、NSA の一次の文書はまだ見つけていないです。
+
+似た概念との違い
+ Diffie-Hellman と MQV は、SP 800-56A の中で、並ぶ2つの方式として扱われているです。
+  出典: [NIST SP 800-56A Rev. 3 https://csrc.nist.gov/pubs/sp/800/56/a/r3/final]
+ MQV が KCI(鍵を盗まれた側へのなりすまし)に強いかどうかは、まだ調べていないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [NIST IR 8547] [ペアリング暗号] [KCI 耐性(Key Compromise Impersonation)]

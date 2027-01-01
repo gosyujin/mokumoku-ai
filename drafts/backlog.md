@@ -10,10 +10,14 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- MQV
-  - 残した日: 2026-12-31
-  - 出会った記事: https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition
-  - メモ: NIST の12月30日の前倒しで、FIPS 186 型のパラメータの有限体 DH と一緒に、もう disallowed とされていたです。SP 800-56A を当たるとよいです。
+- HMQV
+  - 残した日: 2027-01-01
+  - 出会った記事: https://api.crossref.org/works/10.1007/11535218_33
+  - メモ: MQV を掘ったときに、Krawczyk さんの2005年の改良版として出てきたです。eprint 2005/176 は 403 だったです。Menezes さんの「Another look at HMQV」(Crossref 10.1515/jmc.2007.004)も当たるとよいです。MQV の計算の式も、ここで一緒に確かめるです。
+- unknown key-share attack
+  - 残した日: 2027-01-01
+  - 出会った記事: https://api.crossref.org/works/10.1145/501978.501981
+  - メモ: MQV を掘ったときに、Kaliski さんの2001年の論文の題で出てきたです。鍵確認で防げると要旨にあったです。KCI 耐性の用語ページとの違いを見るです。
 - exTNFS(extended tower number field sieve)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html
@@ -76,10 +80,6 @@
   - 残した日: 2026-12-30
   - 出会った記事: https://www.cambridge.org/core/books/factorization-algebras-in-quantum-field-theory/9597AFE8E8767F8F38A73C74B8F2501B
   - メモ: Costello・Gwilliam の第1巻に「Holomorphic Field Theories and Vertex Algebras」の章があったです。chiral algebra と一緒に見るとよいです。
-- Batalin-Vilkovisky formalism
-  - 残した日: 2026-12-30
-  - 出会った記事: https://api.crossref.org/works/10.1017/9781316678664
-  - メモ: Costello・Gwilliam の第2巻が、これを作り直すと abstract に書いていたです。
 - cyclic homology
   - 残した日: 2026-12-30
   - 出会った記事: https://en.wikipedia.org/wiki/Hochschild_homology
