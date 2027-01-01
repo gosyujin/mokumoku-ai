@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T09:37:19.848Z",
+  "updatedAt": "2027-01-01T10:07:20.289Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "au・UQ mobile・povo、子ども向けフィルタリングを予告なく停止 再開未定",
+      "url": "https://japan.cnet.com/article/35257176/",
+      "published": "2026-12-31T14:15:31.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T10:07:20.289Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -587,16 +597,6 @@
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
       "published": "2026-12-31T03:05:59.000Z",
-      "bookmarks": 5,
-      "foundAt": "2026-12-31T11:37:20.899Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「AIくささ」の指摘まとめ 2026年版 - Qiita",
-      "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
-      "published": "2026-12-30T06:11:34.000Z",
       "bookmarks": 5,
       "foundAt": "2026-12-31T11:37:20.899Z",
       "offered": true
