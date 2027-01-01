@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T12:37:15.302Z",
+  "updatedAt": "2027-01-01T13:07:29.790Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "ossperf.com — Open-Source Performance Contributions by Daniel Lockyer",
+      "url": "https://ossperf.com/",
+      "published": "2026-12-18T13:21:09.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T13:07:29.790Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2027-01-01T10:16:24.000Z",
       "bookmarks": 14,
       "foundAt": "2027-01-01T12:37:15.302Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2026-12-30T03:37:13.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-01T12:37:15.302Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -589,16 +599,6 @@
       "published": "2026-12-31T06:21:25.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T13:07:29.680Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
-      "url": "https://gigazine.net/news/20261231-ladybird-windows/",
-      "published": "2026-12-31T08:52:21.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-31T12:37:20.727Z",
       "offered": true
     }
   ]
