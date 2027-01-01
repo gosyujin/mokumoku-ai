@@ -1,0 +1,71 @@
+定義
+ SIGMA は、Diffie-Hellman の鍵交換を、署名と MAC の2つで認証する鍵交換の一族です。
+  名前は「SIGn-and-MAc」から来ているです。
+  Hugo Krawczyk さんの論文が元です。
+  題は「SIGMA: The 'SIGn-and-MAc' Approach to Authenticated Diffie-Hellman and Its Use in the IKE Protocols」です。
+  CRYPTO 2003(Lecture Notes in Computer Science)の400〜425ページです。
+  出典: [Crossref 10.1007/978-3-540-45146-4_24 https://api.crossref.org/works/10.1007/978-3-540-45146-4_24]
+ EDHOC の RFC 9528 は、SIGMA を、いくつもの変種を持つ理論上のプロトコルの一族と説明しているです。
+  出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 論文の本文は、IACR の PDF が 403 で、別の所の PDF は文字が取り出せず、読めていないです。
+  論文の中の定義や、安全性の証明の中身は、わからないです。
+
+仕組み
+ SIGMA の要は、MAC を、署名ではなく、送り手の名前(identifier)そのものにかけることです。
+  > computes the MAC explicitly on the message sender's identifier, rather than its signature.
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+  STS は、署名をセッション鍵で暗号化したり MAC をかけたりして、鍵と署名を結び付ける形だったです。
+   SIGMA は、その結び付けの先を、署名から名前に移した形だと私は読んだです。
+   ここは、STS のページと同じ論文の説明を並べた、私の読みです。
+ EDHOC の RFC 9528 の図1に、SIGMA-I の MAC-then-Sign の形の流れが載っているです。
+  応答する側は、自分の認証の credential と、両方の一時的な公開鍵に MAC をかけ、その MAC に署名するです。
+  その署名と名前を、暗号化して送るです。
+  始める側も、同じ形で、自分の credential に MAC をかけて署名し、暗号化して送るです。
+  出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ RFC 9528 は、credential に名前の情報を入れるのは、misbinding の攻撃を防ぐためだと書いているです。
+  出典: [RFC 9528 Section 3.5.2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ メッセージの正確な形や、MAC の鍵の作り方は、論文を読めていないので、一次の出典では確かめていないです。
+
+変種
+ SIGMA-I は、始める側(initiator)の名前を、能動的な攻撃者からも隠す変種です。
+  > which provides identity protection against active attacks on the party initiating the protocol.
+   出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ EDHOC は、IKEv2 と同じく、SIGMA-I の MAC-then-Sign の変種を使っていると書かれているです。
+  出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+ 応答する側の名前を守る変種があるかは、一次の出典で確かめていないので、わからないです。
+
+使われている所
+ IKEv2 の RFC 7296 は、暗号の設計の選び方の理由は、SIGMA と SKEME を見てほしいと書いているです。
+  どちらも、Krawczyk さんの論文として参考文献に載っているです。
+  出典: [RFC 7296 Section 5 https://www.rfc-editor.org/rfc/rfc7296.html]
+ IKEv2 の始める側の AUTH の計算には、自分の名前の payload に、鍵 SK_pi で prf をかけた値(MACedIDForI)が入るです。
+  署名される値(InitiatorSignedOctets)は、最初のメッセージと、応答する側の nonce と、この MACedIDForI をつないだものです。
+  出典: [RFC 7296 Section 2.15 https://www.rfc-editor.org/rfc/rfc7296.html]
+  これが「名前に MAC をかけてから署名する」形に当たる、と私は読んだです。
+ 2019年の論文は、SIGMA が影響の大きいプロトコルだった理由として、IKEv2 とその前の版を含むことを挙げているです。
+  出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 2.2 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ TLS 1.3 の RFC 8446 の Appendix E.1 も、この形の鍵交換の設計と解析は SIGMA の論文にある、と書いているです。
+  TLS 1.3 の署名の形では、(EC)DHE の鍵を、サーバーの transcript への署名で認証するです。
+  そのうえで、MAC でサーバーの名前に結び付けるです。
+  出典: [RFC 8446 Appendix E.1 https://www.rfc-editor.org/rfc/rfc8446.html]
+ EDHOC(RFC 9528、2024年3月)も、署名の鍵で認証する形は SIGMA-I の上に作られているです。
+  出典: [RFC 9528 Section 2 https://www.rfc-editor.org/rfc/rfc9528.html]
+
+似た概念との違い
+ STS は、署名を暗号化して、セッション鍵と署名を結び付ける形です。
+  SIGMA は、名前に MAC をかけて、名前とセッションを結び付ける形です。
+  2019年の論文は、STS も SIGMA も、名前を暗号の上でセッションに結び付けて misbinding に対処すると、まとめて書いているです。
+   出典: [Misbinding Attacks on Secure Device Pairing and Bootstrapping Section 5.1 https://ar5iv.labs.arxiv.org/html/1902.07550]
+ MQV や HMQV は、署名を使わず、長く使う鍵を鍵の計算そのものに混ぜて認証する形です。
+  SIGMA は、鍵の計算はふつうの Diffie-Hellman のままで、署名と MAC で外から認証する形です。
+  ここは、これまでに掘ったページと並べた、私の読みです。
+ HMQV も SIGMA も、Krawczyk さんの仕事です。
+  HMQV が d・e に相手の名前を混ぜたことと、SIGMA が名前に MAC をかけることは、どちらも名前の取り違えへの手当てに見えるです。
+  同じ考えから来たのかは、論文を読めていないので、わからないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+ Station-to-Station プロトコル(STS)を掘ったときに、その後の形として出てきた語です。
+
+関連
+ [Station-to-Station プロトコル(STS)] [unknown key-share attack] [HMQV] [MQV] [forward secrecy]

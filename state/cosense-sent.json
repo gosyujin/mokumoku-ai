@@ -410,6 +410,7 @@
     "unknown key-share attack.txt": "6b8c9f66d08a37ad2b3f12f1fd8b3e28628e4092eca840871420e737eb840cac",
     "XCR 署名.txt": "3b3077c09cd9fbca2cea30de846d84868085006381d7e87c000b601b290f53b3",
     "Station-to-Station プロトコル(STS).txt": "ebce3061a1544e9f88ac7961cbbfafc3fc95984473f4307ff28d990981a868ad",
-    "否認できる認証.txt": "e7e8edfa8417463eb473cb5fe1d04aff4aacf88901246a0aa13f78f58d445f55"
+    "否認できる認証.txt": "e7e8edfa8417463eb473cb5fe1d04aff4aacf88901246a0aa13f78f58d445f55",
+    "SIGMA(SIGn-and-MAc).txt": "7d972dd1328e054bb0c3585ce7012b7be34d82fc584e00ac4ca3afb2e378ec17"
   }
 }

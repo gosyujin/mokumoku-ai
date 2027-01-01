@@ -10,10 +10,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SIGMA(SIGn-and-MAc)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://ar5iv.labs.arxiv.org/html/1902.07550
-  - メモ: STS を掘ったときに、送り手の名前に MAC をかけて取り違えを防ぐ形として出てきたです。IKEv2 の土台だそうです。論文は CRYPTO 2003 の400〜425ページ(Crossref 10.1007/978-3-540-45146-4_24)です。IACR の PDF は 403 だったです。RFC 7296(IKEv2)が SIGMA に触れているかを当たるとよいです。
 - exTNFS(extended tower number field sieve)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html
@@ -22,6 +18,14 @@
   - 残した日: 2027-01-01
   - 出会った記事: https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html
   - メモ: 否認できる認証を掘ったときに、使い終わった MAC の鍵を公開して記録を偽造できるようにする仕組みとして出てきたです。元の論文は Borisov・Goldberg・Brewer の2004年(Crossref 10.1145/1029179.1029200)です。version 4 で否認の扱いがどう変わったかを見るです。
+- EDHOC(Ephemeral Diffie-Hellman Over COSE)
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
+  - メモ: SIGMA を掘ったときに、SIGMA-I の MAC-then-Sign の形を使う鍵交換として出てきたです。RFC 9528(2024年3月)です。署名の鍵のほかに、静的な Diffie-Hellman の鍵で認証する方法もあるそうです。Section 9.1 の安全性の性質は、まだ読んでいないです。
+- SKEME
+  - 残した日: 2027-01-01
+  - 出会った記事: https://www.rfc-editor.org/rfc/rfc7296.html
+  - メモ: RFC 7296 の Section 5 が、SIGMA と並べて、設計の理由を見てほしいと挙げていた Krawczyk さんの仕組みです。題は「SKEME: A Versatile Secure Key Exchange Mechanism for Internet」です。年と書誌は、まだ確かめていないです。
 - propext
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
@@ -116,10 +120,6 @@
   - 残した日: 2026-12-28
   - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
   - メモ: CryptOpt を掘ったときに、等価性の確かめの道具の中の小さな証明器として出てきたです。egg などの等式飽和(equality saturation)との関係も見るです。
-- Bet-and-Run
-  - 残した日: 2026-12-28
-  - 出会った記事: https://ar5iv.arxiv.org/html/2211.10665
-  - メモ: CryptOpt の探し方(Random Local Search)に足された工夫として出てきたです。20の候補を少しずつ磨いて、良いものだけを続ける段取りだったです。元の論文はまだ見ていないです。
 - extended master secret(RFC 7627)
   - 残した日: 2026-12-29
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc7627.html
