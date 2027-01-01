@@ -401,6 +401,7 @@ XXE
 最弱事前条件(weakest precondition)
 住宅用プロキシ
 証明の無関係性
+否認できる認証
 非可述性
 非展性(non-malleability)
 部分型
