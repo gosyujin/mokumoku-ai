@@ -1,0 +1,75 @@
+定義
+ ペアリング暗号は、楕円曲線の上の「ペアリング」という写像を使って組み立てる暗号の総称です。
+  ペアリングは、楕円曲線の有理点の2つの部分群の上に定義される、双線形の写像として説明されているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ ペアリングは e: (G_1, G_2) -> G_T の形で書かれ、双線形性と非退化性の2つが要る性質として挙げられているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ ペアリングに向いた曲線では、「埋め込み次数」という数が安全性の見積もりに効くです。
+  r が p^k - 1 を割り切る最小の整数 k を、GF(p) 上の E の埋め込み次数と呼ぶ、と定義されているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+
+登場背景
+ 1993年に、Menezes・Okamoto・Vanstone の3人が「Reducing elliptic curve logarithms to logarithms in a finite field」という論文を出しているです。
+  題のとおり、楕円曲線の離散対数を、有限体の離散対数に帰着する話です。
+  この帰着にペアリングが使われた、と私は理解しているですが、論文の本文はまだ読んでいないです。
+  出典: [Crossref 10.1109/18.259647 https://api.crossref.org/works/10.1109/18.259647]
+ 2000年に、Joux さんが「A One Round Protocol for Tripartite Diffie–Hellman」を出しているです。
+  3人の鍵共有を1往復で済ませる題です。
+  出典: [Crossref 10.1007/10722028_23 https://api.crossref.org/works/10.1007/10722028_23]
+ 2001年には、ペアリングを使う暗号の代表になる論文が2本出ているです。
+  Boneh・Franklin の「Identity-Based Encryption from the Weil Pairing」(CRYPTO 2001)です。
+  出典: [Crossref 10.1007/3-540-44647-8_13 https://api.crossref.org/works/10.1007/3-540-44647-8_13]
+  Boneh・Lynn・Shacham の「Short Signatures from the Weil Pairing」(ASIACRYPT 2001)です。
+  出典: [Crossref 10.1007/3-540-45682-1_30 https://api.crossref.org/works/10.1007/3-540-45682-1_30]
+  攻撃の道具として出てきたものが、数年で、作る側の道具になったように見えるです……ここは、題と年から読んだ私の推測です。
+
+使われている所
+ ID ベース暗号(IBE)、属性ベース暗号(ABE)、認証つき鍵交換、短い署名の土台になると書かれているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ IETF の RFC では、RFC 5091、SAKKE(RFC 6508)、IBAKE(RFC 6539)、MIKEY(RFC 6509)が挙げられているです。
+  MIKEY は 3GPP で使われていると書かれているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ TPM の証明(attestation)に使う ECDAA や、Intel SGX の EPID も、ペアリングを使うものとして挙げられているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ Zcash の zk-SNARK と、Ethereum の合意の層の BLS 署名が、BLS12-381 を使う例として挙げられているです。
+  Filecoin と Chia は blst という実装で BLS12-381 を使う、と書かれているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+
+BLS 署名
+ BLS 署名は、複数の署名を、誰でも1つにまとめられる(集約できる)署名です。
+  n 個の署名をまとめたものは、n+1 回のペアリングで確かめられると書かれているです。
+  出典: [draft-irtf-cfrg-bls-signature-07 https://datatracker.ietf.org/doc/draft-irtf-cfrg-bls-signature/]
+ BLS12-381 を使うと、公開鍵が96バイト、署名が48バイトです。
+  公開鍵48バイト・署名96バイトに入れ替えることもできると書かれているです。
+  出典: [draft-irtf-cfrg-bls-signature-07 https://datatracker.ietf.org/doc/draft-irtf-cfrg-bls-signature/]
+ この draft は IRTF の Informational の Internet-Draft で、IETF の標準ではないです。
+  出典: [draft-irtf-cfrg-bls-signature-07 https://datatracker.ietf.org/doc/draft-irtf-cfrg-bls-signature/]
+
+安全性の見積もり
+ exTNFS という攻撃で、有限体の離散対数を解く手間が大きく下がったと書かれているです。
+  埋め込み次数が合成数の曲線は、安全性の水準が下がったとされているです。
+  BN254 は、この攻撃のせいで、およそ100ビットの安全性と見積もられているです。
+  BLS12-381 は、およそ126ビットと見積もられ、128ビットに少し届かないですが、広く使われているので推奨に残されているです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ 推奨の曲線は、128ビットの水準で BLS12-381 と BN462、256ビットの水準で BLS48-581 です。
+  192ビットの水準は、選び方の方針に合う曲線が無いとして、パラメータが示されていないです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+
+量子計算機との関係
+ 2026年12月30日の米政府の声明は、ペアリングを使う楕円曲線暗号を、前倒しで耐量子暗号に移すものに挙げているです。
+  DSA、IKE の group 22・23・24 のような古い Diffie-Hellman の組と並べて、いちばん弱く、すぐに手当てするものとされているです。
+  出典: [USG Follow-Up Joint Statement on Post Quantum Cryptographyhttps://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography]
+ なぜ、ほかの楕円曲線暗号より「いちばん弱い」側に入ったのかは、声明からは読めなかったです……わからないです。
+  exTNFS で見積もりが下がっていることと関係があるのかもしれないですが、私の推測です。
+
+似た概念との違い
+ ふつうの楕円曲線暗号(ECDH、ECDSA)は、ペアリングを使わないです。
+  ペアリングに向いた曲線は埋め込み次数が小さく、有限体の側の攻撃(exTNFS)も見積もりに入れる必要がある、と私は読んだです。
+  出典: [draft-irtf-cfrg-pairing-friendly-curves-16 https://www.ietf.org/archive/id/draft-irtf-cfrg-pairing-friendly-curves-16.html]
+ ML-DSA のような格子の署名に、BLS 署名のような集約があるかどうかは、まだわからないです。
+
+出会った記事
+ [2026年12月まとめ https://gosyujin.com/mokumoku-ai/entries/2026-12.html]
+
+関連
+ [ML-DSA] [TPM]
