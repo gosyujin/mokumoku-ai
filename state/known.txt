@@ -256,6 +256,7 @@ OpenTofu
 ORB(operational relay box)
 OSINT
 OSV
+OTR(Off-the-Record Messaging)
 oxlint
 P-256
 Package URL(purl)

@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T13:07:29.790Z",
+  "updatedAt": "2027-01-01T13:37:16.897Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2027/01/01/6201.html",
+      "published": "2027-01-01T07:35:39.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-01T13:37:16.897Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "目次 — AI駆動型セキュア設計・開発",
+      "url": "https://sorane.dev/books/security/ja/toc",
+      "published": "2027-01-01T12:39:48.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-01T13:37:16.897Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-31T11:37:01.000Z",
       "bookmarks": 11,
       "foundAt": "2026-12-31T13:37:20.809Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年にやったこと - k0kubun's blog",
-      "url": "https://k0kubun.hatenablog.com/entry/2026-summary",
-      "published": "2026-12-31T09:53:18.000Z",
-      "bookmarks": 13,
-      "foundAt": "2026-12-31T13:07:29.680Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
-      "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
-      "published": "2026-12-31T06:21:25.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T13:07:29.680Z",
       "offered": true
     }
   ]
