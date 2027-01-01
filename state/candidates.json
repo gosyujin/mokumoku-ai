@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T00:37:39.133Z",
+  "updatedAt": "2027-01-01T01:07:23.471Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AI 2027",
+      "url": "https://ai-2027.com/ja",
+      "published": "2026-12-28T07:06:28.000Z",
+      "bookmarks": 8,
+      "foundAt": "2027-01-01T01:07:23.471Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+      "published": "2026-12-31T09:29:55.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-01T01:07:23.471Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +29,7 @@
       "published": "2026-12-31T23:48:25.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-01T00:37:39.133Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -579,26 +599,6 @@
       "published": "2026-12-30T21:56:32.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T05:07:22.185Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
-      "url": "https://note.com/suthio/n/n19184f0b19e5",
-      "published": "2026-12-31T03:32:35.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T04:07:20.650Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "published": "2026-12-31T01:29:21.000Z",
-      "bookmarks": 10,
-      "foundAt": "2026-12-31T03:37:23.986Z",
       "offered": true
     }
   ]
