@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T05:07:18.551Z",
+  "updatedAt": "2027-01-02T05:37:15.266Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "自分の個人データをウェブで検索して削除する方法",
+      "url": "https://japan.zdnet.com/article/35257100/",
+      "published": "2027-01-02T00:25:54.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T05:37:15.266Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」",
+      "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
+      "published": "2027-01-02T01:07:40.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-02T05:37:15.266Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -578,26 +598,6 @@
       "url": "https://blog.yuuk.io/entry/2026/retrospective2026",
       "published": "2026-12-31T16:41:07.000Z",
       "bookmarks": 5,
-      "foundAt": "2027-01-01T03:37:14.326Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "カシオの電子辞書でLinux 6.12を起動、大学生がコード一式を公開 - FabScene（ファブシーン）",
-      "url": "https://fabscene.com/new/make/exhacked-word-casio-ex-word-linux/",
-      "published": "2026-12-31T04:16:34.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T03:37:14.326Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバーセキュリティ企業（NTT）を中継、休み中のエンジニアにダメージを与えてしまう",
-      "url": "https://togetter.com/li/2793261",
-      "published": "2027-01-01T01:28:56.000Z",
-      "bookmarks": 4,
       "foundAt": "2027-01-01T03:37:14.326Z",
       "offered": true
     }
