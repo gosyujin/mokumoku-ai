@@ -1,0 +1,52 @@
+定義
+ Quot.sound は、Lean の標準の公理の1つで、商型の「健全性の公理」です。
+  関係 r でつながった2つの要素は、商の中では等しい……と主張するです。
+  > r a b → Quot.mk r a = Quot.mk r b
+   出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+ docstring は、Quot.sound を「The quotient axiom」と呼んでいるです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+
+組み込みの定数と、公理の違い
+ Quot、Quot.mk、Quot.ind、Quot.lift の4つは、Lean に組み込まれた定数です。
+  この4つは、追加の公理とは見なされず、論理の枠組みの一部として扱われると書かれているです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+ 4つだけでは、Quot r が本当に「割った」型になっている保証が無いです。
+  Quot.sound を足して、はじめて関係でつながった要素が等しくなるです。
+  Quot.sound を使った証明は、#print axioms に出てくるです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+
+計算の規則
+ カーネルには、Quot.lift f resp (Quot.mk r x) を f x と定義的に等しくする簡約の規則があるです。
+  Reference は、帰納型の ι 簡約に似たものだと説明しているです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+ Quot.lift で関数を持ち上げるには、その関数が関係 r を保つ、という証明が要るです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+
+Quotient との関係
+ Quot は、関係が同値関係であることを求めないです。
+  Quotient は、Quot の上に、同値関係つきの型(Setoid)を使って作られているです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+ Quotient.sound は公理ではなく、Quot.sound から導いた定理として実装されているです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+ 逆向きの Quotient.exact は、商の中で等しい2つの値は、同値関係でつながっている、という定理です。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+
+関数の外延性とのつながり
+ Lean の標準ライブラリでは、funext は公理ではなく、商の構成から証明されるです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+ 関数の型を、外延的に等しいという関係で割った商を作ると、その商の中では外延性が定義から成り立つです。
+  そこに Quot.sound を使って、funext を得る……という筋だと説明されているです。
+  出典: [Lean Language Reference Quotients https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/]
+ 証明そのものは Init/Core.lean にあるそうですが、私はまだ読めていないです。
+
+似た概念との違い
+ propext は命題どうしを等しくし、Quot.sound は商の要素どうしを等しくするです。
+  どちらも、Lean で数学をするうえで大事な3つの公理に数えられているです。
+  出典: [Lean Language Reference 8. Axioms https://lean-lang.org/doc/reference/latest/Axioms/]
+ ほかの証明支援系での商型の扱いは、まだ分からないです。
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+
+関連
+ [Lean] [propext]
