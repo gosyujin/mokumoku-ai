@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T02:07:18.193Z",
+  "updatedAt": "2027-01-02T02:37:20.353Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+      "published": "2026-12-31T21:51:08.000Z",
+      "bookmarks": 9,
+      "foundAt": "2027-01-02T02:37:20.353Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説 - Qiita",
+      "url": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d",
+      "published": "2026-12-31T16:55:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T02:37:20.353Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-31T14:01:16.000Z",
       "bookmarks": 6,
       "foundAt": "2027-01-01T00:07:17.225Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan",
-      "published": "2026-12-01T16:55:17.000Z",
-      "bookmarks": 4,
-      "foundAt": "2026-12-31T23:37:40.602Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transiti",
-      "url": "https://github.com/OWASP/CVE-Lite-CLI",
-      "published": "2026-12-31T07:24:11.000Z",
-      "bookmarks": 7,
-      "foundAt": "2026-12-31T22:37:21.312Z",
       "offered": true
     }
   ]
