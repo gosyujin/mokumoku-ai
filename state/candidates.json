@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-02T12:07:16.041Z",
+  "updatedAt": "2027-01-02T12:37:15.203Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "うわっ…私のVitest、遅すぎ…？高速化のためにチェックすべき8個のこと | maguro​.dev",
+      "url": "https://maguro.dev/blog/speed-up-vitest-config/",
+      "published": "2027-01-02T06:05:41.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-02T12:37:15.203Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年からエンジニアは不要に対し、一番の当事者（底辺エンジニア）が思うこと｜Maruku",
+      "url": "https://note.com/maruku__init__/n/na81e509748ed",
+      "published": "2027-01-02T10:16:45.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T12:37:15.203Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - dividebysandwich/rust-dos: A fast DOS and Windows 9x Emulator with VR support, comprehensive sound (SB16, GUS, MT32 etc), graphics (Hercules/CGA/EGA/VGA/SVGA/S3/Voodoo etc.) and networking su",
+      "url": "https://github.com/dividebysandwich/rust-dos",
+      "published": "2026-12-26T01:05:41.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T12:37:15.203Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -569,36 +599,6 @@
       "published": "2027-01-01T02:40:25.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T10:37:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071",
-      "published": "2027-01-01T00:33:11.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T10:37:16.987Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "au・UQ mobile・povo、子ども向けフィルタリングを予告なく停止 再開未定",
-      "url": "https://japan.cnet.com/article/35257176/",
-      "published": "2026-12-31T14:15:31.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T10:07:20.289Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)",
-      "url": "https://ascii.jp/elem/000/004/465/4465285/",
-      "published": "2027-01-01T07:19:40.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T09:07:20.979Z",
       "offered": true
     }
   ]
