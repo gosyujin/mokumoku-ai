@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:37:18.610Z",
+  "updatedAt": "2027-01-02T08:07:17.770Z",
   "items": [
     {
       "feed": "hatebu",
@@ -9,7 +9,7 @@
       "published": "2027-01-02T02:24:35.000Z",
       "bookmarks": 8,
       "foundAt": "2027-01-02T07:37:18.610Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +19,7 @@
       "published": "2027-01-02T03:12:37.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-02T07:37:18.610Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
