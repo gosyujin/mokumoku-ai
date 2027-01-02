@@ -1,0 +1,71 @@
+定義
+ 書式文字列攻撃(format string attack)は、printf のような書式を取る関数に、外から来た文字列を書式として渡してしまう弱点を突く攻撃です。
+  CWE では、CWE-134「Use of Externally-Controlled Format String」として載っているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+ CWE-134 の前の名前は「Uncontrolled Format String」で、2015年12月7日に今の名前に変わったです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+
+仕組み
+ printf(3) の man ページは、printf(foo); のような書き方は、foo に % が入りうるので、たいていバグだと書いているです。
+  > Code such as printf(foo); often indicates a bug, since foo may contain a % character.
+   出典: [printf(3) - Linux manual page https://man7.org/linux/man-pages/man3/printf.3.html]
+ 書式の中の変換指定は、対応する引数を読みにいくです。
+  書式を外から決められると、渡されていない引数の場所まで読ませられる……と私は理解しているです。
+  ここは私の読みです。
+ CWE-134 は、情報の漏えいが起き、それが攻撃をかなり楽にすると書いているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+
+%n が書き込みになる理由
+ %n は、それまでに書き出した文字数を、対応する引数が指す整数に書き込む変換指定です。
+  > The number of characters written so far is stored into the integer pointed to by the corresponding argument.
+   出典: [printf(3) - Linux manual page https://man7.org/linux/man-pages/man3/printf.3.html]
+ printf(3) の BUGS の節は、信用できない入力の foo に %n が入ると、printf がメモリに書き込むと書いているです。
+  出典: [printf(3) - Linux manual page https://man7.org/linux/man-pages/man3/printf.3.html]
+ CWE-134 は、書式文字列の問題で、任意のコードの実行まで起こりうると書いているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+
+登場背景
+ CWE-134 の Notes には、この種類の脆弱性は「circa 1999」の比較的新しいものだと書かれているです。
+  参考文献には、Tim Newsham さんの「Format String Attacks」(Guardent、2000年9月9日)が挙がっているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+ 同じ Notes には、見つけやすいので、今では少なくなった古典的な C/C++ の問題だとも書かれているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+ 最初に見つかった脆弱性がどれかは、まだ当たっていないので、わからないです。
+
+防ぎ方
+ CWE-134 は、書式には利用者が動かせない固定の文字列を渡し、引数の数を正しくそろえるよう勧めているです。
+  できるなら、%n を受け付けない関数を使うことも勧めているです。
+  コンパイラーとリンカーの警告を高くして、まちがった使い方を見つけることも挙げているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+ GCC には、-Wformat-security と -Wformat-nonliteral の警告があるです。
+  -Wformat-security は、セキュリティの問題になりうる書式の関数の使い方を警告し、例に printf (foo); を挙げているです。
+  -Wformat-nonliteral は、書式が文字列リテラルでなく、確かめられないときに警告するです。
+  出典: [GCC Warning Options https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html]
+ Microsoft の C ランタイムは、セキュリティの理由で、printf の %n を既定で受け付けないです。
+  %n に出会うと、無効なパラメーターのハンドラーを呼ぶです。
+  _set_printf_count_output で、%n を受け付けるように戻せるです。
+  出典: [_set_printf_count_output https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/set-printf-count-output]
+ glibc の _FORTIFY_SOURCE が %n をどう扱うかは、まだ出典を当たっていないので、わからないです。
+
+出会った脆弱性
+ Wakefield の記事では、getopt が訳したエラーメッセージを、fprintf の書式の引数として渡していたです。
+  ドイツ語の訳の文字列が終わっておらず、その後ろの OUTPUT_CHARSET の由来のバイトまで、書式として読まれたと書かれているです。
+  その結果、su の中で、%n による書き込みができたと説明されているです。
+  出典: [Wakefield glibc local privilege escalation https://wakefield.co/research/glibc-local-privilege-escalation]
+ 利用者の入力を直接 printf に渡す形ではなく、範囲外の読み出しが書式文字列の問題に変わった……という形です。
+  ここは、記事の説明を私がまとめた読みです。
+ glibc の告知は GLIBC-SA-2026-0033 で、2.45 で直ったです。
+  出典: [oss-security 2026-12-08 https://www.openwall.com/lists/oss-security/2026/12/08/8]
+
+似た概念との違い
+ バッファオーバーフローは、決まった大きさを超えて書く弱点です。
+ 書式文字列攻撃は、書式の解釈そのものを乗っ取って、読み書きの道具にする点が違うと私は理解しているです。
+  CWE-134 は、結果の1つにバッファオーバーフローも挙げているです。
+  出典: [CWE-134 https://cwe.mitre.org/data/definitions/134.html]
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+ [Wakefield glibc local privilege escalation https://wakefield.co/research/glibc-local-privilege-escalation]
+
+関連
+ [CWE] [AT_SECURE]

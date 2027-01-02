@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- 書式文字列攻撃(format string attack)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
-  - メモ: getopt が訳した文字列を fprintf の書式に渡したので、%n で su のメモリに書けた、という形で出てきたです。printf(3) の %n の説明と、CWE-134 を当たるとよいです。
 - TLA+(TLC)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
