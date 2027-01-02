@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T10:37:16.428Z",
+  "updatedAt": "2027-01-02T11:07:17.275Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でAmazon S3互換の分散ファイルシステムを構築できる「SeaweedFS」、Dockerでセルフホスト可能",
+      "url": "https://gigazine.net/news/20270102-seaweedfs/",
+      "published": "2027-01-02T09:06:07.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T11:07:17.275Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る - kubell Creator's Note",
+      "url": "https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy",
+      "published": "2027-01-01T06:00:49.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-02T11:07:17.275Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +29,7 @@
       "published": "2027-01-01T22:19:18.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-02T10:37:16.428Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +39,7 @@
       "published": "2027-01-01T13:58:57.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-02T10:37:16.428Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -578,26 +598,6 @@
       "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
       "published": "2027-01-01T01:10:06.000Z",
       "bookmarks": 12,
-      "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Vol.10 第73回NHK紅白歌合戦に見るカメラバランスシステムの運用[Ready Steadi Go!] - PRONEWS : 動画制作のあらゆる情報が集まるトータルガイド",
-      "url": "https://jp.pronews.com/column/202304251200395267.html",
-      "published": "2026-12-31T21:45:04.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "published": "2026-12-31T17:37:09.000Z",
-      "bookmarks": 5,
       "foundAt": "2027-01-01T08:37:17.943Z",
       "offered": true
     }
