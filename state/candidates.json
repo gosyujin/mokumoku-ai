@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2027-01-02T00:37:18.845Z",
+  "updatedAt": "2027-01-02T01:07:16.247Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ",
+      "url": "https://goldennews.blog.jp/archives/52312043.html",
+      "published": "2027-01-01T23:21:35.000Z",
+      "bookmarks": 7,
+      "foundAt": "2027-01-02T01:07:16.247Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "published": "2027-01-01T07:17:21.000Z",
+      "bookmarks": 6,
+      "foundAt": "2027-01-02T01:07:16.247Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - RoanBrand/espix: A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+      "url": "https://github.com/RoanBrand/espix",
+      "published": "2027-01-01T06:30:48.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T01:07:16.247Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+      "published": "2027-01-01T23:29:27.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T01:07:16.247Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +49,7 @@
       "published": "2027-01-01T22:31:33.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-02T00:37:18.845Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -559,46 +599,6 @@
       "published": "2026-12-31T13:41:48.000Z",
       "bookmarks": 4,
       "foundAt": "2026-12-31T22:37:21.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
-      "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
-      "published": "2026-12-31T13:25:49.000Z",
-      "bookmarks": 108,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
-      "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
-      "published": "2026-12-31T14:55:57.000Z",
-      "bookmarks": 43,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
-      "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
-      "published": "2026-12-31T15:17:27.000Z",
-      "bookmarks": 12,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Claudeやめた - まいの雑記帳",
-      "url": "https://mq1.dev/entry/P3T88MOdMBMY",
-      "published": "2026-12-31T10:52:06.000Z",
-      "bookmarks": 6,
-      "foundAt": "2026-12-31T22:07:19.383Z",
       "offered": true
     }
   ]
