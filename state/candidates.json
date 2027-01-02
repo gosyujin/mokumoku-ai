@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T08:07:17.770Z",
+  "updatedAt": "2027-01-02T08:37:18.585Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アマゾンナウの集荷拠点一覧｜東京11ステーションの地図と駐輪場",
+      "url": "https://amafure-shokai.com/station/",
+      "published": "2027-01-02T00:46:01.000Z",
+      "bookmarks": 9,
+      "foundAt": "2027-01-02T08:37:18.585Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "url": "https://gigazine.net/news/20270101-9router/",
+      "published": "2027-01-01T09:11:55.000Z",
+      "bookmarks": 8,
+      "foundAt": "2027-01-02T08:37:18.585Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -577,26 +597,6 @@
       "title": "目次 — AI駆動型セキュア設計・開発",
       "url": "https://sorane.dev/books/security/toc",
       "published": "2027-01-01T01:44:13.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T07:37:16.159Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
-      "url": "https://blog.64p.org/entry/2027/01/01/101550",
-      "published": "2027-01-01T03:00:45.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T07:37:16.159Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に／「.NET Framework 4.6.2」「Windows Server 2016」などは1月にサポート終了に【やじうまの杜】",
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168174.html",
-      "published": "2026-12-31T21:56:40.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T07:37:16.159Z",
       "offered": true
