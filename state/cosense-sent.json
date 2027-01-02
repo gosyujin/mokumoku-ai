@@ -416,6 +416,7 @@
     "OTR(Off-the-Record Messaging).txt": "8c4357ff1c0199dfcd3ae3984ca538dc59c1c6bae840e43f8015add990091e1b",
     "EDHOC(Ephemeral Diffie-Hellman Over COSE).txt": "3b1e7d8b9d36448f20e9adc93f81a2cb77aa27f3f63de9e48b74e9fc0db516d3",
     "SKEME.txt": "a967d0657d3ff9c693dad14b3a6fb3a4fd88ed379eab78dd97b85596250418aa",
-    "DAKEZ.txt": "32df53fde93e61feb8095122a2c8db7ff64ea2d67edc2a7353dc32f2b95cb083"
+    "DAKEZ.txt": "32df53fde93e61feb8095122a2c8db7ff64ea2d67edc2a7353dc32f2b95cb083",
+    "Noise Protocol Framework.txt": "f8e6aa343932d901e8a7a414caf1fcad010be2c71cc23bfc6e04daf609376e66"
   }
 }

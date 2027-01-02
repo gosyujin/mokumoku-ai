@@ -1,0 +1,76 @@
+定義
+ Noise Protocol Framework は、Diffie-Hellman の鍵共有の上に暗号のプロトコルを組み立てるための枠組みです。
+  > Noise is a framework for crypto protocols based on Diffie-Hellman key agreement.
+   出典: [The Noise Protocol Framework https://noiseprotocol.org/noise.html]
+ 仕様書を書いたのは Trevor Perrin さんで、私が読んだのは Revision 34(2018-07-11)です。
+  出典: [The Noise Protocol Framework https://noiseprotocol.org/noise.html]
+ 1つのプロトコルを決めるのではなく、部品の組み合わせで、たくさんのプロトコルを名前で指せるようにしているです。
+
+仕組み
+ ハンドシェイクは、メッセージの並び(handshake pattern)で書くです。
+  1つのメッセージは、トークンの並びで書くです。
+  e は一時的な公開鍵を送る、s は長く使う(静的な)公開鍵を送る、というトークンです。
+  s は、すでに鍵ができていれば、暗号化して送るです。
+  ee、es、se、ss は、どちらの側の一時的・静的な鍵どうしで DH を計算するかを表すトークンです。
+  psk は、事前に共有した対称鍵を混ぜるトークンです。
+  出典: [The Noise Protocol Framework https://noiseprotocol.org/noise.html]
+ DH の結果は、次々にハッシュに混ぜて、共有の鍵にしていくです。
+  状態は、CipherState、SymmetricState、HandshakeState の3つの入れ子で持つと書かれていたです。
+  出典: [The Noise Protocol Framework Section 5 https://noiseprotocol.org/noise.html]
+ プロトコルの名前は、パターン、DH の関数、暗号、ハッシュを下線でつないで書くです。
+  仕様書の例は Noise_XX_25519_AESGCM_SHA256 です。
+  名前は255バイト以下でなければならないです。
+  出典: [The Noise Protocol Framework Section 8 https://noiseprotocol.org/noise.html]
+
+XX のパターン
+ パターンの名前の2文字は、1文字目が始める側(initiator)、2文字目が応じる側(responder)の静的な鍵の扱いを表すです。
+  N は静的な鍵が無い、K は相手が前から知っている、X は相手に送る、という意味です。
+  1文字目には、名前の保護を弱めてでも最初に送る I もあるです。
+  出典: [The Noise Protocol Framework Section 7.5 https://noiseprotocol.org/noise.html]
+ XX は、両方が、自分の静的な公開鍵をハンドシェイクの中で(暗号化して)送る形です。
+  メッセージは3つで、「-> e」「<- e, ee, s, es」「-> s, se」です。
+  出典: [The Noise Protocol Framework Section 7 https://noiseprotocol.org/noise.html]
+ 仕様書は、XX を、いちばん汎用に使えるパターンだと書いているです。
+  > The XX pattern is the most generically useful
+   出典: [The Noise Protocol Framework Section 7.5 https://noiseprotocol.org/noise.html]
+  理由は、相互認証と、静的な公開鍵を送ることの両方に対応しているからだそうです。
+ 各メッセージの中身(payload)の守られ方は、送り手の認証と、宛先への秘匿の点数で表にしてあるです。
+  1つ目のメッセージは、認証も暗号化も無い(どちらも0)です。
+  2つ目は、送り手の認証が2、宛先への秘匿が1です。
+   送り手の認証2は、一時的な鍵と静的な鍵の DH による、KCI に強い認証です。
+   宛先への秘匿1は、一時的な鍵の相手に向けた暗号化です。
+  3つ目と、そのあとの通信は、送り手の認証が2、宛先への秘匿が5(強い forward secrecy)です。
+  出典: [The Noise Protocol Framework Section 7.7 https://noiseprotocol.org/noise.html]
+ 名前の保護は、両側で同じではないです。
+  始める側の静的な鍵は、forward secrecy つきで、認証済みの相手に向けて暗号化されるです(8)。
+  応じる側の静的な鍵は、forward secrecy つきで暗号化されるですが、名乗らない始める側に探られうるです(1)。
+  出典: [The Noise Protocol Framework Section 7.8 https://noiseprotocol.org/noise.html]
+
+使われている所
+ WireGuard は、Noise の IK のハンドシェイクを使うと書いているです。
+  > WireGuard uses the Noise_IK handshake from Noise
+   出典: [WireGuard Protocol & Cryptography https://www.wireguard.com/protocol/]
+  プロトコルの名前は Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s です。
+   出典: [WireGuard Protocol & Cryptography https://www.wireguard.com/protocol/]
+  IK なので、応じる側の静的な鍵は始める側が前から知っていて、始める側は自分の鍵を最初に送る形だと私は読んだです。
+ EDHOC の静的な DH の方式は、Noise の XX のパターンを下敷きにしていると書かれているです。
+  出典: [RFC 9528 Section 1.1 https://www.rfc-editor.org/rfc/rfc9528.html]
+ ほかに、どの製品が使っているかは、一次の出典で確かめていないので、わからないです。
+
+似た概念との違い
+ SIGMA は、署名と MAC で名前を鍵に結びつける形です。
+ Noise の基本のパターンは、署名を使わず、静的な鍵を混ぜた DH で相手を認証するです。
+  ここは、SIGMA のページと並べた、私の読みです。
+ EDHOC が、署名の方式は SIGMA-I、静的な DH の方式は Noise XX を下敷きにしているのは、この2つの流れを両方持っている……ということだと思うです。
+  ここも私の読みです。
+
+わからないこと
+ XX の形式的な解析(Tamarin などで調べたもの)は、まだ当たっていないです。
+ 仕様書の後半(100000文字より後)は、今回は読んでいないです。
+
+出会った記事
+ [RFC 9528 https://www.rfc-editor.org/rfc/rfc9528.html]
+ EDHOC を掘ったときに、静的な DH の方式の下敷きとして出てきた語です。
+
+関連
+ [EDHOC(Ephemeral Diffie-Hellman Over COSE)] [SIGMA(SIGn-and-MAc)] [forward secrecy] [KCI 耐性(Key Compromise Impersonation)] [否認できる認証]

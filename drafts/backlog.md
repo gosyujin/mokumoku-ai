@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Noise Protocol Framework(XX のパターン)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
-  - メモ: EDHOC を掘ったときに、静的な DH の方式の下敷きとして「Noise XX pattern」と出てきたです。RFC 9528 の参考文献は、Perrin さんの Revision 34(2018年7月)、https://noiseprotocol.org/noise.html です。
 - Tamarin(Tamarin prover)
   - 残した日: 2027-01-01
   - 出会った記事: https://arxiv.org/abs/2007.11427
