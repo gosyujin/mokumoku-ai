@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Tamarin(Tamarin prover)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://arxiv.org/abs/2007.11427
-  - メモ: EDHOC の形式的な解析(Norrman さんたち、SECRYPT 2021)が使った道具です。記号の Dolev-Yao のモデルで調べるそうです。公式の頁と、injective agreement の意味も一緒に見るです。
 - propext
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
@@ -48,6 +44,10 @@
   - 残した日: 2027-01-02
   - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
   - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF と一緒に見るとよいです。
+- Dolev-Yao モデル
+  - 残した日: 2027-01-02
+  - 出会った記事: https://arxiv.org/abs/2007.11427
+  - メモ: Tamarin を掘ったときに、攻撃者の知識のモデルとして出てきたです。元の論文は Dolev さんと Yao さんの「On the security of public key protocols」(IEEE Trans. Inf. Theory)のはずですが、まだ Crossref で確かめていないです。
 
 - Hertzbleed
   - 残した日: 2026-12-31

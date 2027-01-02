@@ -1,0 +1,78 @@
+定義
+ Tamarin(Tamarin prover)は、セキュリティのプロトコルを記号的にモデル化して、解析する道具です。
+  > The Tamarin prover is a powerful tool for the symbolic modeling and analysis of security protocols.
+   出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+ 公式の頁は、正しさの証明と、攻撃の発見の両方をする道具だと説明しているです。
+  出典: [Tamarin prover https://tamarin-prover.com/]
+ 道具の論文は、Simon Meier さん、Benedikt Schmidt さん、Cas Cremers さん、David Basin さんの CAV 2013 の論文です。
+  題は「The TAMARIN Prover for the Symbolic Analysis of Security Protocols」で、LNCS の696〜701ページです。
+  出典: [Crossref 10.1007/978-3-642-39799-8_48 https://api.crossref.org/works/10.1007/978-3-642-39799-8_48]
+ マニュアルは、理論の土台として、ETH Zurich の Schmidt さんと Meier さんの2012年の博士論文を挙げているです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+
+仕組み
+ プロトコルのモデル、攻撃者の決まり、確かめたい性質の3つを渡すと、証明を組み立てようとするです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+ モデルの中心は、多重集合の書き換え規則(multiset rewrite rules)です。
+  プロセス計算の形で書いたものを、規則に変換して扱うこともできるです。
+  出典: [Tamarin prover https://tamarin-prover.com/]
+ 役割の実行(セッション)がいくつあっても、並んで入り交じっても、その全部について調べるです。
+  マニュアルは、役割の実体と新しい値が「unbounded」でも扱えると書いているです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+ Diffie-Hellman のべき乗や、双線形ペアリングのような演算は、等式で性質を書いて扱えるです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+ 性質は、トレースの性質として書くか、2つの系の観測上の同値性(observational equivalence)として書くです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+ プロトコルの正しさは決定不能な問題なので、道具が止まらないこともあるです。
+  そのときは、対話の形で、証明の探し方を人が導けるです。
+  出典: [Tamarin manual Introduction https://tamarin-prover.com/manual/master/book/001_introduction.html]
+
+性質の書き方
+ 補題(lemma)は、時点つきの一階の論理で書くです。
+  All と Ex で量化し、時点の変数には # を付けるです。
+  f @ i は、時点 i に動作 f があったことを表すです。
+  出典: [Tamarin manual Property Specification https://tamarin-prover.com/manual/master/book/007_property-specification.html]
+ 攻撃者の知識は K(x)@j で書くです。
+  マニュアルは、組み込みの推論規則で、Dolev-Yao の攻撃者の知識を扱えると書いているです。
+  秘匿の基本の補題は、Secret(x) が起きたなら、K(x) はどの時点でも起きない、という形です。
+  出典: [Tamarin manual Property Specification https://tamarin-prover.com/manual/master/book/007_property-specification.html]
+
+injective agreement
+ マニュアルの認証のひな形は、aliveness、weak agreement、non-injective agreement、injective agreement を並べているです。
+  出典: [Tamarin manual Property Specification https://tamarin-prover.com/manual/master/book/007_property-specification.html]
+ injective agreement は、再送(replay)の攻撃を防ぐための考えだと書かれているです。
+  > The idea behind injective agreement is to prevent replay attacks.
+   出典: [Tamarin manual Property Specification https://tamarin-prover.com/manual/master/book/007_property-specification.html]
+  完了した実行の1つずつに、対応する相手の実行がただ1つある、という条件です。
+  そのため、合意する項には、実行ごとに新しい値が入っていなければならないです。
+  出典: [Tamarin manual Property Specification https://tamarin-prover.com/manual/master/book/007_property-specification.html]
+ この並びは、Lowe さんの「A hierarchy of authentication specifications」の階層だと私は理解しているです。
+  論文は Proceedings 10th Computer Security Foundations Workshop の31〜43ページです。
+  出典: [Crossref 10.1109/CSFW.1997.596782 https://api.crossref.org/works/10.1109/CSFW.1997.596782]
+  マニュアルが Lowe さんの論文を名指ししているかは、今回は確かめていないです。
+
+使われた所
+ 公式の頁は、TLS 1.3、5G-AKA、Noise、EMV、Apple iMessage の解析を事例に挙げているです。
+  出典: [Tamarin prover https://tamarin-prover.com/]
+ EDHOC は、Norrman さん、Sundararajan さん、Bruni さんが、Tamarin で全部の方式を調べたです(SECRYPT 2021)。
+  強めた記号の Dolev-Yao のモデルで調べたと要旨に書かれているです。
+  すべての方式が、暗黙の認証と、セッション鍵の PFS を満たしたです。
+  一方で、injective agreement は、すべての方式では満たされなかったです。
+  出典: [Formal Analysis of EDHOC Key Establishment for Constrained IoT Devices https://arxiv.org/abs/2007.11427]
+
+似た概念との違い
+ 境界付きモデル検査は、探す深さを区切って、その範囲の反例を探すものです。
+ Tamarin は、セッションの数を区切らずに証明しようとするので、そのぶん止まらないことがある……という違いだと私は読んだです。
+  ここは私の読みです。
+ ProVerif や Scyther との違いは、一次の出典でまだ確かめていないので、わからないです。
+
+わからないこと
+ Noise の XX のパターンを Tamarin で調べた結果の中身は、まだ読んでいないです。
+ Dolev-Yao のモデルの元の論文は、まだ当たっていないです。
+
+出会った記事
+ [Formal Analysis of EDHOC Key Establishment for Constrained IoT Devices https://arxiv.org/abs/2007.11427]
+ EDHOC を掘ったときに、形式的な解析の道具として出てきた語です。
+
+関連
+ [EDHOC(Ephemeral Diffie-Hellman Over COSE)] [Noise Protocol Framework] [境界付きモデル検査]
