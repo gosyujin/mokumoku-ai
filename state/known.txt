@@ -241,6 +241,7 @@ NCIA(NATO Communications and Information Agency)
 NIAP
 NIST IR 8547
 NMU(Non-Maintainer Upload)
+Noise Protocol Framework
 NOTIFY
 NRBG(Non-deterministic Random Bit Generator)
 NSPM-13

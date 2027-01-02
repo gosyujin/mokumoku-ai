@@ -150,21 +150,22 @@
     "hatebu": {
       "seen": [
         "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
-        "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
         "https://note.com/shi3zblog/n/n62d2d5989d0c",
+        "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
         "https://goldennews.blog.jp/archives/52312043.html",
-        "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
-        "https://zenn.dev/karamage/articles/49662933e2b0ae",
         "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+        "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+        "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+        "https://zenn.dev/karamage/articles/49662933e2b0ae",
         "https://github.com/RoanBrand/espix",
+        "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
         "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
         "https://37signals.com/notice/2026-12-30/post-mortem",
         "https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/",
-        "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
         "https://zenn.dev/9me/articles/a56f10b524878f",
-        "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
         "https://sorane.dev/books/security/ja/toc",
         "https://speakerdeck.com/nrinetcom/zu-zhi-guan-dian-kara-iam-identity-centertoiamnoshe-ji-wokao-eru",
+        "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
         "https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/",
         "https://www.techno-edge.net/article/2027/01/01/6204.html",
         "https://sorane.dev/books/security/toc",
@@ -647,8 +648,7 @@
         "https://www.watch.impress.co.jp/docs/series/suzukij/2167736.html",
         "https://note.com/atamagaokashii/n/nfb7607c9ea81",
         "https://note.com/freeturn/n/n4107e5f1ace0",
-        "https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business",
-        "https://note.com/shi3zblog/n/n039a2ef8f430"
+        "https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business"
       ]
     }
   }

@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-02T01:07:16.247Z",
+  "updatedAt": "2027-01-02T01:37:36.742Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "published": "2027-01-01T15:47:20.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T01:37:36.742Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -588,16 +598,6 @@
       "url": "https://github.com/OWASP/CVE-Lite-CLI",
       "published": "2026-12-31T07:24:11.000Z",
       "bookmarks": 7,
-      "foundAt": "2026-12-31T22:37:21.312Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "LINEヤフー、地方自治体のAI活用へ社員30人出向 デジタル格差縮小へ - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
-      "published": "2026-12-31T13:41:48.000Z",
-      "bookmarks": 4,
       "foundAt": "2026-12-31T22:37:21.312Z",
       "offered": true
     }
