@@ -10,6 +10,7 @@ ALC_FLR
 ALC_TAT
 ALC_TDA
 Anacron
+anti-distillation sampling
 AOF(Agentic Offensive Framework)
 ARI(ACME Renewal Information)
 ARTEX
