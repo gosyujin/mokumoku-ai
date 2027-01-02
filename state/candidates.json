@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-02T06:37:27.385Z",
+  "updatedAt": "2027-01-02T07:07:38.918Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "米政府、耐量子暗号(PQC)への移行加速を要請 優先すべき暗号を明示",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168840.html",
+      "published": "2027-01-02T01:42:46.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T07:07:38.918Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "AIボイスレコーダーPlaudに不正アクセス、音声・文字起こし・要約が第三者に漏洩 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2027/01/01/6205.html",
+      "published": "2027-01-01T12:20:18.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T07:07:38.918Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "2027年のAI活用は、細かい指示ではなく、依頼の抽象化で認知コストを減らすことにある｜遠藤巧巳 - JapanMarketing合同会社 AIネイティブな会社の作り方",
+      "url": "https://note.com/japanmarketing/n/n4a3963338e44",
+      "published": "2027-01-01T20:18:05.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T07:07:38.918Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +39,7 @@
       "published": "2027-01-01T23:02:58.000Z",
       "bookmarks": 6,
       "foundAt": "2027-01-02T06:37:27.385Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -569,36 +599,6 @@
       "published": "2026-12-31T11:41:19.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T06:37:17.266Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models | Datadog",
-      "url": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
-      "published": "2026-12-31T21:01:20.000Z",
-      "bookmarks": 5,
-      "foundAt": "2027-01-01T06:07:16.882Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
-      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
-      "published": "2026-12-16T09:56:16.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T06:07:16.882Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "「神の座」脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
-      "published": "2027-01-01T00:18:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2027-01-01T06:07:16.882Z",
       "offered": true
     }
   ]
