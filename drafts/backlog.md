@@ -8,14 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- propext
-  - 残した日: 2027-01-01
-  - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
-  - メモ: `#print axioms` に出てくる Lean の標準の公理の1つです。Lean の公式の文書(Theorem Proving in Lean 4 の Axioms の章)を当たるとよいです。Quot.sound と一緒に掘るとよいです。
 - Quot.sound
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
-  - メモ: Lean の標準の公理の1つで、商型に関わるものらしいです。funext がこれから導かれる、という話があるはずですが、まだ確かめていないです。
+  - メモ: Lean の標準の公理の1つで、商型に関わるものです。Theorem Proving in Lean 4 の 12.4 Quotients に、Quot・Quot.mk・Quot.ind・Quot.lift の型と、Quot.sound の型が載っているです(https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/ 。本文は265187文字あり、前の100000文字までに出てくるです)。funext は商の構成から証明されると書かれていたですが、証明の中身は Init/Core.lean にあり、まだ読んでいないです。propext の用語ページ(2027-01-02)とつなぐです。
 - デカルトの循環(Cartesian circle)
   - 残した日: 2027-01-01
   - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195

@@ -1,0 +1,50 @@
+定義
+ propext は、Lean の標準の公理の1つで、命題の外延性(propositional extensionality)を表すです。
+  互いに導ける2つの命題は、等しい……と主張するです。
+  > axiom propext {a b : Prop} : (a ↔ b) → a = b
+   出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+ 等しいので、同値な命題は、どんな文脈でも置き換えられるです。
+  docstring は「a can be replaced with b in all contexts」と書いていたです。
+  出典: [Lean Language Reference 3.2. Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions]
+
+なぜ公理が要るか
+ ふつうの論理結合子は、公理なしでも、同値な命題の置き換えを許すと証明できるです。
+  出典: [Lean Language Reference 3.2. Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions]
+ 中身の分からない P : Prop → Prop に対する P a や、等号そのものには、公理が要ると書かれているです。
+  出典: [Lean Language Reference 3.2. Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions]
+ Reference は、命題の外延性は直観主義的にも妥当だ、と書いていたです。
+  > Propositional extensionality is intuitionistically valid.
+   出典: [Lean Language Reference 3.2. Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions]
+ Theorem Proving in Lean 4 は、どの命題も空か1点かのどちらか、という集合論の解釈と整合すると説明しているです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+
+標準の公理の中での位置
+ Lean Language Reference の 8.4 は、Classical.choice、propext、Quot.sound を、数学をするうえで大事な3つの公理として挙げているです。
+  4つ目の sorryAx は、sorry の実装に使うもので、仕上がった証明には出てこない前提だと書かれているです。
+  出典: [Lean Language Reference 8. Axioms https://lean-lang.org/doc/reference/latest/Axioms/]
+ #print axioms は、定義が推移的に頼っている公理を全部表示するです。
+  証明が sorry に頼っていないかを確かめる、前提の監査に使えると書かれているです。
+  出典: [Lean Language Reference 8. Axioms https://lean-lang.org/doc/reference/latest/Axioms/]
+
+計算との関係
+ 公理はコンストラクタではないので、ι 簡約が当てはまらず、簡約が途中で止まることがあるです。
+  出典: [Lean Language Reference 8. Axioms https://lean-lang.org/doc/reference/latest/Axioms/]
+ Theorem Proving in Lean 4 は、propext と商の構成は Lean の中の正規化を妨げるが、コード生成とは両立すると書いているです。
+  選択の原理だけは、計算として解釈できないそうです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+ コンパイラは証明のコードを作らないので、証明の中の公理は、関数のコンパイルを妨げないです。
+  出典: [Lean Language Reference 8. Axioms https://lean-lang.org/doc/reference/latest/Axioms/]
+
+似た概念との違い
+ Prop の定義的な証明の無関係性(definitional proof irrelevance)は、同じ命題の2つの証明を入れ替えられる、という性質です。
+  propext は、同じ命題の証明どうしではなく、同値な2つの命題そのものを等しくするです。
+  出典: [Lean Language Reference 3.2. Propositions https://lean-lang.org/doc/reference/latest/The-Type-System/Propositions]
+ 関数の外延性(funext)は、Lean では公理ではなく、商の構成(Quot.sound)から証明されるです。
+  出典: [Theorem Proving in Lean 4 12. Axioms and Computation https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/]
+ ほかの証明支援系や、ホモトピー型理論での扱いは、まだ分からないです。
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+
+関連
+ [Lean]
