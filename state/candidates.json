@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-02T13:37:16.733Z",
+  "updatedAt": "2027-01-02T14:07:34.757Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "エアコンの室外機にゲーミングPCをぶち込んだ猛者、現る。GPU温度が30℃も低下しました | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/ac-outdoor-unit-gaming-pc-diy/",
+      "published": "2027-01-02T11:46:39.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T14:07:34.757Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +19,7 @@
       "published": "2027-01-02T09:21:03.000Z",
       "bookmarks": 8,
       "foundAt": "2027-01-02T13:37:16.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +29,7 @@
       "published": "2027-01-01T23:30:14.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-02T13:37:16.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -29,7 +39,7 @@
       "published": "2027-01-02T06:53:13.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-02T13:37:16.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -39,7 +49,7 @@
       "published": "2027-01-01T07:04:25.000Z",
       "bookmarks": 6,
       "foundAt": "2027-01-02T13:37:16.733Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -589,16 +599,6 @@
       "published": "2026-12-18T13:21:09.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T13:07:29.790Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2027年、新言語Bloodで変わるAI駆動開発",
-      "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
-      "published": "2027-01-01T10:16:24.000Z",
-      "bookmarks": 14,
-      "foundAt": "2027-01-01T12:37:15.302Z",
       "offered": true
     }
   ]
