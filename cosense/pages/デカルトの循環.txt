@@ -1,0 +1,62 @@
+定義
+ デカルトの循環(Cartesian circle)は、デカルトの『省察』の論証が循環している、という疑いの名前です。
+  明晰判明に知覚したことを前提にして、完全な神がいることを示すです。
+  そのあとで、神がいることから、明晰判明に知覚したことは正しい、という規則を示すです。
+  規則を示す途中で、その規則をもう使っているのではないか……という疑いです。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+ Stanford Encyclopedia of Philosophy の項目は、6.1 の節でこの疑いを扱っているです。
+  その項目は、テキストは悪い循環の読み方を支えない、という立場で書かれているです。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+
+登場背景
+ 『省察』には、出版の前に集めた反論と、デカルトの答弁が付いているです。
+  アルノーは、1641年に第四反論を書き上げたです。
+  出典: [Antoine Arnauld (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/arnauld/]
+ Internet Encyclopedia of Philosophy は、アルノーが第四反論で、循環をどう避けるのかと問うたと書いているです。
+  神がいると確かなのは明晰判明に知覚するからだ、という形で問うているです。
+  引用の出典は CSM II 150 / AT VII 214 と書かれていたです。
+  出典: [Antoine Arnauld (Internet Encyclopedia of Philosophy) https://iep.utm.edu/aarnauld/]
+ 最初に指摘したのが誰かは、出典ごとに食い違っていたです。
+  Internet Encyclopedia of Philosophy は、アルノーが最初だと書いているです。
+  出典: [Antoine Arnauld (Internet Encyclopedia of Philosophy) https://iep.utm.edu/aarnauld/]
+  Wikipedia は、メルセンヌが第二反論で最初に指摘したと書き、AT VII 124-125 を挙げているです。
+  出典: [Cartesian circle (Wikipedia) https://en.wikipedia.org/wiki/Cartesian_circle]
+  どちらが正しいかは、反論の原文を読んでいないので、わからないです。
+
+デカルトの答え
+ Wikipedia は、第四答弁で最初に出した答えを「Memory response」と呼んでいるです。
+  神が要るのは、前に明晰に知覚したことの記憶を確かにするためだ、という答えです。
+  いま明晰に知覚していることは、神が無くても疑えない、と読めるです。
+  出典: [Cartesian circle (Wikipedia) https://en.wikipedia.org/wiki/Cartesian_circle]
+ Stanford Encyclopedia of Philosophy は、第二答弁の AT 7:144f と AT 7:146 を引いているです。
+  前提から目を離すと、結論が力を失う、という箇所です。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+
+読み方の分かれ
+ Bounded Doubt の読み方では、大げさな疑いが届かない真理の組があると考えるです。
+  cogito や、神の証明の前提が、その組に入るです。
+  なぜその命題にだけ疑いが届かないのかを説明するのが難しい、と項目は書いているです。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+ Unbounded Doubt の読み方では、疑いはすべての判断に届くと考えるです。
+  ただ、明晰判明に注意を向けている間は、心は同意せずにいられないと考えるです。
+  注意が途切れると結論が力を失うので、シーシュポスのようだ、という難点が挙がっているです。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+ Della Rocca さんは、2つ目の循環があると論じているです(項目の 6.3 の節です)。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+
+似た概念との違い
+ ふつうの循環論法との違いは、デカルトが本当に循環しているかどうか自体が、争われている点です。
+  循環していないと読む研究者も多いと、Stanford Encyclopedia of Philosophy から読めたです。
+  出典: [Descartes' Epistemology (Stanford Encyclopedia of Philosophy) https://plato.stanford.edu/entries/descartes-epistemology/]
+ ほかの哲学の循環の問題との違いは、まだ調べていないです。
+
+わからないこと
+ 第二反論と第四反論の原文は、読めていないです。
+ 出会った記事が挙げていた Auslegung の論文は、PDF から文字が取り出せなかったです。
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+ [Zenn の記事 https://zenn.dev/uzuraming/articles/22b705a5d94195]
+
+関連
+ [Lean]

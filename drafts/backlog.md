@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- デカルトの循環(Cartesian circle)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://zenn.dev/uzuraming/articles/22b705a5d94195
-  - メモ: 記事はアルノーが指摘したとされると書いていたです。記事が挙げた論文 https://journals.ku.edu/auslegung/article/download/13056/12352 と、Stanford Encyclopedia of Philosophy を当たるとよいです。
 - AT_SECURE
   - 残した日: 2027-01-01
   - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
