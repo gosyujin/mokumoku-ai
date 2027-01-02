@@ -1,0 +1,72 @@
+定義
+ TLA+ は、プログラムやシステムを、高い水準でモデル化するための言語です。
+  > a high-level language for modeling programs and systems--especially concurrent and distributed ones
+   出典: [The TLA+ Home Page https://lamport.azurewebsites.net/tla/tla.html]
+  とくに、並行のシステムと分散のシステムが対象だと書かれているです。
+ 正確に書くには、簡単な数学で書くのがいちばんよい……という考えに基づいていると説明されているです。
+  出典: [The TLA+ Home Page https://lamport.azurewebsites.net/tla/tla.html]
+ 元になった論理は、Leslie Lamport さんの「The temporal logic of actions」の論文です。
+  ACM TOPLAS の16巻3号、872〜923ページで、1994年5月の論文です。
+  出典: [Crossref 10.1145/177492.177726 https://api.crossref.org/works/10.1145/177492.177726]
+  TLA がこの論理の名前の頭文字だと私は理解しているですが、今回当たった公式の頁は、頭文字を開いて書いていなかったです。
+ 本は、Lamport さんの「Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers」です。
+  Addison-Wesley から出た本で、公式の頁は2002年の著作権の表示を載せているです。
+  自分で使うための PDF を、公式の頁から落とせるです。
+  出典: [Specifying Systems https://lamport.azurewebsites.net/tla/book.html]
+
+道具
+ TLC は、TLA+ の仕様のモデル検査器です。
+  公式の道具の頁は、実行できる仕様のためのモデル検査器で、シミュレーターでもあると説明しているです。
+  > While TLC is an explicit-state model checker, Apalache is a symbolic model checker.
+   出典: [TLA+ Tools https://lamport.azurewebsites.net/tla/tools.html]
+  安全性(safety)と活性(liveness)の両方の性質を確かめられると書かれているです。
+   出典: [TLA+ Tools https://lamport.azurewebsites.net/tla/tools.html]
+ Apalache は、TLC の代わりに使える、記号的なモデル検査器です。
+  道具の頁は、Apalache はすべてのデータ構造が有限だと仮定する、と書いているです。
+  出典: [TLA+ Tools https://lamport.azurewebsites.net/tla/tools.html]
+ TLAPS は、TLA+ で書いた証明を、機械で確かめる仕組みです。
+  Microsoft Research と Inria の共同の研究所で作られていると書かれているです。
+  出典: [TLA+ Tools https://lamport.azurewebsites.net/tla/tools.html]
+ PlusCal は、C に近い書き方のアルゴリズムの言語で、翻訳器で TLA+ に直すです。
+  出典: [TLA+ Tools https://lamport.azurewebsites.net/tla/tools.html]
+ GitHub の tlaplus/tlaplus には、TLC、構文解析器の SANY、PlusCal の翻訳器、Toolbox があるです。
+  ライセンスは MIT で、開発は TLA+ Foundation が取りまとめていると書かれているです。
+  Toolbox の GUI は、いまは保守されていないと書かれているです。
+  出典: [tlaplus/tlaplus https://github.com/tlaplus/tlaplus]
+
+使われた所
+ AWS の技術者は、2011年から形式的な仕様とモデル検査を使ってきたと書かれているです。
+  論文は、Newcombe さんたち6人の「How Amazon Web Services Uses Formal Methods」です(CACM 58巻4号、66〜73ページ)。
+  出典: [Crossref 10.1145/2699417 https://api.crossref.org/works/10.1145/2699417]
+  TLA+ を使ったのは、大きく込み入った実際のシステムの10個だと書かれているです。
+  Lamport さんの注では、印刷のときには14個に増えていたそうです。
+  出典: [Abridged Version of Amazon Paper https://lamport.azurewebsites.net/tla/amazon-excerpt.html]
+ DynamoDB では、データを失うことがあるバグを、モデル検査器が見つけたです。
+  > the shortest error trace exhibiting the bug contained 35 high-level steps
+   出典: [Abridged Version of Amazon Paper https://lamport.azurewebsites.net/tla/amazon-excerpt.html]
+  この頁は、Lamport さんがまとめた、かなり短くした版です。
+  元の論文の全文は、読めていないです。
+ Datadog の Bound は、LiteLLM と Datadog Agent のモデルを TLA+ で書き、TLC で調べたです。
+  LiteLLM では、同じサーバーの名前を2回並べた要求(signed_a,signed_a)が、反例として返ったです。
+  Datadog Agent では、TLC が、たどり着ける状態をすべて調べて反例を返したと書かれているです。
+  出典: [Introducing Bound https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/]
+
+似た概念との違い
+ TLA+ は、システムを状態機械として書く言語だと、Bound の記事は説明しているです。
+  同じ記事は、Z3 と TLA+ は、表現の力を少し手放して、自動化を取ったと書いているです。
+  出典: [Introducing Bound https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/]
+ 境界付きモデル検査は、手順の数を区切って、SAT の式に直して調べるものです。
+ TLC は、明示的に状態をたどる検査器なので、式に直す方式とは違う……と私は読んだです。
+  ここは私の読みです。
+  TLC が、定数を小さな値に決めた有限のモデルを要るかは、今回の出典では確かめられなかったです。
+
+わからないこと
+ TLA の頭文字の意味を、公式の頁で確かめることは、まだできていないです。
+ TLC のシミュレーションの動き方は、道具の頁に書かれていなかったです。
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+ Datadog の Bound の記事で、LiteLLM と Datadog Agent のモデルを書いた言語として出てきたです。
+
+関連
+ [境界付きモデル検査] [Tamarin] [CBMC] [Civl] [Boogie]

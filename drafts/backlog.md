@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- TLA+(TLC)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
-  - メモ: Bound が LiteLLM と Datadog Agent のモデルを書いた言語で、TLC というモデル検査器で区切った大きさの状態を全部たどるそうです。Lamport さんの公式の頁(lamport.azurewebsites.net/tla/tla.html)と、tlaplus の GitHub を当たるとよいです。known.txt の「境界付きモデル検査」とつなぐです。
 - Z3(SMT ソルバー)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
