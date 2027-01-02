@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- Z3(SMT ソルバー)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
-  - メモ: Bound が FastMCP のモデルを制約として書いた道具です。Z3Prover の GitHub と、de Moura さん・Bjørner さんの2008年の TACAS の論文を当たるとよいです(Crossref で書誌を確かめるです)。
 - SAIF(Secure AI Framework)
   - 残した日: 2027-01-02
   - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
