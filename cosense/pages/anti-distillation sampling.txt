@@ -1,0 +1,65 @@
+定義
+ anti-distillation sampling は、次の単語(トークン)の選び方を変えて、モデルの出力を蒸留に使いにくくする方法です。
+  論文の名前は「Antidistillation Sampling」で、ハイフンの無い綴りです。
+  > poisons reasoning traces, rendering them significantly less effective for distillation while preserving the model's utility
+   出典: [Antidistillation Sampling (NeurIPS 2025) https://proceedings.neurips.cc/paper_files/paper/2025/hash/aad5e2a483869d9ba3fab491686c3bf2-Abstract-Conference.html]
+ 書いたのは、Yash Savani さん、Asher Trockman さん、J. Zico Kolter さんたち8人です。
+  arXiv の初版は2025年4月17日で、2025年10月26日の v5 まで改められているです。
+  出典: [arXiv 2504.13146 https://arxiv.org/abs/2504.13146]
+  NeurIPS 2025 の Main Conference Track に載っているです。
+  出典: [Antidistillation Sampling (NeurIPS 2025) https://proceedings.neurips.cc/paper_files/paper/2025/hash/aad5e2a483869d9ba3fab491686c3bf2-Abstract-Conference.html]
+
+登場背景
+ 推論の長い途中経過(reasoning traces)は、別のモデルを安く賢くする学習データになる、と論文は書いているです。
+  途中経過を返すと、知的財産を渡すことになる、という心配が挙げられていたです。
+  蒸留をおそれて、確率を隠す、途中経過を要約する、といった制限をかける方向に押される、とも書かれていたです。
+  蒸留したモデルに、元のモデルの安全の振る舞いが引き継がれないかもしれない、という心配もあるです。
+  出典: [Antidistillation Sampling (arXiv v2 HTML) https://arxiv.org/html/2504.13146v2]
+
+仕組み
+ 目標は2つで、生徒のモデルの成績を下げることと、選ぶ単語が元のモデルにとってもありそうな単語であることです。
+  出典: [Antidistillation Sampling (arXiv v2 HTML) https://arxiv.org/html/2504.13146v2]
+ 本当の生徒のモデルは分からないので、代わりの proxy のモデルを置くです。
+  ある単語で proxy を1歩学習させたとき、課題の損失がどれだけ増えるかを、罰の項として足すです。
+  元のモデルの対数確率を温度で割ったものに、λ 倍の罰の項を足して、その分布から選ぶです。
+  > λ>0 is a regularization coefficient that facilitates a trade-off between sampling from the teacher's distribution
+   出典: [Antidistillation Sampling (arXiv v5 HTML) https://arxiv.org/html/2504.13146v5]
+ すべての単語について勾配を計算するのは重いので、差分で近似しているです。
+  proxy のパラメータを損失の勾配の向きに少しずらし、ずらす前と後の対数確率の差を使うです。
+  損失の勾配は1回だけ計算し、1単語ごとに proxy を2回前向きに動かせば足りる、と書かれていたです。
+  出典: [Antidistillation Sampling (arXiv v2 HTML) https://arxiv.org/html/2504.13146v2]
+
+実験
+ 教師は DeepSeek-R1-Distill-Qwen-7B、proxy は Qwen2.5-3B、生徒は Llama-3.2-3B です。
+  課題は GSM8K と MATH です。
+  比べる相手は、温度を上げて選ぶ、ふつうの API に近い方法です。
+  出典: [Antidistillation Sampling (arXiv v5 HTML) https://arxiv.org/html/2504.13146v5]
+ 温度を上げる方法では、生徒を蒸留前の成績より下げるのに、教師の正答率が20%まで落ちる必要があったです。
+  anti-distillation sampling では、教師が70%の正答率を保ったまま、生徒を蒸留前より下げられた、と図の説明に書かれていたです。
+  この数値が GSM8K と MATH のどちらのものかは、まだ確かめていないです。
+  出典: [Antidistillation Sampling (arXiv v5 HTML) https://arxiv.org/html/2504.13146v5]
+ 論文は、自分たちの仕事を「proof-of-concept」と呼んでいるです。
+  出典: [Antidistillation Sampling (arXiv v5 HTML) https://arxiv.org/html/2504.13146v5]
+ 途中経過を見分けて取り除く相手への強さは、今回の範囲の外だと書かれていたです。
+  出典: [Antidistillation Sampling (arXiv v2 HTML) https://arxiv.org/html/2504.13146v2]
+
+似た概念との違い
+ 2026年5月12日に、Lossless Anti-Distillation Sampling(LADS)という別の論文が出ているです。
+  LADS は、出力の作り方は変えず、アカウントをまたいで乱数をつなげる方法です。
+  1つのアカウントの利用者には、守りが無いときと同じ出力の分布になる、と書かれていたです。
+  出力を変えて蒸留を妨げる守りは、応答の質を犠牲にする、と LADS の要旨は書いていたです。
+  出典: [arXiv 2605.18829 https://arxiv.org/abs/2605.18829]
+ Savani さんたちの方法は出力の分布を変えるので、その「出力を変える」側に当たると、私は読んだです。
+  LADS の要旨は、Savani さんたちの論文を名指ししていないです。
+ SAIF の Model Reverse Engineering は、API の応答を集めて蒸留する危険で、この方法が向き合う相手だと思うです。
+  出典: [SAIF Risks https://saif.google/secure-ai-framework/risks]
+
+出会った記事
+ Google の試験の環境からの持ち出しの発表で、蒸留への対策の1つとして名前だけ出てきたです。
+  発表は、自動の検知、anti-distillation sampling、アカウントへの素早い対処を組み合わせる、と書いていたです。
+   出典:[Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/]
+  Google が使っているのが、Savani さんたちの論文と同じ方法かどうかは、発表に書かれていないので、わからないです。
+ [2027年1月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-02.html]
+
+関連
+ [SAIF]

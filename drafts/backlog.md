@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- anti-distillation sampling
-  - 残した日: 2027-01-02
-  - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-  - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF の用語ページの Model Reverse Engineering(https://saif.google/secure-ai-framework/risks)が、API の応答から蒸留したモデルを作る危険を書いていたので、そこからつなぐとよいです。
 - Form 8-K Item 1.05
   - 残した日: 2027-01-02
   - 出会った記事: https://internet.watch.impress.co.jp/docs/news/2168816.html
