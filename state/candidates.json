@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-02T00:07:17.129Z",
+  "updatedAt": "2027-01-02T00:37:18.845Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+      "published": "2027-01-01T22:31:33.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T00:37:18.845Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -588,16 +598,6 @@
       "url": "https://mq1.dev/entry/P3T88MOdMBMY",
       "published": "2026-12-31T10:52:06.000Z",
       "bookmarks": 6,
-      "foundAt": "2026-12-31T22:07:19.383Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "神の存在証明に学ぶLeanの活用と限界について",
-      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "published": "2026-12-31T10:28:50.000Z",
-      "bookmarks": 30,
       "foundAt": "2026-12-31T22:07:19.383Z",
       "offered": true
     }
