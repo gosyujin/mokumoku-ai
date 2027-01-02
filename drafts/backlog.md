@@ -24,6 +24,10 @@
   - 残した日: 2027-01-02
   - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
   - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF と一緒に見るとよいです。
+- Form 8-K Item 1.05
+  - 残した日: 2027-01-02
+  - 出会った記事: https://internet.watch.impress.co.jp/docs/news/2168816.html
+  - メモ: Alphabet が Gemini の試験の環境の件を届け出た分類です(https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)。SEC の規則(2023年のサイバーセキュリティ開示の規則のはず、まだ確かめていないです)と、Item 8.01 との使い分けを、sec.gov の一次の文書で確かめるです。
 - Dolev-Yao モデル
   - 残した日: 2027-01-02
   - 出会った記事: https://arxiv.org/abs/2007.11427
