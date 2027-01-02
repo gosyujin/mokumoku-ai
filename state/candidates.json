@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T10:07:14.258Z",
+  "updatedAt": "2027-01-02T10:37:16.428Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見 サイト訪問者で実験",
+      "url": "https://japan.cnet.com/article/35257202/",
+      "published": "2027-01-01T22:19:18.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T10:37:16.428Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/110281",
+      "published": "2027-01-01T13:58:57.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T10:37:16.428Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -578,26 +598,6 @@
       "url": "https://github.com/openai/codex/issues/71902",
       "published": "2026-12-31T17:37:09.000Z",
       "bookmarks": 5,
-      "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-      "published": "2026-12-31T21:50:17.000Z",
-      "bookmarks": 5,
-      "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち",
-      "url": "https://proxia.hateblo.jp/entry/2027/01/01/084545",
-      "published": "2027-01-01T01:18:59.000Z",
-      "bookmarks": 4,
       "foundAt": "2027-01-01T08:37:17.943Z",
       "offered": true
     }

@@ -342,6 +342,7 @@ SymCrypt
 Tamarin
 test oracle
 TKEY
+TLA+
 TOCTOU
 TPM
 Traffic Mirroring
