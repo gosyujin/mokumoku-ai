@@ -276,6 +276,7 @@ Project Zero の開示の期限
 prompt injection
 Proof-Carrying Code
 property-based testing
+propext
 PSIRT
 Public Suffix List
 Pulse

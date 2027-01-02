@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-02T03:07:29.082Z",
+  "updatedAt": "2027-01-02T03:37:59.153Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "知性がオワコン化した2026年",
+      "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
+      "published": "2027-01-02T01:10:45.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T03:37:59.153Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "DOS・Windows 95/98エミュレーター「Rust-DOS」公開｜Android・Linux携帯ゲーム機にも対応",
+      "url": "https://tonchikiroku.com/rust-dos/",
+      "published": "2027-01-01T13:33:14.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T03:37:59.153Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Androidで iOSを動かす「iDroid」公開｜root・OSの入れ替え不要、iPadOSにも対応",
+      "url": "https://tonchikiroku.com/idroid/",
+      "published": "2027-01-01T05:35:02.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T03:37:59.153Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -569,36 +599,6 @@
       "published": "2026-12-31T12:27:10.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T01:37:23.430Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論",
-      "url": "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
-      "published": "2026-12-31T08:07:56.000Z",
-      "bookmarks": 6,
-      "foundAt": "2027-01-01T01:37:23.430Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI 2027",
-      "url": "https://ai-2027.com/ja",
-      "published": "2026-12-28T07:06:28.000Z",
-      "bookmarks": 8,
-      "foundAt": "2027-01-01T01:07:23.471Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
-      "published": "2026-12-31T09:29:55.000Z",
-      "bookmarks": 6,
-      "foundAt": "2027-01-01T01:07:23.471Z",
       "offered": true
     }
   ]
