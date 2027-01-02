@@ -384,6 +384,7 @@ XEdDSA
 XMSS
 xp_cmdshell
 XXE
+Z3
 イデアル格子(ideal lattice)
 オンライン DDL
 キャッチオール
