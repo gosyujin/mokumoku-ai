@@ -8,14 +8,10 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- SAIF(Secure AI Framework)
-  - 残した日: 2027-01-02
-  - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-  - メモ: Google の試験の環境からの持ち出しの発表に、対策を重ねる枠組みとして出てきたです。Google の公式の頁を当たるとよいです。
 - anti-distillation sampling
   - 残した日: 2027-01-02
   - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-  - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF と一緒に見るとよいです。
+  - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF の用語ページの Model Reverse Engineering(https://saif.google/secure-ai-framework/risks)が、API の応答から蒸留したモデルを作る危険を書いていたので、そこからつなぐとよいです。
 - Form 8-K Item 1.05
   - 残した日: 2027-01-02
   - 出会った記事: https://internet.watch.impress.co.jp/docs/news/2168816.html

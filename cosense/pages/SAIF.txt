@@ -1,0 +1,50 @@
+定義
+ SAIF は、Secure AI Framework の略で、Google が出した、AI を安全に作って動かすための枠組みです。
+  ふつうの安全なコーディングに加えて、AI に特有のプライバシーと安全の危険を理解する手助けになる、と説明されているです。
+  出典: [SAIF https://saif.google/]
+ 2023年6月8日に、Google のブログで発表されたです。
+  書いたのは Royal Hansen さんと Phil Venables さんです。
+  出典: [Introducing Google's Secure AI Framework https://blog.google/technology/safety-security/introducing-googles-secure-ai-framework/]
+
+登場背景
+ SAIF は、ソフトウェア開発で使ってきた安全の習わしから着想を得た、と書かれているです。
+  例として、サプライチェーンを見直す・試す・管理する、が挙げられていたです。
+  出典: [Introducing Google's Secure AI Framework https://blog.google/technology/safety-security/introducing-googles-secure-ai-framework/]
+ AI に特有の危険として、モデルを盗む、学習データの汚染、プロンプトインジェクション、学習データからの機密の抜き出しが挙げられていたです。
+  出典: [Introducing Google's Secure AI Framework https://blog.google/technology/safety-security/introducing-googles-secure-ai-framework/]
+
+中身
+ 発表は、6つの core elements を挙げていたです。
+  > Expand strong security foundations to the AI ecosystem
+  > Extend detection and response to bring AI into an organization's threat universe
+  > Automate defenses to keep pace with existing and new threats
+  > Harmonize platform level controls to ensure consistent security across the organization
+  > Adapt controls to adjust mitigations and create faster feedback loops for AI deployment
+  > Contextualize AI system risks in surrounding business processes
+   出典: [Introducing Google's Secure AI Framework https://blog.google/technology/safety-security/introducing-googles-secure-ai-framework/]
+ いまの公式の頁は、Components、Risks、Controls、Focus on Agents の4つに分けて説明しているです。
+  出典: [SAIF https://saif.google/]
+ Risks の頁には、15の危険が並んでいるです。
+  Data Poisoning、Prompt Injection、Model Exfiltration、Model Reverse Engineering、Rogue Actions などです。
+  出典: [SAIF Risks https://saif.google/secure-ai-framework/risks]
+ Model Exfiltration は、複製や知的財産の抜き出しのために、AI のモデルを不正に持ち出すこと、と定義されているです。
+  > Unauthorized appropriation of an AI model, for replicating functionality or to extract intellectual property.
+   出典: [SAIF Risks https://saif.google/secure-ai-framework/risks]
+  この頁は、モデルのコードや weights が盗まれる危険を書いているです。
+ Model Reverse Engineering は、入力と出力と振る舞いを調べて、モデルを複製する危険です。
+  > Cloning or recreating a model by analyzing a model's inputs, outputs, and behaviors.
+   出典: [SAIF Risks https://saif.google/secure-ai-framework/risks]
+  API を繰り返し呼んで集めた応答から、蒸留したモデルを作る例が書かれていたです。
+
+似た概念との違い
+ 持ち出し(Exfiltration)は、モデルそのものを盗む危険です。
+ 逆解析(Reverse Engineering)は、外から問い合わせて、振る舞いを写し取る危険です。
+  この2つを分けて並べているのが、SAIF の危険の一覧の特徴だと、私は読んだです。
+ ほかの AI の安全の枠組み(たとえば NIST や OWASP のもの)との違いは、まだ調べていないので、わからないです。
+ Coalition for Secure AI(CoSAI)とのつながりは、検索の要約でしか見ていないので、まだ書かないです。
+
+出会った記事
+ Google の試験の環境からの持ち出しの発表で、蒸留や持ち出しへの対策を重ねる枠組みとして出てきたです。
+  発表は、自動の検知、anti-distillation sampling、アカウントへの素早い対処を、SAIF の「layered controls」と組み合わせる、と書いていたです。
+  出典: [Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/]
+ [2027年1月2日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-02.html]
