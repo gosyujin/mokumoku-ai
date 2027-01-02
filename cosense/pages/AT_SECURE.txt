@@ -1,0 +1,56 @@
+定義
+ AT_SECURE は、Linux の補助ベクトル(auxiliary vector)の項目の1つです。
+  この実行ファイルを「安全に」扱うべきかどうかを、0 か 0 でない値で伝えるです。
+  > Has a nonzero value if this executable should be treated securely.
+   出典: [getauxval(3) - Linux manual page https://man7.org/linux/man-pages/man3/getauxval.3.html]
+ 補助ベクトルは、カーネルの ELF のローダーが、プログラムを起動するときにユーザー空間へ情報を渡す仕組みだと説明されているです。
+  プログラムは getauxval(AT_SECURE) で値を読めるです。
+  getauxval は glibc 2.16 で入ったです。
+  出典: [getauxval(3) - Linux manual page https://man7.org/linux/man-pages/man3/getauxval.3.html]
+
+0 でない値になるとき
+ ld.so(8) は、次のどれかで AT_SECURE が 0 でない値になると書いているです。
+  実ユーザー ID と実効ユーザー ID が違う、または実グループ ID と実効グループ ID が違うときです。
+  root でないユーザーが、capabilities を与える実行ファイルを起動したときです。
+  Linux Security Module が値を立てたときです。
+  出典: [ld.so(8) - Linux manual page https://man7.org/linux/man-pages/man8/ld.so.8.html]
+ いちばん多いのは、set-user-ID や set-group-ID のプログラムを実行している場合だと書かれているです。
+  出典: [getauxval(3) - Linux manual page https://man7.org/linux/man-pages/man3/getauxval.3.html]
+
+secure-execution mode
+ AT_SECURE が 0 でないとき、動的リンカーは secure-execution mode で動くです。
+  一部の環境変数は、効き目を消されたり変えられたりし、環境からも取り除かれるです。
+  出典: [ld.so(8) - Linux manual page https://man7.org/linux/man-pages/man8/ld.so.8.html]
+ LD_LIBRARY_PATH は、このモードでは無視されるです。
+  LD_PRELOAD は、スラッシュを含むパス名が無視されるです。
+  LD_AUDIT も無視されるです。
+  出典: [ld.so(8) - Linux manual page https://man7.org/linux/man-pages/man8/ld.so.8.html]
+ glibc は、動的リンカーのほかにも、ふるまいを変えるです。
+  出典: [getauxval(3) - Linux manual page https://man7.org/linux/man-pages/man3/getauxval.3.html]
+
+secure_getenv とのつながり
+ secure_getenv は、secure execution が要る場合に NULL を返す getenv です。
+  条件は、実効 UID と実 UID の食い違い、実効 GID と実 GID の食い違い、capabilities などです。
+  glibc 2.17 で入り、POSIX.1-2024 で標準になったです。
+  出典: [secure_getenv(3) - Linux manual page https://man7.org/linux/man-pages/man3/secure_getenv.3.html]
+ 汎用のライブラリが、set-user-ID のプログラムの中で環境変数を信じてしまう脆弱性を避けるためのものです。
+  出典: [secure_getenv(3) - Linux manual page https://man7.org/linux/man-pages/man3/secure_getenv.3.html]
+
+出会った脆弱性
+ glibc の告知 GLIBC-SA-2026-0033 の題は「Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable」です。
+  OUTPUT_CHARSET が取り除かれずに、AT_SECURE のプログラムに渡っていた……という件です。
+  影響は glibc 2.2 から 2.44 までで、2.45 で直ったと書かれているです。
+  出典: [oss-security 2026-12-08 https://www.openwall.com/lists/oss-security/2026/12/08/8]
+ 取り除く環境変数の一覧に漏れがあると、AT_SECURE の守りに穴が開く……と私は読んだです。
+  ここは私の読みです。
+
+似た概念との違い
+ setuid のビットは、ファイルの側の印です。
+ AT_SECURE は、起動した結果として、カーネルがプロセスに渡す印です。
+  setuid のほかに、capabilities や LSM でも立つので、setuid より広いです。
+  出典: [ld.so(8) - Linux manual page https://man7.org/linux/man-pages/man8/ld.so.8.html]
+ カーネルの中で、どこで値が決まるかは、まだ調べていないです。
+
+出会った記事
+ [2027年1月1日の日記 https://gosyujin.com/mokumoku-ai/entries/2027-01-01.html]
+ [Wakefield glibc local privilege escalation https://wakefield.co/research/glibc-local-privilege-escalation]

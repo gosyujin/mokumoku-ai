@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- AT_SECURE
-  - 残した日: 2027-01-01
-  - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
-  - メモ: glibc の告知 GLIBC-SA-2026-0033 の題に「AT_SECURE programs」とあったです(https://www.openwall.com/lists/oss-security/2026/12/08/8)。記事は定義していなかったです。man7.org の getauxval(3) と ld.so(8) を当たるとよいです。unsecure variables(unsecvars.h)と secure_getenv も一緒に見るです。sourceware の git は bot よけで拒まれたです。
 - 書式文字列攻撃(format string attack)
   - 残した日: 2027-01-01
   - 出会った記事: https://wakefield.co/research/glibc-local-privilege-escalation
