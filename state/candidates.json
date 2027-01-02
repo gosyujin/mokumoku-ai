@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:37:15.203Z",
+  "updatedAt": "2027-01-02T13:07:20.778Z",
   "items": [
     {
       "feed": "hatebu",
@@ -9,7 +9,7 @@
       "published": "2027-01-02T06:05:41.000Z",
       "bookmarks": 7,
       "foundAt": "2027-01-02T12:37:15.203Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -19,7 +19,7 @@
       "published": "2027-01-02T10:16:45.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-02T12:37:15.203Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -29,7 +29,7 @@
       "published": "2026-12-26T01:05:41.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-02T12:37:15.203Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
