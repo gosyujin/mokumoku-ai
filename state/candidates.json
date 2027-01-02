@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T09:37:17.740Z",
+  "updatedAt": "2027-01-02T10:07:14.258Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "常時録音のAIレコーダーは高いので、DIYした",
+      "url": "https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/",
+      "published": "2027-01-01T13:48:59.000Z",
+      "bookmarks": 4,
+      "foundAt": "2027-01-02T10:07:14.258Z",
+      "offered": true
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ",
+      "url": "https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10",
+      "published": "2027-01-02T09:01:05.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T10:07:14.258Z",
+      "offered": true
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -9,7 +29,7 @@
       "published": "2026-12-31T22:45:04.000Z",
       "bookmarks": 5,
       "foundAt": "2027-01-02T09:37:17.740Z",
-      "offered": false
+      "offered": true
     },
     {
       "feed": "hatebu",
@@ -579,26 +599,6 @@
       "published": "2027-01-01T01:18:59.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T08:37:17.943Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Plaudのサイバーセキュリティインシデントについてのお知らせ | Plaud",
-      "url": "https://security.plaud.ai/notice/ja",
-      "published": "2027-01-01T06:30:23.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T08:07:28.918Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AWSで通知しておくべきセキュリティ設定",
-      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "published": "2026-12-31T07:30:03.000Z",
-      "bookmarks": 6,
-      "foundAt": "2027-01-01T08:07:28.918Z",
       "offered": true
     }
   ]
