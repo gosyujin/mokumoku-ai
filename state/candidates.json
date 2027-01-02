@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T07:07:38.918Z",
+  "updatedAt": "2027-01-02T07:37:18.610Z",
   "items": [
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "GitHub - dffydev/dffy: A fast terminal diff viewer and code review tool for git, with the coding agent you already use",
+      "url": "https://github.com/dffydev/dffy",
+      "published": "2027-01-02T02:24:35.000Z",
+      "bookmarks": 8,
+      "foundAt": "2027-01-02T07:37:18.610Z",
+      "offered": false
+    },
+    {
+      "feed": "hatebu",
+      "priority": 3,
+      "title": "macOSのUSBインストーラーを作成できる「macUSB」が、Apple Silicon MacやVM用のIPSWファイルのダウンロードに対応し、Apple署名の検証を強化。",
+      "url": "https://applech2.com/archives/20270101-macusb-macos-bootable-usb-drive-utility-download-ipsw.html",
+      "published": "2027-01-02T03:12:37.000Z",
+      "bookmarks": 5,
+      "foundAt": "2027-01-02T07:37:18.610Z",
+      "offered": false
+    },
     {
       "feed": "hatebu",
       "priority": 3,
@@ -579,26 +599,6 @@
       "published": "2026-12-31T21:56:40.000Z",
       "bookmarks": 4,
       "foundAt": "2027-01-01T07:37:16.159Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
-      "url": "https://note.com/goroman/n/n6716ea83390b",
-      "published": "2027-01-01T03:52:50.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T07:07:16.136Z",
-      "offered": true
-    },
-    {
-      "feed": "hatebu",
-      "priority": 3,
-      "title": "Docker、コーディングエージェント「Cline」をSandbox内で実行する方法を公開",
-      "url": "https://codezine.jp/news/detail/30801",
-      "published": "2026-12-31T11:41:19.000Z",
-      "bookmarks": 4,
-      "foundAt": "2027-01-01T06:37:17.266Z",
       "offered": true
     }
   ]
