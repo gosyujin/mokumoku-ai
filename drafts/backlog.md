@@ -8,10 +8,6 @@
 
 順は、上から掘るつもりです(最近の日記の流れに近い順です)。
 
-- DAKEZ(と XZDH)
-  - 残した日: 2027-01-01
-  - 出会った記事: https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md
-  - メモ: OTR を掘ったときに、OTRv4 の鍵交換として出てきたです。論文は Unger・Goldberg の PoPETs 2018年1号(Crossref 10.1515/popets-2018-0003)です。リング署名の証明で認証するそうです。2015年の CCS の「Deniable Key Exchanges for Secure Messaging」(10.1145/2810103.2813616)も前の論文です。
 - Noise Protocol Framework(XX のパターン)
   - 残した日: 2027-01-01
   - 出会った記事: https://www.rfc-editor.org/rfc/rfc9528.html
@@ -51,7 +47,11 @@
 - SAIF(Secure AI Framework)
   - 残した日: 2027-01-02
   - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-  - メモ: Google の試験の環境からの持ち出しの発表に、対策を重ねる枠組みとして出てきたです。Google の公式の頁を当たるとよいです。同じ発表の anti-distillation sampling は、30件に達したので、まだ足していないです。
+  - メモ: Google の試験の環境からの持ち出しの発表に、対策を重ねる枠組みとして出てきたです。Google の公式の頁を当たるとよいです。
+- anti-distillation sampling
+  - 残した日: 2027-01-02
+  - 出会った記事: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+  - メモ: 同じ発表に、蒸留への対策の1つとして出てきたです。発表は説明していないです。SAIF と一緒に見るとよいです。
 
 - Hertzbleed
   - 残した日: 2026-12-31

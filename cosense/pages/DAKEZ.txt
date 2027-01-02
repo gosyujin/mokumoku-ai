@@ -1,0 +1,65 @@
+定義
+ DAKEZ は、否認できる、認証つきの鍵交換(DAKE)の方式の1つです。
+  OTRv4 の仕様書は、名前を「DAKE with Zero Knowledge」と書いているです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 提案したのは、Nik Unger さんと Ian Goldberg さん(University of Waterloo)の論文です。
+  題は「Improved Strongly Deniable Authenticated Key Exchanges for Secure Messaging」です。
+  載ったのは、Proceedings on Privacy Enhancing Technologies の2018年1号、21〜66ページです。
+  出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+  出典: [PoPETs の論文の頁 https://petsymposium.org/popets/2018/popets-2018-0003.php]
+ 論文は、DAKEZ、ZDH、XZDH の3つの方式を出しているです。
+  要旨は、DAKEZ が同期のネットワークで強い否認を与える、と書いているです。
+  > DAKEZ offers strong deniability in synchronous network environments
+   出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+
+XZDH
+ XZDH は、同じ論文の、相手がオフラインでも使える側の方式です。
+  OTRv4 の仕様書は、名前を「Extended Zero-knowledge Diffie-Hellman」と書いているです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 要旨は、ZDH と XZDH で、非同期のメッセージングを組み立てられると書いているです。
+  否認は、オフラインの否認と、一部のオンラインの否認だそうです。
+  > ZDH and XZDH can be used to construct asynchronous secure messaging systems with offline and partial online deniability
+   出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+ 要旨は、DAKEZ と XZDH が、能動的な攻撃者に対しても forward secrecy を与えると書いているです。
+  出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+
+OTRv4 での使われ方
+ OTRv4 は、両方がオンラインの会話に DAKEZ を、片方がオフラインの会話に XZDH を使うです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ OTRv4 の対話の DAKE は、Identity message、Auth-R、Auth-I の3つのメッセージでやり取りするです。
+  対話でない DAKE は、Prekey Message と Non-Interactive-Auth message の2つです。
+  プレキーの類は、信用しない Prekey Server に置いておくと書かれていたです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 認証には、リング署名の、非対話のゼロ知識の知識の証明(RING-SIG)を使うです。
+  証明するのは、3つの公開鍵のどれか1つに対応する秘密鍵を知っている、ということです。
+  3つの公開鍵は、Ed448 の曲線の上にあるかを確かめるよう書かれていたです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+ 仕様書は、どちらの DAKE でも、公開鍵だけから誰でも記録を偽造できる(オフラインの否認)と書いているです。
+  オンラインの否認は、対話の DAKE では両方に、対話でない DAKE では始めた側だけにあるそうです。
+  対話でない DAKE の、この限界は、2回のやり取りの方式では越えられないと予想されている、と書かれていたです。
+  forward secrecy は、対話の DAKE が強く、対話でない DAKE は「強い」と「弱い」の間だそうです。
+  出典: [OTRv4 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+
+性能
+ 要旨は、鍵交換が、ふつうのデスクトップで1 ms ほどの CPU 時間で済むと書いているです。
+  送る量は、多くても464バイトだそうです。
+  要旨は、OTR と Signal の鍵交換に近い効率だと書いているです。
+  出典: [Crossref 10.1515/popets-2018-0003 https://api.crossref.org/works/10.1515/popets-2018-0003]
+
+似た概念との違い
+ 同じ著者の前の論文は、CCS 2015 の「Deniable Key Exchanges for Secure Messaging」です。
+  ページは1211〜1223で、2015年10月12日に出たです。
+  OTRv4 の仕様書は、対話でない DAKE の限界の根拠として、この論文を挙げているです。
+  出典: [Crossref 10.1145/2810103.2813616 https://api.crossref.org/works/10.1145/2810103.2813616]
+ 前の論文の方式から、DAKEZ が何を変えたのかは……まだわからないです。
+  論文の PDF は取得できたですが、文字を取り出せなかったです。
+
+わからないこと
+ DAKEZ のメッセージの中身と、「Zero Knowledge」がどこに効いているのかの細かいところは、論文の本文を読めていないので、わからないです。
+ ZDH と XZDH の違い(何が「Extended」なのか)も、わからないです。
+
+出会った記事
+ [OTRv4 の仕様書 https://raw.githubusercontent.com/otrv4/otrv4/master/otrv4.md]
+
+関連
+ [OTR(Off-the-Record Messaging)] [否認できる認証] [SKEME] [forward secrecy] [Double Ratchet]
